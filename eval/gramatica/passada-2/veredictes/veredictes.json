@@ -1,0 +1,1018 @@
+[
+  {
+    "id": "1022b427",
+    "passa": true,
+    "condicio": null,
+    "altres": [],
+    "motiu": "",
+    "buits": [
+      {
+        "buit": 1,
+        "correcte": true,
+        "motiu": ""
+      },
+      {
+        "buit": 2,
+        "correcte": true,
+        "motiu": ""
+      },
+      {
+        "buit": 3,
+        "correcte": true,
+        "motiu": ""
+      },
+      {
+        "buit": 4,
+        "correcte": true,
+        "motiu": ""
+      },
+      {
+        "buit": 5,
+        "correcte": true,
+        "motiu": ""
+      },
+      {
+        "buit": 6,
+        "correcte": true,
+        "motiu": ""
+      }
+    ]
+  },
+  {
+    "id": "1c45fbb5",
+    "passa": true,
+    "condicio": null,
+    "altres": [],
+    "motiu": "",
+    "buits": [
+      {
+        "buit": 1,
+        "correcte": true,
+        "motiu": ""
+      },
+      {
+        "buit": 2,
+        "correcte": true,
+        "motiu": ""
+      },
+      {
+        "buit": 3,
+        "correcte": true,
+        "motiu": ""
+      },
+      {
+        "buit": 4,
+        "correcte": true,
+        "motiu": ""
+      },
+      {
+        "buit": 5,
+        "correcte": true,
+        "motiu": ""
+      },
+      {
+        "buit": 6,
+        "correcte": true,
+        "motiu": ""
+      }
+    ]
+  },
+  {
+    "id": "1d55c759",
+    "passa": false,
+    "condicio": 1,
+    "altres": [],
+    "motiu": "La retroalimentación fija de pronombres contiene una falta ortográfica: lista «'us» con apóstrofo entre las formas reducidas tras verbo acabado en vocal; la AVL escribe «-us» con guion (DNV, s.v. us: «Voleu perdre-us de vista?»; GNV: el guion une las formas enclíticas silábicas). Por eso falla la condición 1 aunque el texto y los huecos estén bien. Los seis huecos son correctos.",
+    "buits": [
+      {
+        "buit": 1,
+        "correcte": true,
+        "motiu": ""
+      },
+      {
+        "buit": 2,
+        "correcte": true,
+        "motiu": ""
+      },
+      {
+        "buit": 3,
+        "correcte": true,
+        "motiu": ""
+      },
+      {
+        "buit": 4,
+        "correcte": true,
+        "motiu": ""
+      },
+      {
+        "buit": 5,
+        "correcte": true,
+        "motiu": ""
+      },
+      {
+        "buit": 6,
+        "correcte": true,
+        "motiu": ""
+      }
+    ]
+  },
+  {
+    "id": "2264edc6",
+    "passa": true,
+    "condicio": null,
+    "altres": [],
+    "motiu": "",
+    "buits": [
+      {
+        "buit": 1,
+        "correcte": true,
+        "motiu": ""
+      },
+      {
+        "buit": 2,
+        "correcte": true,
+        "motiu": ""
+      },
+      {
+        "buit": 3,
+        "correcte": true,
+        "motiu": ""
+      },
+      {
+        "buit": 4,
+        "correcte": true,
+        "motiu": ""
+      },
+      {
+        "buit": 5,
+        "correcte": true,
+        "motiu": ""
+      },
+      {
+        "buit": 6,
+        "correcte": true,
+        "motiu": ""
+      }
+    ]
+  },
+  {
+    "id": "3e07c1ed",
+    "passa": false,
+    "condicio": 1,
+    "altres": [
+      5
+    ],
+    "motiu": "La retroalimentación fija de pronombres contiene una falta ortográfica: lista «'us» con apóstrofo entre las formas reducidas tras verbo acabado en vocal; la AVL escribe «-us» con guion (DNV, s.v. us: «Voleu perdre-us de vista?»; GNV: el guion une las formas enclíticas silábicas). Por eso falla la condición 1 aunque el texto y los huecos estén bien. Además, la consigna remite a «els complements destacats anteriorment», pero en el texto no hay nada destacado: puede despistar al alumnado (condición 5, defecto leve). Los seis huecos son correctos.",
+    "buits": [
+      {
+        "buit": 1,
+        "correcte": true,
+        "motiu": ""
+      },
+      {
+        "buit": 2,
+        "correcte": true,
+        "motiu": ""
+      },
+      {
+        "buit": 3,
+        "correcte": true,
+        "motiu": ""
+      },
+      {
+        "buit": 4,
+        "correcte": true,
+        "motiu": ""
+      },
+      {
+        "buit": 5,
+        "correcte": true,
+        "motiu": ""
+      },
+      {
+        "buit": 6,
+        "correcte": true,
+        "motiu": ""
+      }
+    ]
+  },
+  {
+    "id": "411c6e42",
+    "passa": false,
+    "condicio": 1,
+    "altres": [],
+    "motiu": "La retroalimentación fija de pronombres contiene una falta ortográfica: lista «'us» con apóstrofo entre las formas reducidas tras verbo acabado en vocal; la AVL escribe «-us» con guion (DNV, s.v. us: «Voleu perdre-us de vista?»; GNV: el guion une las formas enclíticas silábicas). Por eso falla la condición 1 aunque el texto y los huecos estén bien. Los seis huecos son correctos (en el 5, «els ho», con «ho» = «com fer la portada», también sería posible, pero no está entre las opciones y «els la» es válido).",
+    "buits": [
+      {
+        "buit": 1,
+        "correcte": true,
+        "motiu": ""
+      },
+      {
+        "buit": 2,
+        "correcte": true,
+        "motiu": ""
+      },
+      {
+        "buit": 3,
+        "correcte": true,
+        "motiu": ""
+      },
+      {
+        "buit": 4,
+        "correcte": true,
+        "motiu": ""
+      },
+      {
+        "buit": 5,
+        "correcte": true,
+        "motiu": ""
+      },
+      {
+        "buit": 6,
+        "correcte": true,
+        "motiu": ""
+      }
+    ]
+  },
+  {
+    "id": "4318c575",
+    "passa": true,
+    "condicio": null,
+    "altres": [],
+    "motiu": "",
+    "buits": [
+      {
+        "buit": 1,
+        "correcte": true,
+        "motiu": ""
+      },
+      {
+        "buit": 2,
+        "correcte": true,
+        "motiu": ""
+      },
+      {
+        "buit": 3,
+        "correcte": true,
+        "motiu": ""
+      },
+      {
+        "buit": 4,
+        "correcte": true,
+        "motiu": ""
+      },
+      {
+        "buit": 5,
+        "correcte": true,
+        "motiu": ""
+      },
+      {
+        "buit": 6,
+        "correcte": true,
+        "motiu": ""
+      }
+    ]
+  },
+  {
+    "id": "47e88595",
+    "passa": true,
+    "condicio": null,
+    "altres": [],
+    "motiu": "",
+    "buits": [
+      {
+        "buit": 1,
+        "correcte": true,
+        "motiu": ""
+      },
+      {
+        "buit": 2,
+        "correcte": true,
+        "motiu": ""
+      },
+      {
+        "buit": 3,
+        "correcte": true,
+        "motiu": ""
+      },
+      {
+        "buit": 4,
+        "correcte": true,
+        "motiu": ""
+      },
+      {
+        "buit": 5,
+        "correcte": true,
+        "motiu": ""
+      },
+      {
+        "buit": 6,
+        "correcte": true,
+        "motiu": ""
+      }
+    ]
+  },
+  {
+    "id": "4893ac63",
+    "passa": true,
+    "condicio": null,
+    "altres": [],
+    "motiu": "",
+    "buits": [
+      {
+        "buit": 1,
+        "correcte": true,
+        "motiu": ""
+      },
+      {
+        "buit": 2,
+        "correcte": true,
+        "motiu": ""
+      },
+      {
+        "buit": 3,
+        "correcte": true,
+        "motiu": ""
+      },
+      {
+        "buit": 4,
+        "correcte": true,
+        "motiu": ""
+      },
+      {
+        "buit": 5,
+        "correcte": true,
+        "motiu": ""
+      },
+      {
+        "buit": 6,
+        "correcte": true,
+        "motiu": ""
+      }
+    ]
+  },
+  {
+    "id": "4c5cfa7c",
+    "passa": true,
+    "condicio": null,
+    "altres": [],
+    "motiu": "",
+    "buits": [
+      {
+        "buit": 1,
+        "correcte": true,
+        "motiu": ""
+      },
+      {
+        "buit": 2,
+        "correcte": true,
+        "motiu": ""
+      },
+      {
+        "buit": 3,
+        "correcte": true,
+        "motiu": ""
+      },
+      {
+        "buit": 4,
+        "correcte": true,
+        "motiu": ""
+      },
+      {
+        "buit": 5,
+        "correcte": true,
+        "motiu": ""
+      },
+      {
+        "buit": 6,
+        "correcte": true,
+        "motiu": ""
+      }
+    ]
+  },
+  {
+    "id": "59967cd6",
+    "passa": false,
+    "condicio": 1,
+    "altres": [],
+    "motiu": "La retroalimentación fija de pronombres contiene una falta ortográfica: lista «'us» con apóstrofo entre las formas reducidas tras verbo acabado en vocal; la AVL escribe «-us» con guion (DNV, s.v. us: «Voleu perdre-us de vista?»; GNV: el guion une las formas enclíticas silábicas). Por eso falla la condición 1 aunque el texto y los huecos estén bien. Los seis huecos son correctos (duda menor en el 3: «l'entrena» con «el nostre grup» como CD es gramatical pero forzado; la lectura natural es la reflexiva «s'entrena»).",
+    "buits": [
+      {
+        "buit": 1,
+        "correcte": true,
+        "motiu": ""
+      },
+      {
+        "buit": 2,
+        "correcte": true,
+        "motiu": ""
+      },
+      {
+        "buit": 3,
+        "correcte": true,
+        "motiu": ""
+      },
+      {
+        "buit": 4,
+        "correcte": true,
+        "motiu": ""
+      },
+      {
+        "buit": 5,
+        "correcte": true,
+        "motiu": ""
+      },
+      {
+        "buit": 6,
+        "correcte": true,
+        "motiu": ""
+      }
+    ]
+  },
+  {
+    "id": "5a92ca06",
+    "passa": false,
+    "condicio": 1,
+    "altres": [],
+    "motiu": "La retroalimentación fija de pronombres contiene una falta ortográfica: lista «'us» con apóstrofo entre las formas reducidas tras verbo acabado en vocal; la AVL escribe «-us» con guion (DNV, s.v. us: «Voleu perdre-us de vista?»; GNV: el guion une las formas enclíticas silábicas). Por eso falla la condición 1 aunque el texto y los huecos estén bien. Los seis huecos son correctos.",
+    "buits": [
+      {
+        "buit": 1,
+        "correcte": true,
+        "motiu": ""
+      },
+      {
+        "buit": 2,
+        "correcte": true,
+        "motiu": ""
+      },
+      {
+        "buit": 3,
+        "correcte": true,
+        "motiu": ""
+      },
+      {
+        "buit": 4,
+        "correcte": true,
+        "motiu": ""
+      },
+      {
+        "buit": 5,
+        "correcte": true,
+        "motiu": ""
+      },
+      {
+        "buit": 6,
+        "correcte": true,
+        "motiu": ""
+      }
+    ]
+  },
+  {
+    "id": "6d14f109",
+    "passa": true,
+    "condicio": null,
+    "altres": [],
+    "motiu": "",
+    "buits": [
+      {
+        "buit": 1,
+        "correcte": true,
+        "motiu": ""
+      },
+      {
+        "buit": 2,
+        "correcte": true,
+        "motiu": ""
+      },
+      {
+        "buit": 3,
+        "correcte": true,
+        "motiu": ""
+      },
+      {
+        "buit": 4,
+        "correcte": true,
+        "motiu": ""
+      },
+      {
+        "buit": 5,
+        "correcte": true,
+        "motiu": ""
+      },
+      {
+        "buit": 6,
+        "correcte": true,
+        "motiu": ""
+      }
+    ]
+  },
+  {
+    "id": "6e89975a",
+    "passa": true,
+    "condicio": null,
+    "altres": [],
+    "motiu": "",
+    "buits": [
+      {
+        "buit": 1,
+        "correcte": true,
+        "motiu": ""
+      },
+      {
+        "buit": 2,
+        "correcte": true,
+        "motiu": ""
+      },
+      {
+        "buit": 3,
+        "correcte": true,
+        "motiu": ""
+      },
+      {
+        "buit": 4,
+        "correcte": true,
+        "motiu": ""
+      },
+      {
+        "buit": 5,
+        "correcte": true,
+        "motiu": ""
+      },
+      {
+        "buit": 6,
+        "correcte": true,
+        "motiu": ""
+      }
+    ]
+  },
+  {
+    "id": "73f2bea8",
+    "passa": true,
+    "condicio": null,
+    "altres": [],
+    "motiu": "",
+    "buits": [
+      {
+        "buit": 1,
+        "correcte": true,
+        "motiu": ""
+      },
+      {
+        "buit": 2,
+        "correcte": true,
+        "motiu": ""
+      },
+      {
+        "buit": 3,
+        "correcte": true,
+        "motiu": ""
+      },
+      {
+        "buit": 4,
+        "correcte": true,
+        "motiu": ""
+      },
+      {
+        "buit": 5,
+        "correcte": true,
+        "motiu": ""
+      },
+      {
+        "buit": 6,
+        "correcte": true,
+        "motiu": ""
+      }
+    ]
+  },
+  {
+    "id": "8cb27ba9",
+    "passa": false,
+    "condicio": 1,
+    "altres": [],
+    "motiu": "La retroalimentación fija de pronombres contiene una falta ortográfica: lista «'us» con apóstrofo entre las formas reducidas tras verbo acabado en vocal; la AVL escribe «-us» con guion (DNV, s.v. us: «Voleu perdre-us de vista?»; GNV: el guion une las formas enclíticas silábicas). Por eso falla la condición 1 aunque el texto y los huecos estén bien. Los seis huecos son correctos.",
+    "buits": [
+      {
+        "buit": 1,
+        "correcte": true,
+        "motiu": ""
+      },
+      {
+        "buit": 2,
+        "correcte": true,
+        "motiu": ""
+      },
+      {
+        "buit": 3,
+        "correcte": true,
+        "motiu": ""
+      },
+      {
+        "buit": 4,
+        "correcte": true,
+        "motiu": ""
+      },
+      {
+        "buit": 5,
+        "correcte": true,
+        "motiu": ""
+      },
+      {
+        "buit": 6,
+        "correcte": true,
+        "motiu": ""
+      }
+    ]
+  },
+  {
+    "id": "931b6106",
+    "passa": false,
+    "condicio": 1,
+    "altres": [],
+    "motiu": "La retroalimentación fija de pronombres contiene una falta ortográfica: lista «'us» con apóstrofo entre las formas reducidas tras verbo acabado en vocal; la AVL escribe «-us» con guion (DNV, s.v. us: «Voleu perdre-us de vista?»; GNV: el guion une las formas enclíticas silábicas). Por eso falla la condición 1 aunque el texto y los huecos estén bien. Los seis huecos son correctos (en el 6, «-ho» no vale porque el referente, «el sentit», es masculino y se retoma con «entendre'l»; «pensar-hi» es la forma).",
+    "buits": [
+      {
+        "buit": 1,
+        "correcte": true,
+        "motiu": ""
+      },
+      {
+        "buit": 2,
+        "correcte": true,
+        "motiu": ""
+      },
+      {
+        "buit": 3,
+        "correcte": true,
+        "motiu": ""
+      },
+      {
+        "buit": 4,
+        "correcte": true,
+        "motiu": ""
+      },
+      {
+        "buit": 5,
+        "correcte": true,
+        "motiu": ""
+      },
+      {
+        "buit": 6,
+        "correcte": true,
+        "motiu": ""
+      }
+    ]
+  },
+  {
+    "id": "a66a2913",
+    "passa": true,
+    "condicio": null,
+    "altres": [],
+    "motiu": "",
+    "buits": [
+      {
+        "buit": 1,
+        "correcte": true,
+        "motiu": ""
+      },
+      {
+        "buit": 2,
+        "correcte": true,
+        "motiu": ""
+      },
+      {
+        "buit": 3,
+        "correcte": true,
+        "motiu": ""
+      },
+      {
+        "buit": 4,
+        "correcte": true,
+        "motiu": ""
+      },
+      {
+        "buit": 5,
+        "correcte": true,
+        "motiu": ""
+      },
+      {
+        "buit": 6,
+        "correcte": true,
+        "motiu": ""
+      }
+    ]
+  },
+  {
+    "id": "a9a2c539",
+    "passa": true,
+    "condicio": null,
+    "altres": [],
+    "motiu": "",
+    "buits": [
+      {
+        "buit": 1,
+        "correcte": true,
+        "motiu": ""
+      },
+      {
+        "buit": 2,
+        "correcte": true,
+        "motiu": ""
+      },
+      {
+        "buit": 3,
+        "correcte": true,
+        "motiu": ""
+      },
+      {
+        "buit": 4,
+        "correcte": true,
+        "motiu": ""
+      },
+      {
+        "buit": 5,
+        "correcte": true,
+        "motiu": ""
+      },
+      {
+        "buit": 6,
+        "correcte": true,
+        "motiu": ""
+      }
+    ]
+  },
+  {
+    "id": "acb4e0eb",
+    "passa": true,
+    "condicio": null,
+    "altres": [],
+    "motiu": "",
+    "buits": [
+      {
+        "buit": 1,
+        "correcte": true,
+        "motiu": ""
+      },
+      {
+        "buit": 2,
+        "correcte": true,
+        "motiu": ""
+      },
+      {
+        "buit": 3,
+        "correcte": true,
+        "motiu": ""
+      },
+      {
+        "buit": 4,
+        "correcte": true,
+        "motiu": ""
+      },
+      {
+        "buit": 5,
+        "correcte": true,
+        "motiu": ""
+      },
+      {
+        "buit": 6,
+        "correcte": true,
+        "motiu": ""
+      }
+    ]
+  },
+  {
+    "id": "bbb7e079",
+    "passa": true,
+    "condicio": null,
+    "altres": [],
+    "motiu": "",
+    "buits": [
+      {
+        "buit": 1,
+        "correcte": true,
+        "motiu": ""
+      },
+      {
+        "buit": 2,
+        "correcte": true,
+        "motiu": ""
+      },
+      {
+        "buit": 3,
+        "correcte": true,
+        "motiu": ""
+      },
+      {
+        "buit": 4,
+        "correcte": true,
+        "motiu": ""
+      },
+      {
+        "buit": 5,
+        "correcte": true,
+        "motiu": ""
+      },
+      {
+        "buit": 6,
+        "correcte": true,
+        "motiu": ""
+      }
+    ]
+  },
+  {
+    "id": "c9066d0d",
+    "passa": false,
+    "condicio": 1,
+    "altres": [],
+    "motiu": "La retroalimentación fija de pronombres contiene una falta ortográfica: lista «'us» con apóstrofo entre las formas reducidas tras verbo acabado en vocal; la AVL escribe «-us» con guion (DNV, s.v. us: «Voleu perdre-us de vista?»; GNV: el guion une las formas enclíticas silábicas). Por eso falla la condición 1 aunque el texto y los huecos estén bien. Los seis huecos son correctos (en el 1, «renunciar a fer…» es intransitivo en el DNV, acepción 2, así que «-hi» y no «-ho»).",
+    "buits": [
+      {
+        "buit": 1,
+        "correcte": true,
+        "motiu": ""
+      },
+      {
+        "buit": 2,
+        "correcte": true,
+        "motiu": ""
+      },
+      {
+        "buit": 3,
+        "correcte": true,
+        "motiu": ""
+      },
+      {
+        "buit": 4,
+        "correcte": true,
+        "motiu": ""
+      },
+      {
+        "buit": 5,
+        "correcte": true,
+        "motiu": ""
+      },
+      {
+        "buit": 6,
+        "correcte": true,
+        "motiu": ""
+      }
+    ]
+  },
+  {
+    "id": "cd386d97",
+    "passa": false,
+    "condicio": 1,
+    "altres": [],
+    "motiu": "La retroalimentación fija de pronombres contiene una falta ortográfica: lista «'us» con apóstrofo entre las formas reducidas tras verbo acabado en vocal; la AVL escribe «-us» con guion (DNV, s.v. us: «Voleu perdre-us de vista?»; GNV: el guion une las formas enclíticas silábicas). Por eso falla la condición 1 aunque el texto y los huecos estén bien. Los seis huecos son correctos.",
+    "buits": [
+      {
+        "buit": 1,
+        "correcte": true,
+        "motiu": ""
+      },
+      {
+        "buit": 2,
+        "correcte": true,
+        "motiu": ""
+      },
+      {
+        "buit": 3,
+        "correcte": true,
+        "motiu": ""
+      },
+      {
+        "buit": 4,
+        "correcte": true,
+        "motiu": ""
+      },
+      {
+        "buit": 5,
+        "correcte": true,
+        "motiu": ""
+      },
+      {
+        "buit": 6,
+        "correcte": true,
+        "motiu": ""
+      }
+    ]
+  },
+  {
+    "id": "eab58f9a",
+    "passa": true,
+    "condicio": null,
+    "altres": [],
+    "motiu": "",
+    "buits": [
+      {
+        "buit": 1,
+        "correcte": true,
+        "motiu": ""
+      },
+      {
+        "buit": 2,
+        "correcte": true,
+        "motiu": ""
+      },
+      {
+        "buit": 3,
+        "correcte": true,
+        "motiu": ""
+      },
+      {
+        "buit": 4,
+        "correcte": true,
+        "motiu": ""
+      },
+      {
+        "buit": 5,
+        "correcte": true,
+        "motiu": ""
+      },
+      {
+        "buit": 6,
+        "correcte": true,
+        "motiu": ""
+      }
+    ]
+  },
+  {
+    "id": "f41ebcfc",
+    "passa": true,
+    "condicio": null,
+    "altres": [],
+    "motiu": "",
+    "buits": [
+      {
+        "buit": 1,
+        "correcte": true,
+        "motiu": ""
+      },
+      {
+        "buit": 2,
+        "correcte": true,
+        "motiu": ""
+      },
+      {
+        "buit": 3,
+        "correcte": true,
+        "motiu": ""
+      },
+      {
+        "buit": 4,
+        "correcte": true,
+        "motiu": ""
+      },
+      {
+        "buit": 5,
+        "correcte": true,
+        "motiu": ""
+      },
+      {
+        "buit": 6,
+        "correcte": true,
+        "motiu": ""
+      }
+    ]
+  },
+  {
+    "id": "f8976087",
+    "passa": true,
+    "condicio": null,
+    "altres": [],
+    "motiu": "",
+    "buits": [
+      {
+        "buit": 1,
+        "correcte": true,
+        "motiu": ""
+      },
+      {
+        "buit": 2,
+        "correcte": true,
+        "motiu": ""
+      },
+      {
+        "buit": 3,
+        "correcte": true,
+        "motiu": ""
+      },
+      {
+        "buit": 4,
+        "correcte": true,
+        "motiu": ""
+      },
+      {
+        "buit": 5,
+        "correcte": true,
+        "motiu": ""
+      },
+      {
+        "buit": 6,
+        "correcte": true,
+        "motiu": ""
+      }
+    ]
+  }
+]

@@ -1,0 +1,324 @@
+{
+  "conjunt": "A",
+  "model": "gemini-3.8-flash",
+  "cas": "1ESO-pronoms_febles",
+  "curs": "1ESO",
+  "tram": "ESO-1-2",
+  "tipus": "pronoms_febles",
+  "data": "2026-12-03T22:22:59.785Z",
+  "origen": "eixides/gemini-3.8-flash/1ESO-pronoms_febles.json (cru[0])",
+  "exercicis": [
+    {
+      "tipus": "pronoms_febles",
+      "criteri": "5.3",
+      "enunciat": "Completa les frases amb el pronom feble adequat en cada cas:\nEl meu germà va perdre la seua motxilla nova al parc i no ___ trobava enlloc. Un xiquet de la seua classe va trobar___ prop dels gronxadors i va avisar els mestres. Quan la mestra va veure el meu germà, ___ va donar de seguida perquè s'havia preocupat molt. Després, ma mare va anar a la cuina i va portar un plat de dònuts; quan vaig vore els dònuts, ___ vaig agafar un parell per al berenar. Ma mare va mirar el meu germà i va dir___: «Tingues més compte la pròxima vegada». Finalment, com que estàvem cansats, vam anar a descansar a la nostra habitació i no ___ vam eixir fins al matí.",
+      "opcions": null,
+      "solucio": {
+        "desplegables": [
+          {
+            "correcta": "la",
+            "distractors": [
+              "l'",
+              "el",
+              "li"
+            ],
+            "explicacio": "Substituïx el complement directe femení singular («la seua motxilla nova») davant de consonant."
+          },
+          {
+            "correcta": "-la",
+            "distractors": [
+              "'la",
+              "-lo",
+              "-li"
+            ],
+            "explicacio": "Substituïx el complement directe femení singular («la seua motxilla») darrere d'un infinitiu acabat en consonant."
+          },
+          {
+            "correcta": "li la",
+            "distractors": [
+              "se la",
+              "li'l"
+            ],
+            "explicacio": "Combina el complement indirecte singular («al meu germà» -> «li») i el complement directe femení («la motxilla» -> «la»)."
+          },
+          {
+            "correcta": "en",
+            "distractors": [
+              "els",
+              "n'",
+              "'n"
+            ],
+            "explicacio": "Substituïx el complement quantificat («dels dònuts / un parell») davant de verb que comença per consonant."
+          },
+          {
+            "correcta": "-li",
+            "distractors": [
+              "-lo",
+              "'l",
+              "-la"
+            ],
+            "explicacio": "Substituïx el complement indirecte singular («al meu germà») darrere d'un verb acabat en consonant."
+          },
+          {
+            "correcta": "en",
+            "distractors": [
+              "hi",
+              "n'"
+            ],
+            "explicacio": "Substituïx un complement de lloc introduït per la preposició 'de' («de la nostra habitació») davant de consonant."
+          }
+        ]
+      },
+      "retroalimentacio": "Els pronoms febles van davant del verb o darrere, units amb un guionet o un apòstrof: «la compre», «vull comprar-la», «l'he comprada», «compra'l». Davant d'un verb que comença per vocal o h, en general s'apostrofen (m', t', s', l', n'); darrere d'un verb acabat en vocal, s'usen les formes reduïdes ('m, 't, 's, 'l, 'ns, 'ls, 'us, 'n). El pronom concorda en gènere i nombre amb el que substituïx.",
+      "origen": 1,
+      "consultats": [
+        {
+          "buit": 0,
+          "homografs": false
+        },
+        {
+          "buit": 1,
+          "homografs": false
+        },
+        {
+          "buit": 2,
+          "homografs": false
+        },
+        {
+          "buit": 3,
+          "homografs": false
+        },
+        {
+          "buit": 4,
+          "homografs": false
+        },
+        {
+          "buit": 5,
+          "homografs": false
+        }
+      ]
+    }
+  ],
+  "lliurats": 1,
+  "rebutjats": [
+    {
+      "exercici": 0,
+      "motiu": "segona_comprovacio",
+      "buit": 4,
+      "forma": "li",
+      "triada": "li'n"
+    },
+    {
+      "exercici": 2,
+      "motiu": "elisio",
+      "buit": 3,
+      "forma": "s'"
+    }
+  ],
+  "tancats": [],
+  "correccions": [],
+  "desacords": [
+    {
+      "exercici": 0,
+      "buit": 4,
+      "correcta": "li",
+      "triada": "li'n",
+      "fraseCorrecta": true,
+      "origen": 0,
+      "homografs": false
+    },
+    {
+      "exercici": 0,
+      "buit": 5,
+      "correcta": "ho",
+      "triada": "ho",
+      "fraseCorrecta": false,
+      "origen": 0,
+      "homografs": false
+    }
+  ],
+  "segona": {
+    "consultes": [
+      {
+        "id": "0.0",
+        "frase": "La bibliotecària ___ va recomanar un volum molt il·lustrat.",
+        "opcions": [
+          "els",
+          "els hi",
+          "ens"
+        ]
+      },
+      {
+        "id": "0.1",
+        "frase": "Jo vaig agafar el volum i vaig obrir___ per la primera pàgina.",
+        "opcions": [
+          "-el",
+          "-la",
+          "-lo",
+          "'l"
+        ]
+      },
+      {
+        "id": "0.2",
+        "frase": "Quan vam acabar de llegir el capítol, ___ vam tornar al seu lloc de la prestatgeria.",
+        "opcions": [
+          "el",
+          "l'",
+          "la"
+        ]
+      },
+      {
+        "id": "0.3",
+        "frase": "També necessitàvem cartolines per al treball, però no ___ quedaven en la papereria.",
+        "opcions": [
+          "en",
+          "les",
+          "n'"
+        ]
+      },
+      {
+        "id": "0.4",
+        "frase": "Per sort, la professora ___ va portar tres de la sala de professors i nosaltres ho vam agrair molt.",
+        "opcions": [
+          "el",
+          "la",
+          "li",
+          "li'n"
+        ]
+      },
+      {
+        "id": "0.5",
+        "frase": "Per sort, la professora li va portar tres de la sala de professors i nosaltres ___ vam agrair molt.",
+        "opcions": [
+          "el",
+          "ho",
+          "l'",
+          "lo"
+        ]
+      },
+      {
+        "id": "1.0",
+        "frase": "El meu germà va perdre la seua motxilla nova al parc i no ___ trobava enlloc.",
+        "opcions": [
+          "el",
+          "l'",
+          "la",
+          "li"
+        ]
+      },
+      {
+        "id": "1.1",
+        "frase": "Un xiquet de la seua classe va trobar___ prop dels gronxadors i va avisar els mestres.",
+        "opcions": [
+          "-la",
+          "-li",
+          "-lo",
+          "'la"
+        ]
+      },
+      {
+        "id": "1.2",
+        "frase": "Quan la mestra va veure el meu germà, ___ va donar de seguida perquè s'havia preocupat molt.",
+        "opcions": [
+          "li la",
+          "li'l",
+          "se la"
+        ]
+      },
+      {
+        "id": "1.3",
+        "frase": "Després, ma mare va anar a la cuina i va portar un plat de dònuts; quan vaig vore els dònuts, ___ vaig agafar un parell per al berenar.",
+        "opcions": [
+          "'n",
+          "els",
+          "en",
+          "n'"
+        ]
+      },
+      {
+        "id": "1.4",
+        "frase": "Ma mare va mirar el meu germà i va dir___: «Tingues més compte la pròxima vegada».",
+        "opcions": [
+          "-la",
+          "-li",
+          "-lo",
+          "'l"
+        ]
+      },
+      {
+        "id": "1.5",
+        "frase": "Finalment, com que estàvem cansats, vam anar a descansar a la nostra habitació i no ___ vam eixir fins al matí.",
+        "opcions": [
+          "en",
+          "hi",
+          "n'"
+        ]
+      }
+    ],
+    "veredictes": {
+      "0.0": {
+        "forma": "ens",
+        "fraseCorrecta": true
+      },
+      "0.1": {
+        "forma": "-lo",
+        "fraseCorrecta": true
+      },
+      "0.2": {
+        "forma": "el",
+        "fraseCorrecta": true
+      },
+      "0.3": {
+        "forma": "en",
+        "fraseCorrecta": true
+      },
+      "0.4": {
+        "forma": "li'n",
+        "fraseCorrecta": true
+      },
+      "0.5": {
+        "forma": "ho",
+        "fraseCorrecta": false
+      },
+      "1.0": {
+        "forma": "la",
+        "fraseCorrecta": true
+      },
+      "1.1": {
+        "forma": "-la",
+        "fraseCorrecta": true
+      },
+      "1.2": {
+        "forma": "li la",
+        "fraseCorrecta": true
+      },
+      "1.3": {
+        "forma": "en",
+        "fraseCorrecta": true
+      },
+      "1.4": {
+        "forma": "-li",
+        "fraseCorrecta": true
+      },
+      "1.5": {
+        "forma": "en",
+        "fraseCorrecta": true
+      }
+    }
+  },
+  "crides": [
+    {
+      "model": "gemini-3.1-pro-preview",
+      "ok": true,
+      "inici": "2026-12-03T22:22:40.914Z",
+      "ms": 18871,
+      "entrada": 850,
+      "eixida": 425,
+      "raonament": 2045,
+      "cache": 0,
+      "costUsd": 0.03134,
+      "us": "segona_comprovacio"
+    }
+  ],
+  "costUsd": 0.03134
+}

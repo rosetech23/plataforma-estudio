@@ -1,0 +1,294 @@
+{
+  "conjunt": "A",
+  "model": "gemini-3.8-flash",
+  "cas": "4ESO-accentuacio",
+  "curs": "4ESO",
+  "tram": "ESO-3-4",
+  "tipus": "accentuacio",
+  "data": "2026-12-03T22:25:29.873Z",
+  "origen": "eixides/gemini-3.8-flash/4ESO-accentuacio.json (cru[0])",
+  "exercicis": [
+    {
+      "tipus": "accentuacio",
+      "criteri": "5.3",
+      "enunciat": "Escriu la paraula que falta en cada buit aplicant les regles generals d'accentuació en valencià.\n\nTots els ___ de l'institut han de presentar un treball d'investigació sobre la memòria col·lectiva. El professor ens ha explicat que serà molt ___ obtindre bones dades si no organitzem bé el nostre temps. El meu grup vol analitzar com la ___ popular ha canviat al llarg del segle passat. Demà demanarem un ___ bibliogràfic a la biblioteca municipal per a consultar documents antics. Estem motivats, ___ sabem que ens costarà trobar testimonis d'aquella època. Esperem que l'estudi desperte un gran ___ en el nostre entorn pròxim.",
+      "opcions": null,
+      "solucio": {
+        "desplegables": [
+          {
+            "correcta": "joves",
+            "distractors": [
+              "jovès",
+              "jovés",
+              "jòves"
+            ],
+            "explicacio": "Paraula plana acabada en -es, per la qual cosa no s'accentua."
+          },
+          {
+            "correcta": "difícil",
+            "distractors": [
+              "dificil",
+              "dificíl",
+              "díficil"
+            ],
+            "explicacio": "Paraula plana acabada en consonant diferent de les dotze terminacions bàsiques, amb i tònica (accent tancat)."
+          },
+          {
+            "correcta": "música",
+            "distractors": [
+              "musicà",
+              "musica",
+              "musíca"
+            ],
+            "explicacio": "Paraula esdrúixola, que s'accentua sempre, amb u tònica (accent tancat)."
+          },
+          {
+            "correcta": "préstec",
+            "distractors": [
+              "prestec",
+              "prèstec",
+              "prestèc"
+            ],
+            "explicacio": "Paraula plana acabada en -c, amb e tònica oberta (accent obert)."
+          },
+          {
+            "correcta": "però",
+            "distractors": [
+              "pero",
+              "peró",
+              "pèro"
+            ],
+            "explicacio": "Conjunció adversativa aguda acabada en vocal, amb o tònica oberta (accent obert)."
+          },
+          {
+            "correcta": "interés",
+            "distractors": [
+              "interes",
+              "intères",
+              "intéres"
+            ],
+            "explicacio": "Paraula aguda acabada en -és, que en valencià porta accent tancat."
+          }
+        ]
+      },
+      "retroalimentacio": "Porten accent les paraules agudes acabades en vocal, en vocal seguida de -s o en -en o -in (sofà, cafés, entén, Berlín); les planes que no acaben així (fàcil, àlbum, exàmens), i totes les esdrúixoles (història, música). Algunes paraules d'una síl·laba porten accent per a distingir-se d'una altra que s'escriu igual: és/es, més/mes, té/te, sé/se, sí/si, són/son.",
+      "origen": 0,
+      "consultats": [
+        {
+          "buit": 2,
+          "homografs": true
+        }
+      ]
+    },
+    {
+      "tipus": "accentuacio",
+      "criteri": "5.3",
+      "enunciat": "Escriu la paraula que falta en cada buit aplicant les regles d'accentuació gràfica.\n\nLa setmana passada vam visitar un museu arqueològic amb la professora de ciències. Ens van mostrar un autèntic ___ animal conservat des de feia milers d'anys. Ens van explicar que interpretar les restes no és gens ___, ja que cal molta paciència. Després vam haver d'escriure una ___ amb les hipòtesis del nostre equip. En aquella mateixa sala hi havia ___ un grup d'investigadors vinguts de París. El seu coordinador, un conegut historiador ___, ens va animar a continuar indagant. Tota esta informació serà molt útil per a preparar el pròxim ___ de l'assignatura.",
+      "opcions": null,
+      "solucio": {
+        "desplegables": [
+          {
+            "correcta": "fòssil",
+            "distractors": [
+              "fossil",
+              "fóssil",
+              "fossíl"
+            ],
+            "explicacio": "Paraula plana acabada en -l, amb o tònica oberta (accent obert)."
+          },
+          {
+            "correcta": "fàcil",
+            "distractors": [
+              "facil",
+              "facíl"
+            ],
+            "explicacio": "Paraula plana acabada en -l, amb a tònica (accent obert)."
+          },
+          {
+            "correcta": "pàgina",
+            "distractors": [
+              "pagina",
+              "paginà",
+              "pagína"
+            ],
+            "explicacio": "Paraula esdrúixola, que porta accent gràfic sempre."
+          },
+          {
+            "correcta": "també",
+            "distractors": [
+              "tambe",
+              "tambè",
+              "tàmbe"
+            ],
+            "explicacio": "Paraula aguda acabada en vocal, amb e tònica tancada en valencià."
+          },
+          {
+            "correcta": "francés",
+            "distractors": [
+              "frances",
+              "frànces"
+            ],
+            "explicacio": "Paraula aguda acabada en -és, que en valencià porta accent tancat."
+          },
+          {
+            "correcta": "examen",
+            "distractors": [
+              "examèn",
+              "examén",
+              "exàmen"
+            ],
+            "explicacio": "Paraula plana acabada en -en, motiu pel qual no porta accent gràfic."
+          }
+        ]
+      },
+      "retroalimentacio": "Porten accent les paraules agudes acabades en vocal, en vocal seguida de -s o en -en o -in (sofà, cafés, entén, Berlín); les planes que no acaben així (fàcil, àlbum, exàmens), i totes les esdrúixoles (història, música). Algunes paraules d'una síl·laba porten accent per a distingir-se d'una altra que s'escriu igual: és/es, més/mes, té/te, sé/se, sí/si, són/son.",
+      "origen": 1,
+      "consultats": [
+        {
+          "buit": 2,
+          "homografs": true
+        }
+      ]
+    },
+    {
+      "tipus": "accentuacio",
+      "criteri": "5.3",
+      "enunciat": "Completa el text escrivint la paraula correcta de cada buit amb l'accent quan calga.\n\nEn el club de lectura hem començat a comentar una novel·la que ens ha captivat de seguida. La ___ narra les aventures d'un cavaller medieval durant una època de conflictes. El professor ens va recomanar ___ bé el context històric abans d'endinsar-nos en la trama. Al principi de cada ___ apareix la lletra d'una antiga ___ que unix els diferents relats. A més, els personatges han de superar proves tan dures com si foren veritables ___. Sens dubte, qualsevol ___ que llija este text aprendrà lliçons valuoses sobre la vida.",
+      "opcions": null,
+      "solucio": {
+        "desplegables": [
+          {
+            "correcta": "història",
+            "distractors": [
+              "historia",
+              "historià",
+              "história"
+            ],
+            "explicacio": "Paraula esdrúixola, per tant s'accentua sempre, amb o tònica oberta."
+          },
+          {
+            "correcta": "conéixer",
+            "distractors": [
+              "coneixer",
+              "coneixèr",
+              "coneixér"
+            ],
+            "explicacio": "Infinitiu pla acabat en -er, amb e tònica tancada en valencià."
+          },
+          {
+            "correcta": "capítol",
+            "distractors": [
+              "capitol",
+              "capitòl",
+              "capitól"
+            ],
+            "explicacio": "Paraula plana acabada en -l, amb i tònica (accent tancat)."
+          },
+          {
+            "correcta": "cançó",
+            "distractors": [
+              "canço",
+              "cançò",
+              "cànço"
+            ],
+            "explicacio": "Paraula aguda acabada en vocal, amb o tònica tancada (accent tancat)."
+          },
+          {
+            "correcta": "exàmens",
+            "distractors": [
+              "examens",
+              "examèns",
+              "examéns"
+            ],
+            "explicacio": "Paraula plana acabada en -ns, per la qual cosa s'accentua amb accent obert en la a."
+          },
+          {
+            "correcta": "jove",
+            "distractors": [
+              "jovè",
+              "jové",
+              "jòve"
+            ],
+            "explicacio": "Paraula plana acabada en vocal, que no duu accent gràfic."
+          }
+        ]
+      },
+      "retroalimentacio": "Porten accent les paraules agudes acabades en vocal, en vocal seguida de -s o en -en o -in (sofà, cafés, entén, Berlín); les planes que no acaben així (fàcil, àlbum, exàmens), i totes les esdrúixoles (història, música). Algunes paraules d'una síl·laba porten accent per a distingir-se d'una altra que s'escriu igual: és/es, més/mes, té/te, sé/se, sí/si, són/son.",
+      "origen": 2,
+      "consultats": [
+        {
+          "buit": 0,
+          "homografs": true
+        }
+      ]
+    }
+  ],
+  "lliurats": 3,
+  "rebutjats": [],
+  "tancats": [],
+  "correccions": [],
+  "desacords": [],
+  "segona": {
+    "consultes": [
+      {
+        "id": "0.2",
+        "frase": "El meu grup vol analitzar com la ___ popular ha canviat al llarg del segle passat.",
+        "opcions": [
+          "musica",
+          "musicà",
+          "musíca",
+          "música"
+        ]
+      },
+      {
+        "id": "1.2",
+        "frase": "Després vam haver d'escriure una ___ amb les hipòtesis del nostre equip.",
+        "opcions": [
+          "pagina",
+          "paginà",
+          "pagína",
+          "pàgina"
+        ]
+      },
+      {
+        "id": "2.0",
+        "frase": "La ___ narra les aventures d'un cavaller medieval durant una època de conflictes.",
+        "opcions": [
+          "historia",
+          "historià",
+          "história",
+          "història"
+        ]
+      }
+    ],
+    "veredictes": {
+      "0.2": {
+        "forma": "música",
+        "fraseCorrecta": true
+      },
+      "1.2": {
+        "forma": "pàgina",
+        "fraseCorrecta": true
+      },
+      "2.0": {
+        "forma": "història",
+        "fraseCorrecta": true
+      }
+    }
+  },
+  "crides": [
+    {
+      "model": "gemini-3.1-pro-preview",
+      "ok": true,
+      "inici": "2026-12-03T22:25:05.515Z",
+      "ms": 24358,
+      "entrada": 407,
+      "eixida": 63,
+      "raonament": 568,
+      "cache": 0,
+      "costUsd": 0.008386,
+      "us": "segona_comprovacio"
+    }
+  ],
+  "costUsd": 0.008386
+}

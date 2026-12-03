@@ -1,0 +1,290 @@
+{
+  "conjunt": "A",
+  "model": "gemini-3.8-flash",
+  "cas": "1BAT-accentuacio",
+  "curs": "1BAT",
+  "tram": "BAT-1",
+  "tipus": "accentuacio",
+  "data": "2026-12-03T22:25:52.085Z",
+  "origen": "eixides/gemini-3.8-flash/1BAT-accentuacio.json (cru[0])",
+  "exercicis": [
+    {
+      "tipus": "accentuacio",
+      "criteri": "5.2",
+      "enunciat": "Tria la forma correcta de cada paraula tenint en compte les regles d'accentuació en valencià. En la classe hem llegit un article traduït de l'___ sobre el canvi climàtic. En la primera ___ de l'assaig, l'autor exposa una tesi clara i contundent. No sempre és ___ sintetitzar tantes dades en un espai tan breu. Esta activitat ens servirà de preparació per al pròxim ___ trimestral. El professor diu que en estos ___ cal argumentar amb precisió i claredat. Abans de començar a escriure, hem pres un ___ ràpid a la cafeteria.",
+      "opcions": null,
+      "solucio": {
+        "desplegables": [
+          {
+            "correcta": "anglés",
+            "distractors": [
+              "angles",
+              "àngles"
+            ],
+            "explicacio": "Paraula aguda acabada en -és, s'accentua amb accent tancat en valencià."
+          },
+          {
+            "correcta": "pàgina",
+            "distractors": [
+              "pagina",
+              "paginà",
+              "pagína"
+            ],
+            "explicacio": "Paraula esdrúixola, s'accentua sempre (amb a oberta)."
+          },
+          {
+            "correcta": "fàcil",
+            "distractors": [
+              "facil",
+              "facíl"
+            ],
+            "explicacio": "Paraula plana acabada en consonant (-l), s'accentua amb a oberta."
+          },
+          {
+            "correcta": "examen",
+            "distractors": [
+              "examèn",
+              "examén",
+              "exàmen"
+            ],
+            "explicacio": "Paraula plana acabada en -en, no porta accent gràfic."
+          },
+          {
+            "correcta": "exàmens",
+            "distractors": [
+              "examens",
+              "examèns",
+              "examéns"
+            ],
+            "explicacio": "Paraula plana acabada en grup consonàntic (-ns), s'accentua amb à oberta."
+          },
+          {
+            "correcta": "café",
+            "distractors": [
+              "cafe",
+              "càfe"
+            ],
+            "explicacio": "Paraula aguda acabada en vocal tònica, s'accentua amb e tancada en valencià."
+          }
+        ]
+      },
+      "retroalimentacio": "Porten accent les paraules agudes acabades en vocal, en vocal seguida de -s o en -en o -in (sofà, cafés, entén, Berlín); les planes que no acaben així (fàcil, àlbum, exàmens), i totes les esdrúixoles (història, música). Algunes paraules d'una síl·laba porten accent per a distingir-se d'una altra que s'escriu igual: és/es, més/mes, té/te, sé/se, sí/si, són/son.",
+      "origen": 0,
+      "consultats": [
+        {
+          "buit": 0,
+          "homografs": true
+        },
+        {
+          "buit": 1,
+          "homografs": true
+        }
+      ]
+    },
+    {
+      "tipus": "accentuacio",
+      "criteri": "5.2",
+      "enunciat": "Completa el text amb la grafia correcta de cada mot segons les normes d'accentuació. L'equip de debat ha decidit que ___ participarà en el torneig de la comarca. Per a introduir el tema, han preparat un breu repàs de la ___ recent del nostre territori. Trobar informació contrastada a la xarxa és una ferramenta molt ___ per a fonamentar les seues tesis. Durant la recerca, han investigat l'___ d'alguns conflictes socials actuals. A més, han dissenyat un ___ informatiu per a convidar la resta de companys a l'acte. Finalment, han aconseguit el ___ lloc en la classificació provisional de la lliga de debat.",
+      "opcions": null,
+      "solucio": {
+        "desplegables": [
+          {
+            "correcta": "també",
+            "distractors": [
+              "tambe",
+              "tambè",
+              "tàmbe"
+            ],
+            "explicacio": "Paraula aguda acabada en vocal, s'accentua amb e tancada en valencià."
+          },
+          {
+            "correcta": "història",
+            "distractors": [
+              "historia",
+              "historià",
+              "história"
+            ],
+            "explicacio": "Paraula esdrúixola, s'accentua sempre (amb o oberta)."
+          },
+          {
+            "correcta": "útil",
+            "distractors": [
+              "util",
+              "utíl"
+            ],
+            "explicacio": "Paraula plana acabada en consonant (-l), porta accent sobre la u."
+          },
+          {
+            "correcta": "origen",
+            "distractors": [
+              "origèn",
+              "origén",
+              "orígen"
+            ],
+            "explicacio": "Paraula plana acabada en -en, no s'accentua."
+          },
+          {
+            "correcta": "cartell",
+            "distractors": [
+              "cartèll",
+              "cartéll",
+              "càrtell"
+            ],
+            "explicacio": "Paraula aguda acabada en consonant (-ll), no porta accent."
+          },
+          {
+            "correcta": "cinqué",
+            "distractors": [
+              "cinque",
+              "cinqúe",
+              "cínque"
+            ],
+            "explicacio": "Paraula aguda acabada en vocal, porta accent tancat en valencià."
+          }
+        ]
+      },
+      "retroalimentacio": "Porten accent les paraules agudes acabades en vocal, en vocal seguida de -s o en -en o -in (sofà, cafés, entén, Berlín); les planes que no acaben així (fàcil, àlbum, exàmens), i totes les esdrúixoles (història, música). Algunes paraules d'una síl·laba porten accent per a distingir-se d'una altra que s'escriu igual: és/es, més/mes, té/te, sé/se, sí/si, són/son.",
+      "origen": 1,
+      "consultats": [
+        {
+          "buit": 1,
+          "homografs": true
+        }
+      ]
+    },
+    {
+      "tipus": "accentuacio",
+      "criteri": "5.2",
+      "enunciat": "Ompli cada buit amb la paraula adequada aplicant la normativa d'accentuació gràfica. Per a redactar bé el projecte, cal ___ a fons els avanços tecnològics. El desenrotllament de la ___ moderna ha transformat completament la comunicació. El professorat ha destacat la gran ___ d'este treball d'investigació. Molts ___ de l'institut participen de manera activa en les jornades científiques. El laboratori ha demanat un ___ de material al departament de tecnologia. Els investigadors van publicar el primer ___ dels resultats la setmana passada.",
+      "opcions": null,
+      "solucio": {
+        "desplegables": [
+          {
+            "correcta": "conéixer",
+            "distractors": [
+              "coneixer",
+              "coneixèr",
+              "coneixér"
+            ],
+            "explicacio": "Infinitiu pla acabat en -er, s'accentua amb e tancada en valencià."
+          },
+          {
+            "correcta": "ciència",
+            "distractors": [
+              "ciencia",
+              "ciéncia",
+              "ciencià"
+            ],
+            "explicacio": "Paraula esdrúixola, s'accentua sempre amb e oberta."
+          },
+          {
+            "correcta": "innovació",
+            "distractors": [
+              "innovacio",
+              "innovaciò",
+              "innovacío"
+            ],
+            "explicacio": "Paraula aguda acabada en vocal, porta accent tancat en la o."
+          },
+          {
+            "correcta": "joves",
+            "distractors": [
+              "jovès",
+              "jovés",
+              "jòves"
+            ],
+            "explicacio": "Paraula plana acabada en vocal + s (-es), no porta accent."
+          },
+          {
+            "correcta": "préstec",
+            "distractors": [
+              "prestec",
+              "prèstec",
+              "prestèc"
+            ],
+            "explicacio": "Paraula plana acabada en consonant (-c), porta accent tancat en valencià."
+          },
+          {
+            "correcta": "volum",
+            "distractors": [
+              "volúm",
+              "vòlum",
+              "vólum"
+            ],
+            "explicacio": "Paraula aguda acabada en consonant (-m), no s'accentua."
+          }
+        ]
+      },
+      "retroalimentacio": "Porten accent les paraules agudes acabades en vocal, en vocal seguida de -s o en -en o -in (sofà, cafés, entén, Berlín); les planes que no acaben així (fàcil, àlbum, exàmens), i totes les esdrúixoles (història, música). Algunes paraules d'una síl·laba porten accent per a distingir-se d'una altra que s'escriu igual: és/es, més/mes, té/te, sé/se, sí/si, són/son.",
+      "origen": 2,
+      "consultats": []
+    }
+  ],
+  "lliurats": 3,
+  "rebutjats": [],
+  "tancats": [],
+  "correccions": [],
+  "desacords": [],
+  "segona": {
+    "consultes": [
+      {
+        "id": "0.0",
+        "frase": "En la classe hem llegit un article traduït de l'___ sobre el canvi climàtic.",
+        "opcions": [
+          "angles",
+          "anglés",
+          "àngles"
+        ]
+      },
+      {
+        "id": "0.1",
+        "frase": "En la primera ___ de l'assaig, l'autor exposa una tesi clara i contundent.",
+        "opcions": [
+          "pagina",
+          "paginà",
+          "pagína",
+          "pàgina"
+        ]
+      },
+      {
+        "id": "1.1",
+        "frase": "Per a introduir el tema, han preparat un breu repàs de la ___ recent del nostre territori.",
+        "opcions": [
+          "historia",
+          "historià",
+          "história",
+          "història"
+        ]
+      }
+    ],
+    "veredictes": {
+      "0.0": {
+        "forma": "anglés",
+        "fraseCorrecta": true
+      },
+      "0.1": {
+        "forma": "pàgina",
+        "fraseCorrecta": true
+      },
+      "1.1": {
+        "forma": "història",
+        "fraseCorrecta": true
+      }
+    }
+  },
+  "crides": [
+    {
+      "model": "gemini-3.1-pro-preview",
+      "ok": true,
+      "inici": "2026-12-03T22:25:45.756Z",
+      "ms": 6328,
+      "entrada": 408,
+      "eixida": 63,
+      "raonament": 619,
+      "cache": 0,
+      "costUsd": 0.009,
+      "us": "segona_comprovacio"
+    }
+  ],
+  "costUsd": 0.009
+}

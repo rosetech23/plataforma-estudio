@@ -1,0 +1,387 @@
+{
+  "conjunt": "A",
+  "model": "gemini-3.8-flash",
+  "cas": "4ESO-pronoms_febles",
+  "curs": "4ESO",
+  "tram": "ESO-3-4",
+  "tipus": "pronoms_febles",
+  "data": "2026-12-03T22:25:05.512Z",
+  "origen": "eixides/gemini-3.8-flash/4ESO-pronoms_febles.json (cru[0])",
+  "exercicis": [
+    {
+      "tipus": "pronoms_febles",
+      "criteri": "1.5",
+      "enunciat": "Completa el text amb els pronoms febles adequats segons els complements destacats anteriorment:\n\nPer a la funció de teatre, hem portat el decorat vell i hem decidit pintar___ este matí. Els actors necessiten els vestits nous; per això, Maria ___ha deixat dos a la sala d'assaig. A la directora, la professora d'Educació Física ___ va entregar la llista d'assistents ahir de vesprada. També necessitàvem cartolines per al programa de mà, però vam anar a la papereria i no ___ quedaven de blanques. Tothom deia que la representació seria un èxit absolut i nosaltres ___ sabíem des del primer dia. Quan va acabar l'assaig general, els alumnes estaven tan cansats que van anar___ de seguida cap a casa.",
+      "opcions": null,
+      "solucio": {
+        "desplegables": [
+          {
+            "correcta": "-lo",
+            "distractors": [
+              "'l",
+              "el",
+              "-la"
+            ],
+            "explicacio": "Substituïx el complement directe determinat masculí singular «el decorat vell» darrere d'un infinitiu acabat en consonant."
+          },
+          {
+            "correcta": "n'",
+            "distractors": [
+              "l'",
+              "en",
+              "els"
+            ],
+            "explicacio": "Substituïx el complement directe quantificat «dos vestits nous» davant d'una forma verbal que comença per vocal."
+          },
+          {
+            "correcta": "li",
+            "distractors": [
+              "la",
+              "l'",
+              "li'l"
+            ],
+            "explicacio": "Substituïx el complement indirecte singular «a la directora» davant de consonant."
+          },
+          {
+            "correcta": "en",
+            "distractors": [
+              "n'",
+              "les"
+            ],
+            "explicacio": "Substituïx el complement indefinit «cartolines blanques» davant d'un verb començat per consonant."
+          },
+          {
+            "correcta": "ho",
+            "distractors": [
+              "el",
+              "l'",
+              "en"
+            ],
+            "explicacio": "Substituïx una oració subordinada substantiva («que la representació seria un èxit absolut») amb funció de complement directe neutre."
+          },
+          {
+            "correcta": "-se'n",
+            "distractors": [
+              "-se",
+              "-se-n",
+              "'s-en"
+            ],
+            "explicacio": "Combinació enclítica dels pronoms del verb pronominal «anar-se'n» darrere d'un infinitiu acabat en consonant."
+          }
+        ]
+      },
+      "retroalimentacio": "Els pronoms febles van davant del verb o darrere, units amb un guionet o un apòstrof: «la compre», «vull comprar-la», «l'he comprada», «compra'l». Davant d'un verb que comença per vocal o h, en general s'apostrofen (m', t', s', l', n'); darrere d'un verb acabat en vocal, s'usen les formes reduïdes ('m, 't, 's, 'l, 'ns, 'ls, 'us, 'n). El pronom concorda en gènere i nombre amb el que substituïx.",
+      "origen": 0,
+      "consultats": [
+        {
+          "buit": 0,
+          "homografs": false
+        },
+        {
+          "buit": 1,
+          "homografs": false
+        },
+        {
+          "buit": 2,
+          "homografs": false
+        },
+        {
+          "buit": 3,
+          "homografs": false
+        },
+        {
+          "buit": 4,
+          "homografs": false
+        },
+        {
+          "buit": 5,
+          "homografs": false
+        }
+      ]
+    },
+    {
+      "tipus": "pronoms_febles",
+      "criteri": "5.3",
+      "enunciat": "Ompli els buits amb el pronom o la combinació de pronoms que corresponga:\n\nVam anar a la biblioteca del poble per a estudiar i vam entrar___ a les quatre de la vesprada. Marc portava l'ordinador portàtil i ___ va obrir ràpidament per a redactar l'informe. Jo no trobava la meua llibreta d'apunts, però la bibliotecària ___ va buscar amb molta amabilitat pel taulell. Quan el company ens va demanar el resum del tema tres, nosaltres vam donar___ sense cap problema. Els meus amics no sabien com fer la portada del document, així que jo ___ vaig ensenyar amb un model digital. Finalment, en acabar la sessió d'estudi, el conserge va apagar els llums i va dir-nos que eixiríem d'allí a les huit, i nosaltres ___ vam eixir puntualment.",
+      "opcions": null,
+      "solucio": {
+        "desplegables": [
+          {
+            "correcta": "-hi",
+            "distractors": [
+              "-en",
+              "hi",
+              "-ho"
+            ],
+            "explicacio": "Substituïx el complement circumstancial de lloc introduït per la preposició «a» («a la biblioteca») darrere de consonant."
+          },
+          {
+            "correcta": "el",
+            "distractors": [
+              "l'",
+              "en"
+            ],
+            "explicacio": "Substituïx el complement directe masculí singular «l'ordinador portàtil» davant d'un verb que comença per consonant."
+          },
+          {
+            "correcta": "la",
+            "distractors": [
+              "l'",
+              "li",
+              "en"
+            ],
+            "explicacio": "Substituïx el complement directe femení singular «la meua llibreta d'apunts» davant de consonant."
+          },
+          {
+            "correcta": "-li'l",
+            "distractors": [
+              "-li-lo",
+              "-li'n"
+            ],
+            "explicacio": "Combinació enclítica del complement indirecte «li» (al company) i del complement directe determinat masculí «el» (el resum) darrere d'infinitiu."
+          },
+          {
+            "correcta": "els la",
+            "distractors": [
+              "els l'",
+              "els hi"
+            ],
+            "explicacio": "Combinació del complement indirecte plural «als meus amics» (els) i del complement directe determinat femení «la portada» (la) davant de consonant."
+          },
+          {
+            "correcta": "en",
+            "distractors": [
+              "n'",
+              "hi"
+            ],
+            "explicacio": "Substituïx el complement de règim o lloc d'origen introduït per «de» («d'allí») davant de consonant."
+          }
+        ]
+      },
+      "retroalimentacio": "Els pronoms febles van davant del verb o darrere, units amb un guionet o un apòstrof: «la compre», «vull comprar-la», «l'he comprada», «compra'l». Davant d'un verb que comença per vocal o h, en general s'apostrofen (m', t', s', l', n'); darrere d'un verb acabat en vocal, s'usen les formes reduïdes ('m, 't, 's, 'l, 'ns, 'ls, 'us, 'n). El pronom concorda en gènere i nombre amb el que substituïx.",
+      "origen": 1,
+      "consultats": [
+        {
+          "buit": 0,
+          "homografs": false
+        },
+        {
+          "buit": 1,
+          "homografs": false
+        },
+        {
+          "buit": 2,
+          "homografs": false
+        },
+        {
+          "buit": 3,
+          "homografs": false
+        },
+        {
+          "buit": 4,
+          "homografs": false
+        },
+        {
+          "buit": 5,
+          "homografs": false
+        }
+      ]
+    }
+  ],
+  "lliurats": 2,
+  "rebutjats": [
+    {
+      "exercici": 2,
+      "motiu": "enllac",
+      "buit": 1,
+      "forma": "'l"
+    }
+  ],
+  "tancats": [],
+  "correccions": [],
+  "desacords": [],
+  "segona": {
+    "consultes": [
+      {
+        "id": "0.0",
+        "frase": "Per a la funció de teatre, hem portat el decorat vell i hem decidit pintar___ este matí.",
+        "opcions": [
+          "-la",
+          "-lo",
+          "'l",
+          "el"
+        ]
+      },
+      {
+        "id": "0.1",
+        "frase": "Els actors necessiten els vestits nous; per això, Maria ___ha deixat dos a la sala d'assaig.",
+        "opcions": [
+          "els",
+          "en",
+          "l'",
+          "n'"
+        ]
+      },
+      {
+        "id": "0.2",
+        "frase": "A la directora, la professora d'Educació Física ___ va entregar la llista d'assistents ahir de vesprada.",
+        "opcions": [
+          "l'",
+          "la",
+          "li",
+          "li'l"
+        ]
+      },
+      {
+        "id": "0.3",
+        "frase": "També necessitàvem cartolines per al programa de mà, però vam anar a la papereria i no ___ quedaven de blanques.",
+        "opcions": [
+          "en",
+          "les",
+          "n'"
+        ]
+      },
+      {
+        "id": "0.4",
+        "frase": "Tothom deia que la representació seria un èxit absolut i nosaltres ___ sabíem des del primer dia.",
+        "opcions": [
+          "el",
+          "en",
+          "ho",
+          "l'"
+        ]
+      },
+      {
+        "id": "0.5",
+        "frase": "Quan va acabar l'assaig general, els alumnes estaven tan cansats que van anar___ de seguida cap a casa.",
+        "opcions": [
+          "-se",
+          "-se-n",
+          "-se'n",
+          "'s-en"
+        ]
+      },
+      {
+        "id": "1.0",
+        "frase": "Vam anar a la biblioteca del poble per a estudiar i vam entrar___ a les quatre de la vesprada.",
+        "opcions": [
+          "-en",
+          "-hi",
+          "-ho",
+          "hi"
+        ]
+      },
+      {
+        "id": "1.1",
+        "frase": "Marc portava l'ordinador portàtil i ___ va obrir ràpidament per a redactar l'informe.",
+        "opcions": [
+          "el",
+          "en",
+          "l'"
+        ]
+      },
+      {
+        "id": "1.2",
+        "frase": "Jo no trobava la meua llibreta d'apunts, però la bibliotecària ___ va buscar amb molta amabilitat pel taulell.",
+        "opcions": [
+          "en",
+          "l'",
+          "la",
+          "li"
+        ]
+      },
+      {
+        "id": "1.3",
+        "frase": "Quan el company ens va demanar el resum del tema tres, nosaltres vam donar___ sense cap problema.",
+        "opcions": [
+          "-li-lo",
+          "-li'l",
+          "-li'n"
+        ]
+      },
+      {
+        "id": "1.4",
+        "frase": "Els meus amics no sabien com fer la portada del document, així que jo ___ vaig ensenyar amb un model digital.",
+        "opcions": [
+          "els hi",
+          "els l'",
+          "els la"
+        ]
+      },
+      {
+        "id": "1.5",
+        "frase": "Finalment, en acabar la sessió d'estudi, el conserge va apagar els llums i va dir-nos que eixiríem d'allí a les huit, i nosaltres ___ vam eixir puntualment.",
+        "opcions": [
+          "en",
+          "hi",
+          "n'"
+        ]
+      }
+    ],
+    "veredictes": {
+      "0.0": {
+        "forma": "-lo",
+        "fraseCorrecta": true
+      },
+      "0.1": {
+        "forma": "n'",
+        "fraseCorrecta": true
+      },
+      "0.2": {
+        "forma": "li",
+        "fraseCorrecta": true
+      },
+      "0.3": {
+        "forma": "en",
+        "fraseCorrecta": true
+      },
+      "0.4": {
+        "forma": "ho",
+        "fraseCorrecta": true
+      },
+      "0.5": {
+        "forma": "-se'n",
+        "fraseCorrecta": true
+      },
+      "1.0": {
+        "forma": "-hi",
+        "fraseCorrecta": true
+      },
+      "1.1": {
+        "forma": "el",
+        "fraseCorrecta": true
+      },
+      "1.2": {
+        "forma": "la",
+        "fraseCorrecta": true
+      },
+      "1.3": {
+        "forma": "-li'l",
+        "fraseCorrecta": true
+      },
+      "1.4": {
+        "forma": "els la",
+        "fraseCorrecta": true
+      },
+      "1.5": {
+        "forma": "en",
+        "fraseCorrecta": true
+      }
+    }
+  },
+  "crides": [
+    {
+      "model": "gemini-3.1-pro-preview",
+      "ok": true,
+      "inici": "2026-12-03T22:23:43.990Z",
+      "ms": 81522,
+      "entrada": 908,
+      "eixida": 231,
+      "raonament": 2238,
+      "cache": 0,
+      "costUsd": 0.031444,
+      "us": "segona_comprovacio"
+    }
+  ],
+  "costUsd": 0.031444
+}

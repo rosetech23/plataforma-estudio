@@ -1,0 +1,488 @@
+{
+  "conjunt": "B",
+  "model": "gemini-3.8-flash",
+  "cas": "1BAT-accentuacio",
+  "curs": "1BAT",
+  "tram": "BAT-1",
+  "tipus": "accentuacio",
+  "data": "2026-12-03T22:23:52.784Z",
+  "prompt": {
+    "sistema": "Eres professor o professora de Valencià: Llengua i Literatura en un institut valencià. Prepares exercicis d'omplir buits per al repàs diari de gramàtica: cinc minuts al principi de la classe.\n\nLLENGUA\nEscriu en valencià normatiu de l'Acadèmia Valenciana de la Llengua (AVL), amb les formes pròpies del valencià que s'usen a les aules:\n- Demostratius: este, esta, estos, estes; eixe, eixa, eixos, eixes; aquell, aquella. Mai «aquest» ni «aqueix».\n- Possessius: meu, meua, meus, meues; teu, teua; seu, seua, seues. Mai «meva», «teva» ni «seva».\n- Verbs: eixir (no «sortir»), tindre, vindre, mantindre, obtindre (no «tenir» ni «venir»).\n- Present d'indicatiu: primera persona en -e (parle, pense, cante) i verbs incoatius en -isc, -ix, -ixen (servisc, servix, servixen; patix, oferix, definix, sorgix, complix, seguix). Els acabats en -uir porten dièresi: produïx, construïx, contribuïx, distribuïx, influïx, substituïx. «Llegir» fa llig, lliges, lligen.\n- Subjuntiu: present en -e/-a (parle, pense; tinga, vinga) i imperfet en -ra (parlara, tinguera).\n- Accent tancat on el valencià el porta: també, café, anglés, francés, interés, conéixer, aparéixer, cinqué.\n- Davant d'un infinitiu que expressa finalitat, «per a»: per a resoldre, per a tornar. «Per» + infinitiu només quan expressa causa.\n- El complement directe no porta «a»: «el text anomena la variant baixa…», no «anomena a la variant baixa…».\n- Sense gerundis de posterioritat: «va escriure el llibre i el va publicar», no «va escriure el llibre, publicant-lo».\n- Concordança de gènere i nombre en tots els adjectius i participis.\n- Sense castellanismes ni formes del català central quan el valencià en té una de pròpia.\n\nEXERCICIS\n- Cada exercici és un text curt i coherent, de tres a sis frases, amb els buits marcats amb ___ (tres guions baixos). Si hi ha material, les frases tracten del seu tema, però escrites de nou; si no, d'un tema quotidià adequat a l'edat del curs.\n- L'enunciat comença amb una instrucció d'una línia i, darrere, el text.\n- En «buits», un element per cada buit, en el mateix ordre en què apareixen en el text.\n- Cada buit té una sola resposta correcta, que es deduïx del text sense dubte. Cap distractor no pot ser també correcte.\n- En un mateix exercici, buits variats: no repetisques el mateix cas.\n- Adapta el nivell, la llargària de les frases i el vocabulari al curs.\n- «explicacio»: per què és la correcta, en una frase curta (és per a la professora).\n- Retroalimentació: la regla que es practica, en una o dues frases.\n- Criteri: el codi del criteri que avalua la reflexió sobre la llengua. Si cap no hi encaixa, SENSE_CRITERI. No inventes codis.",
+    "prompt": "Curs: 1r de Batxillerat.\n\nTIPUS: ACCENTUACIÓ\n- Cada buit és una paraula del text que l'alumnat ha de saber escriure amb l'accent bo, o sense accent: agudes (també, café, cançó, anglés), planes que el porten (fàcil, àrab, préstec), esdrúixoles (història, música, pàgina), plurals que el guanyen o el perden (exàmens, joves) i paraules que no en porten (examen, jove, cantar).\n- En «correcta», la paraula ben escrita, amb l'accent valencià: é tancada en anglés, café, també, cinqué, conéixer. «distractors» és null: les opcions incorrectes les fa el programa.\n- També pots posar en un buit una paraula que canvia de sentit amb l'accent (més/mes, té/te, són/son, sé/se, bé/be, què/que, sí/si, mà/ma, història/historia, pràctica/practica), sempre que la frase deixe clar, sense cap dubte, quina va. El programa ho comprova i descarta el que no és clar.\n- No poses accents diacrítics que ja no es posen: «dona» (de donar), «soc», «fora», «net», «os» van sense accent.\n- El buit és la paraula sencera, separada per espais o signes: «La ___ de València és molt antiga.» → «història».\n\nCriteris d'avaluació del curs (codi: text):\n1.1: Reconéixer i valorar les llengües d’Espanya i les seues varietats dialectals, amb especial atenció a les del territori propi, a partir de l’explicació del seu desenrotllament històric i sociolingüístic i de la situació actual, contrastant de manera explícita i amb el metallenguatge apropiat aspectes lingüístics i discursius de les diferents llengües, així com trets dels dialectes del valencià i de l’espanyol, en manifestacions orals, escrites i multimodals.\n1.2: Qüestionar i refutar prejuís i estereotips lingüístics adoptant una actitud de respecte i valoració de la riquesa cultural, lingüística i dialectal, a partir de l’exploració i reflexió sobre els fenòmens del contacte entre llengües, amb especial atenció al paper de les xarxes socials i els mitjans de comunicació, i de la investigació sobre els drets lingüístics i diversos models de convivència entre llengües.\n2.1: Identificar el sentit global, l’estructura, la informació rellevant en funció de les necessitats comunicatives i la intenció de l’emissor en textos orals i multimodals complexos propis de diferents àmbits, analitzant la interacció entre els diferents codis.\n2.2: Valorar la forma i el contingut de textos orals i multimodals complexos, avaluant la seua qualitat, fiabilitat i idoneïtat del canal utilitzat, així com l’eficàcia dels procediments comunicatius emprats.\n3.1: Realitzar exposicions i argumentacions orals formals amb diferent grau de planificació sobre temes d’interés científic i cultural i de rellevància acadèmica i social, ajustar-se a les convencions pròpies de cada gènere discursiu amb fluïdesa, rigor, coherència, cohesió i el registre adequat, en diferents suports i utilitzant de manera eficaç recursos verbals i no verbals.\n3.2: Participar de manera activa i adequada en interaccions orals (formals i informals) i en el treball en equip amb actituds d’escolta activa i estratègies de cooperació conversacional i cortesia lingüística.\n4.1: Identificar el sentit global, l’estructura, la informació rellevant i la intenció de l’emissor de textos escrits i multimodals especialitzats, amb especial atenció a textos acadèmics i dels mitjans de comunicació, realitzant les inferències necessàries amb diferents propòsits de lectura.\n4.2: Valorar la forma i el contingut de textos complexos avaluant la seua qualitat, la fiabilitat i idoneïtat del canal utilitzat, així com l’eficàcia dels procediments comunicatius emprats.\n5.1: Elaborar textos acadèmics coherents, cohesionats i amb el registre adequat sobre temes curriculars o d’interés social i cultural, precedits d’un procés de planificació que atenga la situació comunicativa, el destinatari, el propòsit i el canal, i de redacció i revisió d’esborranys de manera individual o entre iguals, o mitjançant altres instruments de consulta.\n5.2: Incorporar procediments per a enriquir els textos, atenent aspectes discursius, lingüístics i d’estil, amb precisió lèxica i correcció ortogràfica i gramatical.\n6.1: Elaborar treballs d’investigació de manera autònoma, en diferents suports, sobre temes curriculars d’interés cultural que impliquen localitzar, seleccionar i contrastar informació procedent de diferents fonts; calibrar la seua fiabilitat i pertinència en funció dels objectius de lectura; organitzar-la i integrar-la en esquemes propis, i reelaborar-la i comunicar-la de manera creativa adoptant un punt de vista crític i respectuós amb la propietat intel·lectual.\n6.2: Avaluar la veracitat de notícies i informacions, amb especial atenció a les xarxes socials i altres entorns digitals, seguint pautes d’anàlisis, contrast i verificació, fent ús de les ferramentes adequades i mantenint una actitud crítica davant dels possibles biaixos de la informació.\n7.1: Triar i llegir de manera autònoma obres rellevants de la literatura contemporània en les dos llengües oficials i deixar constància del progrés de l’itinerari lector i cultural personal mitjançant l’explicació argumentada dels criteris de selecció de les lectures, les formes d’accés a la cultura literària i de l’experiència de lectura.\n7.2: Compartir l’experiència lectora utilitzant un metallenguatge específic i elaborar una interpretació personal establint vincles argumentats amb altres obres i altres experiències artístiques i culturals.\n8.1: Explicar i argumentar la interpretació de les obres llegides mitjançant l’anàlisi de les relacions internes dels seus elements constitutius amb el sentit de l’obra i de les relacions externes del text amb el seu context sociohistòric i amb la tradició literària, utilitzant un metallenguatge específic i incorporant juís de valor vinculats a l’apreciació estètica de les obres.\n8.2: Desenrotllar projectes d’investigació que es concreten en una exposició oral, un assaig o una presentació multimodal, establint vincles argumentats entre els clàssics de la literatura en les dos llengües oficials objecte de lectura guiada i altres textos i manifestacions artístiques clàssiques o contemporànies, en funció de temes, tòpics, estructures, llenguatge, recursos expressius i valors ètics i estètics, i explicitant la implicació i la resposta personal del lector en la lectura.\n8.3: Crear textos personals o col·lectius amb intenció literària i consciència d’estil, en diferents suports i amb ajuda d’altres llenguatges artístics i audiovisuals, a partir de la lectura d’obres o fragments significatius en els quals s’empren les convencions formals dels diversos gèneres i estils literaris.\n9.1: Revisar els propis textos i fer propostes de millora argumentant els canvis a partir de la reflexió metalingüística i interlingüística i utilitzant un metallenguatge específic, i identificar i esmenar problemes de comprensió lectora utilitzant els coneixements explícits sobre la llengua i el seu ús.\n9.2: Explicar i argumentar la interrelació entre el propòsit comunicatiu i les eleccions lingüístiques de l’emissor, així com els seus efectes en el receptor, utilitzant el coneixement explícit de la llengua i un metallenguatge específic.\n9.3: Elaborar i presentar els resultats de xicotets projectes d’investigació sobre aspectes rellevants del funcionament de la llengua, formulant hipòtesis i establint generalitzacions, utilitzant els conceptes i la terminologia lingüística adequada i consultant de manera autònoma diccionaris, manuals i gramàtiques.\n10.1: Identificar i bandejar els usos discriminatoris de la llengua, els abusos de poder a través de la paraula i els usos manipuladors del llenguatge a partir de la reflexió i l’anàlisi dels elements lingüístics, textuals i discursius utilitzats, així com dels elements no verbals que regixen la comunicació entre les persones.\n10.2: Utilitzar estratègies per a la resolució dialogada dels conflictes i la busca de consensos tant en l’àmbit personal com educatiu i social.\n\nPrepara 3 exercicis de 6 buits cada un."
+  },
+  "cru": [
+    {
+      "exercicis": [
+        {
+          "criteri": "5.2",
+          "enunciat": "Escriu en cada buit la paraula correcta amb l'accent bo o sense accent si no en cal.\n\nL'alumnat de primer de batxillerat analitza la ___ europea del segle passat. En este projecte d'investigació, cada estudiant sol·licita un ___ de llibres a la biblioteca municipal. Tots saben que els ___ finals exigiran un esforç constant per part de tothom. Jo ___ que la dedicació diària millora notablement els resultats acadèmics. La professora ___ una visió molt clara sobre com redactar les conclusions de la recerca. A més, el departament ___ col·labora amb altres centres educatius en tallers científics.",
+          "buits": [
+            {
+              "correcta": "història",
+              "distractors": null,
+              "explicacio": "És una paraula esdrúixola i totes les esdrúixoles s'accentuen; la o és oberta."
+            },
+            {
+              "correcta": "préstec",
+              "distractors": null,
+              "explicacio": "És una paraula plana acabada en una consonant que no és ni -n ni -s, i porta é tancada en valencià."
+            },
+            {
+              "correcta": "exàmens",
+              "distractors": null,
+              "explicacio": "És una paraula plana acabada en -ens, per la qual cosa s'ha d'accentuar gràficament."
+            },
+            {
+              "correcta": "sé",
+              "distractors": null,
+              "explicacio": "Porta accent diacrític per a distingir la primera persona del present del verb saber del pronom reflexiu se."
+            },
+            {
+              "correcta": "té",
+              "distractors": null,
+              "explicacio": "Porta accent diacrític per a diferenciar la forma del verb tindre del pronom te o de la infusió."
+            },
+            {
+              "correcta": "també",
+              "distractors": null,
+              "explicacio": "És una paraula aguda acabada en vocal i porta accent tancat segons la norma valenciana."
+            }
+          ],
+          "retroalimentacio": "Recorda les regles generals d'accentuació (agudes, planes i esdrúixoles), l'accentuació dels plurals com «exàmens» i els accents diacrítics en monosíl·labs com «sé» i «té»."
+        },
+        {
+          "criteri": "5.2",
+          "enunciat": "Escriu en cada buit la paraula correcta amb l'accent bo o sense accent si no en cal.\n\nEn l'aprenentatge d'una nova llengua, la constància és una virtut molt ___. Per esta raó, el professor recomana llegir sovint en ___ o en italià. Si un exercici resulta difícil, és ___ que l'alumnat demane aclariments al docent. En la prova d'ahir, el primer ___ no va presentar cap entrebanc insuperable. Cal recordar que moltes paraules d'origen ___ s'han incorporat al vocabulari valencià. Per a progressar de manera sòlida, cal dedicar ___ minuts a la conversa diària.",
+          "buits": [
+            {
+              "correcta": "útil",
+              "distractors": null,
+              "explicacio": "És una paraula plana acabada en -l i s'ha d'accentuar segons les regles generals."
+            },
+            {
+              "correcta": "anglés",
+              "distractors": null,
+              "explicacio": "És una paraula aguda acabada en -és i porta accent tancat en valencià."
+            },
+            {
+              "correcta": "lògic",
+              "distractors": null,
+              "explicacio": "És una paraula plana acabada en consonant que no és -n ni -s, amb o oberta."
+            },
+            {
+              "correcta": "examen",
+              "distractors": null,
+              "explicacio": "És una paraula plana acabada en -en, per la qual cosa no s'accentua en singular."
+            },
+            {
+              "correcta": "àrab",
+              "distractors": null,
+              "explicacio": "És una paraula plana acabada en -b i, per tant, s'accentua."
+            },
+            {
+              "correcta": "més",
+              "distractors": null,
+              "explicacio": "Porta accent diacrític perquè és un quantitatiu i cal distingir-lo del nom mes (de l'any)."
+            }
+          ],
+          "retroalimentacio": "Fixa't en la terminació de les paraules planes per a decidir si duen accent («útil», «àrab», però «examen») i recorda l'accent tancat de gentilicis com «anglés»."
+        },
+        {
+          "criteri": "5.2",
+          "enunciat": "Escriu en cada buit la paraula correcta amb l'accent bo o sense accent si no en cal.\n\nL'estudi de la literatura ens permet conéixer els nostres ___ culturals. En esta matèria, l'alumnat comprén per ___ és fonamental interpretar els clàssics amb sentit crític. Molts lectors ___ descobrixen la poesia a través de recitals i tallers d'escriptura. La professora sempre insistix en el gran ___ que tenen les figures retòriques en els poemes. A l'hora del descans, els companys prenen un ___ a la cafeteria del centre. Tots coincidixen que les lectures proposades ___ una font excel·lent d'aprenentatge.",
+          "buits": [
+            {
+              "correcta": "orígens",
+              "distractors": null,
+              "explicacio": "És una paraula plana acabada en -ens i, com que no complix les terminacions àtones habituals, s'accentua."
+            },
+            {
+              "correcta": "què",
+              "distractors": null,
+              "explicacio": "És la forma tònica interrogativa precedida de preposició («per què») i porta accent obert."
+            },
+            {
+              "correcta": "joves",
+              "distractors": null,
+              "explicacio": "És una paraula plana acabada en vocal seguida de -s (-es) i no porta accent gràfic."
+            },
+            {
+              "correcta": "interés",
+              "distractors": null,
+              "explicacio": "És una paraula aguda acabada en vocal seguida de -s (-és) i porta accent tancat en la tradició valenciana."
+            },
+            {
+              "correcta": "café",
+              "distractors": null,
+              "explicacio": "És una paraula aguda acabada en vocal i porta accent tancat segons la pronúncia valenciana."
+            },
+            {
+              "correcta": "són",
+              "distractors": null,
+              "explicacio": "Porta accent diacrític per a diferenciar el verb ser del substantiu son (ganes de dormir)."
+            }
+          ],
+          "retroalimentacio": "Distingix entre formes tòniques i àtones («què» interrogatiu enfront de «que» conjunció) i recorda l'accent diacrític del verb «són» davant del substantiu «son»."
+        }
+      ]
+    }
+  ],
+  "exercicis": [
+    {
+      "tipus": "accentuacio",
+      "criteri": "5.2",
+      "enunciat": "Escriu en cada buit la paraula correcta amb l'accent bo o sense accent si no en cal.\n\nL'alumnat de primer de batxillerat analitza la ___ europea del segle passat. En este projecte d'investigació, cada estudiant sol·licita un ___ de llibres a la biblioteca municipal. Tots saben que els ___ finals exigiran un esforç constant per part de tothom. Jo ___ que la dedicació diària millora notablement els resultats acadèmics. La professora ___ una visió molt clara sobre com redactar les conclusions de la recerca. A més, el departament ___ col·labora amb altres centres educatius en tallers científics.",
+      "opcions": null,
+      "solucio": {
+        "desplegables": [
+          {
+            "correcta": "història",
+            "distractors": [
+              "historia",
+              "historià",
+              "história"
+            ],
+            "explicacio": "És una paraula esdrúixola i totes les esdrúixoles s'accentuen; la o és oberta."
+          },
+          {
+            "correcta": "préstec",
+            "distractors": [
+              "prestec",
+              "prèstec",
+              "prestèc"
+            ],
+            "explicacio": "És una paraula plana acabada en una consonant que no és ni -n ni -s, i porta é tancada en valencià."
+          },
+          {
+            "correcta": "exàmens",
+            "distractors": [
+              "examens",
+              "examèns",
+              "examéns"
+            ],
+            "explicacio": "És una paraula plana acabada en -ens, per la qual cosa s'ha d'accentuar gràficament."
+          },
+          {
+            "correcta": "sé",
+            "distractors": [
+              "se",
+              "sè"
+            ],
+            "explicacio": "Porta accent diacrític per a distingir la primera persona del present del verb saber del pronom reflexiu se."
+          },
+          {
+            "correcta": "té",
+            "distractors": [
+              "te",
+              "tè"
+            ],
+            "explicacio": "Porta accent diacrític per a diferenciar la forma del verb tindre del pronom te o de la infusió."
+          },
+          {
+            "correcta": "també",
+            "distractors": [
+              "tambe",
+              "tambè",
+              "tàmbe"
+            ],
+            "explicacio": "És una paraula aguda acabada en vocal i porta accent tancat segons la norma valenciana."
+          }
+        ]
+      },
+      "retroalimentacio": "Porten accent les paraules agudes acabades en vocal, en vocal seguida de -s o en -en o -in (sofà, cafés, entén, Berlín); les planes que no acaben així (fàcil, àlbum, exàmens), i totes les esdrúixoles (història, música). Algunes paraules d'una síl·laba porten accent per a distingir-se d'una altra que s'escriu igual: és/es, més/mes, té/te, sé/se, sí/si, són/son.",
+      "origen": 0,
+      "consultats": [
+        {
+          "buit": 0,
+          "homografs": true
+        },
+        {
+          "buit": 3,
+          "homografs": true
+        },
+        {
+          "buit": 4,
+          "homografs": true
+        }
+      ]
+    },
+    {
+      "tipus": "accentuacio",
+      "criteri": "5.2",
+      "enunciat": "Escriu en cada buit la paraula correcta amb l'accent bo o sense accent si no en cal.\n\nEn l'aprenentatge d'una nova llengua, la constància és una virtut molt ___. Per esta raó, el professor recomana llegir sovint en ___ o en italià. Si un exercici resulta difícil, és ___ que l'alumnat demane aclariments al docent. En la prova d'ahir, el primer ___ no va presentar cap entrebanc insuperable. Cal recordar que moltes paraules d'origen ___ s'han incorporat al vocabulari valencià. Per a progressar de manera sòlida, cal dedicar ___ minuts a la conversa diària.",
+      "opcions": null,
+      "solucio": {
+        "desplegables": [
+          {
+            "correcta": "útil",
+            "distractors": [
+              "util",
+              "utíl"
+            ],
+            "explicacio": "És una paraula plana acabada en -l i s'ha d'accentuar segons les regles generals."
+          },
+          {
+            "correcta": "anglés",
+            "distractors": [
+              "angles",
+              "àngles"
+            ],
+            "explicacio": "És una paraula aguda acabada en -és i porta accent tancat en valencià."
+          },
+          {
+            "correcta": "lògic",
+            "distractors": [
+              "logic",
+              "lógic",
+              "logíc"
+            ],
+            "explicacio": "És una paraula plana acabada en consonant que no és -n ni -s, amb o oberta."
+          },
+          {
+            "correcta": "examen",
+            "distractors": [
+              "examèn",
+              "examén",
+              "exàmen"
+            ],
+            "explicacio": "És una paraula plana acabada en -en, per la qual cosa no s'accentua en singular."
+          },
+          {
+            "correcta": "àrab",
+            "distractors": [
+              "arab",
+              "aràb"
+            ],
+            "explicacio": "És una paraula plana acabada en -b i, per tant, s'accentua."
+          },
+          {
+            "correcta": "més",
+            "distractors": [
+              "mes",
+              "mès"
+            ],
+            "explicacio": "Porta accent diacrític perquè és un quantitatiu i cal distingir-lo del nom mes (de l'any)."
+          }
+        ]
+      },
+      "retroalimentacio": "Porten accent les paraules agudes acabades en vocal, en vocal seguida de -s o en -en o -in (sofà, cafés, entén, Berlín); les planes que no acaben així (fàcil, àlbum, exàmens), i totes les esdrúixoles (història, música). Algunes paraules d'una síl·laba porten accent per a distingir-se d'una altra que s'escriu igual: és/es, més/mes, té/te, sé/se, sí/si, són/son.",
+      "origen": 1,
+      "consultats": [
+        {
+          "buit": 1,
+          "homografs": true
+        },
+        {
+          "buit": 5,
+          "homografs": true
+        }
+      ]
+    },
+    {
+      "tipus": "accentuacio",
+      "criteri": "5.2",
+      "enunciat": "Escriu en cada buit la paraula correcta amb l'accent bo o sense accent si no en cal.\n\nL'estudi de la literatura ens permet conéixer els nostres ___ culturals. En esta matèria, l'alumnat comprén per ___ és fonamental interpretar els clàssics amb sentit crític. Molts lectors ___ descobrixen la poesia a través de recitals i tallers d'escriptura. La professora sempre insistix en el gran ___ que tenen les figures retòriques en els poemes. A l'hora del descans, els companys prenen un ___ a la cafeteria del centre. Tots coincidixen que les lectures proposades ___ una font excel·lent d'aprenentatge.",
+      "opcions": null,
+      "solucio": {
+        "desplegables": [
+          {
+            "correcta": "orígens",
+            "distractors": [
+              "origens",
+              "origèns",
+              "origéns"
+            ],
+            "explicacio": "És una paraula plana acabada en -ens i, com que no complix les terminacions àtones habituals, s'accentua."
+          },
+          {
+            "correcta": "què",
+            "distractors": [
+              "que",
+              "qué",
+              "qúe"
+            ],
+            "explicacio": "És la forma tònica interrogativa precedida de preposició («per què») i porta accent obert."
+          },
+          {
+            "correcta": "joves",
+            "distractors": [
+              "jovès",
+              "jovés",
+              "jòves"
+            ],
+            "explicacio": "És una paraula plana acabada en vocal seguida de -s (-es) i no porta accent gràfic."
+          },
+          {
+            "correcta": "interés",
+            "distractors": [
+              "interes",
+              "intères",
+              "intéres"
+            ],
+            "explicacio": "És una paraula aguda acabada en vocal seguida de -s (-és) i porta accent tancat en la tradició valenciana."
+          },
+          {
+            "correcta": "café",
+            "distractors": [
+              "cafe",
+              "càfe"
+            ],
+            "explicacio": "És una paraula aguda acabada en vocal i porta accent tancat segons la pronúncia valenciana."
+          },
+          {
+            "correcta": "són",
+            "distractors": [
+              "son",
+              "sòn"
+            ],
+            "explicacio": "Porta accent diacrític per a diferenciar el verb ser del substantiu son (ganes de dormir)."
+          }
+        ]
+      },
+      "retroalimentacio": "Porten accent les paraules agudes acabades en vocal, en vocal seguida de -s o en -en o -in (sofà, cafés, entén, Berlín); les planes que no acaben així (fàcil, àlbum, exàmens), i totes les esdrúixoles (història, música). Algunes paraules d'una síl·laba porten accent per a distingir-se d'una altra que s'escriu igual: és/es, més/mes, té/te, sé/se, sí/si, són/son.",
+      "origen": 2,
+      "consultats": [
+        {
+          "buit": 1,
+          "homografs": true
+        },
+        {
+          "buit": 5,
+          "homografs": true
+        }
+      ]
+    }
+  ],
+  "lliurats": 3,
+  "rebutjats": [],
+  "tancats": [],
+  "correccions": [],
+  "desacords": [],
+  "segona": {
+    "consultes": [
+      {
+        "id": "0.0",
+        "frase": "L'alumnat de primer de batxillerat analitza la ___ europea del segle passat.",
+        "opcions": [
+          "historia",
+          "historià",
+          "história",
+          "història"
+        ]
+      },
+      {
+        "id": "0.3",
+        "frase": "Jo ___ que la dedicació diària millora notablement els resultats acadèmics.",
+        "opcions": [
+          "se",
+          "sé",
+          "sè"
+        ]
+      },
+      {
+        "id": "0.4",
+        "frase": "La professora ___ una visió molt clara sobre com redactar les conclusions de la recerca.",
+        "opcions": [
+          "te",
+          "té",
+          "tè"
+        ]
+      },
+      {
+        "id": "1.1",
+        "frase": "Per esta raó, el professor recomana llegir sovint en ___ o en italià.",
+        "opcions": [
+          "angles",
+          "anglés",
+          "àngles"
+        ]
+      },
+      {
+        "id": "1.5",
+        "frase": "Per a progressar de manera sòlida, cal dedicar ___ minuts a la conversa diària.",
+        "opcions": [
+          "mes",
+          "més",
+          "mès"
+        ]
+      },
+      {
+        "id": "2.1",
+        "frase": "En esta matèria, l'alumnat comprén per ___ és fonamental interpretar els clàssics amb sentit crític.",
+        "opcions": [
+          "que",
+          "qué",
+          "què",
+          "qúe"
+        ]
+      },
+      {
+        "id": "2.5",
+        "frase": "Tots coincidixen que les lectures proposades ___ una font excel·lent d'aprenentatge.",
+        "opcions": [
+          "son",
+          "són",
+          "sòn"
+        ]
+      }
+    ],
+    "veredictes": {
+      "0.0": {
+        "forma": "història",
+        "fraseCorrecta": true
+      },
+      "0.3": {
+        "forma": "sé",
+        "fraseCorrecta": true
+      },
+      "0.4": {
+        "forma": "té",
+        "fraseCorrecta": true
+      },
+      "1.1": {
+        "forma": "anglés",
+        "fraseCorrecta": true
+      },
+      "1.5": {
+        "forma": "més",
+        "fraseCorrecta": true
+      },
+      "2.1": {
+        "forma": "què",
+        "fraseCorrecta": true
+      },
+      "2.5": {
+        "forma": "són",
+        "fraseCorrecta": true
+      }
+    }
+  },
+  "crides": [
+    {
+      "model": "gemini-3.8-flash",
+      "ok": true,
+      "inici": "2026-12-03T22:22:40.945Z",
+      "ms": 49016,
+      "entrada": 3132,
+      "eixida": 1836,
+      "raonament": 3490,
+      "cache": 0,
+      "costUsd": 0.022322,
+      "us": "generacio"
+    },
+    {
+      "model": "gemini-3.1-pro-preview",
+      "ok": true,
+      "inici": "2026-12-03T22:23:29.965Z",
+      "ms": 22819,
+      "entrada": 576,
+      "eixida": 135,
+      "raonament": 973,
+      "cache": 0,
+      "costUsd": 0.014448,
+      "us": "segona_comprovacio"
+    }
+  ],
+  "costUsd": 0.03677,
+  "ms": 49020
+}

@@ -1,0 +1,307 @@
+{
+  "conjunt": "A",
+  "model": "gemini-3.8-flash",
+  "cas": "1ESO-accentuacio",
+  "curs": "1ESO",
+  "tram": "ESO-1-2",
+  "tipus": "accentuacio",
+  "data": "2026-12-03T22:23:43.986Z",
+  "origen": "eixides/gemini-3.8-flash/1ESO-accentuacio.json (cru[0])",
+  "exercicis": [
+    {
+      "tipus": "accentuacio",
+      "criteri": "5.3",
+      "enunciat": "Completa el text escrivint la paraula correcta amb accent o sense accent en cada buit: Ahir a classe de ___ vam escoltar una ___ tradicional valenciana. El professor ens va avisar que hui faríem un ___ sorpresa sobre el tema. Per sort, la prova ha sigut molt ___ i l'hem acabada prompte. La setmana que ve tindrem els ___ globals de totes les matèries. A més, nosaltres ___ hem de preparar una exposició oral.",
+      "opcions": null,
+      "solucio": {
+        "desplegables": [
+          {
+            "correcta": "música",
+            "distractors": [
+              "musicà",
+              "musica",
+              "musíca"
+            ],
+            "explicacio": "És una paraula esdrúixola i totes les esdrúixoles s'accentuen."
+          },
+          {
+            "correcta": "cançó",
+            "distractors": [
+              "canço",
+              "cançò",
+              "cànço"
+            ],
+            "explicacio": "És una paraula aguda acabada en vocal i porta accent tancat en la o."
+          },
+          {
+            "correcta": "examen",
+            "distractors": [
+              "examèn",
+              "examén",
+              "exàmen"
+            ],
+            "explicacio": "És una paraula plana acabada en -en i per tant no porta accent."
+          },
+          {
+            "correcta": "fàcil",
+            "distractors": [
+              "facil",
+              "facíl"
+            ],
+            "explicacio": "És una paraula plana acabada en consonant diferent de les terminacions d'excepció."
+          },
+          {
+            "correcta": "exàmens",
+            "distractors": [
+              "examens",
+              "examèns",
+              "examéns"
+            ],
+            "explicacio": "És una paraula plana acabada en -ns i per tant sí que porta accent."
+          },
+          {
+            "correcta": "també",
+            "distractors": [
+              "tambe",
+              "tambè",
+              "tàmbe"
+            ],
+            "explicacio": "És una paraula aguda acabada en vocal i porta accent tancat en la e."
+          }
+        ]
+      },
+      "retroalimentacio": "Porten accent les paraules agudes acabades en vocal, en vocal seguida de -s o en -en o -in (sofà, cafés, entén, Berlín); les planes que no acaben així (fàcil, àlbum, exàmens), i totes les esdrúixoles (història, música). Algunes paraules d'una síl·laba porten accent per a distingir-se d'una altra que s'escriu igual: és/es, més/mes, té/te, sé/se, sí/si, són/son.",
+      "origen": 0,
+      "consultats": [
+        {
+          "buit": 0,
+          "homografs": true
+        }
+      ]
+    },
+    {
+      "tipus": "accentuacio",
+      "criteri": "5.3",
+      "enunciat": "Completa el text escrivint la paraula correcta amb accent o sense accent en cada buit: A la biblioteca municipal he coincidit amb una persona ___ que estudiava idiomes. Estava llegint una novel·la en ___ i prenia notes amb atenció. Després ha demanat en ___ un diccionari il·lustrat sobre la llengua ___. Jo he obert la meua llibreta per la primera ___ per a fer els deures. Quan hem eixit al carrer, el meu oncle ens ha convidat a un ___ amb llet.",
+      "opcions": null,
+      "solucio": {
+        "desplegables": [
+          {
+            "correcta": "jove",
+            "distractors": [
+              "jovè",
+              "jové",
+              "jòve"
+            ],
+            "explicacio": "És una paraula plana acabada en vocal i per tant no porta accent."
+          },
+          {
+            "correcta": "anglés",
+            "distractors": [
+              "angles",
+              "àngles"
+            ],
+            "explicacio": "És una paraula aguda acabada en vocal + s i en valencià porta accent tancat."
+          },
+          {
+            "correcta": "préstec",
+            "distractors": [
+              "prestec",
+              "prèstec",
+              "prestèc"
+            ],
+            "explicacio": "És una paraula plana acabada en consonant (-c) i porta accent tancat en valencià."
+          },
+          {
+            "correcta": "àrab",
+            "distractors": [
+              "arab",
+              "aràb"
+            ],
+            "explicacio": "És una paraula plana acabada en consonant (-b) i porta accent obert en la a."
+          },
+          {
+            "correcta": "pàgina",
+            "distractors": [
+              "pagina",
+              "paginà",
+              "pagína"
+            ],
+            "explicacio": "És una paraula esdrúixola i totes les esdrúixoles porten accent gràfic."
+          },
+          {
+            "correcta": "café",
+            "distractors": [
+              "cafe",
+              "càfe"
+            ],
+            "explicacio": "És una paraula aguda acabada en vocal i en valencià porta accent tancat."
+          }
+        ]
+      },
+      "retroalimentacio": "Porten accent les paraules agudes acabades en vocal, en vocal seguida de -s o en -en o -in (sofà, cafés, entén, Berlín); les planes que no acaben així (fàcil, àlbum, exàmens), i totes les esdrúixoles (història, música). Algunes paraules d'una síl·laba porten accent per a distingir-se d'una altra que s'escriu igual: és/es, més/mes, té/te, sé/se, sí/si, són/son.",
+      "origen": 1,
+      "consultats": [
+        {
+          "buit": 1,
+          "homografs": true
+        },
+        {
+          "buit": 4,
+          "homografs": true
+        }
+      ]
+    },
+    {
+      "tipus": "accentuacio",
+      "criteri": "5.3",
+      "enunciat": "Completa el text escrivint la paraula correcta amb accent o sense accent en cada buit: Hui ha vingut un grup d'atletes ___ al nostre institut per a fer una xarrada. Ens han explicat que viatgen molt per a ___ esportistes d'altres països. Un d'ells ha quedat en ___ lloc en la competició europea d'atletisme. Diuen que aconseguir eixa medalla ha sigut un repte molt ___. Per a celebrar les victòries, a tot l'equip li agrada ___ al vestuari. Abans de marxar, l'entrenador ha consultat el seu ___ per a comprovar el pròxim vol.",
+      "opcions": null,
+      "solucio": {
+        "desplegables": [
+          {
+            "correcta": "joves",
+            "distractors": [
+              "jovès",
+              "jovés",
+              "jòves"
+            ],
+            "explicacio": "És una paraula plana acabada en vocal + s (-es) i per tant no s'accentua."
+          },
+          {
+            "correcta": "conéixer",
+            "distractors": [
+              "coneixer",
+              "coneixèr",
+              "coneixér"
+            ],
+            "explicacio": "És una paraula plana acabada en consonant (-r) i en valencià porta accent tancat."
+          },
+          {
+            "correcta": "cinqué",
+            "distractors": [
+              "cinque",
+              "cinqúe",
+              "cínque"
+            ],
+            "explicacio": "És una paraula aguda acabada en vocal i en valencià porta accent tancat."
+          },
+          {
+            "correcta": "difícil",
+            "distractors": [
+              "dificil",
+              "dificíl",
+              "díficil"
+            ],
+            "explicacio": "És una paraula plana acabada en consonant (-l) i s'accentua amb accent tancat sobre la i."
+          },
+          {
+            "correcta": "cantar",
+            "distractors": [
+              "càntar",
+              "cantàr"
+            ],
+            "explicacio": "És una paraula aguda acabada en -r i per tant no porta accent."
+          },
+          {
+            "correcta": "telèfon",
+            "distractors": [
+              "telefon",
+              "teléfon",
+              "telefòn"
+            ],
+            "explicacio": "És una paraula esdrúixola i porta accent obert sobre la e."
+          }
+        ]
+      },
+      "retroalimentacio": "Porten accent les paraules agudes acabades en vocal, en vocal seguida de -s o en -en o -in (sofà, cafés, entén, Berlín); les planes que no acaben així (fàcil, àlbum, exàmens), i totes les esdrúixoles (història, música). Algunes paraules d'una síl·laba porten accent per a distingir-se d'una altra que s'escriu igual: és/es, més/mes, té/te, sé/se, sí/si, són/son.",
+      "origen": 2,
+      "consultats": [
+        {
+          "buit": 4,
+          "homografs": true
+        }
+      ]
+    }
+  ],
+  "lliurats": 3,
+  "rebutjats": [],
+  "tancats": [],
+  "correccions": [],
+  "desacords": [],
+  "segona": {
+    "consultes": [
+      {
+        "id": "0.0",
+        "frase": "Completa el text escrivint la paraula correcta amb accent o sense accent en cada buit: Ahir a classe de ___ vam escoltar una cançó tradicional valenciana.",
+        "opcions": [
+          "musica",
+          "musicà",
+          "musíca",
+          "música"
+        ]
+      },
+      {
+        "id": "1.1",
+        "frase": "Estava llegint una novel·la en ___ i prenia notes amb atenció.",
+        "opcions": [
+          "angles",
+          "anglés",
+          "àngles"
+        ]
+      },
+      {
+        "id": "1.4",
+        "frase": "Jo he obert la meua llibreta per la primera ___ per a fer els deures.",
+        "opcions": [
+          "pagina",
+          "paginà",
+          "pagína",
+          "pàgina"
+        ]
+      },
+      {
+        "id": "2.4",
+        "frase": "Per a celebrar les victòries, a tot l'equip li agrada ___ al vestuari.",
+        "opcions": [
+          "cantar",
+          "cantàr",
+          "càntar"
+        ]
+      }
+    ],
+    "veredictes": {
+      "0.0": {
+        "forma": "música",
+        "fraseCorrecta": true
+      },
+      "1.1": {
+        "forma": "anglés",
+        "fraseCorrecta": true
+      },
+      "1.4": {
+        "forma": "pàgina",
+        "fraseCorrecta": true
+      },
+      "2.4": {
+        "forma": "cantar",
+        "fraseCorrecta": true
+      }
+    }
+  },
+  "crides": [
+    {
+      "model": "gemini-3.1-pro-preview",
+      "ok": true,
+      "inici": "2026-12-03T22:22:59.789Z",
+      "ms": 44197,
+      "entrada": 462,
+      "eixida": 82,
+      "raonament": 635,
+      "cache": 0,
+      "costUsd": 0.009528,
+      "us": "segona_comprovacio"
+    }
+  ],
+  "costUsd": 0.009528
+}

@@ -1,0 +1,319 @@
+{
+  "conjunt": "A",
+  "model": "gemini-3.8-flash",
+  "cas": "1BAT-pronoms_febles",
+  "curs": "1BAT",
+  "tram": "BAT-1",
+  "tipus": "pronoms_febles",
+  "data": "2026-12-03T22:25:45.751Z",
+  "origen": "eixides/gemini-3.8-flash/1BAT-pronoms_febles.json (cru[0])",
+  "exercicis": [
+    {
+      "tipus": "pronoms_febles",
+      "criteri": "9.1",
+      "enunciat": "Ompli cada buit amb el pronom feble o la combinació adequada segons el text.\n\nEl delegat volia participar en l'organització del festival, però al final va renunciar___ per motius personals. Per a la festa necessitàvem tres altaveus grans, però de moment només ___ tenim un. La vicedirectora va sol·licitar el pressupost a Andreu i ell ___ va mostrar detalladament en el despatx. Respecte a l'avís que van penjar en el tauler, els alumnes ___han consultat abans d'eixir al pati. Si ja teniu els formularis d'inscripció emplenats, entregueu___ al conserge de l'edifici. Pensàvem que la decisió seria molt complicada, però en realitat no ___ era gens.",
+      "opcions": null,
+      "solucio": {
+        "desplegables": [
+          {
+            "correcta": "-hi",
+            "distractors": [
+              "-ne",
+              "-ho",
+              "-lo"
+            ],
+            "explicacio": "Substituïx el complement de règim verbal introduït per la preposició 'en' («en l'organització del festival»)."
+          },
+          {
+            "correcta": "en",
+            "distractors": [
+              "el",
+              "ho",
+              "els"
+            ],
+            "explicacio": "Substituïx el complement directe quantificat («un altaveu gran») davant de consonant."
+          },
+          {
+            "correcta": "li'l",
+            "distractors": [
+              "li la",
+              "se'l"
+            ],
+            "explicacio": "Combinació de complement indirecte de tercera persona («a Andreu» = «li») i directe masculí («el pressupost» = «el»)."
+          },
+          {
+            "correcta": "l'",
+            "distractors": [
+              "la",
+              "el",
+              "li"
+            ],
+            "explicacio": "Substituïx el complement directe singular masculí («l'avís»), apostrofat davant del verb començat en haca («han consultat»)."
+          },
+          {
+            "correcta": "-los",
+            "distractors": [
+              "-les",
+              "'ls",
+              "-els"
+            ],
+            "explicacio": "Substituïx el complement directe masculí plural («els formularis»), en posició enclítica darrere d'una vocal que forma diftong decreixent («entregueu»)."
+          },
+          {
+            "correcta": "ho",
+            "distractors": [
+              "la",
+              "el",
+              "hi"
+            ],
+            "explicacio": "Substituïx l'atribut no determinat («complicada») amb el verb copulatiu 'ser'."
+          }
+        ]
+      },
+      "retroalimentacio": "Els pronoms febles van davant del verb o darrere, units amb un guionet o un apòstrof: «la compre», «vull comprar-la», «l'he comprada», «compra'l». Davant d'un verb que comença per vocal o h, en general s'apostrofen (m', t', s', l', n'); darrere d'un verb acabat en vocal, s'usen les formes reduïdes ('m, 't, 's, 'l, 'ns, 'ls, 'us, 'n). El pronom concorda en gènere i nombre amb el que substituïx.",
+      "origen": 2,
+      "consultats": [
+        {
+          "buit": 0,
+          "homografs": false
+        },
+        {
+          "buit": 1,
+          "homografs": false
+        },
+        {
+          "buit": 2,
+          "homografs": false
+        },
+        {
+          "buit": 3,
+          "homografs": false
+        },
+        {
+          "buit": 4,
+          "homografs": false
+        },
+        {
+          "buit": 5,
+          "homografs": false
+        }
+      ]
+    }
+  ],
+  "lliurats": 1,
+  "rebutjats": [
+    {
+      "exercici": 0,
+      "motiu": "enllac",
+      "buit": 5,
+      "forma": "'l"
+    },
+    {
+      "exercici": 1,
+      "motiu": "segona_comprovacio",
+      "buit": 1,
+      "forma": "-ho",
+      "triada": "-lo"
+    }
+  ],
+  "tancats": [],
+  "correccions": [],
+  "desacords": [
+    {
+      "exercici": 0,
+      "buit": 1,
+      "correcta": "-ho",
+      "triada": "-lo",
+      "fraseCorrecta": true,
+      "origen": 1,
+      "homografs": false
+    }
+  ],
+  "segona": {
+    "consultes": [
+      {
+        "id": "0.0",
+        "frase": "En la classe de literatura hem començat a analitzar una obra dramàtica i hui ___ comentarem en grup.",
+        "opcions": [
+          "el",
+          "l'",
+          "la",
+          "li"
+        ]
+      },
+      {
+        "id": "0.1",
+        "frase": "L'argument tracta sobre un conflicte moral complex i a molts estudiants els costa d'entendre___.",
+        "opcions": [
+          "-ho",
+          "-la",
+          "-li",
+          "-lo"
+        ]
+      },
+      {
+        "id": "0.2",
+        "frase": "Maria no sabia com enfocar la seua redacció, per la qual cosa el professor va oferir___ indicacions detallades.",
+        "opcions": [
+          "-la",
+          "-li",
+          "-lo",
+          "-se"
+        ]
+      },
+      {
+        "id": "0.3",
+        "frase": "D'arguments a favor de la protagonista, nosaltres només ___hem trobat dos en el primer acte.",
+        "opcions": [
+          "els",
+          "en",
+          "l'",
+          "n'"
+        ]
+      },
+      {
+        "id": "0.4",
+        "frase": "Els personatges de l'obra són molt versàtils i ___adapten ràpidament a les circumstàncies.",
+        "opcions": [
+          "els",
+          "es",
+          "s'",
+          "se"
+        ]
+      },
+      {
+        "id": "0.5",
+        "frase": "Finalment, Joan va redactar el comentari per al professor i va donar___ ahir mateix.",
+        "opcions": [
+          "-li-lo",
+          "-li'l",
+          "-se'l"
+        ]
+      },
+      {
+        "id": "1.0",
+        "frase": "El delegat volia participar en l'organització del festival, però al final va renunciar___ per motius personals.",
+        "opcions": [
+          "-hi",
+          "-ho",
+          "-lo",
+          "-ne"
+        ]
+      },
+      {
+        "id": "1.1",
+        "frase": "Per a la festa necessitàvem tres altaveus grans, però de moment només ___ tenim un.",
+        "opcions": [
+          "el",
+          "els",
+          "en",
+          "ho"
+        ]
+      },
+      {
+        "id": "1.2",
+        "frase": "La vicedirectora va sol·licitar el pressupost a Andreu i ell ___ va mostrar detalladament en el despatx.",
+        "opcions": [
+          "li la",
+          "li'l",
+          "se'l"
+        ]
+      },
+      {
+        "id": "1.3",
+        "frase": "Respecte a l'avís que van penjar en el tauler, els alumnes ___han consultat abans d'eixir al pati.",
+        "opcions": [
+          "el",
+          "l'",
+          "la",
+          "li"
+        ]
+      },
+      {
+        "id": "1.4",
+        "frase": "Si ja teniu els formularis d'inscripció emplenats, entregueu___ al conserge de l'edifici.",
+        "opcions": [
+          "-els",
+          "-les",
+          "-los",
+          "'ls"
+        ]
+      },
+      {
+        "id": "1.5",
+        "frase": "Pensàvem que la decisió seria molt complicada, però en realitat no ___ era gens.",
+        "opcions": [
+          "el",
+          "hi",
+          "ho",
+          "la"
+        ]
+      }
+    ],
+    "veredictes": {
+      "0.0": {
+        "forma": "la",
+        "fraseCorrecta": true
+      },
+      "0.1": {
+        "forma": "-lo",
+        "fraseCorrecta": true
+      },
+      "0.2": {
+        "forma": "-li",
+        "fraseCorrecta": true
+      },
+      "0.3": {
+        "forma": "n'",
+        "fraseCorrecta": true
+      },
+      "0.4": {
+        "forma": "s'",
+        "fraseCorrecta": true
+      },
+      "0.5": {
+        "forma": "-li'l",
+        "fraseCorrecta": true
+      },
+      "1.0": {
+        "forma": "-hi",
+        "fraseCorrecta": true
+      },
+      "1.1": {
+        "forma": "en",
+        "fraseCorrecta": true
+      },
+      "1.2": {
+        "forma": "li'l",
+        "fraseCorrecta": true
+      },
+      "1.3": {
+        "forma": "l'",
+        "fraseCorrecta": true
+      },
+      "1.4": {
+        "forma": "-los",
+        "fraseCorrecta": true
+      },
+      "1.5": {
+        "forma": "ho",
+        "fraseCorrecta": true
+      }
+    }
+  },
+  "crides": [
+    {
+      "model": "gemini-3.1-pro-preview",
+      "ok": true,
+      "inici": "2026-12-03T22:25:29.879Z",
+      "ms": 15871,
+      "entrada": 861,
+      "eixida": 233,
+      "raonament": 2073,
+      "cache": 0,
+      "costUsd": 0.029394,
+      "us": "segona_comprovacio"
+    }
+  ],
+  "costUsd": 0.029394
+}
