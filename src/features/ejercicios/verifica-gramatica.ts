@@ -4,12 +4,14 @@
 //  - si la resposta correcta d'un buit no passa, l'exercici sencer no ix;
 //  - si només fallen els distractors, el buit es tanca (la paraula correcta torna al text);
 //  - un exercici amb menys de MIN_BUITS buits no ix.
+// El que el diccionari no pot dir (quina de dos paraules reals va en eixa frase, o si un pronom
+// correspon al referent) ho decidix després la segona comprovació (segona-comprovacio.ts).
 // Sense dependències de Next: la fan servir l'aplicació, els tests i eval/gramatica.
 import type { Diccionari } from './diccionari.ts';
 import { apostrofs, comptaBuits, MARCA_BUIT, type Desplegable, type Exercici } from './esquema.ts';
 
 export const MIN_BUITS = 3;
-const MAX_DISTRACTORS_ACCENT = 2;
+const MAX_DISTRACTORS_ACCENT = 3;
 const MAX_DISTRACTORS_PRONOM = 3;
 
 export type MotiuExercici =
@@ -21,6 +23,7 @@ export type MotiuExercici =
   | 'enllac'
   | 'reforcada_darrere'
   | 'elisio'
+  | 'diacritic_suprimit'
   | 'pocs_buits';
 export type MotiuBuit = 'cap_distractor' | 'la_davant_i_u';
 export type Tancat = { buit: number; correcta: string; motiu: MotiuBuit };
@@ -42,15 +45,16 @@ const MARQUES: Record<string, string[]> = { a: ['à'], e: ['è', 'é'], i: ['í'
 const SENSE_MARCA: Record<string, string> = { à: 'a', á: 'a', è: 'e', é: 'e', í: 'i', ì: 'i', ò: 'o', ó: 'o', ú: 'u', ù: 'u' };
 
 // Variants d'una paraula canviant només l'accent: sense accent, i amb cada accent possible en la
-// vocal que el porta i en les dos últimes vocals. La pròpia paraula no hi és. Ordre: primer sense
-// accent, després la mateixa vocal i després les altres, de la final cap arrere.
+// vocal que el porta i en les tres últimes vocals (la tercera, per a les esdrúixoles: sense ella,
+// «historia» no trobaria mai «història»). La pròpia paraula no hi és. Ordre: primer sense accent,
+// després la mateixa vocal i després les altres, de la final cap arrere.
 export function variantsAccent(paraula: string): string[] {
   const p = paraula.toLowerCase();
   const lletres = [...p];
   const nua = lletres.map((c) => SENSE_MARCA[c] ?? c);
   const marcada = lletres.findIndex((c) => c in SENSE_MARCA);
   const vocals = nua.flatMap((c, i) => (c in MARQUES ? [i] : []));
-  const posicions = [...new Set([...(marcada >= 0 ? [marcada] : []), ...vocals.slice(-2).reverse()])];
+  const posicions = [...new Set([...(marcada >= 0 ? [marcada] : []), ...vocals.slice(-3).reverse()])];
   const eixida: string[] = [];
   const afig = (xs: string[]) => {
     const s = xs.join('');
@@ -67,6 +71,36 @@ export function variantsAccent(paraula: string): string[] {
   return eixida.map((v) => ajustaMajuscula(paraula, v));
 }
 
+// Dos formes amb l'accent en la mateixa vocal i només de timbre distint (café/cafè, anglés/anglès,
+// conéixer/conèixer): l'AVL admet les dos, així que la variant no és ni distractor ni homògraf.
+const nuaDe = (s: string) => [...s.toLowerCase()].map((c) => SENSE_MARCA[c] ?? c).join('');
+const posicioAccent = (s: string) => [...s.toLowerCase()].findIndex((c) => c in SENSE_MARCA);
+const sonDobleAccentuacio = (a: string, b: string) =>
+  nuaDe(a) === nuaDe(b) && posicioAccent(a) >= 0 && posicioAccent(a) === posicioAccent(b);
+
+// Parells coneguts que només canvien en l'accent i que són tots dos paraules: els diacrítics que es
+// mantenen i les esdrúixoles que coincidixen amb una forma verbal. Es marquen sempre, encara que el
+// diccionari no en tinga alguna; la resta de parells els troba el diccionari.
+export const HOMOGRAFS_CONEGUTS: [string, string][] = [
+  ['bé', 'be'], ['déu', 'deu'], ['és', 'es'], ['mà', 'ma'], ['més', 'mes'], ['món', 'mon'], ['pèl', 'pel'],
+  ['què', 'que'], ['sé', 'se'], ['sí', 'si'], ['sòl', 'sol'], ['són', 'son'], ['té', 'te'], ['ús', 'us'],
+  ['vós', 'vos'],
+  ['història', 'historia'], ['pàgina', 'pagina'], ['pràctica', 'practica'], ['crítica', 'critica'],
+  ['pública', 'publica'], ['fàbrica', 'fabrica'], ['àncora', 'ancora'], ['límit', 'limit'],
+  ['canvià', 'canvia'], ['parlà', 'parla'], ['cantà', 'canta'], ['està', 'esta'],
+];
+// Diacrítics que la reforma de 2016 va llevar («dona» com a verb ja va sense accent en el DNV de
+// l'AVL). El diccionari encara els admet, però no s'ensenyen: si la correcta n'és un, l'exercici no
+// ix (el text quedaria amb un accent que ja no es posa), i com a opció no s'oferixen mai.
+export const DIACRITICS_SUPRIMITS = new Set([
+  'bóta', 'cóc', 'cóm', 'cós', 'dés', 'dóna', 'dónes', 'féu', 'fóra', 'mòlt', 'móra', 'nét', 'ós', 'rés', 'sèu',
+  'sóc', 'vénen', 'véns', 'vés',
+]);
+const parellsConeguts = (w: string) => {
+  const x = w.toLowerCase();
+  return HOMOGRAFS_CONEGUTS.flatMap(([a, b]) => (a === x ? [b] : b === x ? [a] : []));
+};
+
 type ResultatBuit =
   | { estat: 'ok'; desplegable: Desplegable; llevats: { forma: string; motiu: string }[] }
   | { estat: 'tanca'; motiu: MotiuBuit }
@@ -80,14 +114,30 @@ function buitAccent(d: Diccionari, b: Desplegable, abans: string, despres: strin
   // Una elisió davant («d'___», «l'___»): es comprova amb ella.
   const prefix = anterior === "'" ? finalDe(abans) : '';
   if (!d.correcta(prefix + w)) return { estat: 'falla', motiu: 'correcta_fora_diccionari', forma: prefix + w };
+  if (DIACRITICS_SUPRIMITS.has(w.toLowerCase())) return { estat: 'falla', motiu: 'diacritic_suprimit', forma: w };
   const llevats: { forma: string; motiu: string }[] = [];
-  const distractors: string[] = [];
+  // Primer els parells coneguts (història/historia), després els que troba el diccionari
+  // (historià, pretèrit literari d'historiar).
+  const homografs: string[] = parellsConeguts(w).map((v) => ajustaMajuscula(w, v));
+  const rebutjades: string[] = [];
+  const existix = (v: string) => d.correcta(v) || (!!prefix && d.correcta(prefix + v));
   for (const v of variantsAccent(w)) {
-    if (d.correcta(v) || (prefix && d.correcta(prefix + v))) llevats.push({ forma: v, motiu: 'existix' });
-    else if (distractors.length < MAX_DISTRACTORS_ACCENT) distractors.push(v);
+    if (homografs.some((h) => h.toLowerCase() === v.toLowerCase())) continue;
+    if (DIACRITICS_SUPRIMITS.has(v.toLowerCase())) llevats.push({ forma: v, motiu: 'diacritic_suprimit' });
+    else if (!existix(v)) rebutjades.push(v);
+    else if (sonDobleAccentuacio(w, v)) llevats.push({ forma: v, motiu: 'doble_accentuacio' });
+    else homografs.push(v);
   }
+  // Els homògrafs van primer (com a molt dos): són justament l'error que interessa ensenyar
+  // (història/historia). Després, una variant que el diccionari rebutja (història/história). Quina va
+  // en la frase ho decidix la segona comprovació, en generar (segona-comprovacio.ts).
+  const distractors = [...homografs.slice(0, 2), ...rebutjades].slice(0, MAX_DISTRACTORS_ACCENT);
   if (!distractors.length) return { estat: 'tanca', motiu: 'cap_distractor' };
-  return { estat: 'ok', desplegable: { ...b, distractors }, llevats };
+  // Els homògrafs es tornen a calcular sempre: els que portara el buit no valen.
+  const desplegable: Desplegable = { ...b, distractors };
+  delete desplegable.homografs;
+  if (homografs.length) desplegable.homografs = homografs;
+  return { estat: 'ok', desplegable, llevats };
 }
 
 // ── Pronoms febles ──────────────────────────────────────────────────────────────────────────────

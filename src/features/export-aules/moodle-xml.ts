@@ -59,12 +59,11 @@ function capcalera(e: ExerciciExport, n: number, tipus: string, enunciat?: strin
   ].join('\n');
 }
 
-// Retroalimentació d'un exercici de gramàtica: la regla i, per a cada buit, la resposta i per què.
+// Retroalimentació d'un exercici de gramàtica: la regla i la resposta de cada buit. L'explicació que
+// escriu la IA per a cada buit és per a la professora i no ix cap a l'alumnat: no la revisa ningú.
 function retroGramatica(e: ExerciciExport): string {
   if (!('desplegables' in e.solucio)) return '';
-  const items = e.solucio.desplegables
-    .map((d, i) => `<li>${i + 1}. <strong>${escapaHtml(d.correcta)}</strong>${d.explicacio ? `: ${escapaHtml(d.explicacio)}` : ''}</li>`)
-    .join('');
+  const items = e.solucio.desplegables.map((d, i) => `<li>${i + 1}. <strong>${escapaHtml(d.correcta)}</strong></li>`).join('');
   const regla = e.retroalimentacio.trim() ? `<p>${escapaHtml(e.retroalimentacio.trim())}</p>` : '';
   return `<![CDATA[${`${regla}<ul>${items}</ul>`.replace(/]]>/g, ']]]]><![CDATA[>')}]]>`;
 }

@@ -13,6 +13,10 @@ export function categoria(e: ExerciciExport): string {
   return `$course$/top/${e.departament} · ${e.curs}/${e.criteri ? `Criteri ${e.criteri}` : 'Sense criteri'}`;
 }
 
+// En GIFT només cap un buit per pregunta: els d'omplir buits i de gramàtica amb més d'un, no.
+export const noCapEnGift = (e: Pick<Exercici, 'solucio'>) =>
+  ('buits' in e.solucio && e.solucio.buits.length > 1) || ('desplegables' in e.solucio && e.solucio.desplegables.length > 1);
+
 export const NOM_TIPUS: Record<Exercici['tipus'], string> = {
   test: 'test',
   vertader_fals: 'V/F',

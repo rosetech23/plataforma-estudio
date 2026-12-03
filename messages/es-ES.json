@@ -157,7 +157,8 @@
     "error_gramatica_enllac": "Hueco {buit}: «{forma}» no se une bien al verbo (guion, apóstrofo o espacio), o el diccionario no la acepta escrita así.",
     "error_gramatica_reforcada_darrere": "Hueco {buit}: «{forma}»: detrás del verbo no van las formas reforzadas (em, et, es, el, els, ens, en).",
     "error_gramatica_elisio": "Hueco {buit}: «{forma}» no encaja con el verbo siguiente (ante vocal o h va apostrofado; ante consonante, no).",
-    "error_gramatica_pocs_buits": "Hacen falta al menos 3 huecos que pasen la comprobación."
+    "error_gramatica_pocs_buits": "Hacen falta al menos 3 huecos que pasen la comprobación.",
+    "error_gramatica_diacritic_suprimit": "Hueco {buit}: «{forma}» lleva un acento diacrítico que ya no se pone (por ejemplo, «dona» como verbo va sin acento)."
   },
   "banc": {
     "sense_departament": "Tu cuenta todavía no está en ningún departamento. Pídelo a la administración.",
@@ -173,6 +174,7 @@
     "exportar_ajuda": "Si no marcas ninguno, se exportan todos los del filtro. En Aules: Banco de preguntas → Importar. Cada criterio sale en una categoría propia. Los ejercicios con más de un hueco solo salen en Moodle XML.",
     "criteri": "Criterio",
     "selecciona": "Selecciona el ejercicio",
-    "solucio": "Solución"
+    "solucio": "Solución",
+    "avis_no_cap_gift": "{n, plural, one {# ejercicio tiene} other {# ejercicios tienen}} más de un hueco y no sale en GIFT: para {n, plural, one {ese} other {esos}}, exporta en Moodle XML."
   }
 }

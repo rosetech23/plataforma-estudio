@@ -15,6 +15,8 @@ import {
   type CriteriPrompt,
   type UnitatPrompt,
 } from './prompt.ts';
+import { REGLA_GRAMATICA } from './regles-gramatica.ts';
+import { comprovadorGemini, segonaComprovacio, type Comprovador, type Desacord } from './segona-comprovacio.ts';
 import { verificaGramatica, type MotiuExercici, type Tancat } from './verifica-gramatica.ts';
 
 export const MAX_CARACTERS_TROS = 60_000;
@@ -173,33 +175,40 @@ export async function generaExercicis(o: {
 }
 
 // ── Gramàtica (pronoms febles i accentuació) ─────────────────────────────────────────────────────
-// Una crida per tipus. Cada exercici passa per: forma canònica → corrector de formes → comprovació
-// amb el diccionari (verifica-gramatica.ts). El que no passa no ix, i es diu per què.
+// Cada exercici passa per: forma canònica → corrector de formes → comprovació amb el diccionari
+// (verifica-gramatica.ts) → segona comprovació dels buits que depenen del context
+// (segona-comprovacio.ts). El que no passa no ix, es diu per què i, si en falten, se'n demanen més.
+
+export type MotiuRebuig = MotiuExercici | 'mal_format' | 'segona_comprovacio';
 
 export type ResultatGramatica = ResultatGeneracio & {
-  // Exercicis que la comprovació no ha deixat eixir (posició en l'eixida crua de la IA).
-  rebutjats: { exercici: number; motiu: MotiuExercici | 'mal_format'; buit?: number; forma?: string }[];
+  // Exercicis que no han eixit (posició en l'eixida crua de la IA de la ronda «ronda»).
+  rebutjats: { exercici: number; motiu: MotiuRebuig; buit?: number; forma?: string; triada?: string | null; ronda?: number }[];
   // Buits tancats en els exercicis que sí que ixen (posició en «exercicis»).
   tancats: { exercici: number; buits: Tancat[] }[];
+  // Buits comprovats per la segona comprovació, i en quants no ha coincidit (o ha dubtat).
+  segona: { consultes: number; desacords: number };
+  rondes: number;
 };
 
 export const BUITS_PER_EXERCICI = 6;
+// Rondes com a molt: la primera i, si en falten, una més per a completar.
+export const RONDES_GRAMATICA = 2;
 
-// De l'eixida crua de la IA al que arriba a la professora: format, corrector de valencià i
-// comprovació determinista. Separat perquè la prova (eval/gramatica) el puga tornar a passar sobre
-// les mateixes eixides sense cap crida nova.
+type Processat = Pick<ResultatGramatica, 'exercicis' | 'descartats' | 'correccions' | 'rebutjats' | 'tancats'> & {
+  // Posició en l'eixida crua de cada exercici que ix.
+  origens: number[];
+};
+
+// De l'eixida crua de la IA al que passa la comprovació determinista: format, corrector de valencià,
+// diccionari i la regla fixa de la retroalimentació. Separat perquè la prova (eval/gramatica) el puga
+// tornar a passar sobre les mateixes eixides sense cap crida nova.
 export function processaGramatica(
   dic: Diccionari,
   cru: { exercicis: Parameters<typeof normalitzaGramatica>[0][] },
   tipus: TipusGramatica,
-): Pick<ResultatGramatica, 'exercicis' | 'descartats' | 'correccions' | 'rebutjats' | 'tancats'> {
-  const res: Pick<ResultatGramatica, 'exercicis' | 'descartats' | 'correccions' | 'rebutjats' | 'tancats'> = {
-    exercicis: [],
-    descartats: 0,
-    correccions: [],
-    rebutjats: [],
-    tancats: [],
-  };
+): Processat {
+  const res: Processat = { exercicis: [], descartats: 0, correccions: [], rebutjats: [], tancats: [], origens: [] };
   cru.exercicis.forEach((x, i) => {
     const e = normalitzaGramatica(x, tipus);
     if (!e) {
@@ -216,10 +225,52 @@ export function processaGramatica(
     }
     if (canvis.length) res.correccions.push({ exercici: res.exercicis.length, canvis });
     if (v.tancats.length) res.tancats.push({ exercici: res.exercicis.length, buits: v.tancats });
-    res.exercicis.push(v.exercici);
+    res.exercicis.push({ ...v.exercici, retroalimentacio: REGLA_GRAMATICA[tipus] });
+    res.origens.push(i);
   });
   return res;
 }
+
+// La segona comprovació sobre el que ha passat el diccionari. Els que no la passen ixen de la llista
+// (i les posicions de «correccions» i «tancats» es tornen a comptar).
+export async function comprovaGramatica(
+  p: Processat,
+  comprovador: Comprovador,
+): Promise<Processat & { desacords: Desacord[]; consultes: number }> {
+  const s = await segonaComprovacio(p.exercicis, comprovador);
+  const nou = new Map<number, number>();
+  const res: Processat & { desacords: Desacord[]; consultes: number } = {
+    exercicis: [],
+    descartats: p.descartats,
+    correccions: [],
+    rebutjats: [...p.rebutjats],
+    tancats: [],
+    origens: [],
+    desacords: s.desacords,
+    consultes: s.consultes,
+  };
+  s.exercicis.forEach((e, k) => {
+    if (!s.queden[k]) {
+      const d = s.desacords.find((x) => x.exercici === k)!;
+      res.descartats++;
+      res.rebutjats.push({ exercici: p.origens[k]!, motiu: 'segona_comprovacio', buit: d.buit, forma: d.correcta, triada: d.triada });
+      return;
+    }
+    nou.set(k, res.exercicis.length);
+    res.exercicis.push(e);
+    res.origens.push(p.origens[k]!);
+  });
+  for (const c of p.correccions) if (nou.has(c.exercici)) res.correccions.push({ ...c, exercici: nou.get(c.exercici)! });
+  for (const t of p.tancats) if (nou.has(t.exercici)) res.tancats.push({ ...t, exercici: nou.get(t.exercici)! });
+  res.rebutjats.sort((a, b) => a.exercici - b.exercici);
+  return res;
+}
+
+// Una crida de generació: la de veritat (Gemini) o una de prova.
+export type CridaGramatica = (o: { prompt: string; nombre: number }) => Promise<{
+  model: string;
+  object: { exercicis: Parameters<typeof normalitzaGramatica>[0][] };
+}>;
 
 export async function generaGramatica(o: {
   apiKey: string;
@@ -232,6 +283,15 @@ export async function generaGramatica(o: {
   material?: string | null;
   temperatura?: number;
   timeoutMs?: number;
+  // Rondes com a molt (la prova en fa una: una crida per curs i tipus, com diu l'oracle).
+  rondes?: number;
+  // Models de la segona comprovació (per defecte, els mateixos).
+  modelsComprovacio?: string[];
+  // Per als tests: substituïxen les crides a Gemini.
+  comprovador?: Comprovador;
+  crida?: CridaGramatica;
+  // Per a la pantalla de progrés.
+  onFase?: (fase: 'generant' | 'comprovant') => unknown;
 }): Promise<ResultatGramatica> {
   const google = createGoogleGenerativeAI({ apiKey: o.apiKey });
   const dic = await diccionari();
@@ -251,6 +311,8 @@ export async function generaGramatica(o: {
     correccions: [],
     rebutjats: [],
     tancats: [],
+    segona: { consultes: 0, desacords: 0 },
+    rondes: 0,
   };
   const registra = (model: string, inici: number, consum: Consum, ok: boolean, error?: string) => {
     const crida: Crida = { model, ok, inici: new Date(inici).toISOString(), ms: Date.now() - inici, ...consum, costUsd: costUsd(model, consum) };
@@ -261,42 +323,70 @@ export async function generaGramatica(o: {
     res.tokensRaonament += consum.raonament;
     res.costUsd = Math.round((res.costUsd + crida.costUsd) * 1_000_000) / 1_000_000;
   };
+  const comprovador = o.comprovador ?? comprovadorGemini({ apiKey: o.apiKey, models: o.modelsComprovacio ?? o.models, registra });
   // El material només dona el tema de les frases: se'n passa el principi.
   const material = o.material ? o.material.slice(0, 12_000) : null;
-  const prompt = construeixPromptGramatica({
-    curs: o.curs,
-    tipus: o.tipus,
-    criteris: o.criteris,
-    nombre: o.nombre,
-    buits: o.buits ?? BUITS_PER_EXERCICI,
-    material,
-  });
-  res.prompts.push({ sistema: SISTEMA_GRAMATICA, prompt });
   const schema = esquemaGramaticaIA(o.criteris.map((c) => c.codi));
-  let darrerError: unknown = null;
-  for (const model of o.models) {
-    const inici = Date.now();
+  const crida: CridaGramatica =
+    o.crida ??
+    (async ({ prompt }) => {
+      let darrerError: unknown = null;
+      for (const model of o.models) {
+        const inici = Date.now();
+        try {
+          const r = await generateObject({
+            model: google(model),
+            schema,
+            system: SISTEMA_GRAMATICA,
+            prompt,
+            temperature: o.temperatura ?? 0.4,
+            providerOptions: opcionsModel(model),
+            maxRetries: 2,
+            abortSignal: AbortSignal.timeout(o.timeoutMs ?? 240_000),
+          });
+          registra(model, inici, consumDe(r.usage), true);
+          return { model, object: r.object };
+        } catch (e) {
+          darrerError = e;
+          registra(model, inici, consumDe(NoObjectGeneratedError.isInstance(e) ? e.usage : undefined), false, missatgeDe(e));
+        }
+      }
+      throw new GeneracioError(missatgeDe(darrerError), res.crides);
+    });
+
+  const rondes = o.rondes ?? RONDES_GRAMATICA;
+  for (let ronda = 0; ronda < rondes && res.exercicis.length < o.nombre; ronda++) {
+    // La primera ronda demana els que calen; les altres, els que falten i un de marge.
+    const nombre = ronda === 0 ? o.nombre : o.nombre - res.exercicis.length + 1;
+    const prompt = construeixPromptGramatica({ curs: o.curs, tipus: o.tipus, criteris: o.criteris, nombre, buits: o.buits ?? BUITS_PER_EXERCICI, material });
+    res.prompts.push({ sistema: SISTEMA_GRAMATICA, prompt });
+    await o.onFase?.('generant');
+    let r: Awaited<ReturnType<CridaGramatica>>;
     try {
-      const r = await generateObject({
-        model: google(model),
-        schema,
-        system: SISTEMA_GRAMATICA,
-        prompt,
-        temperature: o.temperatura ?? 0.4,
-        providerOptions: opcionsModel(model),
-        maxRetries: 2,
-        abortSignal: AbortSignal.timeout(o.timeoutMs ?? 240_000),
-      });
-      res.model = model;
-      registra(model, inici, consumDe(r.usage), true);
-      res.crus.push(r.object);
-      Object.assign(res, processaGramatica(dic, r.object, o.tipus));
-      res.ms = Date.now() - t0;
-      return res;
+      r = await crida({ prompt, nombre });
     } catch (e) {
-      darrerError = e;
-      registra(model, inici, consumDe(NoObjectGeneratedError.isInstance(e) ? e.usage : undefined), false, missatgeDe(e));
+      // Si falla una ronda per a completar, ixen els que ja hi ha.
+      if (ronda === 0 || !res.exercicis.length) throw e;
+      break;
     }
+    res.rondes++;
+    res.model ||= r.model;
+    res.crus.push(r.object);
+    await o.onFase?.('comprovant');
+    const c = await comprovaGramatica(processaGramatica(dic, r.object, o.tipus), comprovador);
+    res.segona.consultes += c.consultes;
+    res.segona.desacords += c.desacords.length;
+    res.descartats += c.descartats;
+    for (const x of c.rebutjats) res.rebutjats.push({ ...x, ronda });
+    const cap = o.nombre - res.exercicis.length;
+    c.exercicis.slice(0, cap).forEach((e, k) => {
+      const corr = c.correccions.find((x) => x.exercici === k);
+      if (corr) res.correccions.push({ ...corr, exercici: res.exercicis.length });
+      const tanc = c.tancats.find((x) => x.exercici === k);
+      if (tanc) res.tancats.push({ ...tanc, exercici: res.exercicis.length });
+      res.exercicis.push(e);
+    });
   }
-  throw new GeneracioError(missatgeDe(darrerError), res.crides);
+  res.ms = Date.now() - t0;
+  return res;
 }

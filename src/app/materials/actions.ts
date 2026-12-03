@@ -341,7 +341,17 @@ export async function desaExercici(_previ: EstatAccio, dades: FormData): Promise
     // Res de gramàtica es guarda sense comprovar, tampoc el que edita la professora.
     const v = verificaGramatica(await diccionari(), e);
     if (!v.ok) return { ok: false, error: `gramatica_${v.motiu}`, buit: v.buit, forma: v.forma };
+    // La professora és qui decidix la correcta: les seues edicions passen pel diccionari, però no per la
+    // segona comprovació. Els homògrafs només servixen en generar: no es guarden.
     e = v.exercici;
+    if ('desplegables' in e.solucio) {
+      const desplegables = e.solucio.desplegables.map((d) => {
+        const net = { ...d };
+        delete net.homografs;
+        return net;
+      });
+      e = { ...e, solucio: { desplegables } };
+    }
   } else if (accio !== 'descartar') {
     const motiu = motiuInvalid(e);
     if (motiu) return { ok: false, error: motiu };

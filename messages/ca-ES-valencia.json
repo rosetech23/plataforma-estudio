@@ -157,7 +157,8 @@
     "error_gramatica_enllac": "Buit {buit}: «{forma}» no s’enganxa bé al verb (guionet, apòstrof o espai), o el diccionari no l’accepta escrita així.",
     "error_gramatica_reforcada_darrere": "Buit {buit}: «{forma}»: darrere del verb no van les formes reforçades (em, et, es, el, els, ens, en).",
     "error_gramatica_elisio": "Buit {buit}: «{forma}» no casa amb el verb de després (davant de vocal o h va apostrofat; davant de consonant, no).",
-    "error_gramatica_pocs_buits": "Calen almenys 3 buits que passen la comprovació."
+    "error_gramatica_pocs_buits": "Calen almenys 3 buits que passen la comprovació.",
+    "error_gramatica_diacritic_suprimit": "Buit {buit}: «{forma}» porta un accent diacrític que ja no es posa (per exemple, «dona» com a verb va sense accent)."
   },
   "banc": {
     "sense_departament": "El teu compte encara no està en cap departament. Demana-ho a l’administració.",
@@ -173,6 +174,7 @@
     "exportar_ajuda": "Si no en marques cap, s’exporten tots els del filtre. En Aules: Banc de preguntes → Importa. Cada criteri ix en una categoria pròpia. Els exercicis amb més d’un buit només ixen en Moodle XML.",
     "criteri": "Criteri",
     "selecciona": "Selecciona l’exercici",
-    "solucio": "Solució"
+    "solucio": "Solució",
+    "avis_no_cap_gift": "{n, plural, one {# exercici té} other {# exercicis tenen}} més d’un buit i no ix en GIFT: per a {n, plural, one {este} other {estos}}, exporta en Moodle XML."
   }
 }

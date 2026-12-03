@@ -23,6 +23,9 @@ export const Desplegable = z.object({
   correcta: z.string().trim().min(1),
   distractors: z.array(z.string().trim().min(1)).min(1).max(3),
   explicacio: z.string().optional(),
+  // Accentuació: altres paraules reals que només canvien en l'accent (història/historia, més/mes).
+  // Quina va en la frase ho decidix la segona comprovació en generar; després no es guarda.
+  homografs: z.array(z.string()).optional(),
 });
 export type Desplegable = z.infer<typeof Desplegable>;
 

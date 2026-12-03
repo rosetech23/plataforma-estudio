@@ -2,7 +2,7 @@
 import { beforeAll, describe, expect, it } from 'vitest';
 import { diccionari, paraulesDesconegudes, type Diccionari } from '@/features/ejercicios/diccionari';
 import type { Desplegable, Exercici } from '@/features/ejercicios/esquema';
-import { esFormaPronom, variantsAccent, verificaGramatica } from '@/features/ejercicios/verifica-gramatica';
+import { DIACRITICS_SUPRIMITS, esFormaPronom, HOMOGRAFS_CONEGUTS, variantsAccent, verificaGramatica } from '@/features/ejercicios/verifica-gramatica';
 
 let d: Diccionari;
 beforeAll(async () => {
@@ -38,7 +38,9 @@ describe('variantsAccent', () => {
   it.each([
     ['café', ['cafe', 'cafè', 'càfe']],
     ['examen', ['examèn', 'examén', 'exàmen']],
-    ['història', ['historia', 'histórià', 'històrià'].slice(0, 0).concat(['historia'])],
+    ['història', ['historia']],
+    // La tercera vocal per la cua, per a les esdrúixoles: «historia» ha de trobar «història».
+    ['historia', ['historià', 'historía', 'història', 'história']],
   ])('%s', (p, primeres) => {
     expect(variantsAccent(p).slice(0, primeres.length)).toEqual(primeres);
   });
@@ -49,16 +51,73 @@ describe('variantsAccent', () => {
 });
 
 describe('accentuació', () => {
-  it('els distractors són variants que el diccionari rebutja: mai cafè (doble accentuació) ni angles', () => {
+  it('distractors: primer l’homògraf (que passa a la segona comprovació), després variants que el diccionari rebutja; mai la doble accentuació', () => {
     const v = verificaGramatica(d, ex('accentuacio', 'Prenc ___ amb llet. Parle ___ i ___. La ___ m’agrada.', [b('café'), b('anglés'), b('francés'), b('música')]));
     expect(v.ok).toBe(true);
     if (!v.ok || !('desplegables' in v.exercici.solucio)) return;
     const [cafe, angles, , musica] = v.exercici.solucio.desplegables;
+    // café/cafè: l'AVL admet les dos. Ni distractor ni marca.
     expect(cafe?.distractors).toEqual(['cafe', 'càfe']);
+    expect(cafe?.homografs).toBeUndefined();
+    // anglés/angles (plural d'angle): les dos són paraules; quina va ho decidix la segona comprovació.
+    expect(angles?.distractors[0]).toBe('angles');
     expect(angles?.distractors).not.toContain('anglès');
-    expect(angles?.distractors).not.toContain('angles');
-    expect(musica?.distractors[0]).toBe('musica');
-    for (const x of v.exercici.solucio.desplegables) for (const y of x.distractors) expect(d.correcta(y)).toBe(false);
+    expect(angles?.homografs).toEqual(['angles']);
+    // «musicà» (pretèrit literari de musicar) existix: també es marca; «musica» no existix.
+    expect(musica?.homografs).toEqual(['musicà']);
+    expect(musica?.distractors).toContain('musica');
+    // Cap distractor és la doble accentuació, i els que no són homògrafs no existixen.
+    for (const x of v.exercici.solucio.desplegables)
+      for (const y of x.distractors) if (!x.homografs?.includes(y)) expect(d.correcta(y), y).toBe(false);
+    // Només anglés i música van a la segona comprovació (café/cafè no: l'AVL admet les dos).
+    expect(v.exercici.solucio.desplegables.map((x) => (x.homografs?.length ?? 0) > 0)).toEqual([false, true, false, true]);
+  });
+
+  it('«historia» (forma d’historiar) passa el diccionari, però va a la segona comprovació amb «història» de distractor', () => {
+    expect(d.correcta('historia')).toBe(true);
+    const text = 'La ___ de València és llarga. La ___ és fàcil. El ___ és bo.';
+    const v = verificaGramatica(d, ex('accentuacio', text, [b('historia'), b('lliçó'), b('cafè')]));
+    expect(v.ok).toBe(true);
+    if (!v.ok || !('desplegables' in v.exercici.solucio)) return;
+    const [historia] = v.exercici.solucio.desplegables;
+    expect(historia?.homografs?.[0]).toBe('història');
+    expect(historia?.distractors[0]).toBe('història');
+    // I al revés: amb «història» de correcta, també hi va.
+    const w = verificaGramatica(d, ex('accentuacio', text, [b('història'), b('lliçó'), b('cafè')]));
+    if (w.ok && 'desplegables' in w.exercici.solucio) {
+      expect(w.exercici.solucio.desplegables[0]?.homografs?.[0]).toBe('historia');
+      // I es queda l'error de timbre, que el diccionari rebutja.
+      expect(w.exercici.solucio.desplegables[0]?.distractors).toContain('história');
+    }
+  });
+
+  it('diacrítics que ja no es posen: «dóna» de correcta no ix; amb «dona», «dóna» no s’oferix mai', () => {
+    expect(DIACRITICS_SUPRIMITS.has('dóna')).toBe(true);
+    const text = 'Ella ___ un llibre. La ___ és fàcil. El ___ és bo.';
+    expect(verificaGramatica(d, ex('accentuacio', text, [b('dóna'), b('lliçó'), b('cafè')]))).toMatchObject({ ok: false, motiu: 'diacritic_suprimit', buit: 0, forma: 'dóna' });
+    const v = verificaGramatica(d, ex('accentuacio', text, [b('dona'), b('lliçó'), b('cafè')]));
+    expect(v.ok).toBe(true);
+    if (!v.ok || !('desplegables' in v.exercici.solucio)) return;
+    const [dona] = v.exercici.solucio.desplegables;
+    expect(dona?.distractors).not.toContain('dóna');
+    expect(dona?.homografs ?? []).not.toContain('dóna');
+    expect(v.distractorsLlevats).toContainEqual({ buit: 0, forma: 'dóna', motiu: 'diacritic_suprimit' });
+    // I «sóc», «fóra»…: cap diacrític suprimit és un parell conegut.
+    for (const [a, z] of HOMOGRAFS_CONEGUTS) expect(DIACRITICS_SUPRIMITS.has(a) || DIACRITICS_SUPRIMITS.has(z), a).toBe(false);
+  });
+
+  it('«pàis» i «exàmen» no són al diccionari: l’exercici no ix', () => {
+    for (const mal of ['pàis', 'exàmen']) {
+      const v = verificaGramatica(d, ex('accentuacio', 'El ___ és gran. La ___ és fàcil. El ___ és bo.', [b(mal), b('lliçó'), b('cafè')]));
+      expect(v).toMatchObject({ ok: false, motiu: 'correcta_fora_diccionari', buit: 0, forma: mal });
+    }
+  });
+
+  it('els parells coneguts són tots dos paraules del diccionari', () => {
+    for (const [a, z] of HOMOGRAFS_CONEGUTS) {
+      expect(d.correcta(a), a).toBe(true);
+      expect(d.correcta(z), z).toBe(true);
+    }
   });
 
   it('si la correcta no és al diccionari, l’exercici no ix', () => {
@@ -66,10 +125,13 @@ describe('accentuació', () => {
     expect(v).toMatchObject({ ok: false, motiu: 'correcta_fora_diccionari', buit: 0 });
   });
 
-  it('una paraula amb un sentit per accent (més/mes) es queda només amb distractors inexistents', () => {
+  it('un diacrític (més/mes) ix amb l’altra forma de distractor i va a la segona comprovació', () => {
     const v = verificaGramatica(d, ex('accentuacio', 'Vull ___ pa, ___ llet i ___ formatge.', [b('més'), b('més'), b('més')]));
     expect(v.ok).toBe(true);
-    if (v.ok && 'desplegables' in v.exercici.solucio) expect(v.exercici.solucio.desplegables[0]?.distractors).toEqual(['mès']);
+    if (v.ok && 'desplegables' in v.exercici.solucio) {
+      expect(v.exercici.solucio.desplegables[0]?.distractors).toEqual(['mes', 'mès']);
+      expect(v.exercici.solucio.desplegables[0]?.homografs).toEqual(['mes']);
+    }
   });
 
   it('el buit ha de ser una paraula sencera', () => {

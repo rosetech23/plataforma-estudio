@@ -121,10 +121,11 @@ describe('exportaMoodleXml: gramàtica (desplegables)', () => {
     expect(cloze[1]!.getElementsByTagName('questiontext')[0]!.textContent).toBe('<p>Cada matí prenc un {1:MULTICHOICE_S:=café~cafe~càfe} amb llet.</p>');
   });
 
-  it('la retroalimentació porta la regla i la resposta de cada buit amb la seua explicació', () => {
+  it('la retroalimentació porta la regla i la resposta de cada buit, sense l’explicació de la IA (és per a la professora)', () => {
     const retro = cloze[0]!.getElementsByTagName('generalfeedback')[0]!.textContent ?? '';
     expect(retro).toContain('<p>Davant de vocal o h, el pronom s’apostrofa.</p>');
-    expect(retro).toContain("<li>1. <strong>L'</strong>: CD masculí davant de vocal: forma elidida.</li>");
+    expect(retro).toContain("<li>1. <strong>L'</strong></li>");
+    expect(retro).not.toContain('CD masculí davant de vocal');
     expect(retro).toContain('<li>2. <strong>-lo</strong></li>');
   });
 
@@ -132,5 +133,20 @@ describe('exportaMoodleXml: gramàtica (desplegables)', () => {
     const g = GRAMATICA[1]!;
     const amb: ExerciciExport = { ...g, id: 'y', solucio: { desplegables: [{ correcta: 'café', distractors: ['ca~fe'] }] } };
     expect(exportaMoodleXml([amb]).omesos).toEqual(['y']);
+  });
+});
+
+describe('accentuació amb homògrafs (història/historia)', () => {
+  it('s’exporta com qualsevol altre: no hi ha res per confirmar, i les explicacions de la IA no ixen', () => {
+    const e: ExerciciExport = {
+      ...GRAMATICA[1]!,
+      id: '00000000-0000-4000-8000-000000000009',
+      enunciat: 'La ___ de València és llarga.',
+      solucio: { desplegables: [{ correcta: 'història', distractors: ['historia', 'història'.replace('ò', 'ó')], explicacio: 'NO-HA-D-EIXIR' }] },
+    };
+    const r = exportaMoodleXml([e]);
+    expect(r.omesos).toEqual([]);
+    expect(r.text).toContain('{1:MULTICHOICE_S:=història~historia~história}');
+    expect(r.text).not.toContain('NO-HA-D-EIXIR');
   });
 });

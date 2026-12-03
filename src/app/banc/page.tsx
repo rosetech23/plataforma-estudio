@@ -2,7 +2,7 @@ import { getLocale, getTranslations } from 'next-intl/server';
 import { z } from 'zod';
 import { CURSOS, NOM_CURS, esCurs, type Curs } from '@/features/curriculo/cursos';
 import { FilaExercici, SELECT_EXERCICI } from '@/features/ejercicios/files';
-import { comparaCriteri } from '@/features/export-aules/tipus';
+import { comparaCriteri, noCapEnGift } from '@/features/export-aules/tipus';
 import { llenguaDe } from '@/i18n/config';
 import { sessio } from '@/lib/sessio';
 
@@ -45,6 +45,8 @@ export default async function Banc({ searchParams }: { searchParams: Promise<{ c
     sb.from('criterios').select('codigo, texto_va, texto_es, cursos').eq('materia', departament.materia),
   ]);
   const exercicis = z.array(FilaExercici).parse(data ?? []);
+  // Abans de descarregar es diu què no eixirà en GIFT: res no es queda fora en silenci.
+  const noCabenGift = exercicis.filter((e) => noCapEnGift({ solucio: e.solucion }));
   const criteris = z.array(Criteri).parse(crits ?? []);
   const textCriteri = (codi: string, c: string) => {
     const k = criteris.find((x) => x.codigo === codi && x.cursos.includes(c));
@@ -94,6 +96,11 @@ export default async function Banc({ searchParams }: { searchParams: Promise<{ c
       ) : (
         <form action="/api/export" method="get" className="space-y-6" data-testid="form-export">
           {curs && <input type="hidden" name="curs" value={curs} />}
+          {noCabenGift.length > 0 && (
+            <p role="status" className="rounded-lg border border-amber-300 bg-amber-50 px-4 py-3 text-sm text-amber-950" data-testid="avis-export">
+              {t('avis_no_cap_gift', { n: noCabenGift.length })}
+            </p>
+          )}
           <div className="sticky top-0 z-10 flex flex-wrap items-center gap-3 rounded-lg border border-stone-200 bg-white/95 px-4 py-3 backdrop-blur">
             <span className="text-sm text-stone-600" data-testid="banc-recompte">
               {t('recompte', { n: exercicis.length })}
