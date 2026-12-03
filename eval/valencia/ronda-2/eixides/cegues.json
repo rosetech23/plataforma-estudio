@@ -1,0 +1,1343 @@
+[
+  {
+    "id": "b6e1cf34",
+    "tema": "2-eso4-estelles.txt",
+    "curs": "4ESO",
+    "tram": "ESO-3-4",
+    "criteri_text": "Aplicar, de manera autònoma, tot tipus d’estratègies per a comprendre el sentit global i la informació específica, distingir les idees principals de les secundàries, obtindre informació literal, interpretar informació explícita i implícita i valorar de manera raonada i crítica els continguts, el propòsit de diferents textos i la intenció de l’emissor.",
+    "exercici": {
+      "tipus": "vertader_fals",
+      "criteri": "3.2",
+      "enunciat": "L'obra poètica «Mural del País Valencià» es va publicar en vida de Vicent Andrés Estellés durant la dècada de 1970.",
+      "retroalimentacio": "L'afirmació és falsa perquè «Mural del País Valencià» es va publicar pòstumament l'any 1996.",
+      "opcions": null,
+      "solucio": {
+        "valor": false
+      }
+    }
+  },
+  {
+    "id": "931e9423",
+    "tema": "2-eso4-estelles.txt",
+    "curs": "4ESO",
+    "tram": "ESO-3-4",
+    "criteri_text": "Aplicar, de manera autònoma, tot tipus d’estratègies per a comprendre el sentit global i la informació específica, distingir les idees principals de les secundàries, obtindre informació literal, interpretar informació explícita i implícita i valorar de manera raonada i crítica els continguts, el propòsit de diferents textos i la intenció de l’emissor.",
+    "exercici": {
+      "tipus": "resposta_curta",
+      "criteri": "3.2",
+      "enunciat": "A quin poble de la Ribera Alta es va traslladar a viure a finals dels anys setanta per a portar una vida més tranquil·la?",
+      "retroalimentacio": "A finals dels anys setanta es va traslladar a Benimodo, on va comprar una casa i va mantindre un perfil més baix.",
+      "opcions": null,
+      "solucio": {
+        "respostes": [
+          "Benimodo",
+          "a Benimodo"
+        ]
+      }
+    }
+  },
+  {
+    "id": "88e58fbb",
+    "tema": "1-eso1-faula.txt",
+    "curs": "1ESO",
+    "tram": "ESO-1-2",
+    "criteri_text": "Aplicar, amb progressiva autonomia, tot tipus d’estratègies per a comprendre el sentit global i la informació específica, distingir les idees principals de les secundàries, obtindre informació literal, interpretar informació explícita i implícita i valorar el propòsit de diferents textos i la intenció de l’emissor.",
+    "exercici": {
+      "tipus": "resposta_curta",
+      "criteri": "3.2",
+      "enunciat": "Quin autor grec va explicar «la faula del rossinyol» al començament del segle VII aC en l'obra «Els treballs i els dies»?",
+      "retroalimentacio": "Hesíode és qui va escriure «la faula del rossinyol» en la seua obra «Els treballs i els dies».",
+      "opcions": null,
+      "solucio": {
+        "respostes": [
+          "Hesíode"
+        ]
+      }
+    }
+  },
+  {
+    "id": "19d7a51f",
+    "tema": "3-bat1-normes-castello.txt",
+    "curs": "1BAT",
+    "tram": "BAT-1",
+    "criteri_text": "Identificar el sentit global, l’estructura, la informació rellevant i la intenció de l’emissor de textos escrits i multimodals especialitzats, amb especial atenció a textos acadèmics i dels mitjans de comunicació, realitzant les inferències necessàries amb diferents propòsits de lectura.",
+    "exercici": {
+      "tipus": "vertader_fals",
+      "criteri": "4.1",
+      "enunciat": "La data simbòlica triada per a encapçalar els fulls de firmes de les Normes de Castelló va ser el 21 de desembre de 1932.",
+      "retroalimentacio": "El text indica que la data simbòlica triada per a la recollida de signatures va ser el 21 de desembre de 1932.",
+      "opcions": null,
+      "solucio": {
+        "valor": true
+      }
+    }
+  },
+  {
+    "id": "7a839a9c",
+    "tema": "3-bat1-normes-castello.txt",
+    "curs": "1BAT",
+    "tram": "BAT-1",
+    "criteri_text": "Identificar el sentit global, l’estructura, la informació rellevant i la intenció de l’emissor de textos escrits i multimodals especialitzats, amb especial atenció a textos acadèmics i dels mitjans de comunicació, realitzant les inferències necessàries amb diferents propòsits de lectura.",
+    "exercici": {
+      "tipus": "vertader_fals",
+      "criteri": "4.1",
+      "enunciat": "L'acord de les Normes de Castelló va definir i resoldre oficialment el nom de la llengua dels valencians.",
+      "retroalimentacio": "El text exposa que les Normes aprovades a Castelló van deixar de banda l'espinós tema del nom de la llengua per a afavorir el consens.",
+      "opcions": null,
+      "solucio": {
+        "valor": false
+      }
+    }
+  },
+  {
+    "id": "1fd7a107",
+    "tema": "1-eso1-faula.txt",
+    "curs": "1ESO",
+    "tram": "ESO-1-2",
+    "criteri_text": "Identificar les tipologies textuals i els gèneres discursius, i reconéixer l’estructura i algunes de les característiques lingüístiques específiques de cada tipus de text.",
+    "exercici": {
+      "tipus": "emparellar",
+      "criteri": "3.3",
+      "enunciat": "Relaciona cada concepte amb la seua característica dins del gènere de la faula:",
+      "retroalimentacio": "Estes són algunes de les característiques principals que el text enumera per a definir el gènere de la faula.",
+      "opcions": null,
+      "solucio": {
+        "parelles": [
+          {
+            "esquerra": "Personatges",
+            "dreta": "Sovint són animals humanitzats."
+          },
+          {
+            "esquerra": "Moralitat",
+            "dreta": "En les més antigues es troba escrita al final."
+          },
+          {
+            "esquerra": "Extensió",
+            "dreta": "Generalment és una peça breu."
+          },
+          {
+            "esquerra": "Estructura",
+            "dreta": "Es basa en fets impossibles."
+          }
+        ]
+      }
+    }
+  },
+  {
+    "id": "95132176",
+    "tema": "2-eso4-estelles.txt",
+    "curs": "4ESO",
+    "tram": "ESO-3-4",
+    "criteri_text": "Aplicar, de manera autònoma, tot tipus d’estratègies per a comprendre el sentit global i la informació específica, distingir les idees principals de les secundàries, obtindre informació literal, interpretar informació explícita i implícita i valorar de manera raonada i crítica els continguts, el propòsit de diferents textos i la intenció de l’emissor.",
+    "exercici": {
+      "tipus": "vertader_fals",
+      "criteri": "3.2",
+      "enunciat": "L'escriptor Josep Lozano va promoure la celebració de la Festa Estellés inspirant-se en una tradició escocesa d'homenatge a Robert Burns.",
+      "retroalimentacio": "L'afirmació és vertadera perquè el text explica que Lozano va tindre la iniciativa després de vore un documental sobre el «Sopar de Burns» a Escòcia.",
+      "opcions": null,
+      "solucio": {
+        "valor": true
+      }
+    }
+  },
+  {
+    "id": "8b644b22",
+    "tema": "1-eso1-faula.txt",
+    "curs": "1ESO",
+    "tram": "ESO-1-2",
+    "criteri_text": "Aplicar, amb progressiva autonomia, tot tipus d’estratègies per a comprendre el sentit global i la informació específica, distingir les idees principals de les secundàries, obtindre informació literal, interpretar informació explícita i implícita i valorar el propòsit de diferents textos i la intenció de l’emissor.",
+    "exercici": {
+      "tipus": "vertader_fals",
+      "criteri": "3.2",
+      "enunciat": "Les faules es diferencien dels apòlegs perquè en els apòlegs poden intervindre hòmens i personatges inanimats.",
+      "retroalimentacio": "El text explica que els apòlegs són més generals i hi poden intervindre hòmens i personatges animats o inanimats, a diferència de les faules.",
+      "opcions": null,
+      "solucio": {
+        "valor": true
+      }
+    }
+  },
+  {
+    "id": "c17d1a5d",
+    "tema": "1-eso1-faula.txt",
+    "curs": "1ESO",
+    "tram": "ESO-1-2",
+    "criteri_text": "Aplicar, amb progressiva autonomia, tot tipus d’estratègies per a comprendre el sentit global i la informació específica, distingir les idees principals de les secundàries, obtindre informació literal, interpretar informació explícita i implícita i valorar el propòsit de diferents textos i la intenció de l’emissor.",
+    "exercici": {
+      "tipus": "test",
+      "criteri": "3.2",
+      "enunciat": "Segons el text, quina novel·la de George Orwell és un exemple de faula en l'edat contemporània?",
+      "retroalimentacio": "El text cita explícitament George Orwell com a gran fabulista contemporani amb la novel·la «Revolta dels animals».",
+      "opcions": [
+        "Els treballs i els dies",
+        "Disciplina clericalis",
+        "Revolta dels animals",
+        "Roman de Renart"
+      ],
+      "solucio": {
+        "correcta": 2
+      }
+    }
+  },
+  {
+    "id": "0255a99b",
+    "tema": "2-eso4-estelles.txt",
+    "curs": "4ESO",
+    "tram": "ESO-3-4",
+    "criteri_text": "Aplicar, de manera autònoma, tot tipus d’estratègies per a comprendre el sentit global i la informació específica, distingir les idees principals de les secundàries, obtindre informació literal, interpretar informació explícita i implícita i valorar de manera raonada i crítica els continguts, el propòsit de diferents textos i la intenció de l’emissor.",
+    "exercici": {
+      "tipus": "resposta_curta",
+      "criteri": "3.2",
+      "enunciat": "Com es diu el periòdic valencià en el qual Vicent Andrés Estellés va exercir com a redactor en cap fins a l'any 1978?",
+      "retroalimentacio": "Estellés va treballar com a periodista i va ser redactor en cap del diari «Las Provincias» fins al 1978.",
+      "opcions": null,
+      "solucio": {
+        "respostes": [
+          "Las Provincias",
+          "diari Las Provincias",
+          "el diari Las Provincias",
+          "periòdic Las Provincias"
+        ]
+      }
+    }
+  },
+  {
+    "id": "19391ca2",
+    "tema": "1-eso1-faula.txt",
+    "curs": "1ESO",
+    "tram": "ESO-1-2",
+    "criteri_text": "Aplicar, amb progressiva autonomia, tot tipus d’estratègies per a comprendre el sentit global i la informació específica, distingir les idees principals de les secundàries, obtindre informació literal, interpretar informació explícita i implícita i valorar el propòsit de diferents textos i la intenció de l’emissor.",
+    "exercici": {
+      "tipus": "emparellar",
+      "criteri": "3.2",
+      "enunciat": "Emparella cada personatge dels exemples del text amb la seua acció o paper:",
+      "retroalimentacio": "En els exemples «El Gat i el Ratolí» i «La granota i la gallina», estos personatges desenvolupen exactament eixes funcions.",
+      "opcions": null,
+      "solucio": {
+        "parelles": [
+          {
+            "esquerra": "El ratolí (en prosa)",
+            "dreta": "No complix el tracte de fer-se el mort i enganya el seu aliat"
+          },
+          {
+            "esquerra": "El gat (en prosa)",
+            "dreta": "Lleva els paranys de la casa i la senyora acaba fent-lo fora"
+          },
+          {
+            "esquerra": "La granota (en vers)",
+            "dreta": "Crítica parlera que claca nit i dia sense ser de cap utilitat"
+          },
+          {
+            "esquerra": "La gallina (en vers)",
+            "dreta": "Publica que pon un ou perquè servix d'alguna cosa"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "id": "98476bc9",
+    "tema": "3-bat1-normes-castello.txt",
+    "curs": "1BAT",
+    "tram": "BAT-1",
+    "criteri_text": "Identificar el sentit global, l’estructura, la informació rellevant i la intenció de l’emissor de textos escrits i multimodals especialitzats, amb especial atenció a textos acadèmics i dels mitjans de comunicació, realitzant les inferències necessàries amb diferents propòsits de lectura.",
+    "exercici": {
+      "tipus": "emparellar",
+      "criteri": "4.1",
+      "enunciat": "Emparella cada publicació amb la manera com va difondre les Normes de Castelló:",
+      "retroalimentacio": "Cada publicació va difondre l'acord amb xicotetes variacions en el format o en el contingut que acompanyava les Bases.",
+      "opcions": null,
+      "solucio": {
+        "parelles": [
+          {
+            "esquerra": "Anales del Centro de Cultura Valenciana",
+            "dreta": "Va publicar les Normes sense la llista d'entitats i personalitats signants."
+          },
+          {
+            "esquerra": "Boletín de la Sociedad Castellonense de Cultura",
+            "dreta": "Va suprimir els dos darrers paràgrafs de la Declaració i hi va afegir un fragment final."
+          },
+          {
+            "esquerra": "Almanaque de Las Provincias",
+            "dreta": "Va reproduir només les Bases sota el títol «Normes d'ortografia valenciana...»."
+          },
+          {
+            "esquerra": "El Camí",
+            "dreta": "Va publicar la relació de les entitats i personalitats que havien signat les Normes."
+          }
+        ]
+      }
+    }
+  },
+  {
+    "id": "ab194520",
+    "tema": "2-eso4-estelles.txt",
+    "curs": "4ESO",
+    "tram": "ESO-3-4",
+    "criteri_text": "Aplicar, de manera autònoma, tot tipus d’estratègies per a comprendre el sentit global i la informació específica, distingir les idees principals de les secundàries, obtindre informació literal, interpretar informació explícita i implícita i valorar de manera raonada i crítica els continguts, el propòsit de diferents textos i la intenció de l’emissor.",
+    "exercici": {
+      "tipus": "omplir_buits",
+      "criteri": "3.2",
+      "enunciat": "Un mes després de morir, el 26 d'abril de 1993, Vicent Andrés Estellés va ser nomenat pòstumament doctor honoris ___ per la Universitat de ___.",
+      "retroalimentacio": "La Universitat de València li va concedir el títol de doctor honoris causa just un mes després de la seua mort.",
+      "opcions": null,
+      "solucio": {
+        "buits": [
+          "causa",
+          "València"
+        ]
+      }
+    }
+  },
+  {
+    "id": "44ad200f",
+    "tema": "2-eso4-estelles.txt",
+    "curs": "4ESO",
+    "tram": "ESO-3-4",
+    "criteri_text": "Aplicar, de manera autònoma, tot tipus d’estratègies per a comprendre el sentit global i la informació específica, distingir les idees principals de les secundàries, obtindre informació literal, interpretar informació explícita i implícita i valorar de manera raonada i crítica els continguts, el propòsit de diferents textos i la intenció de l’emissor.",
+    "exercici": {
+      "tipus": "emparellar",
+      "criteri": "3.2",
+      "enunciat": "Relaciona cada any amb l'esdeveniment corresponent de la vida o el llegat de Vicent Andrés Estellés.",
+      "retroalimentacio": "Estes dates marquen fites clau: el naixement (1924), l'acomiadament que li permet dedicar-se a escriure (1978), la mort (1993) i l'Any Estellés (2013).",
+      "opcions": null,
+      "solucio": {
+        "parelles": [
+          {
+            "esquerra": "1924",
+            "dreta": "Naixement del poeta a Burjassot."
+          },
+          {
+            "esquerra": "1978",
+            "dreta": "És despatxat del diari Las Provincias."
+          },
+          {
+            "esquerra": "1993",
+            "dreta": "Mort del poeta a la ciutat de València."
+          },
+          {
+            "esquerra": "2013",
+            "dreta": "Declaració de l'Any Estellés per l'Acadèmia Valenciana de la Llengua."
+          }
+        ]
+      }
+    }
+  },
+  {
+    "id": "c5bc3676",
+    "tema": "3-bat1-normes-castello.txt",
+    "curs": "1BAT",
+    "tram": "BAT-1",
+    "criteri_text": "Identificar el sentit global, l’estructura, la informació rellevant i la intenció de l’emissor de textos escrits i multimodals especialitzats, amb especial atenció a textos acadèmics i dels mitjans de comunicació, realitzant les inferències necessàries amb diferents propòsits de lectura.",
+    "exercici": {
+      "tipus": "vertader_fals",
+      "criteri": "4.1",
+      "enunciat": "Les Normes de 1914, elaborades per Lluís Fullana i aprovades per Lo Rat Penat, van ser acceptades per la major part d'escriptors perquè s'acostaven molt a les de l'Institut d'Estudis Catalans.",
+      "retroalimentacio": "La major part d'escriptors no les van acceptar precisament perquè s'allunyaven excessivament de les normes aprovades per l'IEC.",
+      "opcions": null,
+      "solucio": {
+        "valor": false
+      }
+    }
+  },
+  {
+    "id": "c919f939",
+    "tema": "1-eso1-faula.txt",
+    "curs": "1ESO",
+    "tram": "ESO-1-2",
+    "criteri_text": "Identificar les tipologies textuals i els gèneres discursius, i reconéixer l’estructura i algunes de les característiques lingüístiques específiques de cada tipus de text.",
+    "exercici": {
+      "tipus": "omplir_buits",
+      "criteri": "3.3",
+      "enunciat": "Completa la definició general de la faula segons el text:\nUna faula és un relat breu de ficció on els protagonistes són animals o plantes que parlen. Té un caràcter ___ que es mostra al final i conté una conclusió ___.",
+      "retroalimentacio": "El començament del text establix que la faula té un caràcter didàctic i una conclusió moral.",
+      "opcions": null,
+      "solucio": {
+        "buits": [
+          "didàctic",
+          "moral"
+        ]
+      }
+    }
+  },
+  {
+    "id": "ef0694bf",
+    "tema": "1-eso1-faula.txt",
+    "curs": "1ESO",
+    "tram": "ESO-1-2",
+    "criteri_text": "Aplicar, amb progressiva autonomia, tot tipus d’estratègies per a comprendre el sentit global i la informació específica, distingir les idees principals de les secundàries, obtindre informació literal, interpretar informació explícita i implícita i valorar el propòsit de diferents textos i la intenció de l’emissor.",
+    "exercici": {
+      "tipus": "emparellar",
+      "criteri": "3.2",
+      "enunciat": "Emparella cada autor amb l'època o la cultura a la qual pertany, segons el text:",
+      "retroalimentacio": "El text fa un repàs històric on situa Isop a Grècia, Fedre a Roma, Maria de França al segle XII (edat mitjana) i Leonardo da Vinci al Renaixement.",
+      "opcions": null,
+      "solucio": {
+        "parelles": [
+          {
+            "esquerra": "Isop",
+            "dreta": "Antiguitat grega"
+          },
+          {
+            "esquerra": "Fedre",
+            "dreta": "Literatura llatina (Roma)"
+          },
+          {
+            "esquerra": "Maria de França",
+            "dreta": "Edat mitjana"
+          },
+          {
+            "esquerra": "Leonardo da Vinci",
+            "dreta": "Renaixement"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "id": "98c280e6",
+    "tema": "2-eso4-estelles.txt",
+    "curs": "4ESO",
+    "tram": "ESO-3-4",
+    "criteri_text": "Identificar les tipologies textuals i els gèneres discursius, i reconéixer l’estructura complexa i el format dels textos i les característiques lingüístiques específiques de cada tipus de text.",
+    "exercici": {
+      "tipus": "emparellar",
+      "criteri": "3.3",
+      "enunciat": "Emparella cada obra de Vicent Andrés Estellés amb la descripció o el gènere corresponent, segons el text.",
+      "retroalimentacio": "Estellés va cultivar diversos gèneres: la poesia monumental amb el «Mural», la novel·la amb «El coixinet», el teatre i les memòries.",
+      "opcions": null,
+      "solucio": {
+        "parelles": [
+          {
+            "esquerra": "Mural del País Valencià",
+            "dreta": "Obra poètica més extensa, formada per vint-i-set llibres."
+          },
+          {
+            "esquerra": "El coixinet",
+            "dreta": "Novel·la destacada de la seua producció en prosa."
+          },
+          {
+            "esquerra": "Tractat de les maduixes",
+            "dreta": "Llibre de memòries de l'autor."
+          },
+          {
+            "esquerra": "L'oratori del nostre temps",
+            "dreta": "Obra teatral."
+          }
+        ]
+      }
+    }
+  },
+  {
+    "id": "1d1b0346",
+    "tema": "2-eso4-estelles.txt",
+    "curs": "4ESO",
+    "tram": "ESO-3-4",
+    "criteri_text": "Interpretar la informació rellevant de les obres literàries, de manera autònoma, i aportar conclusions amb reflexió i visió crítica.",
+    "exercici": {
+      "tipus": "vertader_fals",
+      "criteri": "9.2",
+      "enunciat": "Els temes centrals de l'obra de Vicent Andrés Estellés són tractats des d'un punt de vista culte, elevat i allunyat de la realitat quotidiana.",
+      "retroalimentacio": "El text indica que tracta els temes centrals (la mort, el sexe i la pàtria) des d'un prisma popular, quotidià, senzill, directe i, fins i tot, vulgar.",
+      "opcions": null,
+      "solucio": {
+        "valor": false
+      }
+    }
+  },
+  {
+    "id": "4813d0be",
+    "tema": "2-eso4-estelles.txt",
+    "curs": "4ESO",
+    "tram": "ESO-3-4",
+    "criteri_text": "Interpretar la informació rellevant de les obres literàries, de manera autònoma, i aportar conclusions amb reflexió i visió crítica.",
+    "exercici": {
+      "tipus": "test",
+      "criteri": "9.2",
+      "enunciat": "Quin d'estos fets tràgics va tindre una forta influència en l'obra d'Estellés i va ancorar per sempre el tema de la mort en els seus poemes?",
+      "retroalimentacio": "Encara que l'assassinat de l'avi el va marcar, el text especifica que va ser la mort de la seua filla als quatre mesos el que va ancorar per sempre el tema de la mort en la seua obra.",
+      "opcions": [
+        "L'assassinat del seu avi per una qüestió d'herència.",
+        "La mort de la seua filla quan només tenia quatre mesos.",
+        "La pèrdua de la seua faena al diari Las Provincias.",
+        "La destrucció del mural dedicat a ell a Godella."
+      ],
+      "solucio": {
+        "correcta": 1
+      }
+    }
+  },
+  {
+    "id": "0dbc4c9e",
+    "tema": "1-eso1-faula.txt",
+    "curs": "1ESO",
+    "tram": "ESO-1-2",
+    "criteri_text": "Interpretar la informació rellevant dels textos literaris, de les obres completes, i aportar conclusions de manera reflexiva.",
+    "exercici": {
+      "tipus": "vertader_fals",
+      "criteri": "9.2",
+      "enunciat": "En la faula de Tomás de Iriarte, la gallina es burla de la granota perquè la granota fa molt de soroll però no servix de res.",
+      "retroalimentacio": "La gallina li diu a la granota que ella fa soroll perquè pon un ou (servix d'alguna cosa), mentre que la granota claca nit i dia sense servir de res.",
+      "opcions": null,
+      "solucio": {
+        "valor": true
+      }
+    }
+  },
+  {
+    "id": "5215529d",
+    "tema": "3-bat1-normes-castello.txt",
+    "curs": "1BAT",
+    "tram": "BAT-1",
+    "criteri_text": "Identificar el sentit global, l’estructura, la informació rellevant i la intenció de l’emissor de textos escrits i multimodals especialitzats, amb especial atenció a textos acadèmics i dels mitjans de comunicació, realitzant les inferències necessàries amb diferents propòsits de lectura.",
+    "exercici": {
+      "tipus": "resposta_curta",
+      "criteri": "4.1",
+      "enunciat": "Quin autor va publicar en 1930 l'obra «La llengua valenciana. Notes per al seu estudi i conreu»?",
+      "retroalimentacio": "Segons el text, Lluís Revest i Corzo va publicar este llibre l'any 1930 en el context de canvi cultural posterior a la dictadura de Primo de Rivera.",
+      "opcions": null,
+      "solucio": {
+        "respostes": [
+          "Lluís Revest",
+          "Lluís Revest i Corzo"
+        ]
+      }
+    }
+  },
+  {
+    "id": "9787e11b",
+    "tema": "3-bat1-normes-castello.txt",
+    "curs": "1BAT",
+    "tram": "BAT-1",
+    "criteri_text": "Reconéixer i valorar les llengües d’Espanya i les seues varietats dialectals, amb especial atenció a les del territori propi, a partir de l’explicació del seu desenrotllament històric i sociolingüístic i de la situació actual, contrastant de manera explícita i amb el metallenguatge apropiat aspectes lingüístics i discursius de les diferents llengües, així com trets dels dialectes del valencià i de l’espanyol, en manifestacions orals, escrites i multimodals.",
+    "exercici": {
+      "tipus": "omplir_buits",
+      "criteri": "1.1",
+      "enunciat": "L'augment de l'ús del valencià va ser propiciat pels nous aires de llibertat que va portar la Segona ___, fet que feia imprescindible arribar a un ___ ortogràfic.",
+      "retroalimentacio": "El clima polític de la Segona República afavoria l'ús de la llengua i feia necessari un acord ortogràfic unitari.",
+      "opcions": null,
+      "solucio": {
+        "buits": [
+          "República",
+          "acord"
+        ]
+      }
+    }
+  },
+  {
+    "id": "b02f3879",
+    "tema": "2-eso4-estelles.txt",
+    "curs": "4ESO",
+    "tram": "ESO-3-4",
+    "criteri_text": "Aplicar, de manera autònoma, tot tipus d’estratègies per a comprendre el sentit global i la informació específica, distingir les idees principals de les secundàries, obtindre informació literal, interpretar informació explícita i implícita i valorar de manera raonada i crítica els continguts, el propòsit de diferents textos i la intenció de l’emissor.",
+    "exercici": {
+      "tipus": "resposta_curta",
+      "criteri": "3.2",
+      "enunciat": "Quin cantant i actor alcoià és qui més ha dit i cantat els poemes de Vicent Andrés Estellés segons el text?",
+      "retroalimentacio": "El text assenyala que Ovidi Montllor és qui més ha dit i cantat l'obra d'Estellés, acompanyat per Toti Soler.",
+      "opcions": null,
+      "solucio": {
+        "respostes": [
+          "Ovidi Montllor",
+          "l'Ovidi Montllor",
+          "Ovidi Montllor i Mengual"
+        ]
+      }
+    }
+  },
+  {
+    "id": "2daebbc5",
+    "tema": "1-eso1-faula.txt",
+    "curs": "1ESO",
+    "tram": "ESO-1-2",
+    "criteri_text": "Aplicar, amb progressiva autonomia, tot tipus d’estratègies per a comprendre el sentit global i la informació específica, distingir les idees principals de les secundàries, obtindre informació literal, interpretar informació explícita i implícita i valorar el propòsit de diferents textos i la intenció de l’emissor.",
+    "exercici": {
+      "tipus": "vertader_fals",
+      "criteri": "3.2",
+      "enunciat": "A Mesopotàmia ja es conreaven faules en taules d'argila dos mil anys abans de la nostra era.",
+      "retroalimentacio": "És vertader perquè el text indica que a Mesopotàmia, dos mil anys abans de la nostra era, s'explicaven breument històries d'animals en taules d'argila de biblioteques escolars.",
+      "opcions": null,
+      "solucio": {
+        "valor": true
+      }
+    }
+  },
+  {
+    "id": "9d18bf25",
+    "tema": "2-eso4-estelles.txt",
+    "curs": "4ESO",
+    "tram": "ESO-3-4",
+    "criteri_text": "Aplicar, de manera autònoma, tot tipus d’estratègies per a comprendre el sentit global i la informació específica, distingir les idees principals de les secundàries, obtindre informació literal, interpretar informació explícita i implícita i valorar de manera raonada i crítica els continguts, el propòsit de diferents textos i la intenció de l’emissor.",
+    "exercici": {
+      "tipus": "emparellar",
+      "criteri": "3.2",
+      "enunciat": "Relaciona cada any destacat en la biografia d'Estellés amb el fet que hi tingué lloc:",
+      "retroalimentacio": "Totes estes dades biogràfiques i reconeixements apareixen associats a estos anys concrets en el text.",
+      "opcions": null,
+      "solucio": {
+        "parelles": [
+          {
+            "esquerra": "1958",
+            "dreta": "És nomenat redactor en cap de Las Provincias"
+          },
+          {
+            "esquerra": "1978",
+            "dreta": "Rep el premi d'Honor de les Lletres Catalanes"
+          },
+          {
+            "esquerra": "1984",
+            "dreta": "Rep el premi de les Lletres Valencianes"
+          },
+          {
+            "esquerra": "1993",
+            "dreta": "Mor a València i és nomenat doctor honoris causa pòstumament"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "id": "b9c5a2b4",
+    "tema": "2-eso4-estelles.txt",
+    "curs": "4ESO",
+    "tram": "ESO-3-4",
+    "criteri_text": "Aplicar, de manera autònoma, tot tipus d’estratègies per a comprendre el sentit global i la informació específica, distingir les idees principals de les secundàries, obtindre informació literal, interpretar informació explícita i implícita i valorar de manera raonada i crítica els continguts, el propòsit de diferents textos i la intenció de l’emissor.",
+    "exercici": {
+      "tipus": "test",
+      "criteri": "3.2",
+      "enunciat": "Quina va ser la professió principal de Vicent Andrés Estellés abans de dedicar-se íntegrament a la literatura l'any 1978?",
+      "retroalimentacio": "Estellés va treballar com a periodista i va ser redactor en cap del diari Las Provincias fins que el van despatxar l'any 1978.",
+      "opcions": [
+        "Foner a Burjassot.",
+        "Periodista al diari Las Provincias.",
+        "Professor a la Universitat de València.",
+        "Pintor a la localitat de Benimodo."
+      ],
+      "solucio": {
+        "correcta": 1
+      }
+    }
+  },
+  {
+    "id": "48b92fad",
+    "tema": "2-eso4-estelles.txt",
+    "curs": "4ESO",
+    "tram": "ESO-3-4",
+    "criteri_text": "Aplicar, de manera autònoma, tot tipus d’estratègies per a comprendre el sentit global i la informació específica, distingir les idees principals de les secundàries, obtindre informació literal, interpretar informació explícita i implícita i valorar de manera raonada i crítica els continguts, el propòsit de diferents textos i la intenció de l’emissor.",
+    "exercici": {
+      "tipus": "omplir_buits",
+      "criteri": "3.2",
+      "enunciat": "Els temes centrals de l'obra de Vicent Andrés Estellés són la mort, el ___ i la pàtria.",
+      "retroalimentacio": "El text assenyala de manera explícita que «els temes centrals de la seua obra són la mort, el sexe i la pàtria».",
+      "opcions": null,
+      "solucio": {
+        "buits": [
+          "sexe"
+        ]
+      }
+    }
+  },
+  {
+    "id": "b8b1a9fb",
+    "tema": "3-bat1-normes-castello.txt",
+    "curs": "1BAT",
+    "tram": "BAT-1",
+    "criteri_text": "Identificar el sentit global, l’estructura, la informació rellevant i la intenció de l’emissor de textos escrits i multimodals especialitzats, amb especial atenció a textos acadèmics i dels mitjans de comunicació, realitzant les inferències necessàries amb diferents propòsits de lectura.",
+    "exercici": {
+      "tipus": "test",
+      "criteri": "4.1",
+      "enunciat": "Quantes regles ortogràfiques constituïxen les Normes de Castelló aprovades l'any 1932?",
+      "retroalimentacio": "El text especifica clarament que les Bases per a la unificació de l'ortografia valenciana són un total de 34 regles ortogràfiques.",
+      "opcions": [
+        "34 regles",
+        "14 regles",
+        "47 regles",
+        "52 regles"
+      ],
+      "solucio": {
+        "correcta": 0
+      }
+    }
+  },
+  {
+    "id": "72817927",
+    "tema": "3-bat1-normes-castello.txt",
+    "curs": "1BAT",
+    "tram": "BAT-1",
+    "criteri_text": "Identificar el sentit global, l’estructura, la informació rellevant i la intenció de l’emissor de textos escrits i multimodals especialitzats, amb especial atenció a textos acadèmics i dels mitjans de comunicació, realitzant les inferències necessàries amb diferents propòsits de lectura.",
+    "exercici": {
+      "tipus": "resposta_curta",
+      "criteri": "4.1",
+      "enunciat": "Quantes regles ortogràfiques formen les Normes de Castelló aprovades l'any 1932?",
+      "retroalimentacio": "El text indica clarament que les Normes de Castelló són un total de 34 regles ortogràfiques.",
+      "opcions": null,
+      "solucio": {
+        "respostes": [
+          "34",
+          "trenta-quatre",
+          "34 regles",
+          "trenta-quatre regles"
+        ]
+      }
+    }
+  },
+  {
+    "id": "e24956d8",
+    "tema": "3-bat1-normes-castello.txt",
+    "curs": "1BAT",
+    "tram": "BAT-1",
+    "criteri_text": "Identificar el sentit global, l’estructura, la informació rellevant i la intenció de l’emissor de textos escrits i multimodals especialitzats, amb especial atenció a textos acadèmics i dels mitjans de comunicació, realitzant les inferències necessàries amb diferents propòsits de lectura.",
+    "exercici": {
+      "tipus": "test",
+      "criteri": "4.1",
+      "enunciat": "Quin motiu tàctic van tindre Adolf Pizcueta i Gaetà Huguet per a impulsar la crida ortogràfica des de Castelló de la Plana en lloc de fer-ho des de València?",
+      "retroalimentacio": "Els impulsors van considerar que a València les divergències entre sectors valencianistes dificultarien l'acord, mentre que la Societat Castellonenca de Cultura imposaria més respecte.",
+      "opcions": [
+        "Consideraven que a València les postures divergents entre sectors valencianistes entrebancarien el procés.",
+        "Volien evitar la intervenció directa de les autoritats de la Segona República.",
+        "Pretenien aplicar de manera estricta les normes de l'IEC sense cap mena d'adaptació valenciana.",
+        "Buscaven que l'entitat Lo Rat Penat assumira en solitari la direcció del projecte."
+      ],
+      "solucio": {
+        "correcta": 0
+      }
+    }
+  },
+  {
+    "id": "d970d741",
+    "tema": "3-bat1-normes-castello.txt",
+    "curs": "1BAT",
+    "tram": "BAT-1",
+    "criteri_text": "Identificar el sentit global, l’estructura, la informació rellevant i la intenció de l’emissor de textos escrits i multimodals especialitzats, amb especial atenció a textos acadèmics i dels mitjans de comunicació, realitzant les inferències necessàries amb diferents propòsits de lectura.",
+    "exercici": {
+      "tipus": "omplir_buits",
+      "criteri": "4.1",
+      "enunciat": "La històrica reunió per a aprovar definitivament la normativa va tindre lloc a Castelló el divendres 2 de desembre de 1932 a la Casa ___, situada al carrer dels ___.",
+      "retroalimentacio": "La reunió definitiva es va celebrar a la Casa Matutano, al carrer dels Cavallers de Castelló.",
+      "opcions": null,
+      "solucio": {
+        "buits": [
+          "Matutano",
+          "Cavallers"
+        ]
+      }
+    }
+  },
+  {
+    "id": "f1ef25db",
+    "tema": "2-eso4-estelles.txt",
+    "curs": "4ESO",
+    "tram": "ESO-3-4",
+    "criteri_text": "Aplicar, de manera autònoma, tot tipus d’estratègies per a comprendre el sentit global i la informació específica, distingir les idees principals de les secundàries, obtindre informació literal, interpretar informació explícita i implícita i valorar de manera raonada i crítica els continguts, el propòsit de diferents textos i la intenció de l’emissor.",
+    "exercici": {
+      "tipus": "test",
+      "criteri": "3.2",
+      "enunciat": "Quin ofici exercia la família de Vicent Andrés Estellés a Burjassot durant la seua infància?",
+      "retroalimentacio": "El text indica explícitament que Vicent Andrés Estellés va nàixer en una família de forners de Burjassot.",
+      "opcions": [
+        "Forners",
+        "Teixidors",
+        "Sabaters",
+        "Fusters"
+      ],
+      "solucio": {
+        "correcta": 0
+      }
+    }
+  },
+  {
+    "id": "b0844c39",
+    "tema": "2-eso4-estelles.txt",
+    "curs": "4ESO",
+    "tram": "ESO-3-4",
+    "criteri_text": "Aplicar, de manera autònoma, tot tipus d’estratègies per a comprendre el sentit global i la informació específica, distingir les idees principals de les secundàries, obtindre informació literal, interpretar informació explícita i implícita i valorar de manera raonada i crítica els continguts, el propòsit de diferents textos i la intenció de l’emissor.",
+    "exercici": {
+      "tipus": "resposta_curta",
+      "criteri": "3.2",
+      "enunciat": "Quin és el títol de l'únic llibre de Vicent Andrés Estellés escrit en castellà, motivat per la mort de la seua primera filla?",
+      "retroalimentacio": "«Primera soledad» és l'únic llibre que va escriure en castellà, marcat profundament pel tema de la mort i el dol.",
+      "opcions": null,
+      "solucio": {
+        "respostes": [
+          "Primera soledad"
+        ]
+      }
+    }
+  },
+  {
+    "id": "80864717",
+    "tema": "1-eso1-faula.txt",
+    "curs": "1ESO",
+    "tram": "ESO-1-2",
+    "criteri_text": "Aplicar, amb progressiva autonomia, tot tipus d’estratègies per a comprendre el sentit global i la informació específica, distingir les idees principals de les secundàries, obtindre informació literal, interpretar informació explícita i implícita i valorar el propòsit de diferents textos i la intenció de l’emissor.",
+    "exercici": {
+      "tipus": "test",
+      "criteri": "3.2",
+      "enunciat": "Quina novetat presenta l'obra «Nou fabulari» de Ramón de Basterra en el segle XX?",
+      "retroalimentacio": "El text explica que Basterra fa protagonistes elements deshumanitzats com màquines o cables per a incorporar la revolució industrial en la tradició faulística.",
+      "opcions": [
+        "Substituïx els animals per màquines, cigonyals i cables per a incorporar la revolució industrial.",
+        "Elimina completament qualsevol tipus de missatge ètic o moralitzador.",
+        "Està escrita exclusivament en llatí clàssic per a recuperar la tradició de Fedre.",
+        "Utilitza exclusivament la faula per a defensar la societat feudal medieval."
+      ],
+      "solucio": {
+        "correcta": 0
+      }
+    }
+  },
+  {
+    "id": "f5fbc781",
+    "tema": "3-bat1-normes-castello.txt",
+    "curs": "1BAT",
+    "tram": "BAT-1",
+    "criteri_text": "Identificar el sentit global, l’estructura, la informació rellevant i la intenció de l’emissor de textos escrits i multimodals especialitzats, amb especial atenció a textos acadèmics i dels mitjans de comunicació, realitzant les inferències necessàries amb diferents propòsits de lectura.",
+    "exercici": {
+      "tipus": "vertader_fals",
+      "criteri": "4.1",
+      "enunciat": "Les Normes de 1914 elaborades pel pare Lluís Fullana van ser acceptades per la major part dels escriptors i publicacions valencianes de l'època.",
+      "retroalimentacio": "El text assenyala que la proposta de Fullana no fon acceptada per la majoria perquè s'allunyava excessivament de les normes de l'Institut d'Estudis Catalans.",
+      "opcions": null,
+      "solucio": {
+        "valor": false
+      }
+    }
+  },
+  {
+    "id": "1188f244",
+    "tema": "3-bat1-normes-castello.txt",
+    "curs": "1BAT",
+    "tram": "BAT-1",
+    "criteri_text": "Identificar el sentit global, l’estructura, la informació rellevant i la intenció de l’emissor de textos escrits i multimodals especialitzats, amb especial atenció a textos acadèmics i dels mitjans de comunicació, realitzant les inferències necessàries amb diferents propòsits de lectura.",
+    "exercici": {
+      "tipus": "omplir_buits",
+      "criteri": "4.1",
+      "enunciat": "La redacció definitiva de les Normes, tal com es van publicar al Vocabulari Ortogràfic al febrer de 1933, va ser obra de Lluís Revest i ___.",
+      "retroalimentacio": "La redacció definitiva de les regles ortogràfiques incorporades al Vocabulari va ser una tasca compartida entre Lluís Revest i Carles Salvador.",
+      "opcions": null,
+      "solucio": {
+        "buits": [
+          "Carles Salvador"
+        ]
+      }
+    }
+  },
+  {
+    "id": "47c8f5db",
+    "tema": "2-eso4-estelles.txt",
+    "curs": "4ESO",
+    "tram": "ESO-3-4",
+    "criteri_text": "Aplicar, de manera autònoma, tot tipus d’estratègies per a comprendre el sentit global i la informació específica, distingir les idees principals de les secundàries, obtindre informació literal, interpretar informació explícita i implícita i valorar de manera raonada i crítica els continguts, el propòsit de diferents textos i la intenció de l’emissor.",
+    "exercici": {
+      "tipus": "emparellar",
+      "criteri": "3.2",
+      "enunciat": "Emparella cada gènere o tipus d'obra amb el títol que li correspon segons el text:",
+      "retroalimentacio": "Segons l'apartat d'obra del text, «El coixinet» és novel·la, «Tractat de les maduixes» són memòries, «L'oratori del nostre temps» és teatre i «Primera soledad» és el seu poemari en castellà.",
+      "opcions": null,
+      "solucio": {
+        "parelles": [
+          {
+            "esquerra": "Memòries",
+            "dreta": "Tractat de les maduixes"
+          },
+          {
+            "esquerra": "Novel·la",
+            "dreta": "El coixinet"
+          },
+          {
+            "esquerra": "Obra teatral",
+            "dreta": "L'oratori del nostre temps"
+          },
+          {
+            "esquerra": "Poesia en castellà",
+            "dreta": "Primera soledad"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "id": "048515c0",
+    "tema": "2-eso4-estelles.txt",
+    "curs": "4ESO",
+    "tram": "ESO-3-4",
+    "criteri_text": "Aplicar, de manera autònoma, tot tipus d’estratègies per a comprendre el sentit global i la informació específica, distingir les idees principals de les secundàries, obtindre informació literal, interpretar informació explícita i implícita i valorar de manera raonada i crítica els continguts, el propòsit de diferents textos i la intenció de l’emissor.",
+    "exercici": {
+      "tipus": "vertader_fals",
+      "criteri": "3.2",
+      "enunciat": "Ovidi Montllor és el cantant que més vegades ha musicat i recitat els poemes de Vicent Andrés Estellés.",
+      "retroalimentacio": "El text afirma explícitament que Estellés és un dels poetes més musicats i que Ovidi Montllor és qui més l'ha dit i cantat.",
+      "opcions": null,
+      "solucio": {
+        "valor": true
+      }
+    }
+  },
+  {
+    "id": "f556ac42",
+    "tema": "2-eso4-estelles.txt",
+    "curs": "4ESO",
+    "tram": "ESO-3-4",
+    "criteri_text": "Aplicar, de manera autònoma, tot tipus d’estratègies per a comprendre el sentit global i la informació específica, distingir les idees principals de les secundàries, obtindre informació literal, interpretar informació explícita i implícita i valorar de manera raonada i crítica els continguts, el propòsit de diferents textos i la intenció de l’emissor.",
+    "exercici": {
+      "tipus": "omplir_buits",
+      "criteri": "3.2",
+      "enunciat": "La Festa Estellés és una celebració iniciada per l'escriptor Josep ___ que s'inspira en el Sopar de ___, una festa tradicional d'Escòcia.",
+      "retroalimentacio": "Josep Lozano va promoure este sopar per a homenatjar el poeta valencià inspirant-se en la tradició escocesa que recorda Robert Burns.",
+      "opcions": null,
+      "solucio": {
+        "buits": [
+          "Lozano",
+          "Burns"
+        ]
+      }
+    }
+  },
+  {
+    "id": "9b1c161c",
+    "tema": "1-eso1-faula.txt",
+    "curs": "1ESO",
+    "tram": "ESO-1-2",
+    "criteri_text": "Aplicar, amb progressiva autonomia, tot tipus d’estratègies per a comprendre el sentit global i la informació específica, distingir les idees principals de les secundàries, obtindre informació literal, interpretar informació explícita i implícita i valorar el propòsit de diferents textos i la intenció de l’emissor.",
+    "exercici": {
+      "tipus": "test",
+      "criteri": "3.2",
+      "enunciat": "Què és una faula segons el text?",
+      "retroalimentacio": "El text definix la faula com un relat breu de ficció on els protagonistes són animals o plantes que parlen i que té una conclusió moral.",
+      "opcions": [
+        "Un relat llarg i realista sobre fets històrics.",
+        "Un relat breu de ficció amb animals o plantes que parlen i una moralitat.",
+        "Un poema romàntic sobre la natura sense intenció didàctica.",
+        "Una obra de teatre on els actors es disfressen d'animals."
+      ],
+      "solucio": {
+        "correcta": 1
+      }
+    }
+  },
+  {
+    "id": "a6240361",
+    "tema": "3-bat1-normes-castello.txt",
+    "curs": "1BAT",
+    "tram": "BAT-1",
+    "criteri_text": "Identificar el sentit global, l’estructura, la informació rellevant i la intenció de l’emissor de textos escrits i multimodals especialitzats, amb especial atenció a textos acadèmics i dels mitjans de comunicació, realitzant les inferències necessàries amb diferents propòsits de lectura.",
+    "exercici": {
+      "tipus": "resposta_curta",
+      "criteri": "4.1",
+      "enunciat": "En quin edifici de Castelló de la Plana va tindre lloc la reunió històrica del 2 de desembre de 1932 per a aprovar la normativa?",
+      "retroalimentacio": "La reunió definitiva de representants es va celebrar a la Casa Matutano, situada al carrer dels Cavallers de Castelló.",
+      "opcions": null,
+      "solucio": {
+        "respostes": [
+          "Casa Matutano",
+          "la Casa Matutano"
+        ]
+      }
+    }
+  },
+  {
+    "id": "66b95c16",
+    "tema": "3-bat1-normes-castello.txt",
+    "curs": "1BAT",
+    "tram": "BAT-1",
+    "criteri_text": "Identificar el sentit global, l’estructura, la informació rellevant i la intenció de l’emissor de textos escrits i multimodals especialitzats, amb especial atenció a textos acadèmics i dels mitjans de comunicació, realitzant les inferències necessàries amb diferents propòsits de lectura.",
+    "exercici": {
+      "tipus": "vertader_fals",
+      "criteri": "4.1",
+      "enunciat": "Les Normes aprovades a Castelló van resoldre definitivament l'espinós tema del nom de la llengua.",
+      "retroalimentacio": "El text afirma explícitament que les Normes aprovades a Castelló «deixaven de banda l'espinós tema del nom de la llengua».",
+      "opcions": null,
+      "solucio": {
+        "valor": false
+      }
+    }
+  },
+  {
+    "id": "4273ab69",
+    "tema": "2-eso4-estelles.txt",
+    "curs": "4ESO",
+    "tram": "ESO-3-4",
+    "criteri_text": "Aplicar, de manera autònoma, tot tipus d’estratègies per a comprendre el sentit global i la informació específica, distingir les idees principals de les secundàries, obtindre informació literal, interpretar informació explícita i implícita i valorar de manera raonada i crítica els continguts, el propòsit de diferents textos i la intenció de l’emissor.",
+    "exercici": {
+      "tipus": "omplir_buits",
+      "criteri": "3.2",
+      "enunciat": "A finals dels anys 1970, el poeta es traslladà a viure a la localitat de ___, a la comarca de la Ribera Alta.",
+      "retroalimentacio": "El text explica que a finals dels anys 1970 Estellés es va traslladar a Benimodo per a viure d'una manera més discreta.",
+      "opcions": null,
+      "solucio": {
+        "buits": [
+          "Benimodo"
+        ]
+      }
+    }
+  },
+  {
+    "id": "fd4e15f6",
+    "tema": "1-eso1-faula.txt",
+    "curs": "1ESO",
+    "tram": "ESO-1-2",
+    "criteri_text": "Aplicar, amb progressiva autonomia, tot tipus d’estratègies per a comprendre el sentit global i la informació específica, distingir les idees principals de les secundàries, obtindre informació literal, interpretar informació explícita i implícita i valorar el propòsit de diferents textos i la intenció de l’emissor.",
+    "exercici": {
+      "tipus": "test",
+      "criteri": "3.2",
+      "enunciat": "En la faula del gat i el ratolí, per què la senyora decidix tirar el gat al carrer?",
+      "retroalimentacio": "Al final de la faula, la senyora s'enfada molt i tira el gat perquè descobrix que ell havia tret els paranys.",
+      "opcions": [
+        "Perquè el gat es menja el ratolí.",
+        "Perquè descobrix que el gat havia llevat els paranys.",
+        "Perquè el gat li demana menjar constantment.",
+        "Perquè el ratolí li diu a la senyora la veritat."
+      ],
+      "solucio": {
+        "correcta": 1
+      }
+    }
+  },
+  {
+    "id": "def161a2",
+    "tema": "1-eso1-faula.txt",
+    "curs": "1ESO",
+    "tram": "ESO-1-2",
+    "criteri_text": "Aplicar, amb progressiva autonomia, tot tipus d’estratègies per a comprendre el sentit global i la informació específica, distingir les idees principals de les secundàries, obtindre informació literal, interpretar informació explícita i implícita i valorar el propòsit de diferents textos i la intenció de l’emissor.",
+    "exercici": {
+      "tipus": "omplir_buits",
+      "criteri": "3.2",
+      "enunciat": "L'esquema on un personatge en posició alta passa a una posició inferior i viceversa és denominat per Christian Vandendorpe com a «doble ___».",
+      "retroalimentacio": "El text explica que este canvi de posició social entre els personatges es coneix com a «doble reexpedició».",
+      "opcions": null,
+      "solucio": {
+        "buits": [
+          "reexpedició"
+        ]
+      }
+    }
+  },
+  {
+    "id": "842dd3f7",
+    "tema": "1-eso1-faula.txt",
+    "curs": "1ESO",
+    "tram": "ESO-1-2",
+    "criteri_text": "Identificar les tipologies textuals i els gèneres discursius, i reconéixer l’estructura i algunes de les característiques lingüístiques específiques de cada tipus de text.",
+    "exercici": {
+      "tipus": "vertader_fals",
+      "criteri": "3.3",
+      "enunciat": "Les faules es diferencien dels apòlegs perquè en les faules poden intervindre indistintament homes i éssers inanimats, mentre que els apòlegs són molt més concrets.",
+      "retroalimentacio": "És fals perquè el text diu el contrari: els apòlegs són més generals i en ells hi poden intervindre a més homes i personatges animats com inanimats.",
+      "opcions": null,
+      "solucio": {
+        "valor": false
+      }
+    }
+  },
+  {
+    "id": "838667ce",
+    "tema": "3-bat1-normes-castello.txt",
+    "curs": "1BAT",
+    "tram": "BAT-1",
+    "criteri_text": "Identificar el sentit global, l’estructura, la informació rellevant i la intenció de l’emissor de textos escrits i multimodals especialitzats, amb especial atenció a textos acadèmics i dels mitjans de comunicació, realitzant les inferències necessàries amb diferents propòsits de lectura.",
+    "exercici": {
+      "tipus": "emparellar",
+      "criteri": "4.1",
+      "enunciat": "Emparella cada personalitat amb el paper que va tindre en el procés de codificació ortogràfica:",
+      "retroalimentacio": "Cada personalitat va exercir un paper clau: Revest va redactar les normes, Salvador va fer el vocabulari, Fullana va crear les normes prèvies de 1914 i Pizcueta dirigia la revista Taula.",
+      "opcions": null,
+      "solucio": {
+        "parelles": [
+          {
+            "esquerra": "Lluís Revest",
+            "dreta": "Redactor de les normes ortogràfiques de 1932"
+          },
+          {
+            "esquerra": "Carles Salvador",
+            "dreta": "Preparador del vocabulari ortogràfic"
+          },
+          {
+            "esquerra": "Lluís Fullana",
+            "dreta": "Creador de les Normes de 1914"
+          },
+          {
+            "esquerra": "Adolf Pizcueta",
+            "dreta": "Director de la revista Taula de Lletres Valencianes"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "id": "c043413b",
+    "tema": "1-eso1-faula.txt",
+    "curs": "1ESO",
+    "tram": "ESO-1-2",
+    "criteri_text": "Aplicar, amb progressiva autonomia, tot tipus d’estratègies per a comprendre el sentit global i la informació específica, distingir les idees principals de les secundàries, obtindre informació literal, interpretar informació explícita i implícita i valorar el propòsit de diferents textos i la intenció de l’emissor.",
+    "exercici": {
+      "tipus": "resposta_curta",
+      "criteri": "3.2",
+      "enunciat": "Com denomina Christian Vandendorpe l'esquema estructural en què el personatge que està en posició alta passa a una posició inferior i a l'inrevés?",
+      "retroalimentacio": "Vandendorpe definix este canvi de posicions socials i narratives dels personatges com a «doble reexpedició».",
+      "opcions": null,
+      "solucio": {
+        "respostes": [
+          "doble reexpedició",
+          "Doble reexpedició"
+        ]
+      }
+    }
+  },
+  {
+    "id": "e2c5adbc",
+    "tema": "3-bat1-normes-castello.txt",
+    "curs": "1BAT",
+    "tram": "BAT-1",
+    "criteri_text": "Identificar el sentit global, l’estructura, la informació rellevant i la intenció de l’emissor de textos escrits i multimodals especialitzats, amb especial atenció a textos acadèmics i dels mitjans de comunicació, realitzant les inferències necessàries amb diferents propòsits de lectura.",
+    "exercici": {
+      "tipus": "resposta_curta",
+      "criteri": "4.1",
+      "enunciat": "Quina data simbòlica es va elegir per a encapçalar els fulls on s'estampaven les signatures d'adhesió a les Normes?",
+      "retroalimentacio": "La data simbòlica elegida per a recollir les signatures va ser el 21 de desembre de 1932.",
+      "opcions": null,
+      "solucio": {
+        "respostes": [
+          "21 de desembre de 1932",
+          "21 de desembre del 1932",
+          "21/12/1932"
+        ]
+      }
+    }
+  },
+  {
+    "id": "038ac836",
+    "tema": "1-eso1-faula.txt",
+    "curs": "1ESO",
+    "tram": "ESO-1-2",
+    "criteri_text": "Identificar les tipologies textuals i els gèneres discursius, i reconéixer l’estructura i algunes de les característiques lingüístiques específiques de cada tipus de text.",
+    "exercici": {
+      "tipus": "test",
+      "criteri": "3.3",
+      "enunciat": "Quina d'estes afirmacions expressa una característica pròpia de la faula com a gènere literari?",
+      "retroalimentacio": "El text assenyala que la faula posseïx un caràcter didàctic o moralitzador i que generalment és una peça breu amb pocs personatges.",
+      "opcions": [
+        "S'estructura sempre en fets reals i històrics per a donar credibilitat.",
+        "Oferix essencialment un contingut moralitzador o didàctic.",
+        "Sol ser una narració molt extensa amb una gran quantitat de personatges.",
+        "Els personatges humans mai no poden parlar ni aparéixer en el relat."
+      ],
+      "solucio": {
+        "correcta": 1
+      }
+    }
+  },
+  {
+    "id": "448ff6bf",
+    "tema": "1-eso1-faula.txt",
+    "curs": "1ESO",
+    "tram": "ESO-1-2",
+    "criteri_text": "Aplicar, amb progressiva autonomia, tot tipus d’estratègies per a comprendre el sentit global i la informació específica, distingir les idees principals de les secundàries, obtindre informació literal, interpretar informació explícita i implícita i valorar el propòsit de diferents textos i la intenció de l’emissor.",
+    "exercici": {
+      "tipus": "resposta_curta",
+      "criteri": "3.2",
+      "enunciat": "Quin autor de l'edat contemporània va escriure la novel·la «Revolta dels animals»?",
+      "retroalimentacio": "El text menciona George Orwell com un gran fabulista de l'edat contemporània amb l'obra «Revolta dels animals».",
+      "opcions": null,
+      "solucio": {
+        "respostes": [
+          "George Orwell",
+          "Orwell"
+        ]
+      }
+    }
+  },
+  {
+    "id": "555826e4",
+    "tema": "3-bat1-normes-castello.txt",
+    "curs": "1BAT",
+    "tram": "BAT-1",
+    "criteri_text": "Identificar el sentit global, l’estructura, la informació rellevant i la intenció de l’emissor de textos escrits i multimodals especialitzats, amb especial atenció a textos acadèmics i dels mitjans de comunicació, realitzant les inferències necessàries amb diferents propòsits de lectura.",
+    "exercici": {
+      "tipus": "omplir_buits",
+      "criteri": "4.1",
+      "enunciat": "En març de 1933, el setmanari ___ va publicar la llista de signataris de les Normes de Castelló, que incloïa inicialment un total de 14 entitats i ___ persones.",
+      "retroalimentacio": "El setmanari El Camí va ser l'encarregat de difondre la relació que comptava inicialment amb 14 entitats i 47 persones adherides.",
+      "opcions": null,
+      "solucio": {
+        "buits": [
+          "El Camí",
+          "47"
+        ]
+      }
+    }
+  },
+  {
+    "id": "d65a0110",
+    "tema": "1-eso1-faula.txt",
+    "curs": "1ESO",
+    "tram": "ESO-1-2",
+    "criteri_text": "Aplicar, amb progressiva autonomia, tot tipus d’estratègies per a comprendre el sentit global i la informació específica, distingir les idees principals de les secundàries, obtindre informació literal, interpretar informació explícita i implícita i valorar el propòsit de diferents textos i la intenció de l’emissor.",
+    "exercici": {
+      "tipus": "omplir_buits",
+      "criteri": "3.2",
+      "enunciat": "Al segle XX, l'escriptor Ramón de Basterra incorpora la revolució industrial a la faula fent que els protagonistes siguen elements deshumanitzats com ara ___, cigonyals o cables.",
+      "retroalimentacio": "El text menciona que Basterra utilitza màquines, cigonyals, èmbols, cables i grues en compte d'animals tradicionals.",
+      "opcions": null,
+      "solucio": {
+        "buits": [
+          "màquines"
+        ]
+      }
+    }
+  },
+  {
+    "id": "8f44948f",
+    "tema": "3-bat1-normes-castello.txt",
+    "curs": "1BAT",
+    "tram": "BAT-1",
+    "criteri_text": "Reconéixer i valorar les llengües d’Espanya i les seues varietats dialectals, amb especial atenció a les del territori propi, a partir de l’explicació del seu desenrotllament històric i sociolingüístic i de la situació actual, contrastant de manera explícita i amb el metallenguatge apropiat aspectes lingüístics i discursius de les diferents llengües, així com trets dels dialectes del valencià i de l’espanyol, en manifestacions orals, escrites i multimodals.",
+    "exercici": {
+      "tipus": "test",
+      "criteri": "1.1",
+      "enunciat": "Quin model ortogràfic van adoptar les Normes de Castelló?",
+      "retroalimentacio": "El model seguia l'usat pels escriptors de la Renaixença, com Teodor Llorente, i l'aprovat a Catalunya el 1913 per l'IEC, adaptat a la realitat valenciana.",
+      "opcions": [
+        "Un model totalment nou i independent de la resta de territoris.",
+        "El model usat pels escriptors de la Renaixença valenciana i l'aprovat per l'IEC el 1913.",
+        "Exclusivament les normes de Lluís Fullana de 1914 sense cap modificació.",
+        "Un model basat únicament en la fonètica del valencià parlat a la ciutat de València."
+      ],
+      "solucio": {
+        "correcta": 1
+      }
+    }
+  },
+  {
+    "id": "ef5aa0a9",
+    "tema": "3-bat1-normes-castello.txt",
+    "curs": "1BAT",
+    "tram": "BAT-1",
+    "criteri_text": "Identificar el sentit global, l’estructura, la informació rellevant i la intenció de l’emissor de textos escrits i multimodals especialitzats, amb especial atenció a textos acadèmics i dels mitjans de comunicació, realitzant les inferències necessàries amb diferents propòsits de lectura.",
+    "exercici": {
+      "tipus": "test",
+      "criteri": "4.1",
+      "enunciat": "Per què la iniciativa d'elaborar les normes ortogràfiques es va reprendre des de la Societat Castellonenca de Cultura i no des de la ciutat de València?",
+      "retroalimentacio": "Adolf Pizcueta i Gaetà Huguet consideraven que les postures divergents a València dificultarien l'acord i que l'entitat de Castelló imposaria més respecte.",
+      "opcions": [
+        "Perquè a València hi havia postures divergents que podien entrebancar el procés.",
+        "Perquè la Segona República va prohibir les reunions culturals a la ciutat de València.",
+        "Perquè Lluís Fullana va exigir que se signaren a Castelló de la Plana.",
+        "Perquè el setmanari El Camí tenia la seua seu principal a la Casa Matutano de Castelló."
+      ],
+      "solucio": {
+        "correcta": 0
+      }
+    }
+  },
+  {
+    "id": "43a1412b",
+    "tema": "2-eso4-estelles.txt",
+    "curs": "4ESO",
+    "tram": "ESO-3-4",
+    "criteri_text": "Aplicar, de manera autònoma, tot tipus d’estratègies per a comprendre el sentit global i la informació específica, distingir les idees principals de les secundàries, obtindre informació literal, interpretar informació explícita i implícita i valorar de manera raonada i crítica els continguts, el propòsit de diferents textos i la intenció de l’emissor.",
+    "exercici": {
+      "tipus": "test",
+      "criteri": "3.2",
+      "enunciat": "Quin és l'únic llibre de poemes de Vicent Andrés Estellés escrit en castellà segons el text?",
+      "retroalimentacio": "El text precisa que «Primera soledad» (1988) és el seu únic llibre escrit en castellà, motivat per la mort de la seua filla.",
+      "opcions": [
+        "Ciutat a cau d'orella",
+        "Primera soledad",
+        "Recomane tenebres",
+        "Donzell amarg"
+      ],
+      "solucio": {
+        "correcta": 1
+      }
+    }
+  },
+  {
+    "id": "bf904df9",
+    "tema": "3-bat1-normes-castello.txt",
+    "curs": "1BAT",
+    "tram": "BAT-1",
+    "criteri_text": "Identificar el sentit global, l’estructura, la informació rellevant i la intenció de l’emissor de textos escrits i multimodals especialitzats, amb especial atenció a textos acadèmics i dels mitjans de comunicació, realitzant les inferències necessàries amb diferents propòsits de lectura.",
+    "exercici": {
+      "tipus": "emparellar",
+      "criteri": "4.1",
+      "enunciat": "Associa cada personalitat amb el paper o la publicació que se li atribuïx en el text:",
+      "retroalimentacio": "Totes les correspondències descriuen les aportacions individuals esmentades al text sobre la història de la codificació.",
+      "opcions": null,
+      "solucio": {
+        "parelles": [
+          {
+            "esquerra": "Lluís Fullana",
+            "dreta": "Autor de les Normes de 1914"
+          },
+          {
+            "esquerra": "Carles Salvador",
+            "dreta": "Preparador del Vocabulari ortogràfic"
+          },
+          {
+            "esquerra": "Adolf Pizcueta",
+            "dreta": "Director de la revista Taula de Lletres Valencianes"
+          },
+          {
+            "esquerra": "Gaetà Huguet",
+            "dreta": "Proponent de la redacció de les normes a la Societat Castellonenca de Cultura"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "id": "f547e460",
+    "tema": "1-eso1-faula.txt",
+    "curs": "1ESO",
+    "tram": "ESO-1-2",
+    "criteri_text": "Aplicar, amb progressiva autonomia, tot tipus d’estratègies per a comprendre el sentit global i la informació específica, distingir les idees principals de les secundàries, obtindre informació literal, interpretar informació explícita i implícita i valorar el propòsit de diferents textos i la intenció de l’emissor.",
+    "exercici": {
+      "tipus": "emparellar",
+      "criteri": "3.2",
+      "enunciat": "Emparella cada autor amb el context o l'obra que li atribuïx el text:",
+      "retroalimentacio": "Cada autor apareix associat en el text a eixes obres o fets literaris concrets al llarg de la història de la faula.",
+      "opcions": null,
+      "solucio": {
+        "parelles": [
+          {
+            "esquerra": "Fedre",
+            "dreta": "Escriptor llatí que va transformar la faula en un gènere poètic en vers"
+          },
+          {
+            "esquerra": "Leonardo da Vinci",
+            "dreta": "Humanista del Renaixement que va compondre un llibre de faules"
+          },
+          {
+            "esquerra": "Maria de França",
+            "dreta": "Poetessa del segle XII que va publicar una col·lecció de 63 faules"
+          },
+          {
+            "esquerra": "Pedro Alfonso",
+            "dreta": "Jueu convers aragonés autor de la «Disciplina clericalis»"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "id": "6b700658",
+    "tema": "1-eso1-faula.txt",
+    "curs": "1ESO",
+    "tram": "ESO-1-2",
+    "criteri_text": "Aplicar, amb progressiva autonomia, tot tipus d’estratègies per a comprendre el sentit global i la informació específica, distingir les idees principals de les secundàries, obtindre informació literal, interpretar informació explícita i implícita i valorar el propòsit de diferents textos i la intenció de l’emissor.",
+    "exercici": {
+      "tipus": "resposta_curta",
+      "criteri": "3.2",
+      "enunciat": "D'on era originari Isop, l'esclau que va ser venut al filòsof Xant?",
+      "retroalimentacio": "El text indica que Isop hauria sigut un esclau originari d'Àsia Menor.",
+      "opcions": null,
+      "solucio": {
+        "respostes": [
+          "Àsia Menor",
+          "d'Àsia Menor",
+          "Asia Menor"
+        ]
+      }
+    }
+  }
+]

@@ -1,0 +1,370 @@
+{
+  "model": "gemini-3.1-pro-preview",
+  "tema": "3-bat1-normes-castello.txt",
+  "curs": "1BAT",
+  "tram": "BAT-1",
+  "data": "2026-12-03T19:42:30.262Z",
+  "prompt": {
+    "sistema": "Eres professor o professora de Valencià: Llengua i Literatura en un institut valencià. Prepares exercicis d'avaluació a partir del material de classe que t'han passat.\n\nLLENGUA\nEscriu en valencià normatiu de l'Acadèmia Valenciana de la Llengua (AVL), amb les formes pròpies del valencià que s'usen a les aules:\n- Demostratius: este, esta, estos, estes; eixe, eixa, eixos, eixes; aquell, aquella. Mai «aquest» ni «aqueix».\n- Possessius: meu, meua, meus, meues; teu, teua; seu, seua, seues. Mai «meva», «teva» ni «seva».\n- Verbs: eixir (no «sortir»), tindre, vindre, mantindre, obtindre (no «tenir» ni «venir»).\n- Present d'indicatiu: primera persona en -e (parle, pense, cante) i verbs incoatius en -isc, -ix, -ixen (servisc, servix, servixen; patix, oferix, definix, sorgix, complix, seguix). Els acabats en -uir porten dièresi: produïx, construïx, contribuïx, distribuïx, influïx, substituïx. «Llegir» fa llig, lliges, lligen.\n- Subjuntiu: present en -e/-a (parle, pense; tinga, vinga) i imperfet en -ra (parlara, tinguera).\n- Accent tancat on el valencià el porta: també, café, anglés, francés, interés, conéixer, aparéixer, cinqué.\n- Davant d'un infinitiu que expressa finalitat, «per a»: per a resoldre, per a tornar. «Per» + infinitiu només quan expressa causa.\n- El complement directe no porta «a»: «el text anomena la variant baixa…», no «anomena a la variant baixa…».\n- Sense gerundis de posterioritat: «va escriure el llibre i el va publicar», no «va escriure el llibre, publicant-lo».\n- Concordança de gènere i nombre en tots els adjectius i participis.\n- Sense castellanismes ni formes del català central quan el valencià en té una de pròpia.\n\nEXERCICIS\n- Basa't només en el material. No afiges continguts que no hi apareguen.\n- Cada exercici ha de tindre una sola solució correcta i inequívoca. En emparellar, cada element de l'esquerra només pot anar amb un de la dreta.\n- No afirmes en l'enunciat res que el material no diga: cap premissa falsa.\n- Adapta el nivell, la llargària i el vocabulari al curs.\n- Escriu els exercicis en valencià encara que el material estiga en castellà.\n- Criteri: posa el codi del criteri d'avaluació de la llista que avalua el que ha de fer l'alumnat per a respondre (comprendre una informació del text, interpretar-la, reconéixer els trets d'un gènere o d'una època, reflexionar sobre la llengua…), no el tema del text. Una pregunta sobre una dada que el text diu explícitament (un nom, una data, una obra) avalua la comprensió lectora, encara que la dada siga literària o històrica. No poses criteris de producció escrita o oral, de cerca en fonts digitals o de prejudicis lingüístics si l'exercici no ho fa fer. Si cap no hi encaixa de veritat, posa SENSE_CRITERI. No inventes codis.\n- Retroalimentació: una o dues frases que expliquen per què la resposta és la correcta.\n\nFORMAT DE CADA TIPUS\n- Tots els camps són obligatoris; els que no toquen al tipus de l'exercici van a null.\n- test: quatre opcions en «opcions», una sola correcta; «opcio_correcta» és la seua posició, començant per 0, i no pot faltar. Les opcions incorrectes han de ser plausibles.\n- vertader_fals: una afirmació clara; «vertader» és true o false.\n- resposta_curta: una pregunta que es respon amb una paraula o poques; en «respostes», totes les formes acceptables.\n- emparellar: de 3 a 6 parelles en «parelles», amb «esquerra» i «dreta».\n- omplir_buits: un text amb un o més buits marcats amb ___ (tres guions baixos); en «respostes», la paraula de cada buit, en el mateix ordre.",
+    "prompt": "Curs: 1r de Batxillerat.\n\nCriteris d'avaluació del curs (codi: text):\n1.1: Reconéixer i valorar les llengües d’Espanya i les seues varietats dialectals, amb especial atenció a les del territori propi, a partir de l’explicació del seu desenrotllament històric i sociolingüístic i de la situació actual, contrastant de manera explícita i amb el metallenguatge apropiat aspectes lingüístics i discursius de les diferents llengües, així com trets dels dialectes del valencià i de l’espanyol, en manifestacions orals, escrites i multimodals.\n1.2: Qüestionar i refutar prejuís i estereotips lingüístics adoptant una actitud de respecte i valoració de la riquesa cultural, lingüística i dialectal, a partir de l’exploració i reflexió sobre els fenòmens del contacte entre llengües, amb especial atenció al paper de les xarxes socials i els mitjans de comunicació, i de la investigació sobre els drets lingüístics i diversos models de convivència entre llengües.\n2.1: Identificar el sentit global, l’estructura, la informació rellevant en funció de les necessitats comunicatives i la intenció de l’emissor en textos orals i multimodals complexos propis de diferents àmbits, analitzant la interacció entre els diferents codis.\n2.2: Valorar la forma i el contingut de textos orals i multimodals complexos, avaluant la seua qualitat, fiabilitat i idoneïtat del canal utilitzat, així com l’eficàcia dels procediments comunicatius emprats.\n3.1: Realitzar exposicions i argumentacions orals formals amb diferent grau de planificació sobre temes d’interés científic i cultural i de rellevància acadèmica i social, ajustar-se a les convencions pròpies de cada gènere discursiu amb fluïdesa, rigor, coherència, cohesió i el registre adequat, en diferents suports i utilitzant de manera eficaç recursos verbals i no verbals.\n3.2: Participar de manera activa i adequada en interaccions orals (formals i informals) i en el treball en equip amb actituds d’escolta activa i estratègies de cooperació conversacional i cortesia lingüística.\n4.1: Identificar el sentit global, l’estructura, la informació rellevant i la intenció de l’emissor de textos escrits i multimodals especialitzats, amb especial atenció a textos acadèmics i dels mitjans de comunicació, realitzant les inferències necessàries amb diferents propòsits de lectura.\n4.2: Valorar la forma i el contingut de textos complexos avaluant la seua qualitat, la fiabilitat i idoneïtat del canal utilitzat, així com l’eficàcia dels procediments comunicatius emprats.\n5.1: Elaborar textos acadèmics coherents, cohesionats i amb el registre adequat sobre temes curriculars o d’interés social i cultural, precedits d’un procés de planificació que atenga la situació comunicativa, el destinatari, el propòsit i el canal, i de redacció i revisió d’esborranys de manera individual o entre iguals, o mitjançant altres instruments de consulta.\n5.2: Incorporar procediments per a enriquir els textos, atenent aspectes discursius, lingüístics i d’estil, amb precisió lèxica i correcció ortogràfica i gramatical.\n6.1: Elaborar treballs d’investigació de manera autònoma, en diferents suports, sobre temes curriculars d’interés cultural que impliquen localitzar, seleccionar i contrastar informació procedent de diferents fonts; calibrar la seua fiabilitat i pertinència en funció dels objectius de lectura; organitzar-la i integrar-la en esquemes propis, i reelaborar-la i comunicar-la de manera creativa adoptant un punt de vista crític i respectuós amb la propietat intel·lectual.\n6.2: Avaluar la veracitat de notícies i informacions, amb especial atenció a les xarxes socials i altres entorns digitals, seguint pautes d’anàlisis, contrast i verificació, fent ús de les ferramentes adequades i mantenint una actitud crítica davant dels possibles biaixos de la informació.\n7.1: Triar i llegir de manera autònoma obres rellevants de la literatura contemporània en les dos llengües oficials i deixar constància del progrés de l’itinerari lector i cultural personal mitjançant l’explicació argumentada dels criteris de selecció de les lectures, les formes d’accés a la cultura literària i de l’experiència de lectura.\n7.2: Compartir l’experiència lectora utilitzant un metallenguatge específic i elaborar una interpretació personal establint vincles argumentats amb altres obres i altres experiències artístiques i culturals.\n8.1: Explicar i argumentar la interpretació de les obres llegides mitjançant l’anàlisi de les relacions internes dels seus elements constitutius amb el sentit de l’obra i de les relacions externes del text amb el seu context sociohistòric i amb la tradició literària, utilitzant un metallenguatge específic i incorporant juís de valor vinculats a l’apreciació estètica de les obres.\n8.2: Desenrotllar projectes d’investigació que es concreten en una exposició oral, un assaig o una presentació multimodal, establint vincles argumentats entre els clàssics de la literatura en les dos llengües oficials objecte de lectura guiada i altres textos i manifestacions artístiques clàssiques o contemporànies, en funció de temes, tòpics, estructures, llenguatge, recursos expressius i valors ètics i estètics, i explicitant la implicació i la resposta personal del lector en la lectura.\n8.3: Crear textos personals o col·lectius amb intenció literària i consciència d’estil, en diferents suports i amb ajuda d’altres llenguatges artístics i audiovisuals, a partir de la lectura d’obres o fragments significatius en els quals s’empren les convencions formals dels diversos gèneres i estils literaris.\n9.1: Revisar els propis textos i fer propostes de millora argumentant els canvis a partir de la reflexió metalingüística i interlingüística i utilitzant un metallenguatge específic, i identificar i esmenar problemes de comprensió lectora utilitzant els coneixements explícits sobre la llengua i el seu ús.\n9.2: Explicar i argumentar la interrelació entre el propòsit comunicatiu i les eleccions lingüístiques de l’emissor, així com els seus efectes en el receptor, utilitzant el coneixement explícit de la llengua i un metallenguatge específic.\n9.3: Elaborar i presentar els resultats de xicotets projectes d’investigació sobre aspectes rellevants del funcionament de la llengua, formulant hipòtesis i establint generalitzacions, utilitzant els conceptes i la terminologia lingüística adequada i consultant de manera autònoma diccionaris, manuals i gramàtiques.\n10.1: Identificar i bandejar els usos discriminatoris de la llengua, els abusos de poder a través de la paraula i els usos manipuladors del llenguatge a partir de la reflexió i l’anàlisi dels elements lingüístics, textuals i discursius utilitzats, així com dels elements no verbals que regixen la comunicació entre les persones.\n10.2: Utilitzar estratègies per a la resolució dialogada dels conflictes i la busca de consensos tant en l’àmbit personal com educatiu i social.\n\nPrepara 10 exercicis variats sobre el material, amb un exercici de cada tipus com a mínim.\n\nMATERIAL\n<<<\nLes Bases per a la unificació de l'ortografia valenciana, Normes de Castelló o Normes del 32, són un total de 34 regles ortogràfiques aprovades i ratificades l'any 1932 a Castelló de la Plana per destacades entitats i personalitats del món cultural i polític del País Valencià, amb la idea d'adoptar «un sistema ortogràfic unitari» per al valencià.\nDe l'acord pres a Castelló de la Plana destaquen dos aspectes: el primer, que el model ortogràfic adoptat seguia l'usat pels principals escriptors de la Renaixença valenciana, com ara Teodor Llorente Olivares, i també l'aprovat a Catalunya el 1913 per l'Institut d'Estudis Catalans (IEC) i que també feien servir a les Illes Balears; el segon, l'elevat grau de conformitat amb què van ser aprovades les normes ortogràfiques, atès que la pràctica totalitat d'escriptors valencians del moment, les més significatives entitats culturals i els principals periòdics i setmanaris les van emprar sense qüestionar la seua validesa, en ser conscients que l'augment de l'ús del valencià propiciat pels nous aires de llibertat portada per la Segona República feia imprescindible aquest acord.\nHistòria\nEls precedents\nL'aprovació de les Normes ortogràfiques de l'IEC el 1913 tingué una significativa repercussió entre els escriptors i les institucions valencianes de l'època. De fet, poc després, amb un plantejament semblant, Lo Rat Penat va aprovar les anomenades Normes de 1914, elaborades pel franciscà Lluís Fullana i Mira, que foren divulgades en obres com Gramàtica Valenciana (1915) o el Vocabulari ortogràfic valencià-castellà (1921), ambdues de Fullana. Aquesta normativa, però, no fou acceptada per la major part d'escriptors i publicacions valencianes perquè s'allunyaven excessivament de les aprovades per l'IEC, que preferien emprar les normes fabrianes adaptades a la realitat valenciana.\nAmb posterioritat, el 1930, la finalització de la dictadura de Primo de Rivera suscità a València i a tot l'Estat espanyol el naixement d'unes expectatives de canvi polític i cultural que possibilitaven un major ús de la llengua a tots els nivells. És en aquest context que s'hi publicà el llibre La llengua valenciana. Notes per al seu estudi i conreu, de Lluís Revest i Corzo, i que la revista Taula de Lletres Valencianes, dirigida per Adolf Pizcueta, publicà l'editorial «Als escriptors valencians i a les publicacions valencianes», que es consideren l'iniciador de l'etapa final del procés de codificació idiomàtica al País Valencià. El propòsit era, com afirma el manifest, «l'establiment d'unes normes fixes que deixen fora del gust o del caprici personal les formes gràfiques del valencià», és a dir, que els escriptors valencians adoptaren unes solucions ortogràfiques consensuades: «per a arribar a la unificació ortogràfica no veiem més que un camí. No és el de les autoritats, que ja està vist que ningú no reconeix, ni el de la imposició, sinó el de l'acord».\nLa proposta de «Taula» va tenir una resposta immediata, i van ser diverses les publicacions i els autors que es van adherir a la iniciativa com ara les revistes Acció Valenciana, Avant o el Boletín de la Sociedad Castellonense de Cultura, l'editorial L'Estel, els periòdics Las Provincias i Diario de Valencia, i els escriptors Teodor Llorente i Falcó, Francesc Caballero i Muñoz i Salvador Guinot Vilar, entre d'altres. Malgrat les respostes positives, les diverses posicions exposades de defensa de la normativa fabriana, per una part, i la indiferència amb què fou acollida la proposta per institucions com Lo Rat Penat, impulsaren els promotors a ajornar indefinidament la iniciativa. Segurament, l'ambient polític de 1931 –eleccions municipals, proclamació de la II República– aconsellava deixar madurar la idea per tal d'obtenir un major consens.\nSerà a les darreries de 1931 quan es reprèn la iniciativa de «Taula», ara de la mà de la Societat Castellonenca de Cultura, entitat paradoxalment molt crítica amb el procés, perquè optava per l'aplicació directa de les normes de l'IEC, que publicà al seu butlletí una nova crida, anunciant l'elaboració d'unes «normes ortogràfiques provisionals». El fet que aquesta nova i contundent crida es fes des de Castelló, i des d'una entitat tan prestigiosa culturalment, responia a un plantejament tàctic, elaborat conjuntament per Adolf Pizcueta i Gaetà Huguet, els entusiastes impulsors de la iniciativa, que consideraven que a la ciutat de València les postures divergents entre els sectors valencianistes no farien sinó entrebancar el procés, i que la Castellonenca «sempre imposarà més respecte i juntarà més voluntats». Altrament, també s'ha d'assenyalar que el març de 1932 apareixia a València el setmanari El Camí que jugarà un paper important en tot el procés.\nLa gestació de l'acord\nL'octubre de 1932, Gaetà Huguet proposà a la Societat Castellonenca de Cultura la redacció d'unes normes ortogràfiques. L'encàrrec el rebé d'Adolf Pizcueta, amb la convivència d'altres escriptors agrupats al voltant d'El Camí. A partir d'aquell moment les reunions es van succeir amb rapidesa i amb bastanta discreció, sense transcendir als àmbits escrits. El 15 d'octubre es reuní la Junta de la Castellonenca que decidí que Lluís Revest s'ocuparia de la redacció de les normes. Per altra banda, Carles Salvador fou convidat a participar en la redacció, i a preparar un vocabulari ortogràfic ajustat a les futures normes. Poc després, el dissabte 12 de novembre, a la seu de la Castellonenca, tingué lloc la reunió on Revest presentà els seus resultats que foren aprovats sense més problemes, ja que, segons Huguet, la idea era buscar «l'adhesió de tots o de quasi tots els escriptors».\nPosteriorment, a principis de desembre, un reduït nombre de representants d'entitats culturals i publicacions valencianes es reunien per aprovar definitivament la normativa adoptada per la Castellonenca. A la històrica reunió tingué lloc a Castelló el divendres 2 de desembre de 1932 a la Casa Matutano, al carrer dels Cavallers, hi participaren Salvador Carreres Zacarés, del Centre de Cultura Valenciana, Joaquim Reig i Rodríguez, d'El Camí, Emili Gómez i Nadal, de l'Agrupació Valencianista Republicana, Adolf Pizcueta, de L'Estel, i Gaetà Huguet, Lluís Revest, Salvador Guinot i Àngel Sánchez Gozalbo, de la Societat Castellonenca de Cultura. S'ha de dir, que les Normes aprovades a Castelló, si bé deixaven de banda l'espinós tema del nom de la llengua, suposaven l'acceptació de la normativa fabriana adaptada a la realitat valenciana.\nUna vegada aconseguit l'acord, es tractava de recollir el màxim d'adhesions d'entitats, publicacions i personalitats del món cultural valencià. Els fulls on s'estampaven les signatures s'encapçalaven amb el text «Acceptem les Bases ortogràfiques i el Vocabulari que integra este quadern», i la data simbòlica elegida fou la del 21 de desembre de 1932. Aquest text és el conservat actualment a la Biblioteca Valenciana Nicolau Primitiu, i fou elaborat per Lluís Revest. Ara bé, la redacció definitiva de les Normes, tal com es publicaren al Vocabulari Ortogràfic, fou obra de Lluís Revest i Carles Salvador, i no estigué enllestida fins al febrer de 1933.\nEls signataris\nEl setmanari El Camí publicà, en el núm. 53 (11 de març de 1933), la relació de les entitats i personalitats que havien signat les Normes, on apareixien un total de 14 entitats i 47 persones, gairebé totes aquelles que en aquell moment escrivien en valencià i, fins i tot, algunes que mai no n'escriurien ni una línia.\nLes entitats\nSocietat Castellonenca de Cultura, Centre de Cultura Valenciana, Seminari de Filologia de la Universitat de València, Lo Rat Penat, Unió Valencianista, Agrupació Valencianista Republicana, Centre d'Actuació Valencianista, Agrupació Valencianista Escolar, Centre Valencianista d'Alcoi, Centre Valencianista de Bocairent, Centre Valencianista de Cocentaina, Joventut Valencianista Republicana de Manises, L'Estel, El Camí.\nLes persones\nLluís Fullana Mira, Lluís Revest i Corzo, Lluís Cebrián Mezquita, Josep Sanchis Sivera, Salvador Carreres Zacarés, Francesc Martínez i Martínez, Bernat Ortín Benedito, Salvador Guinot Vilar, Nicolau-Primitiu Gómez i Serrano, Àngel Sánchez Gozalbo, Eduard López-Chávarri, Gaietà Huguet i Segarra, Teodor Llorente Falcó, Eduard Martínez Ferrando, Leopold Trènor i Palavicino, Lluís Cebrián Ibor, Josep Pascual Tirado, Carles Salvador i Gimeno, Llorens Sorlí i Ballester, Ignasi Villalonga i Villalba, Constantí Gómez Salvador, Ramon Huguet i Segarra, Francesc Almela i Vives, Joan Baptista Porcar i Ripollès, Joaquim Reig i Rodríguez, Miquel Martí Esteve, Emili Gómez Nadal, Maximilià Alloza Vidal, Emili Calduch Font, Enric Navarro i Borràs, Enric Soler i Godes, Francesc Caballero i Muñoz, Maximilià Thous Orts, Honori Garcia i Garcia, Adolf Pizcueta i Alfonso, Miquel Peña Masip, Lluís Sales Boli, Maximilià Thous i Llorens, Joan Simón i Matutano, Enric Duran i Tortajada, Felip Mateu i Llopis, Francesc Alcayde Vilar, Pasqual Asins i Lerma, Francesc Carreres de Calatayud, Manuel Sanchis Guarner, Antoni Igual Úbeda i Ferran Escrivà i Cantos.\nPosteriorment, en les diverses edicions de les Normes d'aquell mateix any, s'afegiren a la llista cinc noms més, amb una total de 52 signataris: Francesc Figueras i Pacheco, Joan Beneyto i Pérez, Angelí Castanyer i Fons, Emili Cebrián Navarro i Francesc Bosch Morata.\nAls noms apareguts en la relació difosa per les diferents publicacions al llarg de l'any 1933, s'hi han d'afegir els de la Junta de Govern de Lo Rat Penat, com ha posat de manifest Vicent Pitarch, que signaren en un únic full, i que, per causes que desconeixem, s'ometeren de la llista definitiva, que només inclou el nom de Nicolau-Primitiu Gómez, president de l'entitat valencianista, cosa que no passà, per exemple, amb els signants en representació del Centre de Cultura Valenciana, que hi figuren tots. Aquests noms són els següents: Emili Baró Bori, Manuel Cervera, Francesc Garcia Gascón, Josep Gasch Juan, Ferran Prosper Lana, Vicent Sanchis Sugráñez, Ricard Sanmartín i Bargues, Manuel Tetuà Cases i Emili Vilella Garcia.\nLa difusió de les Normes de Castelló\nLes Normes Ortogràfiques de Castelló van aparéixer publicades en les més prestigioses publicacions valencianes del moment.\nLa revista Anales del Centro de Cultura Valenciana donà notícia, de forma immediata, de la reunió de Castelló i de l'acord ortogràfic al número d'octubre-desembre de 1932 amb una simple nota:\nAl número següent, corresponent a gener-març de 1933 (núm. 15, pàg. 44-49), apareixien les «Normes ortogràfiques unificadores», que era la reproducció completa de la Declaració i les Bases publicades al Vocabulari Ortogràfic de Carles Salvador, tot i que no adjuntaven la llista d'entitats i personalitats signants.\nTambé es publicaran les Normes al Boletín de la Sociedad Castellonense de Cultura (quadern III del volum XIV, pàg. 273-280), al volum corresponent als mesos de maig-juny de 1933, i van precedides d'una nota que informa de la seua aprovació. En aquest cas, el text és encapçalat per la frase «Bases d'unificació», i presenta una modificació respecte al text publicat al Vocabulari i a Anales: els dos darrers paràgrafs de la Declaració, on es fa referència a la publicació de l'obra de Carles Salvador, han estat suprimits. En canvi, però, s'afegeix un fragment al final de la Declaració que només aparegué en la revista castellonenca:\nA l'Almanaque de Las Provincias para 1934 (pàg. 405-409) també es publicaran les Normes, ara sota el títol de «Normes d'ortografia valenciana, per les entitats valencianistes de l'antic regne». En aquest cas, només es reproduiran les Bases però no apareixerà la Declaració ni la relació de les entitats i persones signants.\n\n>>>"
+  },
+  "cru": [
+    {
+      "exercicis": [
+        {
+          "tipus": "test",
+          "criteri": "4.1",
+          "enunciat": "Per què la iniciativa d'elaborar les normes ortogràfiques es va reprendre des de la Societat Castellonenca de Cultura i no des de la ciutat de València?",
+          "opcions": [
+            "Perquè a València hi havia postures divergents que podien entrebancar el procés.",
+            "Perquè la Segona República va prohibir les reunions culturals a la ciutat de València.",
+            "Perquè Lluís Fullana va exigir que se signaren a Castelló de la Plana.",
+            "Perquè el setmanari El Camí tenia la seua seu principal a la Casa Matutano de Castelló."
+          ],
+          "opcio_correcta": 0,
+          "vertader": null,
+          "respostes": null,
+          "parelles": null,
+          "retroalimentacio": "Adolf Pizcueta i Gaetà Huguet consideraven que les postures divergents a València dificultarien l'acord i que l'entitat de Castelló imposaria més respecte."
+        },
+        {
+          "tipus": "vertader_fals",
+          "criteri": "4.1",
+          "enunciat": "Les Normes de 1914, elaborades per Lluís Fullana i aprovades per Lo Rat Penat, van ser acceptades per la major part d'escriptors perquè s'acostaven molt a les de l'Institut d'Estudis Catalans.",
+          "opcions": null,
+          "opcio_correcta": null,
+          "vertader": false,
+          "respostes": null,
+          "parelles": null,
+          "retroalimentacio": "La major part d'escriptors no les van acceptar precisament perquè s'allunyaven excessivament de les normes aprovades per l'IEC."
+        },
+        {
+          "tipus": "resposta_curta",
+          "criteri": "4.1",
+          "enunciat": "Quantes regles ortogràfiques formen les Normes de Castelló aprovades l'any 1932?",
+          "opcions": null,
+          "opcio_correcta": null,
+          "vertader": null,
+          "respostes": [
+            "34",
+            "trenta-quatre",
+            "34 regles",
+            "trenta-quatre regles"
+          ],
+          "parelles": null,
+          "retroalimentacio": "El text indica clarament que les Normes de Castelló són un total de 34 regles ortogràfiques."
+        },
+        {
+          "tipus": "emparellar",
+          "criteri": "4.1",
+          "enunciat": "Emparella cada personalitat amb el paper que va tindre en el procés de codificació ortogràfica:",
+          "opcions": null,
+          "opcio_correcta": null,
+          "vertader": null,
+          "respostes": null,
+          "parelles": [
+            {
+              "esquerra": "Lluís Revest",
+              "dreta": "Redactor de les normes ortogràfiques de 1932"
+            },
+            {
+              "esquerra": "Carles Salvador",
+              "dreta": "Preparador del vocabulari ortogràfic"
+            },
+            {
+              "esquerra": "Lluís Fullana",
+              "dreta": "Creador de les Normes de 1914"
+            },
+            {
+              "esquerra": "Adolf Pizcueta",
+              "dreta": "Director de la revista Taula de Lletres Valencianes"
+            }
+          ],
+          "retroalimentacio": "Cada personalitat va exercir un paper clau: Revest va redactar les normes, Salvador va fer el vocabulari, Fullana va crear les normes prèvies de 1914 i Pizcueta dirigia la revista Taula."
+        },
+        {
+          "tipus": "omplir_buits",
+          "criteri": "4.1",
+          "enunciat": "La històrica reunió per a aprovar definitivament la normativa va tindre lloc a Castelló el divendres 2 de desembre de 1932 a la Casa ___, situada al carrer dels ___.",
+          "opcions": null,
+          "opcio_correcta": null,
+          "vertader": null,
+          "respostes": [
+            "Matutano",
+            "Cavallers"
+          ],
+          "parelles": null,
+          "retroalimentacio": "La reunió definitiva es va celebrar a la Casa Matutano, al carrer dels Cavallers de Castelló."
+        },
+        {
+          "tipus": "test",
+          "criteri": "1.1",
+          "enunciat": "Quin model ortogràfic van adoptar les Normes de Castelló?",
+          "opcions": [
+            "Un model totalment nou i independent de la resta de territoris.",
+            "El model usat pels escriptors de la Renaixença valenciana i l'aprovat per l'IEC el 1913.",
+            "Exclusivament les normes de Lluís Fullana de 1914 sense cap modificació.",
+            "Un model basat únicament en la fonètica del valencià parlat a la ciutat de València."
+          ],
+          "opcio_correcta": 1,
+          "vertader": null,
+          "respostes": null,
+          "parelles": null,
+          "retroalimentacio": "El model seguia l'usat pels escriptors de la Renaixença, com Teodor Llorente, i l'aprovat a Catalunya el 1913 per l'IEC, adaptat a la realitat valenciana."
+        },
+        {
+          "tipus": "vertader_fals",
+          "criteri": "4.1",
+          "enunciat": "Les Normes aprovades a Castelló van resoldre definitivament l'espinós tema del nom de la llengua.",
+          "opcions": null,
+          "opcio_correcta": null,
+          "vertader": false,
+          "respostes": null,
+          "parelles": null,
+          "retroalimentacio": "El text afirma explícitament que les Normes aprovades a Castelló «deixaven de banda l'espinós tema del nom de la llengua»."
+        },
+        {
+          "tipus": "resposta_curta",
+          "criteri": "4.1",
+          "enunciat": "Quina data simbòlica es va elegir per a encapçalar els fulls on s'estampaven les signatures d'adhesió a les Normes?",
+          "opcions": null,
+          "opcio_correcta": null,
+          "vertader": null,
+          "respostes": [
+            "21 de desembre de 1932",
+            "21 de desembre del 1932",
+            "21/12/1932"
+          ],
+          "parelles": null,
+          "retroalimentacio": "La data simbòlica elegida per a recollir les signatures va ser el 21 de desembre de 1932."
+        },
+        {
+          "tipus": "emparellar",
+          "criteri": "4.1",
+          "enunciat": "Emparella cada publicació amb la manera com va difondre les Normes de Castelló:",
+          "opcions": null,
+          "opcio_correcta": null,
+          "vertader": null,
+          "respostes": null,
+          "parelles": [
+            {
+              "esquerra": "Anales del Centro de Cultura Valenciana",
+              "dreta": "Va publicar les Normes sense la llista d'entitats i personalitats signants."
+            },
+            {
+              "esquerra": "Boletín de la Sociedad Castellonense de Cultura",
+              "dreta": "Va suprimir els dos darrers paràgrafs de la Declaració i hi va afegir un fragment final."
+            },
+            {
+              "esquerra": "Almanaque de Las Provincias",
+              "dreta": "Va reproduir només les Bases sota el títol «Normes d'ortografia valenciana...»."
+            },
+            {
+              "esquerra": "El Camí",
+              "dreta": "Va publicar la relació de les entitats i personalitats que havien signat les Normes."
+            }
+          ],
+          "retroalimentacio": "Cada publicació va difondre l'acord amb xicotetes variacions en el format o en el contingut que acompanyava les Bases."
+        },
+        {
+          "tipus": "omplir_buits",
+          "criteri": "1.1",
+          "enunciat": "L'augment de l'ús del valencià va ser propiciat pels nous aires de llibertat que va portar la Segona ___, fet que feia imprescindible arribar a un ___ ortogràfic.",
+          "opcions": null,
+          "opcio_correcta": null,
+          "vertader": null,
+          "respostes": [
+            "República",
+            "acord"
+          ],
+          "parelles": null,
+          "retroalimentacio": "El clima polític de la Segona República afavoria l'ús de la llengua i feia necessari un acord ortogràfic unitari."
+        }
+      ]
+    }
+  ],
+  "exercicis": [
+    {
+      "tipus": "test",
+      "criteri": "4.1",
+      "enunciat": "Per què la iniciativa d'elaborar les normes ortogràfiques es va reprendre des de la Societat Castellonenca de Cultura i no des de la ciutat de València?",
+      "retroalimentacio": "Adolf Pizcueta i Gaetà Huguet consideraven que les postures divergents a València dificultarien l'acord i que l'entitat de Castelló imposaria més respecte.",
+      "opcions": [
+        "Perquè a València hi havia postures divergents que podien entrebancar el procés.",
+        "Perquè la Segona República va prohibir les reunions culturals a la ciutat de València.",
+        "Perquè Lluís Fullana va exigir que se signaren a Castelló de la Plana.",
+        "Perquè el setmanari El Camí tenia la seua seu principal a la Casa Matutano de Castelló."
+      ],
+      "solucio": {
+        "correcta": 0
+      }
+    },
+    {
+      "tipus": "vertader_fals",
+      "criteri": "4.1",
+      "enunciat": "Les Normes de 1914, elaborades per Lluís Fullana i aprovades per Lo Rat Penat, van ser acceptades per la major part d'escriptors perquè s'acostaven molt a les de l'Institut d'Estudis Catalans.",
+      "retroalimentacio": "La major part d'escriptors no les van acceptar precisament perquè s'allunyaven excessivament de les normes aprovades per l'IEC.",
+      "opcions": null,
+      "solucio": {
+        "valor": false
+      }
+    },
+    {
+      "tipus": "resposta_curta",
+      "criteri": "4.1",
+      "enunciat": "Quantes regles ortogràfiques formen les Normes de Castelló aprovades l'any 1932?",
+      "retroalimentacio": "El text indica clarament que les Normes de Castelló són un total de 34 regles ortogràfiques.",
+      "opcions": null,
+      "solucio": {
+        "respostes": [
+          "34",
+          "trenta-quatre",
+          "34 regles",
+          "trenta-quatre regles"
+        ]
+      }
+    },
+    {
+      "tipus": "emparellar",
+      "criteri": "4.1",
+      "enunciat": "Emparella cada personalitat amb el paper que va tindre en el procés de codificació ortogràfica:",
+      "retroalimentacio": "Cada personalitat va exercir un paper clau: Revest va redactar les normes, Salvador va fer el vocabulari, Fullana va crear les normes prèvies de 1914 i Pizcueta dirigia la revista Taula.",
+      "opcions": null,
+      "solucio": {
+        "parelles": [
+          {
+            "esquerra": "Lluís Revest",
+            "dreta": "Redactor de les normes ortogràfiques de 1932"
+          },
+          {
+            "esquerra": "Carles Salvador",
+            "dreta": "Preparador del vocabulari ortogràfic"
+          },
+          {
+            "esquerra": "Lluís Fullana",
+            "dreta": "Creador de les Normes de 1914"
+          },
+          {
+            "esquerra": "Adolf Pizcueta",
+            "dreta": "Director de la revista Taula de Lletres Valencianes"
+          }
+        ]
+      }
+    },
+    {
+      "tipus": "omplir_buits",
+      "criteri": "4.1",
+      "enunciat": "La històrica reunió per a aprovar definitivament la normativa va tindre lloc a Castelló el divendres 2 de desembre de 1932 a la Casa ___, situada al carrer dels ___.",
+      "retroalimentacio": "La reunió definitiva es va celebrar a la Casa Matutano, al carrer dels Cavallers de Castelló.",
+      "opcions": null,
+      "solucio": {
+        "buits": [
+          "Matutano",
+          "Cavallers"
+        ]
+      }
+    },
+    {
+      "tipus": "test",
+      "criteri": "1.1",
+      "enunciat": "Quin model ortogràfic van adoptar les Normes de Castelló?",
+      "retroalimentacio": "El model seguia l'usat pels escriptors de la Renaixença, com Teodor Llorente, i l'aprovat a Catalunya el 1913 per l'IEC, adaptat a la realitat valenciana.",
+      "opcions": [
+        "Un model totalment nou i independent de la resta de territoris.",
+        "El model usat pels escriptors de la Renaixença valenciana i l'aprovat per l'IEC el 1913.",
+        "Exclusivament les normes de Lluís Fullana de 1914 sense cap modificació.",
+        "Un model basat únicament en la fonètica del valencià parlat a la ciutat de València."
+      ],
+      "solucio": {
+        "correcta": 1
+      }
+    },
+    {
+      "tipus": "vertader_fals",
+      "criteri": "4.1",
+      "enunciat": "Les Normes aprovades a Castelló van resoldre definitivament l'espinós tema del nom de la llengua.",
+      "retroalimentacio": "El text afirma explícitament que les Normes aprovades a Castelló «deixaven de banda l'espinós tema del nom de la llengua».",
+      "opcions": null,
+      "solucio": {
+        "valor": false
+      }
+    },
+    {
+      "tipus": "resposta_curta",
+      "criteri": "4.1",
+      "enunciat": "Quina data simbòlica es va elegir per a encapçalar els fulls on s'estampaven les signatures d'adhesió a les Normes?",
+      "retroalimentacio": "La data simbòlica elegida per a recollir les signatures va ser el 21 de desembre de 1932.",
+      "opcions": null,
+      "solucio": {
+        "respostes": [
+          "21 de desembre de 1932",
+          "21 de desembre del 1932",
+          "21/12/1932"
+        ]
+      }
+    },
+    {
+      "tipus": "emparellar",
+      "criteri": "4.1",
+      "enunciat": "Emparella cada publicació amb la manera com va difondre les Normes de Castelló:",
+      "retroalimentacio": "Cada publicació va difondre l'acord amb xicotetes variacions en el format o en el contingut que acompanyava les Bases.",
+      "opcions": null,
+      "solucio": {
+        "parelles": [
+          {
+            "esquerra": "Anales del Centro de Cultura Valenciana",
+            "dreta": "Va publicar les Normes sense la llista d'entitats i personalitats signants."
+          },
+          {
+            "esquerra": "Boletín de la Sociedad Castellonense de Cultura",
+            "dreta": "Va suprimir els dos darrers paràgrafs de la Declaració i hi va afegir un fragment final."
+          },
+          {
+            "esquerra": "Almanaque de Las Provincias",
+            "dreta": "Va reproduir només les Bases sota el títol «Normes d'ortografia valenciana...»."
+          },
+          {
+            "esquerra": "El Camí",
+            "dreta": "Va publicar la relació de les entitats i personalitats que havien signat les Normes."
+          }
+        ]
+      }
+    },
+    {
+      "tipus": "omplir_buits",
+      "criteri": "1.1",
+      "enunciat": "L'augment de l'ús del valencià va ser propiciat pels nous aires de llibertat que va portar la Segona ___, fet que feia imprescindible arribar a un ___ ortogràfic.",
+      "retroalimentacio": "El clima polític de la Segona República afavoria l'ús de la llengua i feia necessari un acord ortogràfic unitari.",
+      "opcions": null,
+      "solucio": {
+        "buits": [
+          "República",
+          "acord"
+        ]
+      }
+    }
+  ],
+  "valids": 10,
+  "descartats": 0,
+  "correccions": [],
+  "tokens": {
+    "entrada": 6532,
+    "eixida": 2333,
+    "raonament": 2817
+  },
+  "costUsd": 0.074864,
+  "crides": [
+    {
+      "model": "gemini-3.1-pro-preview",
+      "ok": true,
+      "inici": "2026-12-03T19:42:00.981Z",
+      "ms": 29280,
+      "entrada": 6532,
+      "eixida": 2333,
+      "raonament": 2817,
+      "cache": 0,
+      "costUsd": 0.074864
+    }
+  ],
+  "ms": 29281
+}

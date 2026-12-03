@@ -1,0 +1,362 @@
+{
+  "model": "gemini-3.1-pro-preview",
+  "tema": "1-eso1-faula.txt",
+  "curs": "1ESO",
+  "tram": "ESO-1-2",
+  "data": "2026-12-03T19:41:31.710Z",
+  "prompt": {
+    "sistema": "Eres professor o professora de Valencià: Llengua i Literatura en un institut valencià. Prepares exercicis d'avaluació a partir del material de classe que t'han passat.\n\nLLENGUA\nEscriu en valencià normatiu de l'Acadèmia Valenciana de la Llengua (AVL), amb les formes pròpies del valencià que s'usen a les aules:\n- Demostratius: este, esta, estos, estes; eixe, eixa, eixos, eixes; aquell, aquella. Mai «aquest» ni «aqueix».\n- Possessius: meu, meua, meus, meues; teu, teua; seu, seua, seues. Mai «meva», «teva» ni «seva».\n- Verbs: eixir (no «sortir»), tindre, vindre, mantindre, obtindre (no «tenir» ni «venir»).\n- Present d'indicatiu: primera persona en -e (parle, pense, cante) i verbs incoatius en -isc, -ix, -ixen (servisc, servix, servixen; patix, oferix, definix, sorgix, complix, seguix). Els acabats en -uir porten dièresi: produïx, construïx, contribuïx, distribuïx, influïx, substituïx. «Llegir» fa llig, lliges, lligen.\n- Subjuntiu: present en -e/-a (parle, pense; tinga, vinga) i imperfet en -ra (parlara, tinguera).\n- Accent tancat on el valencià el porta: també, café, anglés, francés, interés, conéixer, aparéixer, cinqué.\n- Davant d'un infinitiu que expressa finalitat, «per a»: per a resoldre, per a tornar. «Per» + infinitiu només quan expressa causa.\n- El complement directe no porta «a»: «el text anomena la variant baixa…», no «anomena a la variant baixa…».\n- Sense gerundis de posterioritat: «va escriure el llibre i el va publicar», no «va escriure el llibre, publicant-lo».\n- Concordança de gènere i nombre en tots els adjectius i participis.\n- Sense castellanismes ni formes del català central quan el valencià en té una de pròpia.\n\nEXERCICIS\n- Basa't només en el material. No afiges continguts que no hi apareguen.\n- Cada exercici ha de tindre una sola solució correcta i inequívoca. En emparellar, cada element de l'esquerra només pot anar amb un de la dreta.\n- No afirmes en l'enunciat res que el material no diga: cap premissa falsa.\n- Adapta el nivell, la llargària i el vocabulari al curs.\n- Escriu els exercicis en valencià encara que el material estiga en castellà.\n- Criteri: posa el codi del criteri d'avaluació de la llista que avalua el que ha de fer l'alumnat per a respondre (comprendre una informació del text, interpretar-la, reconéixer els trets d'un gènere o d'una època, reflexionar sobre la llengua…), no el tema del text. Una pregunta sobre una dada que el text diu explícitament (un nom, una data, una obra) avalua la comprensió lectora, encara que la dada siga literària o històrica. No poses criteris de producció escrita o oral, de cerca en fonts digitals o de prejudicis lingüístics si l'exercici no ho fa fer. Si cap no hi encaixa de veritat, posa SENSE_CRITERI. No inventes codis.\n- Retroalimentació: una o dues frases que expliquen per què la resposta és la correcta.\n\nFORMAT DE CADA TIPUS\n- Tots els camps són obligatoris; els que no toquen al tipus de l'exercici van a null.\n- test: quatre opcions en «opcions», una sola correcta; «opcio_correcta» és la seua posició, començant per 0, i no pot faltar. Les opcions incorrectes han de ser plausibles.\n- vertader_fals: una afirmació clara; «vertader» és true o false.\n- resposta_curta: una pregunta que es respon amb una paraula o poques; en «respostes», totes les formes acceptables.\n- emparellar: de 3 a 6 parelles en «parelles», amb «esquerra» i «dreta».\n- omplir_buits: un text amb un o més buits marcats amb ___ (tres guions baixos); en «respostes», la paraula de cada buit, en el mateix ordre.",
+    "prompt": "Curs: 1r d'ESO.\n\nCriteris d'avaluació del curs (codi: text):\n1.1: Identificar i valorar les llengües d’Espanya i del món, i les varietats lingüístiques de les dues llengües oficials de la Comunitat Valenciana, identificant nocions bàsiques de les llengües i contrastant algunes característiques en discursos orals, escrits i multimodals.\n1.2: Mostrar interés per l’ús del valencià en les diferents situacions comunicatives de l’àmbit personal, social i educatiu, i valorar la seua importància com a llengua pròpia del territori.\n1.3: Mostrar interés i respecte per les varietats lingüístiques, contrastant algunes de les seues característiques en diferents contextos d’ús i identificant expressions d’ús habitual i menys habitual.\n1.4: Identificar prejudicis i estereotips lingüístics a partir de l’observació de la diversitat lingüística de l’entorn, amb una actitud de respecte i valoració de la riquesa cultural, lingüística i dialectal.\n1.5: Reflexionar i exemplificar, amb certa autonomia, aspectes del funcionament de les llengües, a partir de l’observació, la comparació entre aquestes i la manipulació de paraules, oracions i textos de distintes llengües, fent ús del metallenguatge.\n2.1: Escoltar de manera activa, interpretar i valorar, amb progressiva autonomia, textos orals i multimodals de gèneres, tipologies i registres diferents, propis de l’àmbit personal, social i educatiu, reflexionant sobre el contingut i la forma, i avaluant-ne la qualitat i la fiabilitat, així com la idoneïtat del canal utilitzat.\n2.2: Interpretar el sentit global i les idees principals i secundàries de textos orals i multimodals de coneixements ajustats a diferents àmbits del coneixement.\n2.3: Extraure i interpretar informació (explícita i implícita) dels textos orals i multimodals, i dels elements no verbals, i valorar el propòsit del text i la intenció de l’emissor.\n3.1: Llegir, interpretar i valorar, amb progressiva autonomia, textos escrits i multimodals de gèneres, tipologies i registres diferents propis de l’àmbit personal, social i educatiu, per mitjà de l’anàlisi dels elements formals i de contingut propis del nivell educatiu, i avaluant-ne la qualitat i fiabilitat, així com la idoneïtat del canal utilitzat i l’eficàcia dels procediments comunicatius emprats.\n3.2: Aplicar, amb progressiva autonomia, tot tipus d’estratègies per a comprendre el sentit global i la informació específica, distingir les idees principals de les secundàries, obtindre informació literal, interpretar informació explícita i implícita i valorar el propòsit de diferents textos i la intenció de l’emissor.\n3.3: Identificar les tipologies textuals i els gèneres discursius, i reconéixer l’estructura i algunes de les característiques lingüístiques específiques de cada tipus de text.\n3.4: Localitzar, seleccionar i contrastar informació procedent de diferents fonts, avaluant-ne la fiabilitat i pertinença, en diferents textos multimodals en mitjans digitals, amb progressiva autonomia, de l’àmbit personal, social i educatiu.\n3.5: Aplicar, amb progressiva autonomia, tot tipus d’estratègies per a la cerca, selecció, gestió i edició de la informació, en diferents textos multimodals, per a ampliar coneixements de manera responsable, contrastar la informació de fonts de caràcter general, atenent el context i la intenció comunicativa, i utilitzar-la citant-ne les fonts.\n4.1: Produir, amb progressiva autonomia, discursos orals sobre diferents àmbits del coneixement, ajustats a la situació comunicativa i als gèneres discursius de l’àmbit personal, social i educatiu, amb adequació i coherència, fent ús de connectors i aportant el seu propi punt de vista.\n4.2: Produir discursos orals amb una pronunciació correcta i una entonació adequada, utilitzant els elements prosòdics i els recursos no verbals adequats que reforcen el discurs i utilitzant diferents suports audiovisuals.\n4.3: Efectuar produccions orals amb un registre estàndard, un llenguatge no discriminatori i un vocabulari precís i ajustat a la norma, mostrant un bon domini lingüístic i morfosintàctic i reflexionant sobre la llengua i el seu ús.\n4.4: Seleccionar i contrastar informació procedent de diferents fonts, de manera progressivament autònoma, sobre temes de l’àmbit personal, social i educatiu, avaluant-ne la fiabilitat, i compartir oralment els resultats adoptant un punt de vista personal i respectuós amb la propietat intel·lectual.\n5.1: Produir, amb progressiva autonomia, textos escrits i multimodals de gèneres discursius de l’àmbit personal, social i educatiu que responguen a la situació comunicativa amb adequació, coherència, cohesió i correcció, utilitzant elements de cohesió variats.\n5.2: Utilitzar un llenguatge no discriminatori i detectar, de manera progressivament autònoma, els possibles usos manipuladors de la llengua durant el procés de composició escrita.\n5.3: Utilitzar, durant el procés d’escriptura, de manera reflexiva i amb ajuda puntual del professorat, i incorporant progressivament metallenguatge, els coneixements lingüístics, textuals i discursius necessaris en la situació d’aprenentatge.\n5.4: Planificar, textualitzar, revisar i editar, amb progressiva autonomia, durant el procés d’escriptura, mitjançant estratègies gradualment complexes.\n6.1: Interactuar oralment, amb progressiva autonomia, sobre coneixements ajustats a la situació comunicativa de l’àmbit personal, social i educatiu, per mitjà de diferents suports, aplicant l’escolta activa i utilitzant un vocabulari precís i no discriminatori, la cortesia lingüística, l’etiqueta digital i els recursos no verbals que faciliten la construcció d’un discurs consensuat.\n6.2: Identificar i rebutjar, amb ajuda puntual, els usos discriminatoris i manipuladors de la llengua, a partir de la reflexió i l’anàlisi dels elements verbals i no verbals utilitzats en el discurs.\n6.3: Utilitzar, amb ajuda puntual, estratègies per a la gestió dialogada de conflictes en l’àmbit personal, educatiu i social.\n6.4: Interactuar en textos escrits i multimodals de manera asíncrona i síncrona amb progressiva autonomia, mostrant empatia i respecte per les diferents necessitats, idees i motivacions dels interlocutors, utilitzant estratègies per a expressar missatges cohesionats, coherents i adequats amb un vocabulari precís i no discriminatori.\n7.1: Mostrar interés per participar en la solució de problemes de comprensió recíproca entre parlants de llengües o varietats lingüístiques diferents, sobre assumptes diversos de l’àmbit personal, social i educatiu.\n7.2: Comprendre, comunicar i descriure textos de complexitat mitjana en diferents suports, o explicar conceptes, de manera oral o escrita, combinant el seu repertori lingüístic (L1-L1, L1-L2, L2-L1).\n7.3: Seleccionar i aplicar, de manera progressivament autònoma, estratègies de simplificació i adaptació de la llengua, que faciliten la comprensió i expressió oral i escrita de la informació en diferents llengües del seu repertori lingüístic (L1-L1, L1-L2, L2-L1).\n8.1: Llegir obres diverses i textos escrits i multimodals de l’àmbit personal, social i educatiu, seleccionant, amb progressiva autonomia, els que millor s’ajusten en cada moment vital als seus gustos, interessos i necessitats personals.\n8.2: Deixar constància del propi itinerari lector i de les experiències lectores.\n8.3: Compartir les experiències de lectura, en suports diversos, participant en comunitats lectores en l’àmbit educatiu i social, i relacionant el sentit de l’obra amb la pròpia experiència biogràfica i lectora.\n9.1: Llegir i escoltar fragments literaris i obres completes, amb progressiva autonomia i en contextos socioculturals pròxims, tenint en compte els interessos de l’alumne.\n9.2: Interpretar la informació rellevant dels textos literaris, de les obres completes, i aportar conclusions de manera reflexiva.\n9.3: Establir, de manera guiada, vincles entre els textos llegits i altres textos escrits, orals o multimodals, o bé amb altres manifestacions artístiques en funció de temes, tòpics, estructures, llenguatge i valors ètics o estètics, mostrant, a més, implicació i resposta personal del lector en la lectura.\n9.4: Expressar opinió sobre textos i obres literàries, utilitzant alguns recursos retòrics i el metallenguatge literari, amb suport puntual del professorat.\n9.5: Crear textos literaris senzills dels gèneres bàsics (contes, dramatitzacions, poemes, cançons) aplicant els recursos literaris bàsics adequats, amb progressiva autonomia.\n9.6: Participar en manifestacions literàries, recitals i representacions teatrals partint de models.\n\nPrepara 10 exercicis variats sobre el material, amb un exercici de cada tipus com a mínim.\n\nMATERIAL\n<<<\nUna faula és un relat breu de ficció on els protagonistes són animals o plantes que parlen. La faula té un caràcter didàctic normalment ètic que es mostra al final. La faula és doncs una narració inventada de fets meravellosos que tenen una conclusió moral.\nEl caràcter didàctic de les faules ja l'empraren en l'antiguitat els grecs i els romans. Entre els autors grecs que més destaquen es troba Isop. Fedre, escriptor en llengua llatina, va seguir la tradició faulística iniciada per Isop. En l'època medieval, destaquen els contes didàctics religiosos, i en l'edat moderna la literatura de la Il·lustració, també amb finalitats educatives. L'edat contemporània ha donat grans fabulistes, com George Orwell amb la novel·la Revolta dels animals.\nCaracterístiques\nCom a gènere literari posseeix un caràcter mixt narratiu i didàctic i aquestes propietats:\nEssencialment ofereix un contingut moralitzador o didàctic.\nSempre conté una moralitat. En les més antigues es troba escrita al final del text.\nGeneralment és una peça breu i amb pocs personatges.\nPosseeix una gran inventiva, riquesa imaginativa i de colorit.\nÉs inversemblant.\nL'exposició de vicis i virtuts és maliciosa, irònica.\nSovint els personatges són animals humanitzats.\nLa faula clàssica reposa sobre una doble estructura; des del títol mateix es troba una oposició entre dos personatges de posicions subjectives oposades. Però aquests dos personatges es troben sempre en desigualtat social: un en posició alta i un altre en posició baixa i desfavorable. Gràcies a un esdeveniment narratiu imprevist o survenant, el que estava en posició alta es troba en posició inferior i viceversa. Aquest esquema és denominat per Christian Vandendorpe com a «doble reexpedició» i es troba en desenes de faules, sobretot en les populars, i permet fixar la comprensió i vehicular una moralitat clara. Com diu Hegel, «La faula és com un enigma que serà sempre acompanyat per la seva solució». Fins i tot si la faula no és menys popular, l'esquema que la forma es retroba en la crònica de fets i gent i en la llegenda urbana. Aquestes situacions són imprescindibles en una faula, com que, sense importar l'autor, el context social o polític, aquestes són les que la identifiquen i marquen un límit amb els altres gèneres similars amb els quals podria confondre's per la forma al·legòrica. Un altre punt de partida important per delimitar la faula, és que aquesta s'estructura en fets impossibles a diferència dels altres gèneres al·legòrics.\nGènere literari\nNo s'ha de confondre amb la paràbola o relat simbòlic ni amb el discurs o sermó parentètic, la intenció del qual és exhortar a seguir una conducta ètica i per això recorre sovint a aquesta mena de procediments.\nEs diferencien dels apòlegs que són més generals i hi poden intervenir a més homes i personatges tant animats com inanimats. Poden estar escrites en prosa o versos. En l'Index de motifs, de la classificació Aarne-Thompson les faules apareixen classificades com a contes d'animals.\nMalgrat que és un gènere literari subjecte a la transmissió oral de generació en generació, la faula encara conserva aquestes característiques que la diferencien d'altres gèneres narratius més mutables com el conte o relat o la novel·la, a la qual el temps ha portat nombrosos canvis i nous subgèneres i tendències.\nConvé distingir clarament la faula com a gènere literari, de l'argument: Aristòtil en parlava quan escriu que la faula és un dels sis elements que formen la tragèdia juntament amb els caràcters, el cant, l'elocució, el pensament i l'espectacle. Així doncs, la faula tràgica és el seu argument o l'encadenament d'accions i fets exposats que forma la narració o, d'una altra forma, en el llenguatge cinematogràfic, la sinopsi.\nUn exemple d'una faula en prosa és el Gat i el Ratolí on se'n poden identificar les característiques.\nEl Gat i el Ratolí\nUna vegada hi havia un ratolinet que vivia a casa d'una dona vella. La senyora, que en tenia por, va posar molts paranys per matar el ratolí. El ratolí espantat demana ajuda al gat de la dona.\n-Podries ajudar-me, gatet bufó? -li va dir al gat.\n-Sí... En què? -va respondre el gat.\n-Tan sols lleva els paranys de la casa -va dir el ratolí.\n-Mmm... i què em donaràs a canvi? -va dir el gat.\n-Faré veure davant de la senyora que soc mort, com si tu m'haguessis mort, així ella creurà que ets un heroi -va respondre el ratolí.\n-M'has convençut -va dir el gat.\nEl gat va treure els paranys de la casa, però el ratolí mai no va complir la seva part del tracte. Un dia, la senyora va descobrir que havia estat el gat qui havia tret els paranys, així que es va enfadar molt i va decidir de fer fora el gat al carrer.\nLa següent és un exemple d'una faula en vers, és un text de Tomás de Iriarte:\nLa granota i la gallina\nQui treballa prou, ho pot dissimular; qui gens no fa, ha de callar.\nDel seu toll estant, una parlera granota\nva sentir cloquejar una gallinota.\n«Caram! -li va dir-; no hauria cregut, germana,\nque fossis una tan incòmoda veïna.\nI amb tota aquesta bulla, què hi ha de nou?»\n«Gens, sinó anunciar que ponc un ou».\n«Un ou solament? I esvalotes tant!»\n«Un ou solament, sí, senyora.\nT'espantes d'això, quan no m'espanto\nde sentir-te com claques nit i dia?\nJo, perquè serveixo d'alguna cosa, ho publico;\ntu, que de gens no serveixes, calla el bec».\nHistòria\nLa faula ja era conreada a Mesopotàmia, dos mil anys abans de la nostra era. Unes taules d'argila que provenen de biblioteques escolars de l'època expliquen breument històries de guineus astutes, gossos desgraciats i elefants presumptuosos. Molts d'aquests textos mostren una gran afinitat amb els proverbis per la estructura antiètica, però no tenen una moral explícita.\nEn l'antiguitat grega, la primera faula, coneguda com «la faula del rossinyol», la va explicar Hesíode al començament del segle vii aC en Els treballs i els dies, i ja s'hi veu la intenció de fer reflexionar sobre la justícia. Encara que en Homer no hi ha faules, les comparacions amb animals que fa servir ja posseeixen in nuce el germen del gènere. En època clàssica Sòcrates va entretenir els seus últims dies posant en vers les faules d'Isop. Demetri de Faler va publicar la primera col·lecció de faules històricament testificada, que s'ha perdut, però que va donar lloc a innombrables versions, com ara l'Augustana una fusió de diversos manuscrits, probablement del segle i després de Crist. És a aquesta col·lecció a la qual ens referim quan parlem de les anomenades Faules d'Isop. D'Isop, un personatge semigllegendari, no se'n sap gaire, hauria sigut un esclau originari d'Àsia Menor que va ser venut a Samos al filòsof Xant, que li va prometre diverses vegades la llibertat i la va obtenir per fi gràcies a una intervenció popular. Nicòstrat va fer una col·lecció de faules educatives al segle ii, i també altres sofistes. De Grècia la faula va passar a Roma; Horaci va escriure en Sàtires, II, 6, una de memorable, la del ratolí del camp i el ratolí de ciutat en forma de prosa; Fedre, inspirat en el precedent, va transformar el gènere en un gènere poètic en vers. Al segle iv el poeta romà Flavi Avià en va escriure unes quaranta, moltes adaptacions de les faules de Fedre i unes altres no testificades per cap tradició i potser creades per ell mateix; les rondalles d'Avià van circular molt en l'edat mitjana, perquè a diferència de les de Fedre no són mai llicencioses i la mètrica, en la qual abunda l'hexàmetre lleoní, en facilita el record.\nEls esclaus pedagogs de l'Antiguitat grecoromana feien servir faules i apòlegs per ensenyar conducta ètica als nens. Si donava una moral pagana: és impossible canviar la condició natural de les coses, inclosa la condició humana i el caràcter de les persones. Amb el temps, el cristianisme va substituir aquesta concepció atribuïa a l'home la possibilitat de canviar la seva naturalesa, amb un judici moral inclòs.\nA l'edat mitjana la faula continua transmetent-se sota noms d'autors o de col·leccions que semblen pseudònims: Romulus, Syntipas, pseudo Dositeo, el Isopete… Aquesta temàtica s'expandeix considerablement pel Roman de Renart, col·lecció de narracions compostes per clergues anònims al segle xii. En les històries d'Ysengrimus, obra llatina atribuïda entre d'altres al poeta flamenc Nivard de Gant o a altres autors, la lluita de la guineu contra el llop serveix de pretext per a una vigorosa sàtira social de la societat feudal i les seves injustícies. La faula s'hi transforma en una comèdia animal. Al segle xii, la poetessa Maria de França publica una col·lecció de 63 faules.\nD'altra banda, van circular per Europa nombroses col·leccions d'altres faules pertanyents a una tradició autònoma diferent d'origen indi (Hitopadesa, Pancatantra), difoses a partir de traduccions àrabs o jueves espanyoles o sicilianes. Moltes van anar a parar com exemples en llibres de sermons. El més famós i difós va ser sens dubte la Disciplina clericalis del jueu convers aragonès Pedro Alfonso, entre molts altres.\nDurant el Renaixement els humanistes es van interessar en les faules. Leonardo da Vinci, per exemple, va compondre un llibre de faules. El gènere dels emblemes, que es va posar de moda al segle xvi i xvii, va recórrer amb freqüència a la faula en el comentari escrit i en els gravats a imitació de l'humanista italià Alciato, com els de Guillaume Guéroult, que sembla haver-se especialitzat en aquest gènere amb Le Blason des Oyseaux (1551), Les Hymnes du Temps et de ses parties (1560) i Les Figures de la Bible (1564), una sèrie de gravats acompanyats d'una curta peça en vers. A Portugal conrea la faula Sà de Miranda. El jesuïta François-Joseph Desbillons, en va produir cinc-centes seixanta. Boisard en va publicar una col·lecció amb mil i una. Jean-Pons-Guillaume Viennet va publicar el 1843 les faules que va escriure al llarg de tota la seva vida. Fins i tot Napoleó, abans de ser consagrat emperador, en va compondre una jutjada bastant bona en la seva època.\nNo obstant això gairebé tots aquests autors han caigut en l'oblit, excepte Jean de la Fontaine i l'escriptor Jean-Pierre Claris de Florian (1755-1794). Aquest últim va compondre un centenar de faules de moralitat pública o privada, moltes inspirades en les Fábulas literarias (‘Faules literàries') del tinerfeny Tomás de Iriarte. Florian va inspirar al seu torn l'anglès John Gai i l'espanyol Félix María Samaniego. Gotthold Ephraim Lessing va il·lustrar el gènere a Alemanya i Ignacy Krasicki a Polònia.\nAl segle xix la faula es va conrear també amb afany en la resta del món, encara que no a França; van tenir èxit solament les col·leccions especialitzades en temes concrets; a Rússia van conrear el gènere Ivan Krylov, a Espanya Cristóbal de Beña (Fàbulas políticas) i Juan Eugenio Hartzenbusch i a Mèxic José Roses Moreno. Ambrose Bierce va utilitzar la faula per la sàtira política als Estats Units en les obres Faules fantàstiques i Isop esmenat), i Beatrix Potter (1866-1943) va ser més convencional a la Gran Bretanya.\nA Espanya, i ja al segle xx, ha escrit un Nou fabulari Ramón de Basterra, que, seguint alguns precedents de Hartzenbusch, fa protagonistes de les seves composicions elements deshumanitzats, com ara màquines, cigonyals, èmbols, cables i grues, en comptes de lleons, guineus, corbs o llops; amb això incorpora la revolució industrial en aquesta mil·lenària tradició. El 1961, el dramaturg francès Jean Anouilh va publicar una col·lecció de faules que va revitalitzar el gènere. Jean Chollet ha escrit també al segle xx bastants faules inspirades en el món actual.\n\n>>>"
+  },
+  "cru": [
+    {
+      "exercicis": [
+        {
+          "tipus": "test",
+          "criteri": "3.2",
+          "enunciat": "Què és una faula segons el text?",
+          "opcions": [
+            "Un relat llarg i realista sobre fets històrics.",
+            "Un relat breu de ficció amb animals o plantes que parlen i una moralitat.",
+            "Un poema romàntic sobre la natura sense intenció didàctica.",
+            "Una obra de teatre on els actors es disfressen d'animals."
+          ],
+          "opcio_correcta": 1,
+          "vertader": null,
+          "respostes": null,
+          "parelles": null,
+          "retroalimentacio": "El text definix la faula com un relat breu de ficció on els protagonistes són animals o plantes que parlen i que té una conclusió moral."
+        },
+        {
+          "tipus": "vertader_fals",
+          "criteri": "3.2",
+          "enunciat": "Les faules es diferencien dels apòlegs perquè en els apòlegs poden intervindre hòmens i personatges inanimats.",
+          "opcions": null,
+          "opcio_correcta": null,
+          "vertader": true,
+          "respostes": null,
+          "parelles": null,
+          "retroalimentacio": "El text explica que els apòlegs són més generals i hi poden intervindre hòmens i personatges animats o inanimats, a diferència de les faules."
+        },
+        {
+          "tipus": "resposta_curta",
+          "criteri": "3.2",
+          "enunciat": "Quin autor de l'edat contemporània va escriure la novel·la «Revolta dels animals»?",
+          "opcions": null,
+          "opcio_correcta": null,
+          "vertader": null,
+          "respostes": [
+            "George Orwell",
+            "Orwell"
+          ],
+          "parelles": null,
+          "retroalimentacio": "El text menciona George Orwell com un gran fabulista de l'edat contemporània amb l'obra «Revolta dels animals»."
+        },
+        {
+          "tipus": "emparellar",
+          "criteri": "3.2",
+          "enunciat": "Emparella cada autor amb l'època o la cultura a la qual pertany, segons el text:",
+          "opcions": null,
+          "opcio_correcta": null,
+          "vertader": null,
+          "respostes": null,
+          "parelles": [
+            {
+              "esquerra": "Isop",
+              "dreta": "Antiguitat grega"
+            },
+            {
+              "esquerra": "Fedre",
+              "dreta": "Literatura llatina (Roma)"
+            },
+            {
+              "esquerra": "Maria de França",
+              "dreta": "Edat mitjana"
+            },
+            {
+              "esquerra": "Leonardo da Vinci",
+              "dreta": "Renaixement"
+            }
+          ],
+          "retroalimentacio": "El text fa un repàs històric on situa Isop a Grècia, Fedre a Roma, Maria de França al segle XII (edat mitjana) i Leonardo da Vinci al Renaixement."
+        },
+        {
+          "tipus": "omplir_buits",
+          "criteri": "3.2",
+          "enunciat": "L'esquema on un personatge en posició alta passa a una posició inferior i viceversa és denominat per Christian Vandendorpe com a «doble ___».",
+          "opcions": null,
+          "opcio_correcta": null,
+          "vertader": null,
+          "respostes": [
+            "reexpedició"
+          ],
+          "parelles": null,
+          "retroalimentacio": "El text explica que este canvi de posició social entre els personatges es coneix com a «doble reexpedició»."
+        },
+        {
+          "tipus": "test",
+          "criteri": "3.2",
+          "enunciat": "En la faula del gat i el ratolí, per què la senyora decidix tirar el gat al carrer?",
+          "opcions": [
+            "Perquè el gat es menja el ratolí.",
+            "Perquè descobrix que el gat havia llevat els paranys.",
+            "Perquè el gat li demana menjar constantment.",
+            "Perquè el ratolí li diu a la senyora la veritat."
+          ],
+          "opcio_correcta": 1,
+          "vertader": null,
+          "respostes": null,
+          "parelles": null,
+          "retroalimentacio": "Al final de la faula, la senyora s'enfada molt i tira el gat perquè descobrix que ell havia tret els paranys."
+        },
+        {
+          "tipus": "vertader_fals",
+          "criteri": "9.2",
+          "enunciat": "En la faula de Tomás de Iriarte, la gallina es burla de la granota perquè la granota fa molt de soroll però no servix de res.",
+          "opcions": null,
+          "opcio_correcta": null,
+          "vertader": true,
+          "respostes": null,
+          "parelles": null,
+          "retroalimentacio": "La gallina li diu a la granota que ella fa soroll perquè pon un ou (servix d'alguna cosa), mentre que la granota claca nit i dia sense servir de res."
+        },
+        {
+          "tipus": "resposta_curta",
+          "criteri": "3.2",
+          "enunciat": "D'on era originari Isop, l'esclau que va ser venut al filòsof Xant?",
+          "opcions": null,
+          "opcio_correcta": null,
+          "vertader": null,
+          "respostes": [
+            "Àsia Menor",
+            "d'Àsia Menor",
+            "Asia Menor"
+          ],
+          "parelles": null,
+          "retroalimentacio": "El text indica que Isop hauria sigut un esclau originari d'Àsia Menor."
+        },
+        {
+          "tipus": "emparellar",
+          "criteri": "3.3",
+          "enunciat": "Relaciona cada concepte amb la seua característica dins del gènere de la faula:",
+          "opcions": null,
+          "opcio_correcta": null,
+          "vertader": null,
+          "respostes": null,
+          "parelles": [
+            {
+              "esquerra": "Personatges",
+              "dreta": "Sovint són animals humanitzats."
+            },
+            {
+              "esquerra": "Moralitat",
+              "dreta": "En les més antigues es troba escrita al final."
+            },
+            {
+              "esquerra": "Extensió",
+              "dreta": "Generalment és una peça breu."
+            },
+            {
+              "esquerra": "Estructura",
+              "dreta": "Es basa en fets impossibles."
+            }
+          ],
+          "retroalimentacio": "Estes són algunes de les característiques principals que el text enumera per a definir el gènere de la faula."
+        },
+        {
+          "tipus": "omplir_buits",
+          "criteri": "3.2",
+          "enunciat": "Al segle XX, l'escriptor Ramón de Basterra incorpora la revolució industrial a la faula fent que els protagonistes siguen elements deshumanitzats com ara ___, cigonyals o cables.",
+          "opcions": null,
+          "opcio_correcta": null,
+          "vertader": null,
+          "respostes": [
+            "màquines"
+          ],
+          "parelles": null,
+          "retroalimentacio": "El text menciona que Basterra utilitza màquines, cigonyals, èmbols, cables i grues en compte d'animals tradicionals."
+        }
+      ]
+    }
+  ],
+  "exercicis": [
+    {
+      "tipus": "test",
+      "criteri": "3.2",
+      "enunciat": "Què és una faula segons el text?",
+      "retroalimentacio": "El text definix la faula com un relat breu de ficció on els protagonistes són animals o plantes que parlen i que té una conclusió moral.",
+      "opcions": [
+        "Un relat llarg i realista sobre fets històrics.",
+        "Un relat breu de ficció amb animals o plantes que parlen i una moralitat.",
+        "Un poema romàntic sobre la natura sense intenció didàctica.",
+        "Una obra de teatre on els actors es disfressen d'animals."
+      ],
+      "solucio": {
+        "correcta": 1
+      }
+    },
+    {
+      "tipus": "vertader_fals",
+      "criteri": "3.2",
+      "enunciat": "Les faules es diferencien dels apòlegs perquè en els apòlegs poden intervindre hòmens i personatges inanimats.",
+      "retroalimentacio": "El text explica que els apòlegs són més generals i hi poden intervindre hòmens i personatges animats o inanimats, a diferència de les faules.",
+      "opcions": null,
+      "solucio": {
+        "valor": true
+      }
+    },
+    {
+      "tipus": "resposta_curta",
+      "criteri": "3.2",
+      "enunciat": "Quin autor de l'edat contemporània va escriure la novel·la «Revolta dels animals»?",
+      "retroalimentacio": "El text menciona George Orwell com un gran fabulista de l'edat contemporània amb l'obra «Revolta dels animals».",
+      "opcions": null,
+      "solucio": {
+        "respostes": [
+          "George Orwell",
+          "Orwell"
+        ]
+      }
+    },
+    {
+      "tipus": "emparellar",
+      "criteri": "3.2",
+      "enunciat": "Emparella cada autor amb l'època o la cultura a la qual pertany, segons el text:",
+      "retroalimentacio": "El text fa un repàs històric on situa Isop a Grècia, Fedre a Roma, Maria de França al segle XII (edat mitjana) i Leonardo da Vinci al Renaixement.",
+      "opcions": null,
+      "solucio": {
+        "parelles": [
+          {
+            "esquerra": "Isop",
+            "dreta": "Antiguitat grega"
+          },
+          {
+            "esquerra": "Fedre",
+            "dreta": "Literatura llatina (Roma)"
+          },
+          {
+            "esquerra": "Maria de França",
+            "dreta": "Edat mitjana"
+          },
+          {
+            "esquerra": "Leonardo da Vinci",
+            "dreta": "Renaixement"
+          }
+        ]
+      }
+    },
+    {
+      "tipus": "omplir_buits",
+      "criteri": "3.2",
+      "enunciat": "L'esquema on un personatge en posició alta passa a una posició inferior i viceversa és denominat per Christian Vandendorpe com a «doble ___».",
+      "retroalimentacio": "El text explica que este canvi de posició social entre els personatges es coneix com a «doble reexpedició».",
+      "opcions": null,
+      "solucio": {
+        "buits": [
+          "reexpedició"
+        ]
+      }
+    },
+    {
+      "tipus": "test",
+      "criteri": "3.2",
+      "enunciat": "En la faula del gat i el ratolí, per què la senyora decidix tirar el gat al carrer?",
+      "retroalimentacio": "Al final de la faula, la senyora s'enfada molt i tira el gat perquè descobrix que ell havia tret els paranys.",
+      "opcions": [
+        "Perquè el gat es menja el ratolí.",
+        "Perquè descobrix que el gat havia llevat els paranys.",
+        "Perquè el gat li demana menjar constantment.",
+        "Perquè el ratolí li diu a la senyora la veritat."
+      ],
+      "solucio": {
+        "correcta": 1
+      }
+    },
+    {
+      "tipus": "vertader_fals",
+      "criteri": "9.2",
+      "enunciat": "En la faula de Tomás de Iriarte, la gallina es burla de la granota perquè la granota fa molt de soroll però no servix de res.",
+      "retroalimentacio": "La gallina li diu a la granota que ella fa soroll perquè pon un ou (servix d'alguna cosa), mentre que la granota claca nit i dia sense servir de res.",
+      "opcions": null,
+      "solucio": {
+        "valor": true
+      }
+    },
+    {
+      "tipus": "resposta_curta",
+      "criteri": "3.2",
+      "enunciat": "D'on era originari Isop, l'esclau que va ser venut al filòsof Xant?",
+      "retroalimentacio": "El text indica que Isop hauria sigut un esclau originari d'Àsia Menor.",
+      "opcions": null,
+      "solucio": {
+        "respostes": [
+          "Àsia Menor",
+          "d'Àsia Menor",
+          "Asia Menor"
+        ]
+      }
+    },
+    {
+      "tipus": "emparellar",
+      "criteri": "3.3",
+      "enunciat": "Relaciona cada concepte amb la seua característica dins del gènere de la faula:",
+      "retroalimentacio": "Estes són algunes de les característiques principals que el text enumera per a definir el gènere de la faula.",
+      "opcions": null,
+      "solucio": {
+        "parelles": [
+          {
+            "esquerra": "Personatges",
+            "dreta": "Sovint són animals humanitzats."
+          },
+          {
+            "esquerra": "Moralitat",
+            "dreta": "En les més antigues es troba escrita al final."
+          },
+          {
+            "esquerra": "Extensió",
+            "dreta": "Generalment és una peça breu."
+          },
+          {
+            "esquerra": "Estructura",
+            "dreta": "Es basa en fets impossibles."
+          }
+        ]
+      }
+    },
+    {
+      "tipus": "omplir_buits",
+      "criteri": "3.2",
+      "enunciat": "Al segle XX, l'escriptor Ramón de Basterra incorpora la revolució industrial a la faula fent que els protagonistes siguen elements deshumanitzats com ara ___, cigonyals o cables.",
+      "retroalimentacio": "El text menciona que Basterra utilitza màquines, cigonyals, èmbols, cables i grues en compte d'animals tradicionals.",
+      "opcions": null,
+      "solucio": {
+        "buits": [
+          "màquines"
+        ]
+      }
+    }
+  ],
+  "valids": 10,
+  "descartats": 0,
+  "correccions": [],
+  "tokens": {
+    "entrada": 6980,
+    "eixida": 2012,
+    "raonament": 2493
+  },
+  "costUsd": 0.06802,
+  "crides": [
+    {
+      "model": "gemini-3.1-pro-preview",
+      "ok": true,
+      "inici": "2026-12-03T19:41:04.729Z",
+      "ms": 26981,
+      "entrada": 6980,
+      "eixida": 2012,
+      "raonament": 2493,
+      "cache": 0,
+      "costUsd": 0.06802
+    }
+  ],
+  "ms": 26982
+}
