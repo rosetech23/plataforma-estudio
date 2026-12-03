@@ -7,6 +7,7 @@ import fs from 'node:fs';
 import path from 'node:path';
 import { DOMParser } from '@xmldom/xmldom';
 import { expect, test, type Page } from '@playwright/test';
+import { NAIX_APROVAT } from '../src/features/ejercicios/aprovacio';
 import { ARREL, creaDocx, creaPdf, DEPARTAMENT_PROVA, netejaDepartamentProva, testimoniNou, textTema } from './ajudes';
 
 const FIXTURES = path.join(ARREL, 'test-results', 'fixtures');
@@ -146,35 +147,45 @@ test('flux complet en producció', async ({ page, browser, request }) => {
     expect(xml).toContain('(revisat en la prova)');
   });
 
-  // Decisió de Rosa (3-12): la gramàtica que passa el diccionari i la segona comprovació naix aprovada.
-  let nGramatica = 0;
-  await test.step('gramàtica: repàs sense tema, pronoms febles comprovats, naixen aprovats', async () => {
+  // Gramàtica: naix aprovat només el tipus que ha passat la prova a cegues (aprovacio.ts, decisió de 83
+  // del 3-12 23:42); l'altre naix «Per revisar» i no entra ni en l'exportació ni en el Repàs diari.
+  const nGram = { accentuacio: 0, pronoms_febles: 0 };
+  const aprovatsGram = () => (Object.keys(nGram) as (keyof typeof nGram)[]).reduce((t, k) => t + (NAIX_APROVAT[k] ? nGram[k] : 0), 0);
+  await test.step('gramàtica: repàs sense tema, accentuació i pronoms febles comprovats', async () => {
     await page.goto('/materials');
     const repas = page.getByTestId('repas-gramatica');
     await repas.getByLabel('Curs', { exact: true }).selectOption('1ESO');
     await repas.getByRole('button', { name: 'Crea el repàs' }).click();
     await page.waitForURL(/\/materials\/[0-9a-f-]{36}$/);
     await expect(page.getByRole('heading', { level: 1 })).toContainText('Repàs de gramàtica');
-    await page.getByTestId('tipus-gramatica').selectOption('pronoms_febles');
-    await page.getByTestId('generar-gramatica').click();
-    await expect(page.getByTestId('generant')).toBeVisible();
-    await expect(page.getByTestId('exercici').first()).toBeVisible({ timeout: ESPERA_GENERACIO });
-    await expect(page.getByTestId('generant')).toHaveCount(0);
-    nGramatica = await page.getByTestId('exercici').count();
-    console.log(`gramàtica: ${nGramatica} exercicis de pronoms febles`);
-    expect(nGramatica).toBeGreaterThanOrEqual(1);
+    for (const tipus of ['accentuacio', 'pronoms_febles'] as const) {
+      const abans = await page.getByTestId('exercici').count();
+      await page.getByTestId('tipus-gramatica').selectOption(tipus);
+      await page.getByTestId('generar-gramatica').click();
+      await expect(page.getByTestId('generant')).toBeVisible();
+      await expect(page.getByTestId('generant')).toHaveCount(0, { timeout: ESPERA_GENERACIO });
+      nGram[tipus] = (await page.getByTestId('exercici').count()) - abans;
+      console.log(`gramàtica: ${nGram[tipus]} exercicis de ${tipus} (naix aprovat: ${NAIX_APROVAT[tipus]})`);
+      expect(nGram[tipus]).toBeGreaterThanOrEqual(1);
+    }
     const primer = page.getByTestId('exercici').nth(0);
     // Cada buit és un desplegable, i la correcta ha passat la comprovació amb el diccionari.
-    expect(await primer.getByTestId('vista-previa').locator('select').count()).toBeGreaterThanOrEqual(3);
+    expect(await primer.getByTestId('vista-previa').locator('select').count()).toBeGreaterThanOrEqual(1);
     await expect(primer.getByTestId('solucions-gramatica')).toBeVisible();
-    // Tots aprovats sense tocar res: cap no espera la professora.
+    // Sense tocar res: aprovats els del tipus que ha passat la prova, «Per revisar» els altres.
     const estats = await page.getByTestId('exercici').getByTestId('estat').allTextContents();
-    expect(estats).toEqual(Array(nGramatica).fill('Aprovat'));
+    const pendents = (Object.keys(nGram) as (keyof typeof nGram)[]).reduce((t, k) => t + (NAIX_APROVAT[k] ? 0 : nGram[k]), 0);
+    expect(estats.filter((e) => e === 'Aprovat')).toHaveLength(aprovatsGram());
+    expect(estats.filter((e) => e === 'Per revisar')).toHaveLength(pendents);
   });
 
-  await test.step('el Cloze de gramàtica ix en Moodle XML sense aprovar-lo a mà; el tema sense aprovar, no', async () => {
+  // Els noms de les preguntes porten el tipus: «<criteri> · pronoms febles · 01».
+  const deTipus = (doc: Document, nom: string) =>
+    Array.from(doc.getElementsByTagName('question')).filter((q) => (q.getElementsByTagName('name')[0]?.textContent ?? '').includes(`· ${nom} ·`)).length;
+
+  await test.step('la gramàtica aprovada ix en Moodle XML sense aprovar-la a mà; el que està per revisar, no', async () => {
     await page.goto('/banc');
-    await expect(page.getByTestId('banc-recompte')).toHaveText(`${3 + nGramatica} exercicis aprovats`);
+    await expect(page.getByTestId('banc-recompte')).toHaveText(`${3 + aprovatsGram()} exercicis aprovats`);
     const [baixada] = await Promise.all([page.waitForEvent('download'), page.getByTestId('export-xml').click()]);
     const fitxer = path.join(FIXTURES, `gramatica-${baixada.suggestedFilename()}`);
     await baixada.saveAs(fitxer);
@@ -186,15 +197,17 @@ test('flux complet en producció', async ({ page, browser, request }) => {
     const ambDesplegables = cloze.filter((q) => (q.getElementsByTagName('questiontext')[0]?.textContent ?? '').includes(':MULTICHOICE_S:='));
     expect(ambDesplegables.length).toBeGreaterThanOrEqual(1);
     expect(xml).toContain(`$course$/top/${DEPARTAMENT_PROVA} · 1ESO`);
-    // Ixen els 3 del tema aprovats a mà i tots els de gramàtica; l'exercici del tema per revisar, no.
+    // Ixen els 3 del tema aprovats a mà i la gramàtica aprovada; l'exercici del tema per revisar, no.
     const preguntes = Array.from(doc.getElementsByTagName('question')).filter((q) => q.getAttribute('type') !== 'category');
-    expect(preguntes).toHaveLength(3 + nGramatica);
+    expect(preguntes).toHaveLength(3 + aprovatsGram());
+    expect(deTipus(doc as unknown as Document, 'accentuació')).toBe(NAIX_APROVAT.accentuacio ? nGram.accentuacio : 0);
+    expect(deTipus(doc as unknown as Document, 'pronoms febles')).toBe(NAIX_APROVAT.pronoms_febles ? nGram.pronoms_febles : 0);
     expect(docxSenseAprovar.length).toBeGreaterThan(0);
     const enunciats = preguntes.map((q) => q.getElementsByTagName('questiontext')[0]?.textContent ?? '');
     expect(enunciats.some((t) => t.includes(docxSenseAprovar))).toBe(false);
   });
 
-  await test.step('Repàs diari: una categoria per dia, només gramàtica', async () => {
+  await test.step('Repàs diari: una categoria per dia, només la gramàtica dels tipus aprovats', async () => {
     const [baixada] = await Promise.all([page.waitForEvent('download'), page.getByTestId('export-diari').click()]);
     expect(baixada.suggestedFilename()).toMatch(/^repas-diari-.*\.xml$/);
     const fitxer = path.join(FIXTURES, baixada.suggestedFilename());
@@ -209,9 +222,9 @@ test('flux complet en producció', async ({ page, browser, request }) => {
     expect(categories.length).toBeGreaterThanOrEqual(1);
     expect(categories[0]).toContain(`$course$/top/${DEPARTAMENT_PROVA} · 1ESO/Repàs diari/Dia 01`);
     const preguntes = totes.filter((q) => q.getAttribute('type') !== 'category');
-    // Tots els de gramàtica i cap del tema.
-    expect(preguntes).toHaveLength(nGramatica);
+    expect(preguntes).toHaveLength(aprovatsGram());
     expect(preguntes.every((q) => q.getAttribute('type') === 'cloze')).toBe(true);
+    expect(deTipus(doc as unknown as Document, 'pronoms febles')).toBe(NAIX_APROVAT.pronoms_febles ? nGram.pronoms_febles : 0);
   });
 
   await test.step('canviar d\'idioma', async () => {

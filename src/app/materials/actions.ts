@@ -8,6 +8,7 @@ import { CURSOS, esCurs, NOM_CURS, type Curs } from '@/features/curriculo/cursos
 import { diccionari } from '@/features/ejercicios/diccionari';
 import { apostrofs, esGramatica, motiuInvalid, Solucio, TIPUS, TIPUS_GRAMATICA, type Desplegable, type Exercici, type Parella } from '@/features/ejercicios/esquema';
 import { verificaGramatica } from '@/features/ejercicios/verifica-gramatica';
+import { estatInicialGramatica } from '@/features/ejercicios/aprovacio';
 import { GeneracioError, generaExercicis, generaGramatica, type ResultatGeneracio } from '@/features/ejercicios/generar';
 import { mostraPerCurs } from '@/features/material/mostres';
 import { env, models, modelsComprovacio } from '@/lib/env';
@@ -57,9 +58,9 @@ const Material = z.object({
 // La generació es fa després de respondre (after): es guarden els exercicis, el consum i l'estat del
 // material. La comparteixen els exercicis del tema i els de gramàtica.
 // Estat amb què naixen: els del tema, «propuesto» (la professora els aprova abans d'exportar); els de
-// gramàtica, «aprobado», perquè només es guarden els que han passat el diccionari i la segona
-// comprovació (decisió de Rosa, 3-12: res de la gramàtica espera la professora). Sense revisado_por:
-// els ha aprovat el sistema, no una persona.
+// gramàtica, segons aprovacio.ts: «aprobado» només els tipus que han passat la prova a cegues (només
+// es guarden els que passen el diccionari i la segona comprovació); la resta, «propuesto». Sense
+// revisado_por: els ha aprovat el sistema, no una persona.
 type MaterialGen = { id: string; departamento_id: string; curso: Curs; unidad_id: string | null };
 function enSegonPla(
   material: MaterialGen,
@@ -253,7 +254,7 @@ export async function generarGramatica(_previ: EstatAccio, dades: FormData): Pro
   if (criteris.length === 0) return { ok: false, error: 'sense_criteris' };
 
   if (!(await iniciaGeneracio(sb, material.id))) return { ok: false, error: 'servidor' };
-  enSegonPla(material, user.id, new Map(criteris.map((c) => [c.codigo, c.id])), 'cap_gramatica', 'aprobado', (onFase) =>
+  enSegonPla(material, user.id, new Map(criteris.map((c) => [c.codigo, c.id])), 'cap_gramatica', estatInicialGramatica(tipus.data), (onFase) =>
     generaGramatica({
       onFase,
       apiKey: env().GEMINI_API_KEY,

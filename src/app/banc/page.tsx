@@ -1,6 +1,7 @@
 import { getLocale, getTranslations } from 'next-intl/server';
 import { z } from 'zod';
 import { CURSOS, NOM_CURS, esCurs, type Curs } from '@/features/curriculo/cursos';
+import { NAIX_APROVAT } from '@/features/ejercicios/aprovacio';
 import { esGramatica } from '@/features/ejercicios/esquema';
 import { FilaExercici, SELECT_EXERCICI } from '@/features/ejercicios/files';
 import { comparaCriteri, noCapEnGift } from '@/features/export-aules/tipus';
@@ -48,7 +49,8 @@ export default async function Banc({ searchParams }: { searchParams: Promise<{ c
   const exercicis = z.array(FilaExercici).parse(data ?? []);
   // Abans de descarregar es diu què no eixirà en GIFT: res no es queda fora en silenci.
   const noCabenGift = exercicis.filter((e) => noCapEnGift({ solucio: e.solucion }));
-  const hiHaGramatica = exercicis.some((e) => esGramatica(e.tipo));
+  // El Repàs diari només porta els tipus de gramàtica que han passat la prova (aprovacio.ts).
+  const hiHaGramatica = exercicis.some((e) => esGramatica(e.tipo) && NAIX_APROVAT[e.tipo]);
   const criteris = z.array(Criteri).parse(crits ?? []);
   const textCriteri = (codi: string, c: string) => {
     const k = criteris.find((x) => x.codigo === codi && x.cursos.includes(c));
