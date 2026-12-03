@@ -1,0 +1,2012 @@
+{
+  "materia": "valencia-llengua-literatura",
+  "generat_per": "scripts/curriculo/extraer.mjs",
+  "criteris": [
+    {
+      "etapa": "ESO",
+      "materia": "valencia-llengua-literatura",
+      "tram": "ESO-1-2",
+      "cursos": [
+        "1ESO",
+        "2ESO"
+      ],
+      "competencia": "CE1",
+      "codi": "1.1",
+      "text_va": "Identificar i valorar les llengües d’Espanya i del món, i les varietats lingüístiques de les dues llengües oficials de la Comunitat Valenciana, identificant nocions bàsiques de les llengües i contrastant algunes característiques en discursos orals, escrits i multimodals.",
+      "text_es": "Identificar y valorar las lenguas de España y del mundo, y las variedades lingüísticas de las dos lenguas oficiales de la Comunidad Valenciana, identificando nociones básicas de las lenguas, y contrastando algunas características en discursos orales, escritos y multimodales.",
+      "font_va": "Decret 107/2022, annex II, Valencià: Llengua i Literatura, 6. Criteris d'avaluació (DOGV 9403, p. 42209-42213; PDF p. 458-462) · https://dogv.gva.es/datos/2022/08/11/pdf/2022_7573.pdf · sha256 4c02ac5137f3708eda4f99f901720c4601913133de35a86fba19fbb2b96d0c8d",
+      "font_es": "Decreto 107/2022, anexo II, Valenciano: Lengua y Literatura, 6. Criterios de evaluación (DOGV 9403, p. 42800-42805; PDF p. 1049-1054) · https://dogv.gva.es/datos/2022/08/11/pdf/2022_7573.pdf · sha256 4c02ac5137f3708eda4f99f901720c4601913133de35a86fba19fbb2b96d0c8d"
+    },
+    {
+      "etapa": "ESO",
+      "materia": "valencia-llengua-literatura",
+      "tram": "ESO-1-2",
+      "cursos": [
+        "1ESO",
+        "2ESO"
+      ],
+      "competencia": "CE1",
+      "codi": "1.2",
+      "text_va": "Mostrar interés per l’ús del valencià en les diferents situacions comunicatives de l’àmbit personal, social i educatiu, i valorar la seua importància com a llengua pròpia del territori.",
+      "text_es": "Mostrar interés por el uso del valenciano en las diferentes situaciones comunicativas del ámbito personal, social y educativo, y valorar su importancia como lengua propia del territorio.",
+      "font_va": "Decret 107/2022, annex II, Valencià: Llengua i Literatura, 6. Criteris d'avaluació (DOGV 9403, p. 42209-42213; PDF p. 458-462) · https://dogv.gva.es/datos/2022/08/11/pdf/2022_7573.pdf · sha256 4c02ac5137f3708eda4f99f901720c4601913133de35a86fba19fbb2b96d0c8d",
+      "font_es": "Decreto 107/2022, anexo II, Valenciano: Lengua y Literatura, 6. Criterios de evaluación (DOGV 9403, p. 42800-42805; PDF p. 1049-1054) · https://dogv.gva.es/datos/2022/08/11/pdf/2022_7573.pdf · sha256 4c02ac5137f3708eda4f99f901720c4601913133de35a86fba19fbb2b96d0c8d"
+    },
+    {
+      "etapa": "ESO",
+      "materia": "valencia-llengua-literatura",
+      "tram": "ESO-1-2",
+      "cursos": [
+        "1ESO",
+        "2ESO"
+      ],
+      "competencia": "CE1",
+      "codi": "1.3",
+      "text_va": "Mostrar interés i respecte per les varietats lingüístiques, contrastant algunes de les seues característiques en diferents contextos d’ús i identificant expressions d’ús habitual i menys habitual.",
+      "text_es": "Mostrar interés y respeto por las variedades lingüísticas, contrastando algunas de sus características en diferentes contextos de uso e identificando expresiones de uso habitual y menos habitual.",
+      "font_va": "Decret 107/2022, annex II, Valencià: Llengua i Literatura, 6. Criteris d'avaluació (DOGV 9403, p. 42209-42213; PDF p. 458-462) · https://dogv.gva.es/datos/2022/08/11/pdf/2022_7573.pdf · sha256 4c02ac5137f3708eda4f99f901720c4601913133de35a86fba19fbb2b96d0c8d",
+      "font_es": "Decreto 107/2022, anexo II, Valenciano: Lengua y Literatura, 6. Criterios de evaluación (DOGV 9403, p. 42800-42805; PDF p. 1049-1054) · https://dogv.gva.es/datos/2022/08/11/pdf/2022_7573.pdf · sha256 4c02ac5137f3708eda4f99f901720c4601913133de35a86fba19fbb2b96d0c8d"
+    },
+    {
+      "etapa": "ESO",
+      "materia": "valencia-llengua-literatura",
+      "tram": "ESO-1-2",
+      "cursos": [
+        "1ESO",
+        "2ESO"
+      ],
+      "competencia": "CE1",
+      "codi": "1.4",
+      "text_va": "Identificar prejudicis i estereotips lingüístics a partir de l’observació de la diversitat lingüística de l’entorn, amb una actitud de respecte i valoració de la riquesa cultural, lingüística i dialectal.",
+      "text_es": "Identificar prejuicios y estereotipos lingüísticos a partir de la observación de la diversidad lingüística del entorno, con una actitud de respeto y valoración de la riqueza cultural, lingüística y dialectal.",
+      "font_va": "Decret 107/2022, annex II, Valencià: Llengua i Literatura, 6. Criteris d'avaluació (DOGV 9403, p. 42209-42213; PDF p. 458-462) · https://dogv.gva.es/datos/2022/08/11/pdf/2022_7573.pdf · sha256 4c02ac5137f3708eda4f99f901720c4601913133de35a86fba19fbb2b96d0c8d",
+      "font_es": "Decreto 107/2022, anexo II, Valenciano: Lengua y Literatura, 6. Criterios de evaluación (DOGV 9403, p. 42800-42805; PDF p. 1049-1054) · https://dogv.gva.es/datos/2022/08/11/pdf/2022_7573.pdf · sha256 4c02ac5137f3708eda4f99f901720c4601913133de35a86fba19fbb2b96d0c8d"
+    },
+    {
+      "etapa": "ESO",
+      "materia": "valencia-llengua-literatura",
+      "tram": "ESO-1-2",
+      "cursos": [
+        "1ESO",
+        "2ESO"
+      ],
+      "competencia": "CE1",
+      "codi": "1.5",
+      "text_va": "Reflexionar i exemplificar, amb certa autonomia, aspectes del funcionament de les llengües, a partir de l’observació, la comparació entre aquestes i la manipulació de paraules, oracions i textos de distintes llengües, fent ús del metallenguatge.",
+      "text_es": "Reflexionar y ejemplificar, con cierta autonomía, aspectos del funcionamiento de las lenguas, a partir de la observación, comparación entre ellas y manipulación de palabras, oraciones y textos de distintas lenguas, haciendo uso del metalenguaje.",
+      "font_va": "Decret 107/2022, annex II, Valencià: Llengua i Literatura, 6. Criteris d'avaluació (DOGV 9403, p. 42209-42213; PDF p. 458-462) · https://dogv.gva.es/datos/2022/08/11/pdf/2022_7573.pdf · sha256 4c02ac5137f3708eda4f99f901720c4601913133de35a86fba19fbb2b96d0c8d",
+      "font_es": "Decreto 107/2022, anexo II, Valenciano: Lengua y Literatura, 6. Criterios de evaluación (DOGV 9403, p. 42800-42805; PDF p. 1049-1054) · https://dogv.gva.es/datos/2022/08/11/pdf/2022_7573.pdf · sha256 4c02ac5137f3708eda4f99f901720c4601913133de35a86fba19fbb2b96d0c8d"
+    },
+    {
+      "etapa": "ESO",
+      "materia": "valencia-llengua-literatura",
+      "tram": "ESO-1-2",
+      "cursos": [
+        "1ESO",
+        "2ESO"
+      ],
+      "competencia": "CE2",
+      "codi": "2.1",
+      "text_va": "Escoltar de manera activa, interpretar i valorar, amb progressiva autonomia, textos orals i multimodals de gèneres, tipologies i registres diferents, propis de l’àmbit personal, social i educatiu, reflexionant sobre el contingut i la forma, i avaluant-ne la qualitat i la fiabilitat, així com la idoneïtat del canal utilitzat.",
+      "text_es": "Escuchar de forma activa, interpretar y valorar, con progresiva autonomía, textos orales y multimodales de géneros, tipologías y registros diferentes, propios del ámbito personal, social y educativo, reflexionando sobre el contenido y la forma, y evaluando su calidad, fiabilidad y la idoneidad del canal utilizado.",
+      "font_va": "Decret 107/2022, annex II, Valencià: Llengua i Literatura, 6. Criteris d'avaluació (DOGV 9403, p. 42209-42213; PDF p. 458-462) · https://dogv.gva.es/datos/2022/08/11/pdf/2022_7573.pdf · sha256 4c02ac5137f3708eda4f99f901720c4601913133de35a86fba19fbb2b96d0c8d",
+      "font_es": "Decreto 107/2022, anexo II, Valenciano: Lengua y Literatura, 6. Criterios de evaluación (DOGV 9403, p. 42800-42805; PDF p. 1049-1054) · https://dogv.gva.es/datos/2022/08/11/pdf/2022_7573.pdf · sha256 4c02ac5137f3708eda4f99f901720c4601913133de35a86fba19fbb2b96d0c8d"
+    },
+    {
+      "etapa": "ESO",
+      "materia": "valencia-llengua-literatura",
+      "tram": "ESO-1-2",
+      "cursos": [
+        "1ESO",
+        "2ESO"
+      ],
+      "competencia": "CE2",
+      "codi": "2.2",
+      "text_va": "Interpretar el sentit global i les idees principals i secundàries de textos orals i multimodals de coneixements ajustats a diferents àmbits del coneixement.",
+      "text_es": "Interpretar el sentido global y las ideas principales y secundarias de textos orales y multimodales de conocimientos ajustados a diferentes ámbitos del conocimiento.",
+      "font_va": "Decret 107/2022, annex II, Valencià: Llengua i Literatura, 6. Criteris d'avaluació (DOGV 9403, p. 42209-42213; PDF p. 458-462) · https://dogv.gva.es/datos/2022/08/11/pdf/2022_7573.pdf · sha256 4c02ac5137f3708eda4f99f901720c4601913133de35a86fba19fbb2b96d0c8d",
+      "font_es": "Decreto 107/2022, anexo II, Valenciano: Lengua y Literatura, 6. Criterios de evaluación (DOGV 9403, p. 42800-42805; PDF p. 1049-1054) · https://dogv.gva.es/datos/2022/08/11/pdf/2022_7573.pdf · sha256 4c02ac5137f3708eda4f99f901720c4601913133de35a86fba19fbb2b96d0c8d"
+    },
+    {
+      "etapa": "ESO",
+      "materia": "valencia-llengua-literatura",
+      "tram": "ESO-1-2",
+      "cursos": [
+        "1ESO",
+        "2ESO"
+      ],
+      "competencia": "CE2",
+      "codi": "2.3",
+      "text_va": "Extraure i interpretar informació (explícita i implícita) dels textos orals i multimodals, i dels elements no verbals, i valorar el propòsit del text i la intenció de l’emissor.",
+      "text_es": "Extraer e interpretar información (explícita e implícita) de los textos orales y multimodales, de los elementos no verbales, valorar el propósito del texto y la intención del emisor.",
+      "font_va": "Decret 107/2022, annex II, Valencià: Llengua i Literatura, 6. Criteris d'avaluació (DOGV 9403, p. 42209-42213; PDF p. 458-462) · https://dogv.gva.es/datos/2022/08/11/pdf/2022_7573.pdf · sha256 4c02ac5137f3708eda4f99f901720c4601913133de35a86fba19fbb2b96d0c8d",
+      "font_es": "Decreto 107/2022, anexo II, Valenciano: Lengua y Literatura, 6. Criterios de evaluación (DOGV 9403, p. 42800-42805; PDF p. 1049-1054) · https://dogv.gva.es/datos/2022/08/11/pdf/2022_7573.pdf · sha256 4c02ac5137f3708eda4f99f901720c4601913133de35a86fba19fbb2b96d0c8d"
+    },
+    {
+      "etapa": "ESO",
+      "materia": "valencia-llengua-literatura",
+      "tram": "ESO-1-2",
+      "cursos": [
+        "1ESO",
+        "2ESO"
+      ],
+      "competencia": "CE3",
+      "codi": "3.1",
+      "text_va": "Llegir, interpretar i valorar, amb progressiva autonomia, textos escrits i multimodals de gèneres, tipologies i registres diferents propis de l’àmbit personal, social i educatiu, per mitjà de l’anàlisi dels elements formals i de contingut propis del nivell educatiu, i avaluant-ne la qualitat i fiabilitat, així com la idoneïtat del canal utilitzat i l’eficàcia dels procediments comunicatius emprats.",
+      "text_es": "Leer, interpretar y valorar, con progresiva autonomía, textos escritos y multimodales de géneros, tipologías y registros diferentes propios del ámbito personal, social y educativo, a través del análisis de los elementos formales y de contenido propios del nivel educativo, y evaluando su calidad, fiabilidad y la idoneidad del canal utilizado, así como la eficacia de los procedimientos comunicativos empleados",
+      "font_va": "Decret 107/2022, annex II, Valencià: Llengua i Literatura, 6. Criteris d'avaluació (DOGV 9403, p. 42209-42213; PDF p. 458-462) · https://dogv.gva.es/datos/2022/08/11/pdf/2022_7573.pdf · sha256 4c02ac5137f3708eda4f99f901720c4601913133de35a86fba19fbb2b96d0c8d",
+      "font_es": "Decreto 107/2022, anexo II, Valenciano: Lengua y Literatura, 6. Criterios de evaluación (DOGV 9403, p. 42800-42805; PDF p. 1049-1054) · https://dogv.gva.es/datos/2022/08/11/pdf/2022_7573.pdf · sha256 4c02ac5137f3708eda4f99f901720c4601913133de35a86fba19fbb2b96d0c8d"
+    },
+    {
+      "etapa": "ESO",
+      "materia": "valencia-llengua-literatura",
+      "tram": "ESO-1-2",
+      "cursos": [
+        "1ESO",
+        "2ESO"
+      ],
+      "competencia": "CE3",
+      "codi": "3.2",
+      "text_va": "Aplicar, amb progressiva autonomia, tot tipus d’estratègies per a comprendre el sentit global i la informació específica, distingir les idees principals de les secundàries, obtindre informació literal, interpretar informació explícita i implícita i valorar el propòsit de diferents textos i la intenció de l’emissor.",
+      "text_es": "Aplicar, con progresiva autonomía, todo tipo de estrategias para comprender el sentido global y la información específica, distinguir las ideas principales de las secundarias, obtener información literal, interpretar información explícita e implícita, valorar el propósito de diferentes textos y la intención del emisor.",
+      "font_va": "Decret 107/2022, annex II, Valencià: Llengua i Literatura, 6. Criteris d'avaluació (DOGV 9403, p. 42209-42213; PDF p. 458-462) · https://dogv.gva.es/datos/2022/08/11/pdf/2022_7573.pdf · sha256 4c02ac5137f3708eda4f99f901720c4601913133de35a86fba19fbb2b96d0c8d",
+      "font_es": "Decreto 107/2022, anexo II, Valenciano: Lengua y Literatura, 6. Criterios de evaluación (DOGV 9403, p. 42800-42805; PDF p. 1049-1054) · https://dogv.gva.es/datos/2022/08/11/pdf/2022_7573.pdf · sha256 4c02ac5137f3708eda4f99f901720c4601913133de35a86fba19fbb2b96d0c8d"
+    },
+    {
+      "etapa": "ESO",
+      "materia": "valencia-llengua-literatura",
+      "tram": "ESO-1-2",
+      "cursos": [
+        "1ESO",
+        "2ESO"
+      ],
+      "competencia": "CE3",
+      "codi": "3.3",
+      "text_va": "Identificar les tipologies textuals i els gèneres discursius, i reconéixer l’estructura i algunes de les característiques lingüístiques específiques de cada tipus de text.",
+      "text_es": "Identificar las tipologías textuales y los géneros discursivos, reconocer la estructura y algunas de las características lingüísticas específicas de cada tipo de texto.",
+      "font_va": "Decret 107/2022, annex II, Valencià: Llengua i Literatura, 6. Criteris d'avaluació (DOGV 9403, p. 42209-42213; PDF p. 458-462) · https://dogv.gva.es/datos/2022/08/11/pdf/2022_7573.pdf · sha256 4c02ac5137f3708eda4f99f901720c4601913133de35a86fba19fbb2b96d0c8d",
+      "font_es": "Decreto 107/2022, anexo II, Valenciano: Lengua y Literatura, 6. Criterios de evaluación (DOGV 9403, p. 42800-42805; PDF p. 1049-1054) · https://dogv.gva.es/datos/2022/08/11/pdf/2022_7573.pdf · sha256 4c02ac5137f3708eda4f99f901720c4601913133de35a86fba19fbb2b96d0c8d"
+    },
+    {
+      "etapa": "ESO",
+      "materia": "valencia-llengua-literatura",
+      "tram": "ESO-1-2",
+      "cursos": [
+        "1ESO",
+        "2ESO"
+      ],
+      "competencia": "CE3",
+      "codi": "3.4",
+      "text_va": "Localitzar, seleccionar i contrastar informació procedent de diferents fonts, avaluant-ne la fiabilitat i pertinença, en diferents textos multimodals en mitjans digitals, amb progressiva autonomia, de l’àmbit personal, social i educatiu.",
+      "text_es": "Localizar, seleccionar y contrastar información procedente de diferentes fuentes, evaluando su fiabilidad y pertenencia, en diferentes textos multimodales en medios digitales, con progresiva autonomía, del ámbito personal, social y educativo.",
+      "font_va": "Decret 107/2022, annex II, Valencià: Llengua i Literatura, 6. Criteris d'avaluació (DOGV 9403, p. 42209-42213; PDF p. 458-462) · https://dogv.gva.es/datos/2022/08/11/pdf/2022_7573.pdf · sha256 4c02ac5137f3708eda4f99f901720c4601913133de35a86fba19fbb2b96d0c8d",
+      "font_es": "Decreto 107/2022, anexo II, Valenciano: Lengua y Literatura, 6. Criterios de evaluación (DOGV 9403, p. 42800-42805; PDF p. 1049-1054) · https://dogv.gva.es/datos/2022/08/11/pdf/2022_7573.pdf · sha256 4c02ac5137f3708eda4f99f901720c4601913133de35a86fba19fbb2b96d0c8d"
+    },
+    {
+      "etapa": "ESO",
+      "materia": "valencia-llengua-literatura",
+      "tram": "ESO-1-2",
+      "cursos": [
+        "1ESO",
+        "2ESO"
+      ],
+      "competencia": "CE3",
+      "codi": "3.5",
+      "text_va": "Aplicar, amb progressiva autonomia, tot tipus d’estratègies per a la cerca, selecció, gestió i edició de la informació, en diferents textos multimodals, per a ampliar coneixements de manera responsable, contrastar la informació de fonts de caràcter general, atenent el context i la intenció comunicativa, i utilitzar-la citant-ne les fonts.",
+      "text_es": "Aplicar, con progresiva autonomía, todo tipo de estrategias para la busca, selección, gestión y edición de la información, en diferentes textos multimodales, para ampliar conocimientos de manera responsable, contrastar la información de fuentes de carácter general, atendiendo el contexto y la intención comunicativa y utilizarla citando las fuentes.",
+      "font_va": "Decret 107/2022, annex II, Valencià: Llengua i Literatura, 6. Criteris d'avaluació (DOGV 9403, p. 42209-42213; PDF p. 458-462) · https://dogv.gva.es/datos/2022/08/11/pdf/2022_7573.pdf · sha256 4c02ac5137f3708eda4f99f901720c4601913133de35a86fba19fbb2b96d0c8d",
+      "font_es": "Decreto 107/2022, anexo II, Valenciano: Lengua y Literatura, 6. Criterios de evaluación (DOGV 9403, p. 42800-42805; PDF p. 1049-1054) · https://dogv.gva.es/datos/2022/08/11/pdf/2022_7573.pdf · sha256 4c02ac5137f3708eda4f99f901720c4601913133de35a86fba19fbb2b96d0c8d"
+    },
+    {
+      "etapa": "ESO",
+      "materia": "valencia-llengua-literatura",
+      "tram": "ESO-1-2",
+      "cursos": [
+        "1ESO",
+        "2ESO"
+      ],
+      "competencia": "CE4",
+      "codi": "4.1",
+      "text_va": "Produir, amb progressiva autonomia, discursos orals sobre diferents àmbits del coneixement, ajustats a la situació comunicativa i als gèneres discursius de l’àmbit personal, social i educatiu, amb adequació i coherència, fent ús de connectors i aportant el seu propi punt de vista.",
+      "text_es": "Producir, con progresiva autonomía, discursos orales sobre diferentes ámbitos del conocimiento, ajustados a la situación comunicativa y a los géneros discursivos del ámbito personal, social y educativo, con adecuación y coherencia, haciendo uso de conectores, aportando su propio punto de vista.",
+      "font_va": "Decret 107/2022, annex II, Valencià: Llengua i Literatura, 6. Criteris d'avaluació (DOGV 9403, p. 42209-42213; PDF p. 458-462) · https://dogv.gva.es/datos/2022/08/11/pdf/2022_7573.pdf · sha256 4c02ac5137f3708eda4f99f901720c4601913133de35a86fba19fbb2b96d0c8d",
+      "font_es": "Decreto 107/2022, anexo II, Valenciano: Lengua y Literatura, 6. Criterios de evaluación (DOGV 9403, p. 42800-42805; PDF p. 1049-1054) · https://dogv.gva.es/datos/2022/08/11/pdf/2022_7573.pdf · sha256 4c02ac5137f3708eda4f99f901720c4601913133de35a86fba19fbb2b96d0c8d"
+    },
+    {
+      "etapa": "ESO",
+      "materia": "valencia-llengua-literatura",
+      "tram": "ESO-1-2",
+      "cursos": [
+        "1ESO",
+        "2ESO"
+      ],
+      "competencia": "CE4",
+      "codi": "4.2",
+      "text_va": "Produir discursos orals amb una pronunciació correcta i una entonació adequada, utilitzant els elements prosòdics i els recursos no verbals adequats que reforcen el discurs i utilitzant diferents suports audiovisuals.",
+      "text_es": "Producir discursos orales con una pronunciación correcta y una entonación adecuada, utilizando los elementos prosódicos y los recursos no verbales adecuados que refuercen el discurso, utilizando diferentes soportes audiovisuales.",
+      "font_va": "Decret 107/2022, annex II, Valencià: Llengua i Literatura, 6. Criteris d'avaluació (DOGV 9403, p. 42209-42213; PDF p. 458-462) · https://dogv.gva.es/datos/2022/08/11/pdf/2022_7573.pdf · sha256 4c02ac5137f3708eda4f99f901720c4601913133de35a86fba19fbb2b96d0c8d",
+      "font_es": "Decreto 107/2022, anexo II, Valenciano: Lengua y Literatura, 6. Criterios de evaluación (DOGV 9403, p. 42800-42805; PDF p. 1049-1054) · https://dogv.gva.es/datos/2022/08/11/pdf/2022_7573.pdf · sha256 4c02ac5137f3708eda4f99f901720c4601913133de35a86fba19fbb2b96d0c8d"
+    },
+    {
+      "etapa": "ESO",
+      "materia": "valencia-llengua-literatura",
+      "tram": "ESO-1-2",
+      "cursos": [
+        "1ESO",
+        "2ESO"
+      ],
+      "competencia": "CE4",
+      "codi": "4.3",
+      "text_va": "Efectuar produccions orals amb un registre estàndard, un llenguatge no discriminatori i un vocabulari precís i ajustat a la norma, mostrant un bon domini lingüístic i morfosintàctic i reflexionant sobre la llengua i el seu ús.",
+      "text_es": "Realizar producciones orales con un registro estándar, un lenguaje no discriminatorio y un vocabulario preciso y ajustado a la norma, mostrando un buen dominio lingüístico y morfosintáctico, reflexionando sobre la lengua y su uso.",
+      "font_va": "Decret 107/2022, annex II, Valencià: Llengua i Literatura, 6. Criteris d'avaluació (DOGV 9403, p. 42209-42213; PDF p. 458-462) · https://dogv.gva.es/datos/2022/08/11/pdf/2022_7573.pdf · sha256 4c02ac5137f3708eda4f99f901720c4601913133de35a86fba19fbb2b96d0c8d",
+      "font_es": "Decreto 107/2022, anexo II, Valenciano: Lengua y Literatura, 6. Criterios de evaluación (DOGV 9403, p. 42800-42805; PDF p. 1049-1054) · https://dogv.gva.es/datos/2022/08/11/pdf/2022_7573.pdf · sha256 4c02ac5137f3708eda4f99f901720c4601913133de35a86fba19fbb2b96d0c8d"
+    },
+    {
+      "etapa": "ESO",
+      "materia": "valencia-llengua-literatura",
+      "tram": "ESO-1-2",
+      "cursos": [
+        "1ESO",
+        "2ESO"
+      ],
+      "competencia": "CE4",
+      "codi": "4.4",
+      "text_va": "Seleccionar i contrastar informació procedent de diferents fonts, de manera progressivament autònoma, sobre temes de l’àmbit personal, social i educatiu, avaluant-ne la fiabilitat, i compartir oralment els resultats adoptant un punt de vista personal i respectuós amb la propietat intel·lectual.",
+      "text_es": "Seleccionar y contrastar información procedente de diferentes fuentes, de manera progresivamente autónoma, sobre temas del ámbito personal, social y educativo, evaluando su fiabilidad, y compartir oralmente los resultados adoptando un punto de vista personal y respetuoso con la propiedad intelectual.",
+      "font_va": "Decret 107/2022, annex II, Valencià: Llengua i Literatura, 6. Criteris d'avaluació (DOGV 9403, p. 42209-42213; PDF p. 458-462) · https://dogv.gva.es/datos/2022/08/11/pdf/2022_7573.pdf · sha256 4c02ac5137f3708eda4f99f901720c4601913133de35a86fba19fbb2b96d0c8d",
+      "font_es": "Decreto 107/2022, anexo II, Valenciano: Lengua y Literatura, 6. Criterios de evaluación (DOGV 9403, p. 42800-42805; PDF p. 1049-1054) · https://dogv.gva.es/datos/2022/08/11/pdf/2022_7573.pdf · sha256 4c02ac5137f3708eda4f99f901720c4601913133de35a86fba19fbb2b96d0c8d"
+    },
+    {
+      "etapa": "ESO",
+      "materia": "valencia-llengua-literatura",
+      "tram": "ESO-1-2",
+      "cursos": [
+        "1ESO",
+        "2ESO"
+      ],
+      "competencia": "CE5",
+      "codi": "5.1",
+      "text_va": "Produir, amb progressiva autonomia, textos escrits i multimodals de gèneres discursius de l’àmbit personal, social i educatiu que responguen a la situació comunicativa amb adequació, coherència, cohesió i correcció, utilitzant elements de cohesió variats.",
+      "text_es": "Producir, con progresiva autonomía, textos escritos y multimodales de géneros discursivos del ámbito personal, social y educativo que respondan a la situación comunicativa con adecuación, coherencia, cohesión y corrección utilizando elementos de cohesión variados.",
+      "font_va": "Decret 107/2022, annex II, Valencià: Llengua i Literatura, 6. Criteris d'avaluació (DOGV 9403, p. 42209-42213; PDF p. 458-462) · https://dogv.gva.es/datos/2022/08/11/pdf/2022_7573.pdf · sha256 4c02ac5137f3708eda4f99f901720c4601913133de35a86fba19fbb2b96d0c8d",
+      "font_es": "Decreto 107/2022, anexo II, Valenciano: Lengua y Literatura, 6. Criterios de evaluación (DOGV 9403, p. 42800-42805; PDF p. 1049-1054) · https://dogv.gva.es/datos/2022/08/11/pdf/2022_7573.pdf · sha256 4c02ac5137f3708eda4f99f901720c4601913133de35a86fba19fbb2b96d0c8d"
+    },
+    {
+      "etapa": "ESO",
+      "materia": "valencia-llengua-literatura",
+      "tram": "ESO-1-2",
+      "cursos": [
+        "1ESO",
+        "2ESO"
+      ],
+      "competencia": "CE5",
+      "codi": "5.2",
+      "text_va": "Utilitzar un llenguatge no discriminatori i detectar, de manera progressivament autònoma, els possibles usos manipuladors de la llengua durant el procés de composició escrita.",
+      "text_es": "Utilizar un lenguaje no discriminatorio detectando, de manera progresivamente autónoma, los posibles usos manipuladores de la lengua durante el proceso de composición escrita.",
+      "font_va": "Decret 107/2022, annex II, Valencià: Llengua i Literatura, 6. Criteris d'avaluació (DOGV 9403, p. 42209-42213; PDF p. 458-462) · https://dogv.gva.es/datos/2022/08/11/pdf/2022_7573.pdf · sha256 4c02ac5137f3708eda4f99f901720c4601913133de35a86fba19fbb2b96d0c8d",
+      "font_es": "Decreto 107/2022, anexo II, Valenciano: Lengua y Literatura, 6. Criterios de evaluación (DOGV 9403, p. 42800-42805; PDF p. 1049-1054) · https://dogv.gva.es/datos/2022/08/11/pdf/2022_7573.pdf · sha256 4c02ac5137f3708eda4f99f901720c4601913133de35a86fba19fbb2b96d0c8d"
+    },
+    {
+      "etapa": "ESO",
+      "materia": "valencia-llengua-literatura",
+      "tram": "ESO-1-2",
+      "cursos": [
+        "1ESO",
+        "2ESO"
+      ],
+      "competencia": "CE5",
+      "codi": "5.3",
+      "text_va": "Utilitzar, durant el procés d’escriptura, de manera reflexiva i amb ajuda puntual del professorat, i incorporant progressivament metallenguatge, els coneixements lingüístics, textuals i discursius necessaris en la situació d’aprenentatge.",
+      "text_es": "Utilizar, durante el proceso de escritura, de forma reflexiva y con ayuda puntual del profesorado e incorporando progresivamente metalenguaje, los conocimientos lingüísticos, textuales y discursivos necesarios en la situación de aprendizaje.",
+      "font_va": "Decret 107/2022, annex II, Valencià: Llengua i Literatura, 6. Criteris d'avaluació (DOGV 9403, p. 42209-42213; PDF p. 458-462) · https://dogv.gva.es/datos/2022/08/11/pdf/2022_7573.pdf · sha256 4c02ac5137f3708eda4f99f901720c4601913133de35a86fba19fbb2b96d0c8d",
+      "font_es": "Decreto 107/2022, anexo II, Valenciano: Lengua y Literatura, 6. Criterios de evaluación (DOGV 9403, p. 42800-42805; PDF p. 1049-1054) · https://dogv.gva.es/datos/2022/08/11/pdf/2022_7573.pdf · sha256 4c02ac5137f3708eda4f99f901720c4601913133de35a86fba19fbb2b96d0c8d"
+    },
+    {
+      "etapa": "ESO",
+      "materia": "valencia-llengua-literatura",
+      "tram": "ESO-1-2",
+      "cursos": [
+        "1ESO",
+        "2ESO"
+      ],
+      "competencia": "CE5",
+      "codi": "5.4",
+      "text_va": "Planificar, textualitzar, revisar i editar, amb progressiva autonomia, durant el procés d’escriptura, mitjançant estratègies gradualment complexes.",
+      "text_es": "Planificar, textualizar, revisar y editar, con progresiva autonomía, durante el proceso de escritura mediante estrategias gradualmente complejas.",
+      "font_va": "Decret 107/2022, annex II, Valencià: Llengua i Literatura, 6. Criteris d'avaluació (DOGV 9403, p. 42209-42213; PDF p. 458-462) · https://dogv.gva.es/datos/2022/08/11/pdf/2022_7573.pdf · sha256 4c02ac5137f3708eda4f99f901720c4601913133de35a86fba19fbb2b96d0c8d",
+      "font_es": "Decreto 107/2022, anexo II, Valenciano: Lengua y Literatura, 6. Criterios de evaluación (DOGV 9403, p. 42800-42805; PDF p. 1049-1054) · https://dogv.gva.es/datos/2022/08/11/pdf/2022_7573.pdf · sha256 4c02ac5137f3708eda4f99f901720c4601913133de35a86fba19fbb2b96d0c8d"
+    },
+    {
+      "etapa": "ESO",
+      "materia": "valencia-llengua-literatura",
+      "tram": "ESO-1-2",
+      "cursos": [
+        "1ESO",
+        "2ESO"
+      ],
+      "competencia": "CE6",
+      "codi": "6.1",
+      "text_va": "Interactuar oralment, amb progressiva autonomia, sobre coneixements ajustats a la situació comunicativa de l’àmbit personal, social i educatiu, per mitjà de diferents suports, aplicant l’escolta activa i utilitzant un vocabulari precís i no discriminatori, la cortesia lingüística, l’etiqueta digital i els recursos no verbals que faciliten la construcció d’un discurs consensuat.",
+      "text_es": "Interactuar oralmente, con progresiva autonomía, sobre conocimientos ajustados a la situación comunicativa del ámbito personal, social y educativo, a través de diferentes soportes, aplicando la escucha activa y utilizando un vocabulario preciso y no discriminatorio, la cortesía lingüística, la etiqueta digital y aquellos recursos no verbales que faciliten la construcción de un discurso consensuado.",
+      "font_va": "Decret 107/2022, annex II, Valencià: Llengua i Literatura, 6. Criteris d'avaluació (DOGV 9403, p. 42209-42213; PDF p. 458-462) · https://dogv.gva.es/datos/2022/08/11/pdf/2022_7573.pdf · sha256 4c02ac5137f3708eda4f99f901720c4601913133de35a86fba19fbb2b96d0c8d",
+      "font_es": "Decreto 107/2022, anexo II, Valenciano: Lengua y Literatura, 6. Criterios de evaluación (DOGV 9403, p. 42800-42805; PDF p. 1049-1054) · https://dogv.gva.es/datos/2022/08/11/pdf/2022_7573.pdf · sha256 4c02ac5137f3708eda4f99f901720c4601913133de35a86fba19fbb2b96d0c8d"
+    },
+    {
+      "etapa": "ESO",
+      "materia": "valencia-llengua-literatura",
+      "tram": "ESO-1-2",
+      "cursos": [
+        "1ESO",
+        "2ESO"
+      ],
+      "competencia": "CE6",
+      "codi": "6.2",
+      "text_va": "Identificar i rebutjar, amb ajuda puntual, els usos discriminatoris i manipuladors de la llengua, a partir de la reflexió i l’anàlisi dels elements verbals i no verbals utilitzats en el discurs.",
+      "text_es": "Identificar y rechazar, con ayuda puntual, los usos discriminatorios y manipuladores de la lengua a partir de la reflexión y el análisis de los elementos verbales y no verbales utilizados en el discurso.",
+      "font_va": "Decret 107/2022, annex II, Valencià: Llengua i Literatura, 6. Criteris d'avaluació (DOGV 9403, p. 42209-42213; PDF p. 458-462) · https://dogv.gva.es/datos/2022/08/11/pdf/2022_7573.pdf · sha256 4c02ac5137f3708eda4f99f901720c4601913133de35a86fba19fbb2b96d0c8d",
+      "font_es": "Decreto 107/2022, anexo II, Valenciano: Lengua y Literatura, 6. Criterios de evaluación (DOGV 9403, p. 42800-42805; PDF p. 1049-1054) · https://dogv.gva.es/datos/2022/08/11/pdf/2022_7573.pdf · sha256 4c02ac5137f3708eda4f99f901720c4601913133de35a86fba19fbb2b96d0c8d"
+    },
+    {
+      "etapa": "ESO",
+      "materia": "valencia-llengua-literatura",
+      "tram": "ESO-1-2",
+      "cursos": [
+        "1ESO",
+        "2ESO"
+      ],
+      "competencia": "CE6",
+      "codi": "6.3",
+      "text_va": "Utilitzar, amb ajuda puntual, estratègies per a la gestió dialogada de conflictes en l’àmbit personal, educatiu i social.",
+      "text_es": "Utilizar, con ayuda puntual, estrategias para la gestión dialogada de conflictos en el ámbito personal, educativo y social.",
+      "font_va": "Decret 107/2022, annex II, Valencià: Llengua i Literatura, 6. Criteris d'avaluació (DOGV 9403, p. 42209-42213; PDF p. 458-462) · https://dogv.gva.es/datos/2022/08/11/pdf/2022_7573.pdf · sha256 4c02ac5137f3708eda4f99f901720c4601913133de35a86fba19fbb2b96d0c8d",
+      "font_es": "Decreto 107/2022, anexo II, Valenciano: Lengua y Literatura, 6. Criterios de evaluación (DOGV 9403, p. 42800-42805; PDF p. 1049-1054) · https://dogv.gva.es/datos/2022/08/11/pdf/2022_7573.pdf · sha256 4c02ac5137f3708eda4f99f901720c4601913133de35a86fba19fbb2b96d0c8d"
+    },
+    {
+      "etapa": "ESO",
+      "materia": "valencia-llengua-literatura",
+      "tram": "ESO-1-2",
+      "cursos": [
+        "1ESO",
+        "2ESO"
+      ],
+      "competencia": "CE6",
+      "codi": "6.4",
+      "text_va": "Interactuar en textos escrits i multimodals de manera asíncrona i síncrona amb progressiva autonomia, mostrant empatia i respecte per les diferents necessitats, idees i motivacions dels interlocutors, utilitzant estratègies per a expressar missatges cohesionats, coherents i adequats amb un vocabulari precís i no discriminatori.",
+      "text_es": "Interactuar en textos escritos y multimodales de manera asíncrona y síncrona con progresiva autonomía; mostrando empatía y respeto por las diferentes necesidades, ideas y motivaciones de los interlocutores, utilizando estrategias para expresar mensajes cohesionados, coherentes y adecuados con un vocabulario preciso y no discriminatorio.",
+      "font_va": "Decret 107/2022, annex II, Valencià: Llengua i Literatura, 6. Criteris d'avaluació (DOGV 9403, p. 42209-42213; PDF p. 458-462) · https://dogv.gva.es/datos/2022/08/11/pdf/2022_7573.pdf · sha256 4c02ac5137f3708eda4f99f901720c4601913133de35a86fba19fbb2b96d0c8d",
+      "font_es": "Decreto 107/2022, anexo II, Valenciano: Lengua y Literatura, 6. Criterios de evaluación (DOGV 9403, p. 42800-42805; PDF p. 1049-1054) · https://dogv.gva.es/datos/2022/08/11/pdf/2022_7573.pdf · sha256 4c02ac5137f3708eda4f99f901720c4601913133de35a86fba19fbb2b96d0c8d"
+    },
+    {
+      "etapa": "ESO",
+      "materia": "valencia-llengua-literatura",
+      "tram": "ESO-1-2",
+      "cursos": [
+        "1ESO",
+        "2ESO"
+      ],
+      "competencia": "CE7",
+      "codi": "7.1",
+      "text_va": "Mostrar interés per participar en la solució de problemes de comprensió recíproca entre parlants de llengües o varietats lingüístiques diferents, sobre assumptes diversos de l’àmbit personal, social i educatiu.",
+      "text_es": "Mostrar interés por participar en la solución de problemas de comprensión recíproca entre hablantes de lenguas o variedades lingüísticas diferentes, sobre asuntos diversos del ámbito personal, social y educativo.",
+      "font_va": "Decret 107/2022, annex II, Valencià: Llengua i Literatura, 6. Criteris d'avaluació (DOGV 9403, p. 42209-42213; PDF p. 458-462) · https://dogv.gva.es/datos/2022/08/11/pdf/2022_7573.pdf · sha256 4c02ac5137f3708eda4f99f901720c4601913133de35a86fba19fbb2b96d0c8d",
+      "font_es": "Decreto 107/2022, anexo II, Valenciano: Lengua y Literatura, 6. Criterios de evaluación (DOGV 9403, p. 42800-42805; PDF p. 1049-1054) · https://dogv.gva.es/datos/2022/08/11/pdf/2022_7573.pdf · sha256 4c02ac5137f3708eda4f99f901720c4601913133de35a86fba19fbb2b96d0c8d"
+    },
+    {
+      "etapa": "ESO",
+      "materia": "valencia-llengua-literatura",
+      "tram": "ESO-1-2",
+      "cursos": [
+        "1ESO",
+        "2ESO"
+      ],
+      "competencia": "CE7",
+      "codi": "7.2",
+      "text_va": "Comprendre, comunicar i descriure textos de complexitat mitjana en diferents suports, o explicar conceptes, de manera oral o escrita, combinant el seu repertori lingüístic (L1-L1, L1-L2, L2-L1).",
+      "text_es": "Comprender, comunicar y describir textos de complejidad media en diferentes soportes, o explicar conceptos, de forma oral o escrita, combinando su repertorio lingüístico (L1-L1, L1-L2, L2-L1);",
+      "font_va": "Decret 107/2022, annex II, Valencià: Llengua i Literatura, 6. Criteris d'avaluació (DOGV 9403, p. 42209-42213; PDF p. 458-462) · https://dogv.gva.es/datos/2022/08/11/pdf/2022_7573.pdf · sha256 4c02ac5137f3708eda4f99f901720c4601913133de35a86fba19fbb2b96d0c8d",
+      "font_es": "Decreto 107/2022, anexo II, Valenciano: Lengua y Literatura, 6. Criterios de evaluación (DOGV 9403, p. 42800-42805; PDF p. 1049-1054) · https://dogv.gva.es/datos/2022/08/11/pdf/2022_7573.pdf · sha256 4c02ac5137f3708eda4f99f901720c4601913133de35a86fba19fbb2b96d0c8d"
+    },
+    {
+      "etapa": "ESO",
+      "materia": "valencia-llengua-literatura",
+      "tram": "ESO-1-2",
+      "cursos": [
+        "1ESO",
+        "2ESO"
+      ],
+      "competencia": "CE7",
+      "codi": "7.3",
+      "text_va": "Seleccionar i aplicar, de manera progressivament autònoma, estratègies de simplificació i adaptació de la llengua, que faciliten la comprensió i expressió oral i escrita de la informació en diferents llengües del seu repertori lingüístic (L1-L1, L1-L2, L2-L1).",
+      "text_es": "Seleccionar y aplicar, de forma progresivamente autónoma, estrategias de simplificación y adaptación de la lengua, que faciliten la comprensión y expresión oral y escrita de la información en distintas lenguas de su repertorio lingüístico (L1-L1, L1-L2, L2-L1).",
+      "font_va": "Decret 107/2022, annex II, Valencià: Llengua i Literatura, 6. Criteris d'avaluació (DOGV 9403, p. 42209-42213; PDF p. 458-462) · https://dogv.gva.es/datos/2022/08/11/pdf/2022_7573.pdf · sha256 4c02ac5137f3708eda4f99f901720c4601913133de35a86fba19fbb2b96d0c8d",
+      "font_es": "Decreto 107/2022, anexo II, Valenciano: Lengua y Literatura, 6. Criterios de evaluación (DOGV 9403, p. 42800-42805; PDF p. 1049-1054) · https://dogv.gva.es/datos/2022/08/11/pdf/2022_7573.pdf · sha256 4c02ac5137f3708eda4f99f901720c4601913133de35a86fba19fbb2b96d0c8d"
+    },
+    {
+      "etapa": "ESO",
+      "materia": "valencia-llengua-literatura",
+      "tram": "ESO-1-2",
+      "cursos": [
+        "1ESO",
+        "2ESO"
+      ],
+      "competencia": "CE8",
+      "codi": "8.1",
+      "text_va": "Llegir obres diverses i textos escrits i multimodals de l’àmbit personal, social i educatiu, seleccionant, amb progressiva autonomia, els que millor s’ajusten en cada moment vital als seus gustos, interessos i necessitats personals.",
+      "text_es": "Leer obras diversas y textos escritos y multimodales del ámbito personal, social y educativo, seleccionando con progresiva autonomía aquellos que mejor se ajustan en cada momento vital a sus gustos, intereses y necesidades personales.",
+      "font_va": "Decret 107/2022, annex II, Valencià: Llengua i Literatura, 6. Criteris d'avaluació (DOGV 9403, p. 42209-42213; PDF p. 458-462) · https://dogv.gva.es/datos/2022/08/11/pdf/2022_7573.pdf · sha256 4c02ac5137f3708eda4f99f901720c4601913133de35a86fba19fbb2b96d0c8d",
+      "font_es": "Decreto 107/2022, anexo II, Valenciano: Lengua y Literatura, 6. Criterios de evaluación (DOGV 9403, p. 42800-42805; PDF p. 1049-1054) · https://dogv.gva.es/datos/2022/08/11/pdf/2022_7573.pdf · sha256 4c02ac5137f3708eda4f99f901720c4601913133de35a86fba19fbb2b96d0c8d"
+    },
+    {
+      "etapa": "ESO",
+      "materia": "valencia-llengua-literatura",
+      "tram": "ESO-1-2",
+      "cursos": [
+        "1ESO",
+        "2ESO"
+      ],
+      "competencia": "CE8",
+      "codi": "8.2",
+      "text_va": "Deixar constància del propi itinerari lector i de les experiències lectores.",
+      "text_es": "Dejar constancia del propio itinerario lector y de las experiencias lectoras.",
+      "font_va": "Decret 107/2022, annex II, Valencià: Llengua i Literatura, 6. Criteris d'avaluació (DOGV 9403, p. 42209-42213; PDF p. 458-462) · https://dogv.gva.es/datos/2022/08/11/pdf/2022_7573.pdf · sha256 4c02ac5137f3708eda4f99f901720c4601913133de35a86fba19fbb2b96d0c8d",
+      "font_es": "Decreto 107/2022, anexo II, Valenciano: Lengua y Literatura, 6. Criterios de evaluación (DOGV 9403, p. 42800-42805; PDF p. 1049-1054) · https://dogv.gva.es/datos/2022/08/11/pdf/2022_7573.pdf · sha256 4c02ac5137f3708eda4f99f901720c4601913133de35a86fba19fbb2b96d0c8d"
+    },
+    {
+      "etapa": "ESO",
+      "materia": "valencia-llengua-literatura",
+      "tram": "ESO-1-2",
+      "cursos": [
+        "1ESO",
+        "2ESO"
+      ],
+      "competencia": "CE8",
+      "codi": "8.3",
+      "text_va": "Compartir les experiències de lectura, en suports diversos, participant en comunitats lectores en l’àmbit educatiu i social, i relacionant el sentit de l’obra amb la pròpia experiència biogràfica i lectora.",
+      "text_es": "Compartir las experiencias de lectura, en apoyos diversos, participando en comunidades lectoras en el ámbito educativo y social, y relacionando el sentido de la obra con la propia experiencia biográfica y lectora.",
+      "font_va": "Decret 107/2022, annex II, Valencià: Llengua i Literatura, 6. Criteris d'avaluació (DOGV 9403, p. 42209-42213; PDF p. 458-462) · https://dogv.gva.es/datos/2022/08/11/pdf/2022_7573.pdf · sha256 4c02ac5137f3708eda4f99f901720c4601913133de35a86fba19fbb2b96d0c8d",
+      "font_es": "Decreto 107/2022, anexo II, Valenciano: Lengua y Literatura, 6. Criterios de evaluación (DOGV 9403, p. 42800-42805; PDF p. 1049-1054) · https://dogv.gva.es/datos/2022/08/11/pdf/2022_7573.pdf · sha256 4c02ac5137f3708eda4f99f901720c4601913133de35a86fba19fbb2b96d0c8d"
+    },
+    {
+      "etapa": "ESO",
+      "materia": "valencia-llengua-literatura",
+      "tram": "ESO-1-2",
+      "cursos": [
+        "1ESO",
+        "2ESO"
+      ],
+      "competencia": "CE9",
+      "codi": "9.1",
+      "text_va": "Llegir i escoltar fragments literaris i obres completes, amb progressiva autonomia i en contextos socioculturals pròxims, tenint en compte els interessos de l’alumne.",
+      "text_es": "Leer y escuchar fragmentos literarios y obras completas, con progresiva autonomía y en contextos socioculturales próximos, teniendo en cuenta los intereses del alumno",
+      "font_va": "Decret 107/2022, annex II, Valencià: Llengua i Literatura, 6. Criteris d'avaluació (DOGV 9403, p. 42209-42213; PDF p. 458-462) · https://dogv.gva.es/datos/2022/08/11/pdf/2022_7573.pdf · sha256 4c02ac5137f3708eda4f99f901720c4601913133de35a86fba19fbb2b96d0c8d",
+      "font_es": "Decreto 107/2022, anexo II, Valenciano: Lengua y Literatura, 6. Criterios de evaluación (DOGV 9403, p. 42800-42805; PDF p. 1049-1054) · https://dogv.gva.es/datos/2022/08/11/pdf/2022_7573.pdf · sha256 4c02ac5137f3708eda4f99f901720c4601913133de35a86fba19fbb2b96d0c8d"
+    },
+    {
+      "etapa": "ESO",
+      "materia": "valencia-llengua-literatura",
+      "tram": "ESO-1-2",
+      "cursos": [
+        "1ESO",
+        "2ESO"
+      ],
+      "competencia": "CE9",
+      "codi": "9.2",
+      "text_va": "Interpretar la informació rellevant dels textos literaris, de les obres completes, i aportar conclusions de manera reflexiva.",
+      "text_es": "Interpretar la información relevante de los textos literarios, de las obras completas, y aportar conclusiones de manera reflexiva.",
+      "font_va": "Decret 107/2022, annex II, Valencià: Llengua i Literatura, 6. Criteris d'avaluació (DOGV 9403, p. 42209-42213; PDF p. 458-462) · https://dogv.gva.es/datos/2022/08/11/pdf/2022_7573.pdf · sha256 4c02ac5137f3708eda4f99f901720c4601913133de35a86fba19fbb2b96d0c8d",
+      "font_es": "Decreto 107/2022, anexo II, Valenciano: Lengua y Literatura, 6. Criterios de evaluación (DOGV 9403, p. 42800-42805; PDF p. 1049-1054) · https://dogv.gva.es/datos/2022/08/11/pdf/2022_7573.pdf · sha256 4c02ac5137f3708eda4f99f901720c4601913133de35a86fba19fbb2b96d0c8d"
+    },
+    {
+      "etapa": "ESO",
+      "materia": "valencia-llengua-literatura",
+      "tram": "ESO-1-2",
+      "cursos": [
+        "1ESO",
+        "2ESO"
+      ],
+      "competencia": "CE9",
+      "codi": "9.3",
+      "text_va": "Establir, de manera guiada, vincles entre els textos llegits i altres textos escrits, orals o multimodals, o bé amb altres manifestacions artístiques en funció de temes, tòpics, estructures, llenguatge i valors ètics o estètics, mostrant, a més, implicació i resposta personal del lector en la lectura.",
+      "text_es": "Establecer, de manera guiada, vínculos entre los textos leídos y otros textos escritos, orales o multimodales, o bien con otras manifestaciones artísticas en función de temas, tópicos, estructuras, lenguaje y valores éticos o estéticos, mostrando, además implicación y respuesta personal del lector en la lectura",
+      "font_va": "Decret 107/2022, annex II, Valencià: Llengua i Literatura, 6. Criteris d'avaluació (DOGV 9403, p. 42209-42213; PDF p. 458-462) · https://dogv.gva.es/datos/2022/08/11/pdf/2022_7573.pdf · sha256 4c02ac5137f3708eda4f99f901720c4601913133de35a86fba19fbb2b96d0c8d",
+      "font_es": "Decreto 107/2022, anexo II, Valenciano: Lengua y Literatura, 6. Criterios de evaluación (DOGV 9403, p. 42800-42805; PDF p. 1049-1054) · https://dogv.gva.es/datos/2022/08/11/pdf/2022_7573.pdf · sha256 4c02ac5137f3708eda4f99f901720c4601913133de35a86fba19fbb2b96d0c8d"
+    },
+    {
+      "etapa": "ESO",
+      "materia": "valencia-llengua-literatura",
+      "tram": "ESO-1-2",
+      "cursos": [
+        "1ESO",
+        "2ESO"
+      ],
+      "competencia": "CE9",
+      "codi": "9.4",
+      "text_va": "Expressar opinió sobre textos i obres literàries, utilitzant alguns recursos retòrics i el metallenguatge literari, amb suport puntual del professorat.",
+      "text_es": "Expresar opinión sobre textos y obras literarias, utilizando algunos recursos retóricos y el metalenguaje literario, con apoyo puntual del profesorado",
+      "font_va": "Decret 107/2022, annex II, Valencià: Llengua i Literatura, 6. Criteris d'avaluació (DOGV 9403, p. 42209-42213; PDF p. 458-462) · https://dogv.gva.es/datos/2022/08/11/pdf/2022_7573.pdf · sha256 4c02ac5137f3708eda4f99f901720c4601913133de35a86fba19fbb2b96d0c8d",
+      "font_es": "Decreto 107/2022, anexo II, Valenciano: Lengua y Literatura, 6. Criterios de evaluación (DOGV 9403, p. 42800-42805; PDF p. 1049-1054) · https://dogv.gva.es/datos/2022/08/11/pdf/2022_7573.pdf · sha256 4c02ac5137f3708eda4f99f901720c4601913133de35a86fba19fbb2b96d0c8d"
+    },
+    {
+      "etapa": "ESO",
+      "materia": "valencia-llengua-literatura",
+      "tram": "ESO-1-2",
+      "cursos": [
+        "1ESO",
+        "2ESO"
+      ],
+      "competencia": "CE9",
+      "codi": "9.5",
+      "text_va": "Crear textos literaris senzills dels gèneres bàsics (contes, dramatitzacions, poemes, cançons) aplicant els recursos literaris bàsics adequats, amb progressiva autonomia.",
+      "text_es": "Crear textos literarios sencillos de los géneros básicos, (cuentos, dramatizaciones, poemas, canciones), aplicando los recursos literarios básicos adecuados, con progresiva autonomía",
+      "font_va": "Decret 107/2022, annex II, Valencià: Llengua i Literatura, 6. Criteris d'avaluació (DOGV 9403, p. 42209-42213; PDF p. 458-462) · https://dogv.gva.es/datos/2022/08/11/pdf/2022_7573.pdf · sha256 4c02ac5137f3708eda4f99f901720c4601913133de35a86fba19fbb2b96d0c8d",
+      "font_es": "Decreto 107/2022, anexo II, Valenciano: Lengua y Literatura, 6. Criterios de evaluación (DOGV 9403, p. 42800-42805; PDF p. 1049-1054) · https://dogv.gva.es/datos/2022/08/11/pdf/2022_7573.pdf · sha256 4c02ac5137f3708eda4f99f901720c4601913133de35a86fba19fbb2b96d0c8d"
+    },
+    {
+      "etapa": "ESO",
+      "materia": "valencia-llengua-literatura",
+      "tram": "ESO-1-2",
+      "cursos": [
+        "1ESO",
+        "2ESO"
+      ],
+      "competencia": "CE9",
+      "codi": "9.6",
+      "text_va": "Participar en manifestacions literàries, recitals i representacions teatrals partint de models.",
+      "text_es": "Participar en manifestaciones literarias, recitales y representaciones teatrales partiendo de modelos",
+      "font_va": "Decret 107/2022, annex II, Valencià: Llengua i Literatura, 6. Criteris d'avaluació (DOGV 9403, p. 42209-42213; PDF p. 458-462) · https://dogv.gva.es/datos/2022/08/11/pdf/2022_7573.pdf · sha256 4c02ac5137f3708eda4f99f901720c4601913133de35a86fba19fbb2b96d0c8d",
+      "font_es": "Decreto 107/2022, anexo II, Valenciano: Lengua y Literatura, 6. Criterios de evaluación (DOGV 9403, p. 42800-42805; PDF p. 1049-1054) · https://dogv.gva.es/datos/2022/08/11/pdf/2022_7573.pdf · sha256 4c02ac5137f3708eda4f99f901720c4601913133de35a86fba19fbb2b96d0c8d"
+    },
+    {
+      "etapa": "ESO",
+      "materia": "valencia-llengua-literatura",
+      "tram": "ESO-3-4",
+      "cursos": [
+        "3ESO",
+        "4ESO"
+      ],
+      "competencia": "CE1",
+      "codi": "1.1",
+      "text_va": "Identificar i valorar les llengües d’Espanya i del món, i les varietats lingüístiques de les dues llengües oficials de la Comunitat Valenciana a partir de l’explicació del seu origen i del seu desenvolupament sociohistòric, contrastant aspectes lingüístics i discursius, així com els trets de les diferents varietats, en manifestacions orals, escrites i multimodals.",
+      "text_es": "Identificar y valorar las lenguas de España y del mundo, y las variedades lingüísticas de las dos lenguas oficiales de la Comunidad Valenciana a partir de la explicación de su origen y de su desarrollo socio-histórico, contrastando aspectos lingüísticos y discursivos, así como los rasgos de las diferentes variedades, en manifestaciones orales, escritas y multimodales.",
+      "font_va": "Decret 107/2022, annex II, Valencià: Llengua i Literatura, 6. Criteris d'avaluació (DOGV 9403, p. 42209-42213; PDF p. 458-462) · https://dogv.gva.es/datos/2022/08/11/pdf/2022_7573.pdf · sha256 4c02ac5137f3708eda4f99f901720c4601913133de35a86fba19fbb2b96d0c8d",
+      "font_es": "Decreto 107/2022, anexo II, Valenciano: Lengua y Literatura, 6. Criterios de evaluación (DOGV 9403, p. 42800-42805; PDF p. 1049-1054) · https://dogv.gva.es/datos/2022/08/11/pdf/2022_7573.pdf · sha256 4c02ac5137f3708eda4f99f901720c4601913133de35a86fba19fbb2b96d0c8d"
+    },
+    {
+      "etapa": "ESO",
+      "materia": "valencia-llengua-literatura",
+      "tram": "ESO-3-4",
+      "cursos": [
+        "3ESO",
+        "4ESO"
+      ],
+      "competencia": "CE1",
+      "codi": "1.2",
+      "text_va": "Mostrar interés per l’ús del valencià en les diferents situacions comunicatives de l’àmbit personal, social, educatiu i professional, i valorar la seua importància com a llengua pròpia del territori.",
+      "text_es": "Mostrar interés por el uso del valenciano en las diferentes situaciones comunicativas del ámbito personal, social, educativo y profesional, y valorar su importancia como lengua propia del territorio.",
+      "font_va": "Decret 107/2022, annex II, Valencià: Llengua i Literatura, 6. Criteris d'avaluació (DOGV 9403, p. 42209-42213; PDF p. 458-462) · https://dogv.gva.es/datos/2022/08/11/pdf/2022_7573.pdf · sha256 4c02ac5137f3708eda4f99f901720c4601913133de35a86fba19fbb2b96d0c8d",
+      "font_es": "Decreto 107/2022, anexo II, Valenciano: Lengua y Literatura, 6. Criterios de evaluación (DOGV 9403, p. 42800-42805; PDF p. 1049-1054) · https://dogv.gva.es/datos/2022/08/11/pdf/2022_7573.pdf · sha256 4c02ac5137f3708eda4f99f901720c4601913133de35a86fba19fbb2b96d0c8d"
+    },
+    {
+      "etapa": "ESO",
+      "materia": "valencia-llengua-literatura",
+      "tram": "ESO-3-4",
+      "cursos": [
+        "3ESO",
+        "4ESO"
+      ],
+      "competencia": "CE1",
+      "codi": "1.3",
+      "text_va": "Mostrar interés i respecte per les diverses varietats lingüístiques, identificant i contrastant les seues característiques principals i diferenciant-les d’altres varietats en diferents contextos d’ús.",
+      "text_es": "Mostrar interés y respeto por las diversas variedades lingüísticas, identificando y contrastando sus características principales, y diferenciándolas otras variedades en diferentes contextos de uso.",
+      "font_va": "Decret 107/2022, annex II, Valencià: Llengua i Literatura, 6. Criteris d'avaluació (DOGV 9403, p. 42209-42213; PDF p. 458-462) · https://dogv.gva.es/datos/2022/08/11/pdf/2022_7573.pdf · sha256 4c02ac5137f3708eda4f99f901720c4601913133de35a86fba19fbb2b96d0c8d",
+      "font_es": "Decreto 107/2022, anexo II, Valenciano: Lengua y Literatura, 6. Criterios de evaluación (DOGV 9403, p. 42800-42805; PDF p. 1049-1054) · https://dogv.gva.es/datos/2022/08/11/pdf/2022_7573.pdf · sha256 4c02ac5137f3708eda4f99f901720c4601913133de35a86fba19fbb2b96d0c8d"
+    },
+    {
+      "etapa": "ESO",
+      "materia": "valencia-llengua-literatura",
+      "tram": "ESO-3-4",
+      "cursos": [
+        "3ESO",
+        "4ESO"
+      ],
+      "competencia": "CE1",
+      "codi": "1.4",
+      "text_va": "Identificar i qüestionar prejudicis i estereotips lingüístics a partir de l’anàlisi de la diversitat lingüística de l’entorn, de les llengües en contacte i dels drets lingüístics individuals i col·lectius, amb una actitud de respecte i valoració de la riquesa cultural, lingüística i dialectal.",
+      "text_es": "Identificar y cuestionar prejuicios y estereotipos lingüísticos a partir del análisis de la diversidad lingüística del entorno, de las lenguas en contacto, y de los derechos lingüísticos individuales y colectivos, con una actitud de respeto y valoración de la riqueza cultural, lingüística y dialectal.",
+      "font_va": "Decret 107/2022, annex II, Valencià: Llengua i Literatura, 6. Criteris d'avaluació (DOGV 9403, p. 42209-42213; PDF p. 458-462) · https://dogv.gva.es/datos/2022/08/11/pdf/2022_7573.pdf · sha256 4c02ac5137f3708eda4f99f901720c4601913133de35a86fba19fbb2b96d0c8d",
+      "font_es": "Decreto 107/2022, anexo II, Valenciano: Lengua y Literatura, 6. Criterios de evaluación (DOGV 9403, p. 42800-42805; PDF p. 1049-1054) · https://dogv.gva.es/datos/2022/08/11/pdf/2022_7573.pdf · sha256 4c02ac5137f3708eda4f99f901720c4601913133de35a86fba19fbb2b96d0c8d"
+    },
+    {
+      "etapa": "ESO",
+      "materia": "valencia-llengua-literatura",
+      "tram": "ESO-3-4",
+      "cursos": [
+        "3ESO",
+        "4ESO"
+      ],
+      "competencia": "CE1",
+      "codi": "1.5",
+      "text_va": "Formular generalitzacions, amb progressiva autonomia, sobre aspectes del funcionament de les llengües, a partir de la manipulació, la comparació i la transformació d’enunciats, així com també de la formulació d’hipòtesis i la cerca d’exemples, fent ús del metallenguatge específic i consultant diccionaris, manuals i gramàtiques.",
+      "text_es": "Formular generalizaciones, con progresiva autonomía, sobre aspectos del funcionamiento de las lenguas, a partir de la manipulación, la comparación y la transformación de enunciados, como también de la formulación de hipótesis y la busca de ejemplos, haciendo uso del metalenguaje específico y consultando diccionarios, manuales y gramáticas.",
+      "font_va": "Decret 107/2022, annex II, Valencià: Llengua i Literatura, 6. Criteris d'avaluació (DOGV 9403, p. 42209-42213; PDF p. 458-462) · https://dogv.gva.es/datos/2022/08/11/pdf/2022_7573.pdf · sha256 4c02ac5137f3708eda4f99f901720c4601913133de35a86fba19fbb2b96d0c8d",
+      "font_es": "Decreto 107/2022, anexo II, Valenciano: Lengua y Literatura, 6. Criterios de evaluación (DOGV 9403, p. 42800-42805; PDF p. 1049-1054) · https://dogv.gva.es/datos/2022/08/11/pdf/2022_7573.pdf · sha256 4c02ac5137f3708eda4f99f901720c4601913133de35a86fba19fbb2b96d0c8d"
+    },
+    {
+      "etapa": "ESO",
+      "materia": "valencia-llengua-literatura",
+      "tram": "ESO-3-4",
+      "cursos": [
+        "3ESO",
+        "4ESO"
+      ],
+      "competencia": "CE2",
+      "codi": "2.1",
+      "text_va": "Escoltar de manera activa, interpretar i valorar, de manera autònoma, textos orals i multimodals de gèneres, tipologies i registres diferents, propis de l’àmbit personal, social, educatiu i professional, reflexionant sobre el contingut i la forma, i avaluant-ne la qualitat i fiabilitat, així com la idoneïtat del canal utilitzat.",
+      "text_es": "Escuchar de forma activa, interpretar y valorar, de manera autónoma, textos orales y multimodales de géneros, tipologías y registros diferentes, propios del ámbito personal, social, educativo y profesional, reflexionando sobre el contenido y la forma, y evaluando su calidad, fiabilidad e idoneidad del canal utilizado.",
+      "font_va": "Decret 107/2022, annex II, Valencià: Llengua i Literatura, 6. Criteris d'avaluació (DOGV 9403, p. 42209-42213; PDF p. 458-462) · https://dogv.gva.es/datos/2022/08/11/pdf/2022_7573.pdf · sha256 4c02ac5137f3708eda4f99f901720c4601913133de35a86fba19fbb2b96d0c8d",
+      "font_es": "Decreto 107/2022, anexo II, Valenciano: Lengua y Literatura, 6. Criterios de evaluación (DOGV 9403, p. 42800-42805; PDF p. 1049-1054) · https://dogv.gva.es/datos/2022/08/11/pdf/2022_7573.pdf · sha256 4c02ac5137f3708eda4f99f901720c4601913133de35a86fba19fbb2b96d0c8d"
+    },
+    {
+      "etapa": "ESO",
+      "materia": "valencia-llengua-literatura",
+      "tram": "ESO-3-4",
+      "cursos": [
+        "3ESO",
+        "4ESO"
+      ],
+      "competencia": "CE2",
+      "codi": "2.2",
+      "text_va": "Interpretar el sentit global i les idees principals i secundàries de textos orals i multimodals de coneixements complexos i ajustats a la situació comunicativa.",
+      "text_es": "Interpretar el sentido global y las ideas principales y secundarias de textos orales y multimodales de conocimientos complejos y ajustados a la situación comunicativa.",
+      "font_va": "Decret 107/2022, annex II, Valencià: Llengua i Literatura, 6. Criteris d'avaluació (DOGV 9403, p. 42209-42213; PDF p. 458-462) · https://dogv.gva.es/datos/2022/08/11/pdf/2022_7573.pdf · sha256 4c02ac5137f3708eda4f99f901720c4601913133de35a86fba19fbb2b96d0c8d",
+      "font_es": "Decreto 107/2022, anexo II, Valenciano: Lengua y Literatura, 6. Criterios de evaluación (DOGV 9403, p. 42800-42805; PDF p. 1049-1054) · https://dogv.gva.es/datos/2022/08/11/pdf/2022_7573.pdf · sha256 4c02ac5137f3708eda4f99f901720c4601913133de35a86fba19fbb2b96d0c8d"
+    },
+    {
+      "etapa": "ESO",
+      "materia": "valencia-llengua-literatura",
+      "tram": "ESO-3-4",
+      "cursos": [
+        "3ESO",
+        "4ESO"
+      ],
+      "competencia": "CE2",
+      "codi": "2.3",
+      "text_va": "Extraure i interpretar informació (explícita i implícita) dels textos orals i multimodals, dels elements no verbals i dels elements prosòdics, així com identificar incongruències entre text i elements no verbals, i valorar de manera crítica i raonada els continguts, el propòsit del text i la intenció de l’emissor.",
+      "text_es": "Extraer e interpretar información (explícita e implícita) de los textos orales y multimodales, de los elementos no verbales y de los elementos prosódicos, identificar incongruencias entre texto y elementos no verbales, valorar de manera crítica y razonada los contenidos, el propósito del texto y la intención del emisor.",
+      "font_va": "Decret 107/2022, annex II, Valencià: Llengua i Literatura, 6. Criteris d'avaluació (DOGV 9403, p. 42209-42213; PDF p. 458-462) · https://dogv.gva.es/datos/2022/08/11/pdf/2022_7573.pdf · sha256 4c02ac5137f3708eda4f99f901720c4601913133de35a86fba19fbb2b96d0c8d",
+      "font_es": "Decreto 107/2022, anexo II, Valenciano: Lengua y Literatura, 6. Criterios de evaluación (DOGV 9403, p. 42800-42805; PDF p. 1049-1054) · https://dogv.gva.es/datos/2022/08/11/pdf/2022_7573.pdf · sha256 4c02ac5137f3708eda4f99f901720c4601913133de35a86fba19fbb2b96d0c8d"
+    },
+    {
+      "etapa": "ESO",
+      "materia": "valencia-llengua-literatura",
+      "tram": "ESO-3-4",
+      "cursos": [
+        "3ESO",
+        "4ESO"
+      ],
+      "competencia": "CE3",
+      "codi": "3.1",
+      "text_va": "Llegir, interpretar i valorar, de manera autònoma, textos escrits i multimodals de gèneres, tipologies i registres diferents propis de l’àmbit personal, social, educatiu i professional, reflexionant sobre el contingut i la forma, i avaluant-ne la qualitat i fiabilitat, així com la idoneïtat del canal utilitzat i l’eficàcia dels procediments comunicatius emprats.",
+      "text_es": "Leer, interpretar y valorar, de manera autónoma, textos escritos y multimodales de géneros, tipologías y registros diferentes propios del ámbito personal, social, educativo y profesional, reflexionando sobre el contenido y la forma, y evaluando su calidad, fiabilidad y la idoneidad del canal utilizado, así como la eficacia de los procedimientos comunicativos empleados.",
+      "font_va": "Decret 107/2022, annex II, Valencià: Llengua i Literatura, 6. Criteris d'avaluació (DOGV 9403, p. 42209-42213; PDF p. 458-462) · https://dogv.gva.es/datos/2022/08/11/pdf/2022_7573.pdf · sha256 4c02ac5137f3708eda4f99f901720c4601913133de35a86fba19fbb2b96d0c8d",
+      "font_es": "Decreto 107/2022, anexo II, Valenciano: Lengua y Literatura, 6. Criterios de evaluación (DOGV 9403, p. 42800-42805; PDF p. 1049-1054) · https://dogv.gva.es/datos/2022/08/11/pdf/2022_7573.pdf · sha256 4c02ac5137f3708eda4f99f901720c4601913133de35a86fba19fbb2b96d0c8d"
+    },
+    {
+      "etapa": "ESO",
+      "materia": "valencia-llengua-literatura",
+      "tram": "ESO-3-4",
+      "cursos": [
+        "3ESO",
+        "4ESO"
+      ],
+      "competencia": "CE3",
+      "codi": "3.2",
+      "text_va": "Aplicar, de manera autònoma, tot tipus d’estratègies per a comprendre el sentit global i la informació específica, distingir les idees principals de les secundàries, obtindre informació literal, interpretar informació explícita i implícita i valorar de manera raonada i crítica els continguts, el propòsit de diferents textos i la intenció de l’emissor.",
+      "text_es": "Aplicar, de manera autónoma, todo tipo de estrategias para comprender el sentido global y la información específica, distinguir las ideas principales de las secundarias, obtener información literal, interpretar información explícita e implícita y valorar de manera razonada y crítica los contenidos, el propósito de diferentes textos y la intención del emisor.",
+      "font_va": "Decret 107/2022, annex II, Valencià: Llengua i Literatura, 6. Criteris d'avaluació (DOGV 9403, p. 42209-42213; PDF p. 458-462) · https://dogv.gva.es/datos/2022/08/11/pdf/2022_7573.pdf · sha256 4c02ac5137f3708eda4f99f901720c4601913133de35a86fba19fbb2b96d0c8d",
+      "font_es": "Decreto 107/2022, anexo II, Valenciano: Lengua y Literatura, 6. Criterios de evaluación (DOGV 9403, p. 42800-42805; PDF p. 1049-1054) · https://dogv.gva.es/datos/2022/08/11/pdf/2022_7573.pdf · sha256 4c02ac5137f3708eda4f99f901720c4601913133de35a86fba19fbb2b96d0c8d"
+    },
+    {
+      "etapa": "ESO",
+      "materia": "valencia-llengua-literatura",
+      "tram": "ESO-3-4",
+      "cursos": [
+        "3ESO",
+        "4ESO"
+      ],
+      "competencia": "CE3",
+      "codi": "3.3",
+      "text_va": "Identificar les tipologies textuals i els gèneres discursius, i reconéixer l’estructura complexa i el format dels textos i les característiques lingüístiques específiques de cada tipus de text.",
+      "text_es": "Identificar las tipologías textuales y los géneros discursivos, reconocer la estructura compleja y el formato de los textos y las características lingüísticas específicas de cada tipo de texto.",
+      "font_va": "Decret 107/2022, annex II, Valencià: Llengua i Literatura, 6. Criteris d'avaluació (DOGV 9403, p. 42209-42213; PDF p. 458-462) · https://dogv.gva.es/datos/2022/08/11/pdf/2022_7573.pdf · sha256 4c02ac5137f3708eda4f99f901720c4601913133de35a86fba19fbb2b96d0c8d",
+      "font_es": "Decreto 107/2022, anexo II, Valenciano: Lengua y Literatura, 6. Criterios de evaluación (DOGV 9403, p. 42800-42805; PDF p. 1049-1054) · https://dogv.gva.es/datos/2022/08/11/pdf/2022_7573.pdf · sha256 4c02ac5137f3708eda4f99f901720c4601913133de35a86fba19fbb2b96d0c8d"
+    },
+    {
+      "etapa": "ESO",
+      "materia": "valencia-llengua-literatura",
+      "tram": "ESO-3-4",
+      "cursos": [
+        "3ESO",
+        "4ESO"
+      ],
+      "competencia": "CE3",
+      "codi": "3.4",
+      "text_va": "Localitzar, seleccionar i contrastar informació procedent de diferents fonts, avaluant-ne la fiabilitat i pertinença en funció dels objectius de lectura i evitant els riscs de manipulació i desinformació, en diferents textos multimodals en mitjans digitals, de manera autònoma, de l’àmbit personal, social, educatiu i professional.",
+      "text_es": "Localizar, seleccionar y contrastar información procedente de diferentes fuentes, evaluando su fiabilidad y pertenencia en función de los objetivos de lectura y evitando los riesgos de manipulación y desinformación, en diferentes textos multimodales en medios digitales, de manera autónoma, del ámbito personal, social, educativo y profesional.",
+      "font_va": "Decret 107/2022, annex II, Valencià: Llengua i Literatura, 6. Criteris d'avaluació (DOGV 9403, p. 42209-42213; PDF p. 458-462) · https://dogv.gva.es/datos/2022/08/11/pdf/2022_7573.pdf · sha256 4c02ac5137f3708eda4f99f901720c4601913133de35a86fba19fbb2b96d0c8d",
+      "font_es": "Decreto 107/2022, anexo II, Valenciano: Lengua y Literatura, 6. Criterios de evaluación (DOGV 9403, p. 42800-42805; PDF p. 1049-1054) · https://dogv.gva.es/datos/2022/08/11/pdf/2022_7573.pdf · sha256 4c02ac5137f3708eda4f99f901720c4601913133de35a86fba19fbb2b96d0c8d"
+    },
+    {
+      "etapa": "ESO",
+      "materia": "valencia-llengua-literatura",
+      "tram": "ESO-3-4",
+      "cursos": [
+        "3ESO",
+        "4ESO"
+      ],
+      "competencia": "CE3",
+      "codi": "3.5",
+      "text_va": "Aplicar, de manera autònoma, tot tipus d’estratègies per a la cerca, selecció, gestió i edició de la informació, en diferents textos multimodals, per a ampliar coneixements de manera responsable, contrastar i valorar la informació de fonts diverses, atenent el context i la intenció comunicativa, i utilitzar-la citant-ne les fonts i respectant els principis de propietat intel·lectual.",
+      "text_es": "Aplicar, de manera autónoma, todo tipo de estrategias para la busca, selección, gestión y edición de la información, en diferentes textos multimodales, para ampliar conocimientos de manera responsable, contrastar y valorar la información de fuentes diversas, atendiendo el contexto y la intención comunicativa y utilizarla citando las fuentes y respetando los principios de propiedad intelectual.",
+      "font_va": "Decret 107/2022, annex II, Valencià: Llengua i Literatura, 6. Criteris d'avaluació (DOGV 9403, p. 42209-42213; PDF p. 458-462) · https://dogv.gva.es/datos/2022/08/11/pdf/2022_7573.pdf · sha256 4c02ac5137f3708eda4f99f901720c4601913133de35a86fba19fbb2b96d0c8d",
+      "font_es": "Decreto 107/2022, anexo II, Valenciano: Lengua y Literatura, 6. Criterios de evaluación (DOGV 9403, p. 42800-42805; PDF p. 1049-1054) · https://dogv.gva.es/datos/2022/08/11/pdf/2022_7573.pdf · sha256 4c02ac5137f3708eda4f99f901720c4601913133de35a86fba19fbb2b96d0c8d"
+    },
+    {
+      "etapa": "ESO",
+      "materia": "valencia-llengua-literatura",
+      "tram": "ESO-3-4",
+      "cursos": [
+        "3ESO",
+        "4ESO"
+      ],
+      "competencia": "CE4",
+      "codi": "4.1",
+      "text_va": "Produir, amb autonomia, discursos orals extensos sobre coneixements complexos ajustats a la situació comunicativa i als gèneres discursius de l’àmbit personal, social, educatiu i professional, amb adequació, coherència i cohesió, manifestant una consciència crítica cap al tema.",
+      "text_es": "Producir, con autonomía, discursos orales extensos sobre conocimientos complejos ajustados a la situación comunicativa y a los géneros discursivos del ámbito personal, social, educativo y profesional, con adecuación, coherencia y cohesión, manifestando una conciencia crítica hacia el tema.",
+      "font_va": "Decret 107/2022, annex II, Valencià: Llengua i Literatura, 6. Criteris d'avaluació (DOGV 9403, p. 42209-42213; PDF p. 458-462) · https://dogv.gva.es/datos/2022/08/11/pdf/2022_7573.pdf · sha256 4c02ac5137f3708eda4f99f901720c4601913133de35a86fba19fbb2b96d0c8d",
+      "font_es": "Decreto 107/2022, anexo II, Valenciano: Lengua y Literatura, 6. Criterios de evaluación (DOGV 9403, p. 42800-42805; PDF p. 1049-1054) · https://dogv.gva.es/datos/2022/08/11/pdf/2022_7573.pdf · sha256 4c02ac5137f3708eda4f99f901720c4601913133de35a86fba19fbb2b96d0c8d"
+    },
+    {
+      "etapa": "ESO",
+      "materia": "valencia-llengua-literatura",
+      "tram": "ESO-3-4",
+      "cursos": [
+        "3ESO",
+        "4ESO"
+      ],
+      "competencia": "CE4",
+      "codi": "4.2",
+      "text_va": "Produir discursos orals amb fluïdesa, una bona pronunciació i entonació, utilitzant de manera eficaç els elements prosòdics, els recursos no verbals i diferents suports audiovisuals que reforcen les idees expressades i que capten l’atenció del receptor.",
+      "text_es": "Producir discursos orales con fluidez, una buena pronunciación y entonación, utilizando de manera eficaz los elementos prosódicos, los recursos no verbales y diferentes soportes audiovisuales que refuercen las ideas expresadas y capten la atención del receptor.",
+      "font_va": "Decret 107/2022, annex II, Valencià: Llengua i Literatura, 6. Criteris d'avaluació (DOGV 9403, p. 42209-42213; PDF p. 458-462) · https://dogv.gva.es/datos/2022/08/11/pdf/2022_7573.pdf · sha256 4c02ac5137f3708eda4f99f901720c4601913133de35a86fba19fbb2b96d0c8d",
+      "font_es": "Decreto 107/2022, anexo II, Valenciano: Lengua y Literatura, 6. Criterios de evaluación (DOGV 9403, p. 42800-42805; PDF p. 1049-1054) · https://dogv.gva.es/datos/2022/08/11/pdf/2022_7573.pdf · sha256 4c02ac5137f3708eda4f99f901720c4601913133de35a86fba19fbb2b96d0c8d"
+    },
+    {
+      "etapa": "ESO",
+      "materia": "valencia-llengua-literatura",
+      "tram": "ESO-3-4",
+      "cursos": [
+        "3ESO",
+        "4ESO"
+      ],
+      "competencia": "CE4",
+      "codi": "4.3",
+      "text_va": "Efectuar produccions orals amb un registre formal, un llenguatge no discriminatori i un vocabulari ric i ajustat a la norma, fent ús d’expressions idiomàtiques, amb un domini òptim de la morfosintaxi, i reflexionant sobre la llengua, el seu ús i el propòsit comunicatiu.",
+      "text_es": "Realizar producciones orales con un registro formal, un lenguaje no discriminatorio y un vocabulario rico y ajustado a la norma, haciendo uso de expresiones idiomáticas, con un dominio óptimo de la morfosintaxis, reflexionando sobre la lengua, su uso y el propósito comunicativo.",
+      "font_va": "Decret 107/2022, annex II, Valencià: Llengua i Literatura, 6. Criteris d'avaluació (DOGV 9403, p. 42209-42213; PDF p. 458-462) · https://dogv.gva.es/datos/2022/08/11/pdf/2022_7573.pdf · sha256 4c02ac5137f3708eda4f99f901720c4601913133de35a86fba19fbb2b96d0c8d",
+      "font_es": "Decreto 107/2022, anexo II, Valenciano: Lengua y Literatura, 6. Criterios de evaluación (DOGV 9403, p. 42800-42805; PDF p. 1049-1054) · https://dogv.gva.es/datos/2022/08/11/pdf/2022_7573.pdf · sha256 4c02ac5137f3708eda4f99f901720c4601913133de35a86fba19fbb2b96d0c8d"
+    },
+    {
+      "etapa": "ESO",
+      "materia": "valencia-llengua-literatura",
+      "tram": "ESO-3-4",
+      "cursos": [
+        "3ESO",
+        "4ESO"
+      ],
+      "competencia": "CE4",
+      "codi": "4.4",
+      "text_va": "Seleccionar i contrastar informació procedent de diferents fonts, de manera autònoma, sobre temes d’interés acadèmic, personal o social, calibrant-ne la fiabilitat i pertinència, i reelaborar-la i comunicar-la de manera creativa adoptant un punt de vista crític i respectant els principis de propietat intel·lectual.",
+      "text_es": "Seleccionar y contrastar información procedente de diferentes fuentes, de manera autónoma, sobre temas de interés académico, personal o social, calibrando su fiabilidad y pertinencia, reelaborarla y comunicarla de manera creativa adoptando un punto de vista crítico respetando los principios de propiedad intelectual.",
+      "font_va": "Decret 107/2022, annex II, Valencià: Llengua i Literatura, 6. Criteris d'avaluació (DOGV 9403, p. 42209-42213; PDF p. 458-462) · https://dogv.gva.es/datos/2022/08/11/pdf/2022_7573.pdf · sha256 4c02ac5137f3708eda4f99f901720c4601913133de35a86fba19fbb2b96d0c8d",
+      "font_es": "Decreto 107/2022, anexo II, Valenciano: Lengua y Literatura, 6. Criterios de evaluación (DOGV 9403, p. 42800-42805; PDF p. 1049-1054) · https://dogv.gva.es/datos/2022/08/11/pdf/2022_7573.pdf · sha256 4c02ac5137f3708eda4f99f901720c4601913133de35a86fba19fbb2b96d0c8d"
+    },
+    {
+      "etapa": "ESO",
+      "materia": "valencia-llengua-literatura",
+      "tram": "ESO-3-4",
+      "cursos": [
+        "3ESO",
+        "4ESO"
+      ],
+      "competencia": "CE5",
+      "codi": "5.1",
+      "text_va": "Produir, de manera autònoma, textos escrits i multimodals complexos de gèneres discursius de l’àmbit personal, social, educatiu i professional que responguen a la situació comunicativa amb adequació, coherència, cohesió i correcció.",
+      "text_es": "Producir, de manera autónoma, textos escritos y multimodales complejos de géneros discursivos del ámbito personal, social, educativo y profesional que respondan a la situación comunicativa con adecuación, coherencia, cohesión y corrección.",
+      "font_va": "Decret 107/2022, annex II, Valencià: Llengua i Literatura, 6. Criteris d'avaluació (DOGV 9403, p. 42209-42213; PDF p. 458-462) · https://dogv.gva.es/datos/2022/08/11/pdf/2022_7573.pdf · sha256 4c02ac5137f3708eda4f99f901720c4601913133de35a86fba19fbb2b96d0c8d",
+      "font_es": "Decreto 107/2022, anexo II, Valenciano: Lengua y Literatura, 6. Criterios de evaluación (DOGV 9403, p. 42800-42805; PDF p. 1049-1054) · https://dogv.gva.es/datos/2022/08/11/pdf/2022_7573.pdf · sha256 4c02ac5137f3708eda4f99f901720c4601913133de35a86fba19fbb2b96d0c8d"
+    },
+    {
+      "etapa": "ESO",
+      "materia": "valencia-llengua-literatura",
+      "tram": "ESO-3-4",
+      "cursos": [
+        "3ESO",
+        "4ESO"
+      ],
+      "competencia": "CE5",
+      "codi": "5.2",
+      "text_va": "Utilitzar un llenguatge no discriminatori i detectar, de manera autònoma, els usos manipuladors de la llengua durant el procés de composició escrita.",
+      "text_es": "Utilizar un lenguaje no discriminatorio detectando, de forma autónoma, los usos manipuladores de la lengua durante el proceso de composición escrita.",
+      "font_va": "Decret 107/2022, annex II, Valencià: Llengua i Literatura, 6. Criteris d'avaluació (DOGV 9403, p. 42209-42213; PDF p. 458-462) · https://dogv.gva.es/datos/2022/08/11/pdf/2022_7573.pdf · sha256 4c02ac5137f3708eda4f99f901720c4601913133de35a86fba19fbb2b96d0c8d",
+      "font_es": "Decreto 107/2022, anexo II, Valenciano: Lengua y Literatura, 6. Criterios de evaluación (DOGV 9403, p. 42800-42805; PDF p. 1049-1054) · https://dogv.gva.es/datos/2022/08/11/pdf/2022_7573.pdf · sha256 4c02ac5137f3708eda4f99f901720c4601913133de35a86fba19fbb2b96d0c8d"
+    },
+    {
+      "etapa": "ESO",
+      "materia": "valencia-llengua-literatura",
+      "tram": "ESO-3-4",
+      "cursos": [
+        "3ESO",
+        "4ESO"
+      ],
+      "competencia": "CE5",
+      "codi": "5.3",
+      "text_va": "Utilitzar, durant el procés d’escriptura, de manera reflexiva i autònoma, i utilitzant metallenguatge, els coneixements lingüístics textuals i discursius necessaris en la situació d’aprenentatge.",
+      "text_es": "Utilizar, durante el proceso de escritura, de forma reflexiva, autónoma y utilizando metalenguaje, los conocimientos lingüísticos textuales y discursivos necesarios en la situación de aprendizaje.",
+      "font_va": "Decret 107/2022, annex II, Valencià: Llengua i Literatura, 6. Criteris d'avaluació (DOGV 9403, p. 42209-42213; PDF p. 458-462) · https://dogv.gva.es/datos/2022/08/11/pdf/2022_7573.pdf · sha256 4c02ac5137f3708eda4f99f901720c4601913133de35a86fba19fbb2b96d0c8d",
+      "font_es": "Decreto 107/2022, anexo II, Valenciano: Lengua y Literatura, 6. Criterios de evaluación (DOGV 9403, p. 42800-42805; PDF p. 1049-1054) · https://dogv.gva.es/datos/2022/08/11/pdf/2022_7573.pdf · sha256 4c02ac5137f3708eda4f99f901720c4601913133de35a86fba19fbb2b96d0c8d"
+    },
+    {
+      "etapa": "ESO",
+      "materia": "valencia-llengua-literatura",
+      "tram": "ESO-3-4",
+      "cursos": [
+        "3ESO",
+        "4ESO"
+      ],
+      "competencia": "CE5",
+      "codi": "5.4",
+      "text_va": "Planificar, textualitzar, revisar i editar, de manera autònoma, durant el procés d’escriptura, utilitzant les estratègies necessàries de manera precisa.",
+      "text_es": "Planificar, textualizar, revisar y editar, de manera autónoma, durante el proceso de escritura, utilizando las estrategias necesarias de manera precisa.",
+      "font_va": "Decret 107/2022, annex II, Valencià: Llengua i Literatura, 6. Criteris d'avaluació (DOGV 9403, p. 42209-42213; PDF p. 458-462) · https://dogv.gva.es/datos/2022/08/11/pdf/2022_7573.pdf · sha256 4c02ac5137f3708eda4f99f901720c4601913133de35a86fba19fbb2b96d0c8d",
+      "font_es": "Decreto 107/2022, anexo II, Valenciano: Lengua y Literatura, 6. Criterios de evaluación (DOGV 9403, p. 42800-42805; PDF p. 1049-1054) · https://dogv.gva.es/datos/2022/08/11/pdf/2022_7573.pdf · sha256 4c02ac5137f3708eda4f99f901720c4601913133de35a86fba19fbb2b96d0c8d"
+    },
+    {
+      "etapa": "ESO",
+      "materia": "valencia-llengua-literatura",
+      "tram": "ESO-3-4",
+      "cursos": [
+        "3ESO",
+        "4ESO"
+      ],
+      "competencia": "CE6",
+      "codi": "6.1",
+      "text_va": "Interactuar oralment, amb autonomia, sobre coneixements complexos ajustats a la situació comunicativa de l’àmbit personal, social, educatiu i professional, per mitjà de diferents suports, utilitzant un vocabulari ric, correcte i no discriminatori, i implicant-se de manera activa i reflexiva amb una actitud dialogant i d’escolta per a la construcció d’un discurs comú consensuat.",
+      "text_es": "Interactuar oralmente, con autonomía, sobre conocimientos complejos ajustados a la situación comunicativa del ámbito personal, social, educativo y profesional, a través de diferentes soportes, utilizando un vocabulario rico y correcto y no discriminatorio e implicándose activa y reflexivamente con una actitud dialogante y de escucha para la construcción de un discurso común consensuado.",
+      "font_va": "Decret 107/2022, annex II, Valencià: Llengua i Literatura, 6. Criteris d'avaluació (DOGV 9403, p. 42209-42213; PDF p. 458-462) · https://dogv.gva.es/datos/2022/08/11/pdf/2022_7573.pdf · sha256 4c02ac5137f3708eda4f99f901720c4601913133de35a86fba19fbb2b96d0c8d",
+      "font_es": "Decreto 107/2022, anexo II, Valenciano: Lengua y Literatura, 6. Criterios de evaluación (DOGV 9403, p. 42800-42805; PDF p. 1049-1054) · https://dogv.gva.es/datos/2022/08/11/pdf/2022_7573.pdf · sha256 4c02ac5137f3708eda4f99f901720c4601913133de35a86fba19fbb2b96d0c8d"
+    },
+    {
+      "etapa": "ESO",
+      "materia": "valencia-llengua-literatura",
+      "tram": "ESO-3-4",
+      "cursos": [
+        "3ESO",
+        "4ESO"
+      ],
+      "competencia": "CE6",
+      "codi": "6.2",
+      "text_va": "Identificar i rebutjar, de manera autònoma, els usos discriminatoris i manipuladors de la llengua, a partir de la reflexió i l’anàlisi dels elements verbals i no verbals utilitzats en el discurs.",
+      "text_es": "Identificar y rechazar, de forma autónoma, los usos discriminatorios y manipuladores de la lengua a partir de la reflexión y el análisis de los elementos verbales y no verbales utilizados en el discurso.",
+      "font_va": "Decret 107/2022, annex II, Valencià: Llengua i Literatura, 6. Criteris d'avaluació (DOGV 9403, p. 42209-42213; PDF p. 458-462) · https://dogv.gva.es/datos/2022/08/11/pdf/2022_7573.pdf · sha256 4c02ac5137f3708eda4f99f901720c4601913133de35a86fba19fbb2b96d0c8d",
+      "font_es": "Decreto 107/2022, anexo II, Valenciano: Lengua y Literatura, 6. Criterios de evaluación (DOGV 9403, p. 42800-42805; PDF p. 1049-1054) · https://dogv.gva.es/datos/2022/08/11/pdf/2022_7573.pdf · sha256 4c02ac5137f3708eda4f99f901720c4601913133de35a86fba19fbb2b96d0c8d"
+    },
+    {
+      "etapa": "ESO",
+      "materia": "valencia-llengua-literatura",
+      "tram": "ESO-3-4",
+      "cursos": [
+        "3ESO",
+        "4ESO"
+      ],
+      "competencia": "CE6",
+      "codi": "6.3",
+      "text_va": "Utilitzar estratègies, de manera autònoma, per a la gestió dialogada de conflictes en l’àmbit personal, educatiu i social.",
+      "text_es": "Utilizar estrategias, de manera autónoma, para la gestión dialogada de conflictos en el ámbito personal, educativo y social.",
+      "font_va": "Decret 107/2022, annex II, Valencià: Llengua i Literatura, 6. Criteris d'avaluació (DOGV 9403, p. 42209-42213; PDF p. 458-462) · https://dogv.gva.es/datos/2022/08/11/pdf/2022_7573.pdf · sha256 4c02ac5137f3708eda4f99f901720c4601913133de35a86fba19fbb2b96d0c8d",
+      "font_es": "Decreto 107/2022, anexo II, Valenciano: Lengua y Literatura, 6. Criterios de evaluación (DOGV 9403, p. 42800-42805; PDF p. 1049-1054) · https://dogv.gva.es/datos/2022/08/11/pdf/2022_7573.pdf · sha256 4c02ac5137f3708eda4f99f901720c4601913133de35a86fba19fbb2b96d0c8d"
+    },
+    {
+      "etapa": "ESO",
+      "materia": "valencia-llengua-literatura",
+      "tram": "ESO-3-4",
+      "cursos": [
+        "3ESO",
+        "4ESO"
+      ],
+      "competencia": "CE6",
+      "codi": "6.4",
+      "text_va": "Interactuar en textos escrits i multimodals complexos de manera asíncrona i síncrona amb autonomia, mostrant empatia i respecte per les diferents necessitats, idees i motivacions dels interlocutors, amb adequació, coherència, cohesió, correcció i un vocabulari ric i no discriminatori.",
+      "text_es": "Interactuar en textos escritos y multimodales complejos de manera asíncrona y síncrona, con autonomía; mostrando empatía y respeto por las diferentes necesidades, ideas y motivaciones de los interlocutores, con adecuación, coherencia, cohesión, corrección y vocabulario rico y no discriminatorio.",
+      "font_va": "Decret 107/2022, annex II, Valencià: Llengua i Literatura, 6. Criteris d'avaluació (DOGV 9403, p. 42209-42213; PDF p. 458-462) · https://dogv.gva.es/datos/2022/08/11/pdf/2022_7573.pdf · sha256 4c02ac5137f3708eda4f99f901720c4601913133de35a86fba19fbb2b96d0c8d",
+      "font_es": "Decreto 107/2022, anexo II, Valenciano: Lengua y Literatura, 6. Criterios de evaluación (DOGV 9403, p. 42800-42805; PDF p. 1049-1054) · https://dogv.gva.es/datos/2022/08/11/pdf/2022_7573.pdf · sha256 4c02ac5137f3708eda4f99f901720c4601913133de35a86fba19fbb2b96d0c8d"
+    },
+    {
+      "etapa": "ESO",
+      "materia": "valencia-llengua-literatura",
+      "tram": "ESO-3-4",
+      "cursos": [
+        "3ESO",
+        "4ESO"
+      ],
+      "competencia": "CE7",
+      "codi": "7.1",
+      "text_va": "Mostrar interés per participar en la solució de problemes de comprensió recíproca entre parlants de llengües o varietats lingüístiques diferents, sobre assumptes diversos de l’àmbit personal, social, educatiu i professional.",
+      "text_es": "Mostrar interés por participar en la solución de problemas de comprensión recíproca entre hablantes de lenguas o variedades lingüísticas diferentes, sobre asuntos diversos del ámbito personal, social, educativo y profesional.",
+      "font_va": "Decret 107/2022, annex II, Valencià: Llengua i Literatura, 6. Criteris d'avaluació (DOGV 9403, p. 42209-42213; PDF p. 458-462) · https://dogv.gva.es/datos/2022/08/11/pdf/2022_7573.pdf · sha256 4c02ac5137f3708eda4f99f901720c4601913133de35a86fba19fbb2b96d0c8d",
+      "font_es": "Decreto 107/2022, anexo II, Valenciano: Lengua y Literatura, 6. Criterios de evaluación (DOGV 9403, p. 42800-42805; PDF p. 1049-1054) · https://dogv.gva.es/datos/2022/08/11/pdf/2022_7573.pdf · sha256 4c02ac5137f3708eda4f99f901720c4601913133de35a86fba19fbb2b96d0c8d"
+    },
+    {
+      "etapa": "ESO",
+      "materia": "valencia-llengua-literatura",
+      "tram": "ESO-3-4",
+      "cursos": [
+        "3ESO",
+        "4ESO"
+      ],
+      "competencia": "CE7",
+      "codi": "7.2",
+      "text_va": "Comprendre, comunicar, descriure i parafrasejar textos d’una certa complexitat en diferents suports, o explicar conceptes, de manera oral o escrita, combinant el seu repertori lingüístic (L1-L1, L1-L2, L2-L1).",
+      "text_es": "Comprender, comunicar, describir y parafrasear textos de una cierta complejidad en diferentes soportes, o explicar conceptos, de forma oral o escrita, combinando su repertorio lingüístico (L1-L1, L1-L2, L2-L1)",
+      "font_va": "Decret 107/2022, annex II, Valencià: Llengua i Literatura, 6. Criteris d'avaluació (DOGV 9403, p. 42209-42213; PDF p. 458-462) · https://dogv.gva.es/datos/2022/08/11/pdf/2022_7573.pdf · sha256 4c02ac5137f3708eda4f99f901720c4601913133de35a86fba19fbb2b96d0c8d",
+      "font_es": "Decreto 107/2022, anexo II, Valenciano: Lengua y Literatura, 6. Criterios de evaluación (DOGV 9403, p. 42800-42805; PDF p. 1049-1054) · https://dogv.gva.es/datos/2022/08/11/pdf/2022_7573.pdf · sha256 4c02ac5137f3708eda4f99f901720c4601913133de35a86fba19fbb2b96d0c8d"
+    },
+    {
+      "etapa": "ESO",
+      "materia": "valencia-llengua-literatura",
+      "tram": "ESO-3-4",
+      "cursos": [
+        "3ESO",
+        "4ESO"
+      ],
+      "competencia": "CE7",
+      "codi": "7.3",
+      "text_va": "Seleccionar i aplicar, de manera autònoma, estratègies de simplificació, adaptació i reformulació de la llengua, que faciliten la comprensió i expressió oral i escrita de la informació en diferents llengües del seu repertori lingüístic (L1-L1, L1-L2, L2-L1).",
+      "text_es": "Seleccionar y aplicar, de forma autónoma, estrategias de simplificación, adaptación y reformulación de la lengua, que faciliten la comprensión y expresión oral y escrita de la información en distintas lenguas de su repertorio lingüístico (L1-L1, L1-L2, L2-L1).",
+      "font_va": "Decret 107/2022, annex II, Valencià: Llengua i Literatura, 6. Criteris d'avaluació (DOGV 9403, p. 42209-42213; PDF p. 458-462) · https://dogv.gva.es/datos/2022/08/11/pdf/2022_7573.pdf · sha256 4c02ac5137f3708eda4f99f901720c4601913133de35a86fba19fbb2b96d0c8d",
+      "font_es": "Decreto 107/2022, anexo II, Valenciano: Lengua y Literatura, 6. Criterios de evaluación (DOGV 9403, p. 42800-42805; PDF p. 1049-1054) · https://dogv.gva.es/datos/2022/08/11/pdf/2022_7573.pdf · sha256 4c02ac5137f3708eda4f99f901720c4601913133de35a86fba19fbb2b96d0c8d"
+    },
+    {
+      "etapa": "ESO",
+      "materia": "valencia-llengua-literatura",
+      "tram": "ESO-3-4",
+      "cursos": [
+        "3ESO",
+        "4ESO"
+      ],
+      "competencia": "CE8",
+      "codi": "8.1",
+      "text_va": "Llegir obres diverses i textos escrits i multimodals de l’àmbit personal, social, educatiu i professional, seleccionant de manera autònoma els que millor s’ajusten en cada moment vital als seus gustos, interessos i necessitats personals.",
+      "text_es": "Leer obras diversas y textos escritos y multimodales del ámbito personal, social, educativo y profesional, seleccionando de manera autónoma aquellos que mejor se ajustan en cada momento vital a sus gustos, intereses y necesidades personales.",
+      "font_va": "Decret 107/2022, annex II, Valencià: Llengua i Literatura, 6. Criteris d'avaluació (DOGV 9403, p. 42209-42213; PDF p. 458-462) · https://dogv.gva.es/datos/2022/08/11/pdf/2022_7573.pdf · sha256 4c02ac5137f3708eda4f99f901720c4601913133de35a86fba19fbb2b96d0c8d",
+      "font_es": "Decreto 107/2022, anexo II, Valenciano: Lengua y Literatura, 6. Criterios de evaluación (DOGV 9403, p. 42800-42805; PDF p. 1049-1054) · https://dogv.gva.es/datos/2022/08/11/pdf/2022_7573.pdf · sha256 4c02ac5137f3708eda4f99f901720c4601913133de35a86fba19fbb2b96d0c8d"
+    },
+    {
+      "etapa": "ESO",
+      "materia": "valencia-llengua-literatura",
+      "tram": "ESO-3-4",
+      "cursos": [
+        "3ESO",
+        "4ESO"
+      ],
+      "competencia": "CE8",
+      "codi": "8.2",
+      "text_va": "Deixar constància del propi itinerari lector i cultural, explicant els criteris de selecció de les lectures, les formes d’accés a la cultura literària i les experiències lectores.",
+      "text_es": "Dejar constancia del propio itinerario lector y cultural, explicando los criterios de selección de las lecturas, las formas de acceso a la cultura literaria y las experiencias lectoras.",
+      "font_va": "Decret 107/2022, annex II, Valencià: Llengua i Literatura, 6. Criteris d'avaluació (DOGV 9403, p. 42209-42213; PDF p. 458-462) · https://dogv.gva.es/datos/2022/08/11/pdf/2022_7573.pdf · sha256 4c02ac5137f3708eda4f99f901720c4601913133de35a86fba19fbb2b96d0c8d",
+      "font_es": "Decreto 107/2022, anexo II, Valenciano: Lengua y Literatura, 6. Criterios de evaluación (DOGV 9403, p. 42800-42805; PDF p. 1049-1054) · https://dogv.gva.es/datos/2022/08/11/pdf/2022_7573.pdf · sha256 4c02ac5137f3708eda4f99f901720c4601913133de35a86fba19fbb2b96d0c8d"
+    },
+    {
+      "etapa": "ESO",
+      "materia": "valencia-llengua-literatura",
+      "tram": "ESO-3-4",
+      "cursos": [
+        "3ESO",
+        "4ESO"
+      ],
+      "competencia": "CE8",
+      "codi": "8.3",
+      "text_va": "Compartir les experiències de lectura, en suports diversos, participant en comunitats lectores en l’àmbit educatiu i social, i relacionant el sentit de l’obra amb la pròpia experiència biogràfica, lectora i cultural.",
+      "text_es": "Compartir las experiencias de lectura, en diferentes soportes, participando en comunidades lectoras en el ámbito educativo y social, y relacionando el sentido de la obra con la propia experiencia biográfica, lectora y cultural.",
+      "font_va": "Decret 107/2022, annex II, Valencià: Llengua i Literatura, 6. Criteris d'avaluació (DOGV 9403, p. 42209-42213; PDF p. 458-462) · https://dogv.gva.es/datos/2022/08/11/pdf/2022_7573.pdf · sha256 4c02ac5137f3708eda4f99f901720c4601913133de35a86fba19fbb2b96d0c8d",
+      "font_es": "Decreto 107/2022, anexo II, Valenciano: Lengua y Literatura, 6. Criterios de evaluación (DOGV 9403, p. 42800-42805; PDF p. 1049-1054) · https://dogv.gva.es/datos/2022/08/11/pdf/2022_7573.pdf · sha256 4c02ac5137f3708eda4f99f901720c4601913133de35a86fba19fbb2b96d0c8d"
+    },
+    {
+      "etapa": "ESO",
+      "materia": "valencia-llengua-literatura",
+      "tram": "ESO-3-4",
+      "cursos": [
+        "3ESO",
+        "4ESO"
+      ],
+      "competencia": "CE9",
+      "codi": "9.1",
+      "text_va": "Llegir i escoltar fragments literaris i obres completes, de manera autònoma, tenint en compte els interessos de l’alumne.",
+      "text_es": "Leer y escuchar fragmentos literarios y obras completas, de manera autónoma, teniendo en cuenta los intereses del alumno",
+      "font_va": "Decret 107/2022, annex II, Valencià: Llengua i Literatura, 6. Criteris d'avaluació (DOGV 9403, p. 42209-42213; PDF p. 458-462) · https://dogv.gva.es/datos/2022/08/11/pdf/2022_7573.pdf · sha256 4c02ac5137f3708eda4f99f901720c4601913133de35a86fba19fbb2b96d0c8d",
+      "font_es": "Decreto 107/2022, anexo II, Valenciano: Lengua y Literatura, 6. Criterios de evaluación (DOGV 9403, p. 42800-42805; PDF p. 1049-1054) · https://dogv.gva.es/datos/2022/08/11/pdf/2022_7573.pdf · sha256 4c02ac5137f3708eda4f99f901720c4601913133de35a86fba19fbb2b96d0c8d"
+    },
+    {
+      "etapa": "ESO",
+      "materia": "valencia-llengua-literatura",
+      "tram": "ESO-3-4",
+      "cursos": [
+        "3ESO",
+        "4ESO"
+      ],
+      "competencia": "CE9",
+      "codi": "9.2",
+      "text_va": "Interpretar la informació rellevant de les obres literàries, de manera autònoma, i aportar conclusions amb reflexió i visió crítica.",
+      "text_es": "Interpretar la información relevante de las obras literarias, de manera autónoma, y aportar conclusiones con reflexión y visión crítica.",
+      "font_va": "Decret 107/2022, annex II, Valencià: Llengua i Literatura, 6. Criteris d'avaluació (DOGV 9403, p. 42209-42213; PDF p. 458-462) · https://dogv.gva.es/datos/2022/08/11/pdf/2022_7573.pdf · sha256 4c02ac5137f3708eda4f99f901720c4601913133de35a86fba19fbb2b96d0c8d",
+      "font_es": "Decreto 107/2022, anexo II, Valenciano: Lengua y Literatura, 6. Criterios de evaluación (DOGV 9403, p. 42800-42805; PDF p. 1049-1054) · https://dogv.gva.es/datos/2022/08/11/pdf/2022_7573.pdf · sha256 4c02ac5137f3708eda4f99f901720c4601913133de35a86fba19fbb2b96d0c8d"
+    },
+    {
+      "etapa": "ESO",
+      "materia": "valencia-llengua-literatura",
+      "tram": "ESO-3-4",
+      "cursos": [
+        "3ESO",
+        "4ESO"
+      ],
+      "competencia": "CE9",
+      "codi": "9.3",
+      "text_va": "Establir, de manera progressivament autònoma, vincles entre els textos llegits i altres textos escrits, orals o multimodals, o bé amb altres manifestacions artístiques en funció de temes, tòpics, estructures, llenguatge i valors ètics o estètics, mostrant, a més, implicació i resposta personal del lector en la lectura.",
+      "text_es": "Establecer, de manera progresivamente autónoma, vínculos entre los textos leídos y otros textos escritos, orales o multimodales, o bien con otras manifestaciones artísticas en función de temas, tópicos, estructuras, lenguaje y valores éticos o estéticos, mostrando, además implicación y respuesta personal del lector en la lectura",
+      "font_va": "Decret 107/2022, annex II, Valencià: Llengua i Literatura, 6. Criteris d'avaluació (DOGV 9403, p. 42209-42213; PDF p. 458-462) · https://dogv.gva.es/datos/2022/08/11/pdf/2022_7573.pdf · sha256 4c02ac5137f3708eda4f99f901720c4601913133de35a86fba19fbb2b96d0c8d",
+      "font_es": "Decreto 107/2022, anexo II, Valenciano: Lengua y Literatura, 6. Criterios de evaluación (DOGV 9403, p. 42800-42805; PDF p. 1049-1054) · https://dogv.gva.es/datos/2022/08/11/pdf/2022_7573.pdf · sha256 4c02ac5137f3708eda4f99f901720c4601913133de35a86fba19fbb2b96d0c8d"
+    },
+    {
+      "etapa": "ESO",
+      "materia": "valencia-llengua-literatura",
+      "tram": "ESO-3-4",
+      "cursos": [
+        "3ESO",
+        "4ESO"
+      ],
+      "competencia": "CE9",
+      "codi": "9.4",
+      "text_va": "Expressar opinió sobre textos i obres literàries, utilitzant els recursos retòrics fonamentals, el metallenguatge i les característiques dels gèneres, de manera autònoma.",
+      "text_es": "Expresar opinión sobre textos y obras literarias, utilizando los recursos retóricos fundamentales, el metalenguaje y las características de los géneros, de manera autónoma",
+      "font_va": "Decret 107/2022, annex II, Valencià: Llengua i Literatura, 6. Criteris d'avaluació (DOGV 9403, p. 42209-42213; PDF p. 458-462) · https://dogv.gva.es/datos/2022/08/11/pdf/2022_7573.pdf · sha256 4c02ac5137f3708eda4f99f901720c4601913133de35a86fba19fbb2b96d0c8d",
+      "font_es": "Decreto 107/2022, anexo II, Valenciano: Lengua y Literatura, 6. Criterios de evaluación (DOGV 9403, p. 42800-42805; PDF p. 1049-1054) · https://dogv.gva.es/datos/2022/08/11/pdf/2022_7573.pdf · sha256 4c02ac5137f3708eda4f99f901720c4601913133de35a86fba19fbb2b96d0c8d"
+    },
+    {
+      "etapa": "ESO",
+      "materia": "valencia-llengua-literatura",
+      "tram": "ESO-3-4",
+      "cursos": [
+        "3ESO",
+        "4ESO"
+      ],
+      "competencia": "CE9",
+      "codi": "9.5",
+      "text_va": "Crear textos literaris (relats breus, dramatitzacions, poemes, cançons) aplicant els recursos literaris adequats a cada gènere, de manera autònoma.",
+      "text_es": "Crear textos literarios (relatos breves, dramatizaciones, poemas, canciones) aplicando los recursos literarios adecuados a cada género, de manera autónoma",
+      "font_va": "Decret 107/2022, annex II, Valencià: Llengua i Literatura, 6. Criteris d'avaluació (DOGV 9403, p. 42209-42213; PDF p. 458-462) · https://dogv.gva.es/datos/2022/08/11/pdf/2022_7573.pdf · sha256 4c02ac5137f3708eda4f99f901720c4601913133de35a86fba19fbb2b96d0c8d",
+      "font_es": "Decreto 107/2022, anexo II, Valenciano: Lengua y Literatura, 6. Criterios de evaluación (DOGV 9403, p. 42800-42805; PDF p. 1049-1054) · https://dogv.gva.es/datos/2022/08/11/pdf/2022_7573.pdf · sha256 4c02ac5137f3708eda4f99f901720c4601913133de35a86fba19fbb2b96d0c8d"
+    },
+    {
+      "etapa": "ESO",
+      "materia": "valencia-llengua-literatura",
+      "tram": "ESO-3-4",
+      "cursos": [
+        "3ESO",
+        "4ESO"
+      ],
+      "competencia": "CE9",
+      "codi": "9.6",
+      "text_va": "Organitzar i participar en manifestacions literàries, recitals i representacions teatrals.",
+      "text_es": "Organizar y participar en manifestaciones literarias, recitales y representaciones teatrales",
+      "font_va": "Decret 107/2022, annex II, Valencià: Llengua i Literatura, 6. Criteris d'avaluació (DOGV 9403, p. 42209-42213; PDF p. 458-462) · https://dogv.gva.es/datos/2022/08/11/pdf/2022_7573.pdf · sha256 4c02ac5137f3708eda4f99f901720c4601913133de35a86fba19fbb2b96d0c8d",
+      "font_es": "Decreto 107/2022, anexo II, Valenciano: Lengua y Literatura, 6. Criterios de evaluación (DOGV 9403, p. 42800-42805; PDF p. 1049-1054) · https://dogv.gva.es/datos/2022/08/11/pdf/2022_7573.pdf · sha256 4c02ac5137f3708eda4f99f901720c4601913133de35a86fba19fbb2b96d0c8d"
+    },
+    {
+      "etapa": "BAT",
+      "materia": "valencia-llengua-literatura",
+      "tram": "BAT-1",
+      "cursos": [
+        "1BAT"
+      ],
+      "competencia": "CE1",
+      "codi": "1.1",
+      "text_va": "Reconéixer i valorar les llengües d’Espanya i les seues varietats dialectals, amb especial atenció a les del territori propi, a partir de l’explicació del seu desenrotllament històric i sociolingüístic i de la situació actual, contrastant de manera explícita i amb el metallenguatge apropiat aspectes lingüístics i discursius de les diferents llengües, així com trets dels dialectes del valencià i de l’espanyol, en manifestacions orals, escrites i multimodals.",
+      "text_es": "Reconocer y valorar las lenguas de España y sus variedades dialectales, con especial atención a las del propio territorio, a partir de la explicación de su desarrollo histórico y sociolingüístico y de la situación actual, contrastando de manera explícita y con el metalenguaje apropiado aspectos lingüísticos y discursivos de las distintas lenguas, así como rasgos de los dialectos del valenciano y del español, en manifestaciones orales, escritas y multimodales.",
+      "font_va": "Decret 103/2026, annex únic, Valencià: Llengua i Literatura I, Criteris d'avaluació (DOGV 10396, p. 396-399) · https://dogv.gva.es/datos/2026/07/02/pdf/2026_21842_va.pdf · sha256 179e2e566f6b18f4d37dadffcfab3305745a5cc22601586813e4f4d9080a1a49",
+      "font_es": "Decreto 103/2026, anexo único, Valenciano: Lengua y Literatura I, Criterios de evaluación (DOGV 10396, p. 408-411) · https://dogv.gva.es/datos/2026/07/02/pdf/2026_21842_es.pdf · sha256 474c220f6079d01ba291dd31b1df7b61e2bdbb063c83aac4c82297d3a571fa9a"
+    },
+    {
+      "etapa": "BAT",
+      "materia": "valencia-llengua-literatura",
+      "tram": "BAT-1",
+      "cursos": [
+        "1BAT"
+      ],
+      "competencia": "CE1",
+      "codi": "1.2",
+      "text_va": "Qüestionar i refutar prejuís i estereotips lingüístics adoptant una actitud de respecte i valoració de la riquesa cultural, lingüística i dialectal, a partir de l’exploració i reflexió sobre els fenòmens del contacte entre llengües, amb especial atenció al paper de les xarxes socials i els mitjans de comunicació, i de la investigació sobre els drets lingüístics i diversos models de convivència entre llengües.",
+      "text_es": "Cuestionar y refutar prejuicios y estereotipos lingüísticos adoptando una actitud de respeto y valoración de la riqueza cultural, lingüística y dialectal, a partir de la exploración y reflexión en torno a los fenómenos del contacto entre lenguas, con especial atención al papel de las redes sociales y los medios de comunicación, y de la investigación sobre los derechos lingüísticos y diversos modelos de convivencia entre lenguas.",
+      "font_va": "Decret 103/2026, annex únic, Valencià: Llengua i Literatura I, Criteris d'avaluació (DOGV 10396, p. 396-399) · https://dogv.gva.es/datos/2026/07/02/pdf/2026_21842_va.pdf · sha256 179e2e566f6b18f4d37dadffcfab3305745a5cc22601586813e4f4d9080a1a49",
+      "font_es": "Decreto 103/2026, anexo único, Valenciano: Lengua y Literatura I, Criterios de evaluación (DOGV 10396, p. 408-411) · https://dogv.gva.es/datos/2026/07/02/pdf/2026_21842_es.pdf · sha256 474c220f6079d01ba291dd31b1df7b61e2bdbb063c83aac4c82297d3a571fa9a"
+    },
+    {
+      "etapa": "BAT",
+      "materia": "valencia-llengua-literatura",
+      "tram": "BAT-1",
+      "cursos": [
+        "1BAT"
+      ],
+      "competencia": "CE2",
+      "codi": "2.1",
+      "text_va": "Identificar el sentit global, l’estructura, la informació rellevant en funció de les necessitats comunicatives i la intenció de l’emissor en textos orals i multimodals complexos propis de diferents àmbits, analitzant la interacció entre els diferents codis.",
+      "text_es": "Identificar el sentido global, la estructura, la información relevante en función de las necesidades comunicativas y la intención del emisor en textos orales y multimodales complejos propios de diferentes ámbitos, analizando la interacción entre los diferentes códigos.",
+      "font_va": "Decret 103/2026, annex únic, Valencià: Llengua i Literatura I, Criteris d'avaluació (DOGV 10396, p. 396-399) · https://dogv.gva.es/datos/2026/07/02/pdf/2026_21842_va.pdf · sha256 179e2e566f6b18f4d37dadffcfab3305745a5cc22601586813e4f4d9080a1a49",
+      "font_es": "Decreto 103/2026, anexo único, Valenciano: Lengua y Literatura I, Criterios de evaluación (DOGV 10396, p. 408-411) · https://dogv.gva.es/datos/2026/07/02/pdf/2026_21842_es.pdf · sha256 474c220f6079d01ba291dd31b1df7b61e2bdbb063c83aac4c82297d3a571fa9a"
+    },
+    {
+      "etapa": "BAT",
+      "materia": "valencia-llengua-literatura",
+      "tram": "BAT-1",
+      "cursos": [
+        "1BAT"
+      ],
+      "competencia": "CE2",
+      "codi": "2.2",
+      "text_va": "Valorar la forma i el contingut de textos orals i multimodals complexos, avaluant la seua qualitat, fiabilitat i idoneïtat del canal utilitzat, així com l’eficàcia dels procediments comunicatius emprats.",
+      "text_es": "Valorar la forma y el contenido de textos orales y multimodales complejos, evaluando su calidad, fiabilidad e idoneidad del canal utilizado, así como la eficacia de los procedimientos comunicativos empleados.",
+      "font_va": "Decret 103/2026, annex únic, Valencià: Llengua i Literatura I, Criteris d'avaluació (DOGV 10396, p. 396-399) · https://dogv.gva.es/datos/2026/07/02/pdf/2026_21842_va.pdf · sha256 179e2e566f6b18f4d37dadffcfab3305745a5cc22601586813e4f4d9080a1a49",
+      "font_es": "Decreto 103/2026, anexo único, Valenciano: Lengua y Literatura I, Criterios de evaluación (DOGV 10396, p. 408-411) · https://dogv.gva.es/datos/2026/07/02/pdf/2026_21842_es.pdf · sha256 474c220f6079d01ba291dd31b1df7b61e2bdbb063c83aac4c82297d3a571fa9a"
+    },
+    {
+      "etapa": "BAT",
+      "materia": "valencia-llengua-literatura",
+      "tram": "BAT-1",
+      "cursos": [
+        "1BAT"
+      ],
+      "competencia": "CE3",
+      "codi": "3.1",
+      "text_va": "Realitzar exposicions i argumentacions orals formals amb diferent grau de planificació sobre temes d’interés científic i cultural i de rellevància acadèmica i social, ajustar-se a les convencions pròpies de cada gènere discursiu amb fluïdesa, rigor, coherència, cohesió i el registre adequat, en diferents suports i utilitzant de manera eficaç recursos verbals i no verbals.",
+      "text_es": "Realizar exposiciones y argumentaciones orales formales con diferente grado de planificación sobre temas de interés científico y cultural y de relevancia académica y social, ajustándose a las convenciones propias de cada género discursivo y con fluidez, rigor, coherencia, cohesión y el registro adecuado, en diferentes soportes y utilizando de manera eficaz recursos verbales y no verbales.",
+      "font_va": "Decret 103/2026, annex únic, Valencià: Llengua i Literatura I, Criteris d'avaluació (DOGV 10396, p. 396-399) · https://dogv.gva.es/datos/2026/07/02/pdf/2026_21842_va.pdf · sha256 179e2e566f6b18f4d37dadffcfab3305745a5cc22601586813e4f4d9080a1a49",
+      "font_es": "Decreto 103/2026, anexo único, Valenciano: Lengua y Literatura I, Criterios de evaluación (DOGV 10396, p. 408-411) · https://dogv.gva.es/datos/2026/07/02/pdf/2026_21842_es.pdf · sha256 474c220f6079d01ba291dd31b1df7b61e2bdbb063c83aac4c82297d3a571fa9a"
+    },
+    {
+      "etapa": "BAT",
+      "materia": "valencia-llengua-literatura",
+      "tram": "BAT-1",
+      "cursos": [
+        "1BAT"
+      ],
+      "competencia": "CE3",
+      "codi": "3.2",
+      "text_va": "Participar de manera activa i adequada en interaccions orals (formals i informals) i en el treball en equip amb actituds d’escolta activa i estratègies de cooperació conversacional i cortesia lingüística.",
+      "text_es": "Participar de manera activa y adecuada en interacciones orales (formales e informales) y en el trabajo en equipo con actitudes de escucha activa y estrategias de cooperación conversacional y cortesía lingüística.",
+      "font_va": "Decret 103/2026, annex únic, Valencià: Llengua i Literatura I, Criteris d'avaluació (DOGV 10396, p. 396-399) · https://dogv.gva.es/datos/2026/07/02/pdf/2026_21842_va.pdf · sha256 179e2e566f6b18f4d37dadffcfab3305745a5cc22601586813e4f4d9080a1a49",
+      "font_es": "Decreto 103/2026, anexo único, Valenciano: Lengua y Literatura I, Criterios de evaluación (DOGV 10396, p. 408-411) · https://dogv.gva.es/datos/2026/07/02/pdf/2026_21842_es.pdf · sha256 474c220f6079d01ba291dd31b1df7b61e2bdbb063c83aac4c82297d3a571fa9a"
+    },
+    {
+      "etapa": "BAT",
+      "materia": "valencia-llengua-literatura",
+      "tram": "BAT-1",
+      "cursos": [
+        "1BAT"
+      ],
+      "competencia": "CE4",
+      "codi": "4.1",
+      "text_va": "Identificar el sentit global, l’estructura, la informació rellevant i la intenció de l’emissor de textos escrits i multimodals especialitzats, amb especial atenció a textos acadèmics i dels mitjans de comunicació, realitzant les inferències necessàries amb diferents propòsits de lectura.",
+      "text_es": "Identificar el sentido global, la estructura, la información relevante y la intención del emisor de textos escritos y multimodales especializados, con especial atención a textos académicos y de los medios de comunicación, realizando las inferencias necesarias y con diferentes propósitos de lectura.",
+      "font_va": "Decret 103/2026, annex únic, Valencià: Llengua i Literatura I, Criteris d'avaluació (DOGV 10396, p. 396-399) · https://dogv.gva.es/datos/2026/07/02/pdf/2026_21842_va.pdf · sha256 179e2e566f6b18f4d37dadffcfab3305745a5cc22601586813e4f4d9080a1a49",
+      "font_es": "Decreto 103/2026, anexo único, Valenciano: Lengua y Literatura I, Criterios de evaluación (DOGV 10396, p. 408-411) · https://dogv.gva.es/datos/2026/07/02/pdf/2026_21842_es.pdf · sha256 474c220f6079d01ba291dd31b1df7b61e2bdbb063c83aac4c82297d3a571fa9a"
+    },
+    {
+      "etapa": "BAT",
+      "materia": "valencia-llengua-literatura",
+      "tram": "BAT-1",
+      "cursos": [
+        "1BAT"
+      ],
+      "competencia": "CE4",
+      "codi": "4.2",
+      "text_va": "Valorar la forma i el contingut de textos complexos avaluant la seua qualitat, la fiabilitat i idoneïtat del canal utilitzat, així com l’eficàcia dels procediments comunicatius emprats.",
+      "text_es": "Valorar la forma y el contenido de textos complejos evaluando su calidad, la fiabilidad e idoneidad del canal utilizado, así como la eficacia de los procedimientos comunicativos empleados.",
+      "font_va": "Decret 103/2026, annex únic, Valencià: Llengua i Literatura I, Criteris d'avaluació (DOGV 10396, p. 396-399) · https://dogv.gva.es/datos/2026/07/02/pdf/2026_21842_va.pdf · sha256 179e2e566f6b18f4d37dadffcfab3305745a5cc22601586813e4f4d9080a1a49",
+      "font_es": "Decreto 103/2026, anexo único, Valenciano: Lengua y Literatura I, Criterios de evaluación (DOGV 10396, p. 408-411) · https://dogv.gva.es/datos/2026/07/02/pdf/2026_21842_es.pdf · sha256 474c220f6079d01ba291dd31b1df7b61e2bdbb063c83aac4c82297d3a571fa9a"
+    },
+    {
+      "etapa": "BAT",
+      "materia": "valencia-llengua-literatura",
+      "tram": "BAT-1",
+      "cursos": [
+        "1BAT"
+      ],
+      "competencia": "CE5",
+      "codi": "5.1",
+      "text_va": "Elaborar textos acadèmics coherents, cohesionats i amb el registre adequat sobre temes curriculars o d’interés social i cultural, precedits d’un procés de planificació que atenga la situació comunicativa, el destinatari, el propòsit i el canal, i de redacció i revisió d’esborranys de manera individual o entre iguals, o mitjançant altres instruments de consulta.",
+      "text_es": "Elaborar textos académicos coherentes, cohesionados y con el registro adecuado sobre temas curriculares o de interés social y cultural, precedidos de un proceso de planificación que atienda a la situación comunicativa, destinatario, propósito y canal y de redacción y revisión de borradores de manera individual o entre iguales, o mediante otros instrumentos de consulta.",
+      "font_va": "Decret 103/2026, annex únic, Valencià: Llengua i Literatura I, Criteris d'avaluació (DOGV 10396, p. 396-399) · https://dogv.gva.es/datos/2026/07/02/pdf/2026_21842_va.pdf · sha256 179e2e566f6b18f4d37dadffcfab3305745a5cc22601586813e4f4d9080a1a49",
+      "font_es": "Decreto 103/2026, anexo único, Valenciano: Lengua y Literatura I, Criterios de evaluación (DOGV 10396, p. 408-411) · https://dogv.gva.es/datos/2026/07/02/pdf/2026_21842_es.pdf · sha256 474c220f6079d01ba291dd31b1df7b61e2bdbb063c83aac4c82297d3a571fa9a"
+    },
+    {
+      "etapa": "BAT",
+      "materia": "valencia-llengua-literatura",
+      "tram": "BAT-1",
+      "cursos": [
+        "1BAT"
+      ],
+      "competencia": "CE5",
+      "codi": "5.2",
+      "text_va": "Incorporar procediments per a enriquir els textos, atenent aspectes discursius, lingüístics i d’estil, amb precisió lèxica i correcció ortogràfica i gramatical.",
+      "text_es": "Incorporar procedimientos para enriquecer los textos, atendiendo a aspectos discursivos, lingüísticos y de estilo, con precisión léxica y corrección ortográfica y gramatical.",
+      "font_va": "Decret 103/2026, annex únic, Valencià: Llengua i Literatura I, Criteris d'avaluació (DOGV 10396, p. 396-399) · https://dogv.gva.es/datos/2026/07/02/pdf/2026_21842_va.pdf · sha256 179e2e566f6b18f4d37dadffcfab3305745a5cc22601586813e4f4d9080a1a49",
+      "font_es": "Decreto 103/2026, anexo único, Valenciano: Lengua y Literatura I, Criterios de evaluación (DOGV 10396, p. 408-411) · https://dogv.gva.es/datos/2026/07/02/pdf/2026_21842_es.pdf · sha256 474c220f6079d01ba291dd31b1df7b61e2bdbb063c83aac4c82297d3a571fa9a"
+    },
+    {
+      "etapa": "BAT",
+      "materia": "valencia-llengua-literatura",
+      "tram": "BAT-1",
+      "cursos": [
+        "1BAT"
+      ],
+      "competencia": "CE6",
+      "codi": "6.1",
+      "text_va": "Elaborar treballs d’investigació de manera autònoma, en diferents suports, sobre temes curriculars d’interés cultural que impliquen localitzar, seleccionar i contrastar informació procedent de diferents fonts; calibrar la seua fiabilitat i pertinència en funció dels objectius de lectura; organitzar-la i integrar-la en esquemes propis, i reelaborar-la i comunicar-la de manera creativa adoptant un punt de vista crític i respectuós amb la propietat intel·lectual.",
+      "text_es": "Elaborar trabajos de investigación de manera autónoma, en diferentes soportes, sobre temas curriculares de interés cultural que impliquen localizar, seleccionar y contrastar información procedente de diferentes fuentes; calibrar su fiabilidad y pertinencia en función de los objetivos de lectura; organizarla e integrarla en esquemas propios; y reelaborarla y comunicarla de manera creativa, adoptando un punto de vista crítico y respetuoso con la propiedad intelectual.",
+      "font_va": "Decret 103/2026, annex únic, Valencià: Llengua i Literatura I, Criteris d'avaluació (DOGV 10396, p. 396-399) · https://dogv.gva.es/datos/2026/07/02/pdf/2026_21842_va.pdf · sha256 179e2e566f6b18f4d37dadffcfab3305745a5cc22601586813e4f4d9080a1a49",
+      "font_es": "Decreto 103/2026, anexo único, Valenciano: Lengua y Literatura I, Criterios de evaluación (DOGV 10396, p. 408-411) · https://dogv.gva.es/datos/2026/07/02/pdf/2026_21842_es.pdf · sha256 474c220f6079d01ba291dd31b1df7b61e2bdbb063c83aac4c82297d3a571fa9a"
+    },
+    {
+      "etapa": "BAT",
+      "materia": "valencia-llengua-literatura",
+      "tram": "BAT-1",
+      "cursos": [
+        "1BAT"
+      ],
+      "competencia": "CE6",
+      "codi": "6.2",
+      "text_va": "Avaluar la veracitat de notícies i informacions, amb especial atenció a les xarxes socials i altres entorns digitals, seguint pautes d’anàlisis, contrast i verificació, fent ús de les ferramentes adequades i mantenint una actitud crítica davant dels possibles biaixos de la informació.",
+      "text_es": "Evaluar la veracidad de noticias e informaciones, con especial atención a las redes sociales y otros entornos digitales, siguiendo pautas de análisis, contraste y verificación, haciendo uso de las herramientas adecuadas y manteniendo una actitud crítica frente a los posibles sesgos de la información.",
+      "font_va": "Decret 103/2026, annex únic, Valencià: Llengua i Literatura I, Criteris d'avaluació (DOGV 10396, p. 396-399) · https://dogv.gva.es/datos/2026/07/02/pdf/2026_21842_va.pdf · sha256 179e2e566f6b18f4d37dadffcfab3305745a5cc22601586813e4f4d9080a1a49",
+      "font_es": "Decreto 103/2026, anexo único, Valenciano: Lengua y Literatura I, Criterios de evaluación (DOGV 10396, p. 408-411) · https://dogv.gva.es/datos/2026/07/02/pdf/2026_21842_es.pdf · sha256 474c220f6079d01ba291dd31b1df7b61e2bdbb063c83aac4c82297d3a571fa9a"
+    },
+    {
+      "etapa": "BAT",
+      "materia": "valencia-llengua-literatura",
+      "tram": "BAT-1",
+      "cursos": [
+        "1BAT"
+      ],
+      "competencia": "CE7",
+      "codi": "7.1",
+      "text_va": "Triar i llegir de manera autònoma obres rellevants de la literatura contemporània en les dos llengües oficials i deixar constància del progrés de l’itinerari lector i cultural personal mitjançant l’explicació argumentada dels criteris de selecció de les lectures, les formes d’accés a la cultura literària i de l’experiència de lectura.",
+      "text_es": "Elegir y leer de manera autónoma obras relevantes de la literatura contemporánea en ambas lenguas oficiales y dejar constancia del progreso del itinerario lector y cultural personal mediante la explicación argumentada de los criterios de selección de las lecturas, las formas de acceso a la cultura literaria y de la experiencia de lectura.",
+      "font_va": "Decret 103/2026, annex únic, Valencià: Llengua i Literatura I, Criteris d'avaluació (DOGV 10396, p. 396-399) · https://dogv.gva.es/datos/2026/07/02/pdf/2026_21842_va.pdf · sha256 179e2e566f6b18f4d37dadffcfab3305745a5cc22601586813e4f4d9080a1a49",
+      "font_es": "Decreto 103/2026, anexo único, Valenciano: Lengua y Literatura I, Criterios de evaluación (DOGV 10396, p. 408-411) · https://dogv.gva.es/datos/2026/07/02/pdf/2026_21842_es.pdf · sha256 474c220f6079d01ba291dd31b1df7b61e2bdbb063c83aac4c82297d3a571fa9a"
+    },
+    {
+      "etapa": "BAT",
+      "materia": "valencia-llengua-literatura",
+      "tram": "BAT-1",
+      "cursos": [
+        "1BAT"
+      ],
+      "competencia": "CE7",
+      "codi": "7.2",
+      "text_va": "Compartir l’experiència lectora utilitzant un metallenguatge específic i elaborar una interpretació personal establint vincles argumentats amb altres obres i altres experiències artístiques i culturals.",
+      "text_es": "Compartir la experiencia lectora utilizando un metalenguaje específico y elaborar una interpretación personal estableciendo vínculos argumentados con otras obras y otras experiencias artísticas y culturales.",
+      "font_va": "Decret 103/2026, annex únic, Valencià: Llengua i Literatura I, Criteris d'avaluació (DOGV 10396, p. 396-399) · https://dogv.gva.es/datos/2026/07/02/pdf/2026_21842_va.pdf · sha256 179e2e566f6b18f4d37dadffcfab3305745a5cc22601586813e4f4d9080a1a49",
+      "font_es": "Decreto 103/2026, anexo único, Valenciano: Lengua y Literatura I, Criterios de evaluación (DOGV 10396, p. 408-411) · https://dogv.gva.es/datos/2026/07/02/pdf/2026_21842_es.pdf · sha256 474c220f6079d01ba291dd31b1df7b61e2bdbb063c83aac4c82297d3a571fa9a"
+    },
+    {
+      "etapa": "BAT",
+      "materia": "valencia-llengua-literatura",
+      "tram": "BAT-1",
+      "cursos": [
+        "1BAT"
+      ],
+      "competencia": "CE8",
+      "codi": "8.1",
+      "text_va": "Explicar i argumentar la interpretació de les obres llegides mitjançant l’anàlisi de les relacions internes dels seus elements constitutius amb el sentit de l’obra i de les relacions externes del text amb el seu context sociohistòric i amb la tradició literària, utilitzant un metallenguatge específic i incorporant juís de valor vinculats a l’apreciació estètica de les obres.",
+      "text_es": "Explicar y argumentar la interpretación de las obras leídas mediante el análisis de las relaciones internas de sus elementos constitutivos con el sentido de la obra y de las relaciones externas del texto con su contexto sociohistórico y con la tradición literaria, utilizando un metalenguaje específico e incorporando juicios de valor vinculados a la apreciación estética de las obras.",
+      "font_va": "Decret 103/2026, annex únic, Valencià: Llengua i Literatura I, Criteris d'avaluació (DOGV 10396, p. 396-399) · https://dogv.gva.es/datos/2026/07/02/pdf/2026_21842_va.pdf · sha256 179e2e566f6b18f4d37dadffcfab3305745a5cc22601586813e4f4d9080a1a49",
+      "font_es": "Decreto 103/2026, anexo único, Valenciano: Lengua y Literatura I, Criterios de evaluación (DOGV 10396, p. 408-411) · https://dogv.gva.es/datos/2026/07/02/pdf/2026_21842_es.pdf · sha256 474c220f6079d01ba291dd31b1df7b61e2bdbb063c83aac4c82297d3a571fa9a"
+    },
+    {
+      "etapa": "BAT",
+      "materia": "valencia-llengua-literatura",
+      "tram": "BAT-1",
+      "cursos": [
+        "1BAT"
+      ],
+      "competencia": "CE8",
+      "codi": "8.2",
+      "text_va": "Desenrotllar projectes d’investigació que es concreten en una exposició oral, un assaig o una presentació multimodal, establint vincles argumentats entre els clàssics de la literatura en les dos llengües oficials objecte de lectura guiada i altres textos i manifestacions artístiques clàssiques o contemporànies, en funció de temes, tòpics, estructures, llenguatge, recursos expressius i valors ètics i estètics, i explicitant la implicació i la resposta personal del lector en la lectura.",
+      "text_es": "Desarrollar proyectos de investigación que se concreten en una exposición oral, un ensayo o una presentación multimodal, estableciendo vínculos argumentados entre los clásicos de la literatura en ambas lenguas oficiales objeto de lectura guiada y otros textos y manifestaciones artísticas clásicas o contemporáneas, en función de temas, tópicos, estructuras, lenguaje, recursos expresivos y valores éticos y estéticos, y explicitando la implicación y la respuesta personal del lector en la lectura.",
+      "font_va": "Decret 103/2026, annex únic, Valencià: Llengua i Literatura I, Criteris d'avaluació (DOGV 10396, p. 396-399) · https://dogv.gva.es/datos/2026/07/02/pdf/2026_21842_va.pdf · sha256 179e2e566f6b18f4d37dadffcfab3305745a5cc22601586813e4f4d9080a1a49",
+      "font_es": "Decreto 103/2026, anexo único, Valenciano: Lengua y Literatura I, Criterios de evaluación (DOGV 10396, p. 408-411) · https://dogv.gva.es/datos/2026/07/02/pdf/2026_21842_es.pdf · sha256 474c220f6079d01ba291dd31b1df7b61e2bdbb063c83aac4c82297d3a571fa9a"
+    },
+    {
+      "etapa": "BAT",
+      "materia": "valencia-llengua-literatura",
+      "tram": "BAT-1",
+      "cursos": [
+        "1BAT"
+      ],
+      "competencia": "CE8",
+      "codi": "8.3",
+      "text_va": "Crear textos personals o col·lectius amb intenció literària i consciència d’estil, en diferents suports i amb ajuda d’altres llenguatges artístics i audiovisuals, a partir de la lectura d’obres o fragments significatius en els quals s’empren les convencions formals dels diversos gèneres i estils literaris.",
+      "text_es": "Crear textos personales o colectivos con intención literaria y conciencia de estilo, en distintos soportes y con ayuda de otros lenguajes artísticos y audiovisuales, a partir de la lectura de obras o fragmentos significativos en los que se empleen las convenciones formales de los diversos géneros y estilos literarios.",
+      "font_va": "Decret 103/2026, annex únic, Valencià: Llengua i Literatura I, Criteris d'avaluació (DOGV 10396, p. 396-399) · https://dogv.gva.es/datos/2026/07/02/pdf/2026_21842_va.pdf · sha256 179e2e566f6b18f4d37dadffcfab3305745a5cc22601586813e4f4d9080a1a49",
+      "font_es": "Decreto 103/2026, anexo único, Valenciano: Lengua y Literatura I, Criterios de evaluación (DOGV 10396, p. 408-411) · https://dogv.gva.es/datos/2026/07/02/pdf/2026_21842_es.pdf · sha256 474c220f6079d01ba291dd31b1df7b61e2bdbb063c83aac4c82297d3a571fa9a"
+    },
+    {
+      "etapa": "BAT",
+      "materia": "valencia-llengua-literatura",
+      "tram": "BAT-1",
+      "cursos": [
+        "1BAT"
+      ],
+      "competencia": "CE9",
+      "codi": "9.1",
+      "text_va": "Revisar els propis textos i fer propostes de millora argumentant els canvis a partir de la reflexió metalingüística i interlingüística i utilitzant un metallenguatge específic, i identificar i esmenar problemes de comprensió lectora utilitzant els coneixements explícits sobre la llengua i el seu ús.",
+      "text_es": "Revisar los propios textos y hacer propuestas de mejora argumentando los cambios a partir de la reflexión metalingüística e interlingüística y utilizando un metalenguaje específico, e identificar y subsanar problemas de comprensión lectora utilizando los conocimientos explícitos sobre la lengua y su uso.",
+      "font_va": "Decret 103/2026, annex únic, Valencià: Llengua i Literatura I, Criteris d'avaluació (DOGV 10396, p. 396-399) · https://dogv.gva.es/datos/2026/07/02/pdf/2026_21842_va.pdf · sha256 179e2e566f6b18f4d37dadffcfab3305745a5cc22601586813e4f4d9080a1a49",
+      "font_es": "Decreto 103/2026, anexo único, Valenciano: Lengua y Literatura I, Criterios de evaluación (DOGV 10396, p. 408-411) · https://dogv.gva.es/datos/2026/07/02/pdf/2026_21842_es.pdf · sha256 474c220f6079d01ba291dd31b1df7b61e2bdbb063c83aac4c82297d3a571fa9a"
+    },
+    {
+      "etapa": "BAT",
+      "materia": "valencia-llengua-literatura",
+      "tram": "BAT-1",
+      "cursos": [
+        "1BAT"
+      ],
+      "competencia": "CE9",
+      "codi": "9.2",
+      "text_va": "Explicar i argumentar la interrelació entre el propòsit comunicatiu i les eleccions lingüístiques de l’emissor, així com els seus efectes en el receptor, utilitzant el coneixement explícit de la llengua i un metallenguatge específic.",
+      "text_es": "Explicar y argumentar la interrelación entre el propósito comunicativo y las elecciones lingüísticas del emisor, así como sus efectos en el receptor, utilizando el conocimiento explícito de la lengua y un metalenguaje específico.",
+      "font_va": "Decret 103/2026, annex únic, Valencià: Llengua i Literatura I, Criteris d'avaluació (DOGV 10396, p. 396-399) · https://dogv.gva.es/datos/2026/07/02/pdf/2026_21842_va.pdf · sha256 179e2e566f6b18f4d37dadffcfab3305745a5cc22601586813e4f4d9080a1a49",
+      "font_es": "Decreto 103/2026, anexo único, Valenciano: Lengua y Literatura I, Criterios de evaluación (DOGV 10396, p. 408-411) · https://dogv.gva.es/datos/2026/07/02/pdf/2026_21842_es.pdf · sha256 474c220f6079d01ba291dd31b1df7b61e2bdbb063c83aac4c82297d3a571fa9a"
+    },
+    {
+      "etapa": "BAT",
+      "materia": "valencia-llengua-literatura",
+      "tram": "BAT-1",
+      "cursos": [
+        "1BAT"
+      ],
+      "competencia": "CE9",
+      "codi": "9.3",
+      "text_va": "Elaborar i presentar els resultats de xicotets projectes d’investigació sobre aspectes rellevants del funcionament de la llengua, formulant hipòtesis i establint generalitzacions, utilitzant els conceptes i la terminologia lingüística adequada i consultant de manera autònoma diccionaris, manuals i gramàtiques.",
+      "text_es": "Elaborar y presentar los resultados de pequeños proyectos de investigación sobre aspectos relevantes del funcionamiento de la lengua, formulando hipótesis y estableciendo generalizaciones, utilizando los conceptos y la terminología lingüística adecuada y consultando de manera autónoma diccionarios, manuales y gramáticas.",
+      "font_va": "Decret 103/2026, annex únic, Valencià: Llengua i Literatura I, Criteris d'avaluació (DOGV 10396, p. 396-399) · https://dogv.gva.es/datos/2026/07/02/pdf/2026_21842_va.pdf · sha256 179e2e566f6b18f4d37dadffcfab3305745a5cc22601586813e4f4d9080a1a49",
+      "font_es": "Decreto 103/2026, anexo único, Valenciano: Lengua y Literatura I, Criterios de evaluación (DOGV 10396, p. 408-411) · https://dogv.gva.es/datos/2026/07/02/pdf/2026_21842_es.pdf · sha256 474c220f6079d01ba291dd31b1df7b61e2bdbb063c83aac4c82297d3a571fa9a"
+    },
+    {
+      "etapa": "BAT",
+      "materia": "valencia-llengua-literatura",
+      "tram": "BAT-1",
+      "cursos": [
+        "1BAT"
+      ],
+      "competencia": "CE10",
+      "codi": "10.1",
+      "text_va": "Identificar i bandejar els usos discriminatoris de la llengua, els abusos de poder a través de la paraula i els usos manipuladors del llenguatge a partir de la reflexió i l’anàlisi dels elements lingüístics, textuals i discursius utilitzats, així com dels elements no verbals que regixen la comunicació entre les persones.",
+      "text_es": "Identificar y desterrar los usos discriminatorios de la lengua, los abusos de poder a través de la palabra y los usos manipuladores del lenguaje a partir de la reflexión y el análisis de los elementos lingüísticos, textuales y discursivos utilizados, así como de los elementos no verbales que rigen la comunicación entre las personas.",
+      "font_va": "Decret 103/2026, annex únic, Valencià: Llengua i Literatura I, Criteris d'avaluació (DOGV 10396, p. 396-399) · https://dogv.gva.es/datos/2026/07/02/pdf/2026_21842_va.pdf · sha256 179e2e566f6b18f4d37dadffcfab3305745a5cc22601586813e4f4d9080a1a49",
+      "font_es": "Decreto 103/2026, anexo único, Valenciano: Lengua y Literatura I, Criterios de evaluación (DOGV 10396, p. 408-411) · https://dogv.gva.es/datos/2026/07/02/pdf/2026_21842_es.pdf · sha256 474c220f6079d01ba291dd31b1df7b61e2bdbb063c83aac4c82297d3a571fa9a"
+    },
+    {
+      "etapa": "BAT",
+      "materia": "valencia-llengua-literatura",
+      "tram": "BAT-1",
+      "cursos": [
+        "1BAT"
+      ],
+      "competencia": "CE10",
+      "codi": "10.2",
+      "text_va": "Utilitzar estratègies per a la resolució dialogada dels conflictes i la busca de consensos tant en l’àmbit personal com educatiu i social.",
+      "text_es": "Utilizar estrategias para la resolución dialogada de los conflictos y la búsqueda de consensos tanto en el ámbito personal como educativo y social.",
+      "font_va": "Decret 103/2026, annex únic, Valencià: Llengua i Literatura I, Criteris d'avaluació (DOGV 10396, p. 396-399) · https://dogv.gva.es/datos/2026/07/02/pdf/2026_21842_va.pdf · sha256 179e2e566f6b18f4d37dadffcfab3305745a5cc22601586813e4f4d9080a1a49",
+      "font_es": "Decreto 103/2026, anexo único, Valenciano: Lengua y Literatura I, Criterios de evaluación (DOGV 10396, p. 408-411) · https://dogv.gva.es/datos/2026/07/02/pdf/2026_21842_es.pdf · sha256 474c220f6079d01ba291dd31b1df7b61e2bdbb063c83aac4c82297d3a571fa9a"
+    },
+    {
+      "etapa": "BAT",
+      "materia": "valencia-llengua-literatura",
+      "tram": "BAT-2",
+      "cursos": [
+        "2BAT"
+      ],
+      "competencia": "CE1",
+      "codi": "1.1",
+      "text_va": "Analitzar i categoritzar la diversitat lingüística d'Espanya i del món, i de les dues llengües oficials de la Comunitat Valenciana usant nocions de sociolingüística, i contrastant els equilibris i desequilibris en diferents àmbits i discursos orals, escrits i multimodals.",
+      "text_es": "Analizar y categorizar la diversidad lingüística de España y del mundo, y de las dos lenguas oficiales de la Comunitat Valenciana usando nociones de sociolingüística, y contrastando los equilibrios y desequilibrios en diferentes ámbitos y discursos orales, escritos y multimodales.",
+      "font_va": "Decret 108/2022, annex II, Valencià: Llengua i Literatura I i II, 5. Criteris d'avaluació, columna «2n curs» (DOGV 9404; PDF p. 473-480; text desxifrat, vegeu verificacio-manual.md) · https://dogv.gva.es/datos/2022/08/12/pdf/2022_7578.pdf · sha256 4ff3fd47cff508963a994bd74ac624f2bb9c47c37f346f06c21dbdb71ce64d9c",
+      "font_es": "Decreto 108/2022, anexo II, Valenciano: Lengua y Literatura I y II, 5. Criterios de evaluación, columna «2º BACH.» (DOGV 9404; PDF p. 1055-1062; texto descifrado, véase verificacio-manual.md) · https://dogv.gva.es/datos/2022/08/12/pdf/2022_7578.pdf · sha256 4ff3fd47cff508963a994bd74ac624f2bb9c47c37f346f06c21dbdb71ce64d9c"
+    },
+    {
+      "etapa": "BAT",
+      "materia": "valencia-llengua-literatura",
+      "tram": "BAT-2",
+      "cursos": [
+        "2BAT"
+      ],
+      "competencia": "CE1",
+      "codi": "1.2",
+      "text_va": "Valorar la importància del coneixement i l'ús del valencià com a llengua pròpia del territori i fer-ne un ús efectiu i conscient en les diferents situacions comunicatives de l’àmbit personal, social, educatiu i professional.",
+      "text_es": "Valorar la importancia del conocimiento y el uso del valenciano como lengua propia del territorio y hacer un uso efectivo y consciente en las diferentes situaciones comunicativas del ámbito personal, social, educativo y profesional.",
+      "font_va": "Decret 108/2022, annex II, Valencià: Llengua i Literatura I i II, 5. Criteris d'avaluació, columna «2n curs» (DOGV 9404; PDF p. 473-480; text desxifrat, vegeu verificacio-manual.md) · https://dogv.gva.es/datos/2022/08/12/pdf/2022_7578.pdf · sha256 4ff3fd47cff508963a994bd74ac624f2bb9c47c37f346f06c21dbdb71ce64d9c",
+      "font_es": "Decreto 108/2022, anexo II, Valenciano: Lengua y Literatura I y II, 5. Criterios de evaluación, columna «2º BACH.» (DOGV 9404; PDF p. 1055-1062; texto descifrado, véase verificacio-manual.md) · https://dogv.gva.es/datos/2022/08/12/pdf/2022_7578.pdf · sha256 4ff3fd47cff508963a994bd74ac624f2bb9c47c37f346f06c21dbdb71ce64d9c"
+    },
+    {
+      "etapa": "BAT",
+      "materia": "valencia-llengua-literatura",
+      "tram": "BAT-2",
+      "cursos": [
+        "2BAT"
+      ],
+      "competencia": "CE1",
+      "codi": "1.3",
+      "text_va": "Mostrar interés i respecte per les diverses varietats lingüístiques, identificant i contrastant les seues característiques principals, i diferenciant-les d’altres varietats en diferents contextos d’ús.",
+      "text_es": "Mostrar interés y respeto por las diversas variedades lingüísticas, identificando y contrastando sus características principales, y diferenciándolas de otras variedades en diferentes contextos de uso.",
+      "font_va": "Decret 108/2022, annex II, Valencià: Llengua i Literatura I i II, 5. Criteris d'avaluació, columna «2n curs» (DOGV 9404; PDF p. 473-480; text desxifrat, vegeu verificacio-manual.md) · https://dogv.gva.es/datos/2022/08/12/pdf/2022_7578.pdf · sha256 4ff3fd47cff508963a994bd74ac624f2bb9c47c37f346f06c21dbdb71ce64d9c",
+      "font_es": "Decreto 108/2022, anexo II, Valenciano: Lengua y Literatura I y II, 5. Criterios de evaluación, columna «2º BACH.» (DOGV 9404; PDF p. 1055-1062; texto descifrado, véase verificacio-manual.md) · https://dogv.gva.es/datos/2022/08/12/pdf/2022_7578.pdf · sha256 4ff3fd47cff508963a994bd74ac624f2bb9c47c37f346f06c21dbdb71ce64d9c"
+    },
+    {
+      "etapa": "BAT",
+      "materia": "valencia-llengua-literatura",
+      "tram": "BAT-2",
+      "cursos": [
+        "2BAT"
+      ],
+      "competencia": "CE1",
+      "codi": "1.4",
+      "text_va": "Qüestionar prejudicis i estereotips lingüístics i lluitar-ne en contra a partir de l’anàlisi de la diversitat lingüística de l’entorn, de les llengües en contacte, i dels drets lingüístics individuals i col·lectius, amb una actitud de respecte i valoració de la riquesa intercultural, plurilingüe i de diversitat dialectal.",
+      "text_es": "Cuestionar prejuicios y estereotipos lingüísticos y luchar en contra a partir del análisis de la diversidad lingüística del entorno, de las lenguas en contacto, y de los derechos lingüísticos individuales y colectivos, con una actitud de respeto y valoración de la riqueza intercultural, plurilingüe y de la diversidad dialectal.",
+      "font_va": "Decret 108/2022, annex II, Valencià: Llengua i Literatura I i II, 5. Criteris d'avaluació, columna «2n curs» (DOGV 9404; PDF p. 473-480; text desxifrat, vegeu verificacio-manual.md) · https://dogv.gva.es/datos/2022/08/12/pdf/2022_7578.pdf · sha256 4ff3fd47cff508963a994bd74ac624f2bb9c47c37f346f06c21dbdb71ce64d9c",
+      "font_es": "Decreto 108/2022, anexo II, Valenciano: Lengua y Literatura I y II, 5. Criterios de evaluación, columna «2º BACH.» (DOGV 9404; PDF p. 1055-1062; texto descifrado, véase verificacio-manual.md) · https://dogv.gva.es/datos/2022/08/12/pdf/2022_7578.pdf · sha256 4ff3fd47cff508963a994bd74ac624f2bb9c47c37f346f06c21dbdb71ce64d9c"
+    },
+    {
+      "etapa": "BAT",
+      "materia": "valencia-llengua-literatura",
+      "tram": "BAT-2",
+      "cursos": [
+        "2BAT"
+      ],
+      "competencia": "CE2",
+      "codi": "2.1",
+      "text_va": "Identificar i rebutjar, de manera autònoma, reflexiva i argumentada, els usos discriminatoris i manipuladors de la llengua a partir de la reflexió i l'anàlisi dels elements verbals i no verbals utilitzats en el discurs.",
+      "text_es": "Identificar y rechazar, de manera autónoma, reflexiva y argumentada, los usos discriminatorios y manipuladores de la lengua a partir de la reflexión y el análisis de los elementos verbales y no verbales utilizados en el discurso.",
+      "font_va": "Decret 108/2022, annex II, Valencià: Llengua i Literatura I i II, 5. Criteris d'avaluació, columna «2n curs» (DOGV 9404; PDF p. 473-480; text desxifrat, vegeu verificacio-manual.md) · https://dogv.gva.es/datos/2022/08/12/pdf/2022_7578.pdf · sha256 4ff3fd47cff508963a994bd74ac624f2bb9c47c37f346f06c21dbdb71ce64d9c",
+      "font_es": "Decreto 108/2022, anexo II, Valenciano: Lengua y Literatura I y II, 5. Criterios de evaluación, columna «2º BACH.» (DOGV 9404; PDF p. 1055-1062; texto descifrado, véase verificacio-manual.md) · https://dogv.gva.es/datos/2022/08/12/pdf/2022_7578.pdf · sha256 4ff3fd47cff508963a994bd74ac624f2bb9c47c37f346f06c21dbdb71ce64d9c"
+    },
+    {
+      "etapa": "BAT",
+      "materia": "valencia-llengua-literatura",
+      "tram": "BAT-2",
+      "cursos": [
+        "2BAT"
+      ],
+      "competencia": "CE2",
+      "codi": "2.2",
+      "text_va": "Fer servir de manera progressivament precisa un llenguatge no discriminatori, no manipulatiu, veraç, honest, no agressiu i ètic en els diferents processos de producció discursiva, d'interacció i de mediació, en els àmbits personal, educatiu, social i professional.",
+      "text_es": "Utilizar de manera progresivamente precisa un lenguaje no discriminatorio, no manipulativo, veraz, honesto, no agresivo y ético en los diferentes procesos de producción discursiva, de interacción y de mediación, en los ámbitos personal, educativo, social y profesional.",
+      "font_va": "Decret 108/2022, annex II, Valencià: Llengua i Literatura I i II, 5. Criteris d'avaluació, columna «2n curs» (DOGV 9404; PDF p. 473-480; text desxifrat, vegeu verificacio-manual.md) · https://dogv.gva.es/datos/2022/08/12/pdf/2022_7578.pdf · sha256 4ff3fd47cff508963a994bd74ac624f2bb9c47c37f346f06c21dbdb71ce64d9c",
+      "font_es": "Decreto 108/2022, anexo II, Valenciano: Lengua y Literatura I y II, 5. Criterios de evaluación, columna «2º BACH.» (DOGV 9404; PDF p. 1055-1062; texto descifrado, véase verificacio-manual.md) · https://dogv.gva.es/datos/2022/08/12/pdf/2022_7578.pdf · sha256 4ff3fd47cff508963a994bd74ac624f2bb9c47c37f346f06c21dbdb71ce64d9c"
+    },
+    {
+      "etapa": "BAT",
+      "materia": "valencia-llengua-literatura",
+      "tram": "BAT-2",
+      "cursos": [
+        "2BAT"
+      ],
+      "competencia": "CE2",
+      "codi": "2.3",
+      "text_va": "Fer servir estratègies progressivament complexes per a la gestió dialogada de conflictes i l'organització de tasques cooperatives en els àmbits personal, educatiu, social i professional.",
+      "text_es": "Utilizar estrategias progresivamente complejas para la gestión dialogada de conflictos y la organización de tareas cooperativas en los ámbitos personal, educativo, social y profesional.",
+      "font_va": "Decret 108/2022, annex II, Valencià: Llengua i Literatura I i II, 5. Criteris d'avaluació, columna «2n curs» (DOGV 9404; PDF p. 473-480; text desxifrat, vegeu verificacio-manual.md) · https://dogv.gva.es/datos/2022/08/12/pdf/2022_7578.pdf · sha256 4ff3fd47cff508963a994bd74ac624f2bb9c47c37f346f06c21dbdb71ce64d9c",
+      "font_es": "Decreto 108/2022, anexo II, Valenciano: Lengua y Literatura I y II, 5. Criterios de evaluación, columna «2º BACH.» (DOGV 9404; PDF p. 1055-1062; texto descifrado, véase verificacio-manual.md) · https://dogv.gva.es/datos/2022/08/12/pdf/2022_7578.pdf · sha256 4ff3fd47cff508963a994bd74ac624f2bb9c47c37f346f06c21dbdb71ce64d9c"
+    },
+    {
+      "etapa": "BAT",
+      "materia": "valencia-llengua-literatura",
+      "tram": "BAT-2",
+      "cursos": [
+        "2BAT"
+      ],
+      "competencia": "CE3",
+      "codi": "3.1",
+      "text_va": "Escoltar, interpretar i valorar, de manera pautada, textos orals i multimodals complexos de diferents àmbits, reflexionant sobre el contingut i la forma, i avaluar la seua qualitat, la seva fiabilitat i la idoneïtat del canal utilitzat.",
+      "text_es": "Escuchar, interpretar y valorar textos orales y multimodales complejos y especializados de distintos ámbitos, reflexionando sobre el contenido y la forma, y evaluando su calidad, su fiabilidad y la idoneidad del canal utilizado.",
+      "font_va": "Decret 108/2022, annex II, Valencià: Llengua i Literatura I i II, 5. Criteris d'avaluació, columna «2n curs» (DOGV 9404; PDF p. 473-480; text desxifrat, vegeu verificacio-manual.md) · https://dogv.gva.es/datos/2022/08/12/pdf/2022_7578.pdf · sha256 4ff3fd47cff508963a994bd74ac624f2bb9c47c37f346f06c21dbdb71ce64d9c",
+      "font_es": "Decreto 108/2022, anexo II, Valenciano: Lengua y Literatura I y II, 5. Criterios de evaluación, columna «2º BACH.» (DOGV 9404; PDF p. 1055-1062; texto descifrado, véase verificacio-manual.md) · https://dogv.gva.es/datos/2022/08/12/pdf/2022_7578.pdf · sha256 4ff3fd47cff508963a994bd74ac624f2bb9c47c37f346f06c21dbdb71ce64d9c"
+    },
+    {
+      "etapa": "BAT",
+      "materia": "valencia-llengua-literatura",
+      "tram": "BAT-2",
+      "cursos": [
+        "2BAT"
+      ],
+      "competencia": "CE3",
+      "codi": "3.2",
+      "text_va": "Aplicar estratègies variades per a interpretar el sentit global, l'estructura i la informació rellevant de textos orals i multimodals complexos i analitzar la interacció entre els diferents codis.",
+      "text_es": "Aplicar estrategias variadas para interpretar el sentido global, la estructura y la información relevante de textos orales y multimodales especializados analizando la interacción entre los distintos códigos.",
+      "font_va": "Decret 108/2022, annex II, Valencià: Llengua i Literatura I i II, 5. Criteris d'avaluació, columna «2n curs» (DOGV 9404; PDF p. 473-480; text desxifrat, vegeu verificacio-manual.md) · https://dogv.gva.es/datos/2022/08/12/pdf/2022_7578.pdf · sha256 4ff3fd47cff508963a994bd74ac624f2bb9c47c37f346f06c21dbdb71ce64d9c",
+      "font_es": "Decreto 108/2022, anexo II, Valenciano: Lengua y Literatura I y II, 5. Criterios de evaluación, columna «2º BACH.» (DOGV 9404; PDF p. 1055-1062; texto descifrado, véase verificacio-manual.md) · https://dogv.gva.es/datos/2022/08/12/pdf/2022_7578.pdf · sha256 4ff3fd47cff508963a994bd74ac624f2bb9c47c37f346f06c21dbdb71ce64d9c"
+    },
+    {
+      "etapa": "BAT",
+      "materia": "valencia-llengua-literatura",
+      "tram": "BAT-2",
+      "cursos": [
+        "2BAT"
+      ],
+      "competencia": "CE3",
+      "codi": "3.3",
+      "text_va": "Extraure i interpretar informació dels textos orals i multimodals complexos, dels elements no verbals i prosòdics, identificar incongruències entre text i elements no verbals, valorar de manera crítica i raonada els continguts, el propòsit del text i la intenció de la persona emissora.",
+      "text_es": "Extraer e interpretar información de los textos orales y multimodales complejos y especializados, de los elementos no verbales y prosódicos, identificar incongruencias entre texto y elementos no verbales, valorar de manera crítica y razonada los contenidos, el propósito del texto y la intención del emisor.",
+      "font_va": "Decret 108/2022, annex II, Valencià: Llengua i Literatura I i II, 5. Criteris d'avaluació, columna «2n curs» (DOGV 9404; PDF p. 473-480; text desxifrat, vegeu verificacio-manual.md) · https://dogv.gva.es/datos/2022/08/12/pdf/2022_7578.pdf · sha256 4ff3fd47cff508963a994bd74ac624f2bb9c47c37f346f06c21dbdb71ce64d9c",
+      "font_es": "Decreto 108/2022, anexo II, Valenciano: Lengua y Literatura I y II, 5. Criterios de evaluación, columna «2º BACH.» (DOGV 9404; PDF p. 1055-1062; texto descifrado, véase verificacio-manual.md) · https://dogv.gva.es/datos/2022/08/12/pdf/2022_7578.pdf · sha256 4ff3fd47cff508963a994bd74ac624f2bb9c47c37f346f06c21dbdb71ce64d9c"
+    },
+    {
+      "etapa": "BAT",
+      "materia": "valencia-llengua-literatura",
+      "tram": "BAT-2",
+      "cursos": [
+        "2BAT"
+      ],
+      "competencia": "CE4",
+      "codi": "4.1",
+      "text_va": "Llegir, interpretar i valorar, de manera pautada, textos escrits i multimodals complexos, amb atenció preferent a textos acadèmics i dels mitjans de comunicació, avaluant la seua qualitat, fiabilitat i la idoneïtat del canal utilitzat.",
+      "text_es": "Leer, interpretar y valorar textos escritos y multimodales complejos y especializados, con atención preferente a textos académicos y de los medios de comunicación, evaluando su calidad, fiabilidad y la idoneidad del canal utilizado.",
+      "font_va": "Decret 108/2022, annex II, Valencià: Llengua i Literatura I i II, 5. Criteris d'avaluació, columna «2n curs» (DOGV 9404; PDF p. 473-480; text desxifrat, vegeu verificacio-manual.md) · https://dogv.gva.es/datos/2022/08/12/pdf/2022_7578.pdf · sha256 4ff3fd47cff508963a994bd74ac624f2bb9c47c37f346f06c21dbdb71ce64d9c",
+      "font_es": "Decreto 108/2022, anexo II, Valenciano: Lengua y Literatura I y II, 5. Criterios de evaluación, columna «2º BACH.» (DOGV 9404; PDF p. 1055-1062; texto descifrado, véase verificacio-manual.md) · https://dogv.gva.es/datos/2022/08/12/pdf/2022_7578.pdf · sha256 4ff3fd47cff508963a994bd74ac624f2bb9c47c37f346f06c21dbdb71ce64d9c"
+    },
+    {
+      "etapa": "BAT",
+      "materia": "valencia-llengua-literatura",
+      "tram": "BAT-2",
+      "cursos": [
+        "2BAT"
+      ],
+      "competencia": "CE4",
+      "codi": "4.2",
+      "text_va": "Aplicar estratègies en textos complexos per identificar el sentit global i la informació rellevant, l'estructura i la intenció de la persona emissora, realitzant les inferències oportunes i amb diferents propòsits de lectura",
+      "text_es": "Aplicar estrategias variadas en textos complejos y especializados para identificar el sentido global y la información relevante, la estructura, y la intención del emisor, realizando las inferencias oportunas y con diferentes propósitos de lectura.",
+      "font_va": "Decret 108/2022, annex II, Valencià: Llengua i Literatura I i II, 5. Criteris d'avaluació, columna «2n curs» (DOGV 9404; PDF p. 473-480; text desxifrat, vegeu verificacio-manual.md) · https://dogv.gva.es/datos/2022/08/12/pdf/2022_7578.pdf · sha256 4ff3fd47cff508963a994bd74ac624f2bb9c47c37f346f06c21dbdb71ce64d9c",
+      "font_es": "Decreto 108/2022, anexo II, Valenciano: Lengua y Literatura I y II, 5. Criterios de evaluación, columna «2º BACH.» (DOGV 9404; PDF p. 1055-1062; texto descifrado, véase verificacio-manual.md) · https://dogv.gva.es/datos/2022/08/12/pdf/2022_7578.pdf · sha256 4ff3fd47cff508963a994bd74ac624f2bb9c47c37f346f06c21dbdb71ce64d9c"
+    },
+    {
+      "etapa": "BAT",
+      "materia": "valencia-llengua-literatura",
+      "tram": "BAT-2",
+      "cursos": [
+        "2BAT"
+      ],
+      "competencia": "CE4",
+      "codi": "4.3",
+      "text_va": "Valorar críticament i de manera autònoma la forma i el contingut dels textos, la intenció de l'emissor i l'eficàcia dels procediments comunicatius usats.",
+      "text_es": "Valorar críticamente y de manera autónoma la forma y el contenido de los textos, la intención del emisor y la eficacia de los procedimientos comunicativos empleados.",
+      "font_va": "Decret 108/2022, annex II, Valencià: Llengua i Literatura I i II, 5. Criteris d'avaluació, columna «2n curs» (DOGV 9404; PDF p. 473-480; text desxifrat, vegeu verificacio-manual.md) · https://dogv.gva.es/datos/2022/08/12/pdf/2022_7578.pdf · sha256 4ff3fd47cff508963a994bd74ac624f2bb9c47c37f346f06c21dbdb71ce64d9c",
+      "font_es": "Decreto 108/2022, anexo II, Valenciano: Lengua y Literatura I y II, 5. Criterios de evaluación, columna «2º BACH.» (DOGV 9404; PDF p. 1055-1062; texto descifrado, véase verificacio-manual.md) · https://dogv.gva.es/datos/2022/08/12/pdf/2022_7578.pdf · sha256 4ff3fd47cff508963a994bd74ac624f2bb9c47c37f346f06c21dbdb71ce64d9c"
+    },
+    {
+      "etapa": "BAT",
+      "materia": "valencia-llengua-literatura",
+      "tram": "BAT-2",
+      "cursos": [
+        "2BAT"
+      ],
+      "competencia": "CE5",
+      "codi": "5.1",
+      "text_va": "Produir discursos orals formals extensos en diferents suports, en els quals es recullen diferents punts de vista, amb rigor, coherència, cohesió i adequació atenent les convencions pròpies dels diferents gèneres discursius.",
+      "text_es": "Producir discursos orales formales extensos en diferentes soportes, en los que se recojan diferentes puntos de vista, con rigor, coherencia, cohesión y adecuación atendiendo a las convenciones propias de los diferentes géneros discursivos.",
+      "font_va": "Decret 108/2022, annex II, Valencià: Llengua i Literatura I i II, 5. Criteris d'avaluació, columna «2n curs» (DOGV 9404; PDF p. 473-480; text desxifrat, vegeu verificacio-manual.md) · https://dogv.gva.es/datos/2022/08/12/pdf/2022_7578.pdf · sha256 4ff3fd47cff508963a994bd74ac624f2bb9c47c37f346f06c21dbdb71ce64d9c",
+      "font_es": "Decreto 108/2022, anexo II, Valenciano: Lengua y Literatura I y II, 5. Criterios de evaluación, columna «2º BACH.» (DOGV 9404; PDF p. 1055-1062; texto descifrado, véase verificacio-manual.md) · https://dogv.gva.es/datos/2022/08/12/pdf/2022_7578.pdf · sha256 4ff3fd47cff508963a994bd74ac624f2bb9c47c37f346f06c21dbdb71ce64d9c"
+    },
+    {
+      "etapa": "BAT",
+      "materia": "valencia-llengua-literatura",
+      "tram": "BAT-2",
+      "cursos": [
+        "2BAT"
+      ],
+      "competencia": "CE5",
+      "codi": "5.2",
+      "text_va": "Planificar, assajar i avaluar, de manera autònoma, discursos orals formals sobre temes d'interès científic i cultural i de rellevància acadèmica i social assegurant la seua adequació a la situació comunicativa.",
+      "text_es": "Planificar, ensayar y evaluar, de manera autónoma, discursos orales formales sobre temas de interés científico y cultural y de relevancia académica y social asegurando su adecuación a la situación comunicativa.",
+      "font_va": "Decret 108/2022, annex II, Valencià: Llengua i Literatura I i II, 5. Criteris d'avaluació, columna «2n curs» (DOGV 9404; PDF p. 473-480; text desxifrat, vegeu verificacio-manual.md) · https://dogv.gva.es/datos/2022/08/12/pdf/2022_7578.pdf · sha256 4ff3fd47cff508963a994bd74ac624f2bb9c47c37f346f06c21dbdb71ce64d9c",
+      "font_es": "Decreto 108/2022, anexo II, Valenciano: Lengua y Literatura I y II, 5. Criterios de evaluación, columna «2º BACH.» (DOGV 9404; PDF p. 1055-1062; texto descifrado, véase verificacio-manual.md) · https://dogv.gva.es/datos/2022/08/12/pdf/2022_7578.pdf · sha256 4ff3fd47cff508963a994bd74ac624f2bb9c47c37f346f06c21dbdb71ce64d9c"
+    },
+    {
+      "etapa": "BAT",
+      "materia": "valencia-llengua-literatura",
+      "tram": "BAT-2",
+      "cursos": [
+        "2BAT"
+      ],
+      "competencia": "CE5",
+      "codi": "5.3",
+      "text_va": "Utilitzar durant el seu discurs oral, de manera natural i eficaç, els elements prosòdics, recursos variats verbals i no verbals per captar i mantenir l'atenció de la persona receptora.",
+      "text_es": "Utilizar durante su discurso oral, de manera natural y eficaz, los elementos prosódicos, recursos variados verbales y no verbales para captar y mantener la atención del receptor.",
+      "font_va": "Decret 108/2022, annex II, Valencià: Llengua i Literatura I i II, 5. Criteris d'avaluació, columna «2n curs» (DOGV 9404; PDF p. 473-480; text desxifrat, vegeu verificacio-manual.md) · https://dogv.gva.es/datos/2022/08/12/pdf/2022_7578.pdf · sha256 4ff3fd47cff508963a994bd74ac624f2bb9c47c37f346f06c21dbdb71ce64d9c",
+      "font_es": "Decreto 108/2022, anexo II, Valenciano: Lengua y Literatura I y II, 5. Criterios de evaluación, columna «2º BACH.» (DOGV 9404; PDF p. 1055-1062; texto descifrado, véase verificacio-manual.md) · https://dogv.gva.es/datos/2022/08/12/pdf/2022_7578.pdf · sha256 4ff3fd47cff508963a994bd74ac624f2bb9c47c37f346f06c21dbdb71ce64d9c"
+    },
+    {
+      "etapa": "BAT",
+      "materia": "valencia-llengua-literatura",
+      "tram": "BAT-2",
+      "cursos": [
+        "2BAT"
+      ],
+      "competencia": "CE5",
+      "codi": "5.4",
+      "text_va": "Realitzar produccions orals formals, estructurades i amb el suport de recursos audiovisuals pertinents, amb fluïdesa i utilitzant un llenguatge ric, no discriminatori i la terminologia pròpia del tema.",
+      "text_es": "Realizar producciones orales formales, estructuradas y apoyadas por los recursos audiovisuales pertinentes, con fluidez y utilizando un lenguaje rico, no discriminatorio y la terminología propia del tema.",
+      "font_va": "Decret 108/2022, annex II, Valencià: Llengua i Literatura I i II, 5. Criteris d'avaluació, columna «2n curs» (DOGV 9404; PDF p. 473-480; text desxifrat, vegeu verificacio-manual.md) · https://dogv.gva.es/datos/2022/08/12/pdf/2022_7578.pdf · sha256 4ff3fd47cff508963a994bd74ac624f2bb9c47c37f346f06c21dbdb71ce64d9c",
+      "font_es": "Decreto 108/2022, anexo II, Valenciano: Lengua y Literatura I y II, 5. Criterios de evaluación, columna «2º BACH.» (DOGV 9404; PDF p. 1055-1062; texto descifrado, véase verificacio-manual.md) · https://dogv.gva.es/datos/2022/08/12/pdf/2022_7578.pdf · sha256 4ff3fd47cff508963a994bd74ac624f2bb9c47c37f346f06c21dbdb71ce64d9c"
+    },
+    {
+      "etapa": "BAT",
+      "materia": "valencia-llengua-literatura",
+      "tram": "BAT-2",
+      "cursos": [
+        "2BAT"
+      ],
+      "competencia": "CE6",
+      "codi": "6.1",
+      "text_va": "Produir, de manera autònoma, i amb estil propi, textos acadèmics escrits i multimodals que responguen a la situació comunicativa amb adequació, coherència, cohesió i correcció sobre temes curriculars o d'interès social i cultural.",
+      "text_es": "Producir, de manera autónoma, y con estilo propio, textos académicos escritos y multimodales que respondan a la situación comunicativa con adecuación, coherencia, cohesión y corrección sobre temas curriculares o de interés social y cultural.",
+      "font_va": "Decret 108/2022, annex II, Valencià: Llengua i Literatura I i II, 5. Criteris d'avaluació, columna «2n curs» (DOGV 9404; PDF p. 473-480; text desxifrat, vegeu verificacio-manual.md) · https://dogv.gva.es/datos/2022/08/12/pdf/2022_7578.pdf · sha256 4ff3fd47cff508963a994bd74ac624f2bb9c47c37f346f06c21dbdb71ce64d9c",
+      "font_es": "Decreto 108/2022, anexo II, Valenciano: Lengua y Literatura I y II, 5. Criterios de evaluación, columna «2º BACH.» (DOGV 9404; PDF p. 1055-1062; texto descifrado, véase verificacio-manual.md) · https://dogv.gva.es/datos/2022/08/12/pdf/2022_7578.pdf · sha256 4ff3fd47cff508963a994bd74ac624f2bb9c47c37f346f06c21dbdb71ce64d9c"
+    },
+    {
+      "etapa": "BAT",
+      "materia": "valencia-llengua-literatura",
+      "tram": "BAT-2",
+      "cursos": [
+        "2BAT"
+      ],
+      "competencia": "CE6",
+      "codi": "6.2",
+      "text_va": "Utilitzar coneixements i estratègies variades per a enriquir els textos, i atendre els aspectes discursius, lingüístics i d'estil, amb precisió lèxica, incloent-hi la terminologia específica corresponent, i la correcció ortogràfica i gramatical.",
+      "text_es": "Utilizar conocimientos y estrategias variadas para enriquecer los textos, atendiendo a aspectos discursivos, lingüísticos y de estilo, con precisión léxica, incluyendo la terminología específica correspondiente, y la corrección ortográfica y gramatical.",
+      "font_va": "Decret 108/2022, annex II, Valencià: Llengua i Literatura I i II, 5. Criteris d'avaluació, columna «2n curs» (DOGV 9404; PDF p. 473-480; text desxifrat, vegeu verificacio-manual.md) · https://dogv.gva.es/datos/2022/08/12/pdf/2022_7578.pdf · sha256 4ff3fd47cff508963a994bd74ac624f2bb9c47c37f346f06c21dbdb71ce64d9c",
+      "font_es": "Decreto 108/2022, anexo II, Valenciano: Lengua y Literatura I y II, 5. Criterios de evaluación, columna «2º BACH.» (DOGV 9404; PDF p. 1055-1062; texto descifrado, véase verificacio-manual.md) · https://dogv.gva.es/datos/2022/08/12/pdf/2022_7578.pdf · sha256 4ff3fd47cff508963a994bd74ac624f2bb9c47c37f346f06c21dbdb71ce64d9c"
+    },
+    {
+      "etapa": "BAT",
+      "materia": "valencia-llengua-literatura",
+      "tram": "BAT-2",
+      "cursos": [
+        "2BAT"
+      ],
+      "competencia": "CE6",
+      "codi": "6.3",
+      "text_va": "Planificar, textualitzar, revisar i editar, de manera recursiva i autoregulada, durant el procés d'escriptura, utilitzant estratègies variades i recursos de consulta.",
+      "text_es": "Planificar, textualizar, revisar y editar, de manera recursiva y autorregulada, durante el proceso de escritura, utilizando estrategias variadas y recursos de consulta.",
+      "font_va": "Decret 108/2022, annex II, Valencià: Llengua i Literatura I i II, 5. Criteris d'avaluació, columna «2n curs» (DOGV 9404; PDF p. 473-480; text desxifrat, vegeu verificacio-manual.md) · https://dogv.gva.es/datos/2022/08/12/pdf/2022_7578.pdf · sha256 4ff3fd47cff508963a994bd74ac624f2bb9c47c37f346f06c21dbdb71ce64d9c",
+      "font_es": "Decreto 108/2022, anexo II, Valenciano: Lengua y Literatura I y II, 5. Criterios de evaluación, columna «2º BACH.» (DOGV 9404; PDF p. 1055-1062; texto descifrado, véase verificacio-manual.md) · https://dogv.gva.es/datos/2022/08/12/pdf/2022_7578.pdf · sha256 4ff3fd47cff508963a994bd74ac624f2bb9c47c37f346f06c21dbdb71ce64d9c"
+    },
+    {
+      "etapa": "BAT",
+      "materia": "valencia-llengua-literatura",
+      "tram": "BAT-2",
+      "cursos": [
+        "2BAT"
+      ],
+      "competencia": "CE7",
+      "codi": "7.1",
+      "text_va": "Interactuar oralment, de manera fluïda i mitjançant diversos suports, en contextos de l’àmbit personal, social, professional, acadèmic i dels mitjans de comunicació, fent servir, amb correcció i creativitat, un llenguatge ric, no discriminatori i respectuós.",
+      "text_es": "Interactuar oralmente, de manera fluida y mediante varios soportes, en contextos del ámbito personal, social, profesional, académico y de los medios de comunicación, usando, con corrección y creatividad, un lenguaje rico, no discriminatorio y respetuoso.",
+      "font_va": "Decret 108/2022, annex II, Valencià: Llengua i Literatura I i II, 5. Criteris d'avaluació, columna «2n curs» (DOGV 9404; PDF p. 473-480; text desxifrat, vegeu verificacio-manual.md) · https://dogv.gva.es/datos/2022/08/12/pdf/2022_7578.pdf · sha256 4ff3fd47cff508963a994bd74ac624f2bb9c47c37f346f06c21dbdb71ce64d9c",
+      "font_es": "Decreto 108/2022, anexo II, Valenciano: Lengua y Literatura I y II, 5. Criterios de evaluación, columna «2º BACH.» (DOGV 9404; PDF p. 1055-1062; texto descifrado, véase verificacio-manual.md) · https://dogv.gva.es/datos/2022/08/12/pdf/2022_7578.pdf · sha256 4ff3fd47cff508963a994bd74ac624f2bb9c47c37f346f06c21dbdb71ce64d9c"
+    },
+    {
+      "etapa": "BAT",
+      "materia": "valencia-llengua-literatura",
+      "tram": "BAT-2",
+      "cursos": [
+        "2BAT"
+      ],
+      "competencia": "CE7",
+      "codi": "7.2",
+      "text_va": "Implicar-se activament i reflexiva, amb actitud dialogant i d’escolta activa, amb un discurs ben fonamentat.",
+      "text_es": "Implicarse activa y reflexivamente, con actitud dialogante y de escucha activa, con un discurso bien fundamentado.",
+      "font_va": "Decret 108/2022, annex II, Valencià: Llengua i Literatura I i II, 5. Criteris d'avaluació, columna «2n curs» (DOGV 9404; PDF p. 473-480; text desxifrat, vegeu verificacio-manual.md) · https://dogv.gva.es/datos/2022/08/12/pdf/2022_7578.pdf · sha256 4ff3fd47cff508963a994bd74ac624f2bb9c47c37f346f06c21dbdb71ce64d9c",
+      "font_es": "Decreto 108/2022, anexo II, Valenciano: Lengua y Literatura I y II, 5. Criterios de evaluación, columna «2º BACH.» (DOGV 9404; PDF p. 1055-1062; texto descifrado, véase verificacio-manual.md) · https://dogv.gva.es/datos/2022/08/12/pdf/2022_7578.pdf · sha256 4ff3fd47cff508963a994bd74ac624f2bb9c47c37f346f06c21dbdb71ce64d9c"
+    },
+    {
+      "etapa": "BAT",
+      "materia": "valencia-llengua-literatura",
+      "tram": "BAT-2",
+      "cursos": [
+        "2BAT"
+      ],
+      "competencia": "CE7",
+      "codi": "7.3",
+      "text_va": "Interactuar mitjançant textos escrits i multimodals de contextos més complexos de l’àmbit personal, social, professional i acadèmic, fent-ho amb coherència, cohesió, adequació i correcció.",
+      "text_es": "Interactuar mediante textos escritos y multimodales de contextos más complejos del ámbito personal, social, profesional y académico, haciéndolo con coherencia, cohesión, adecuación y corrección.",
+      "font_va": "Decret 108/2022, annex II, Valencià: Llengua i Literatura I i II, 5. Criteris d'avaluació, columna «2n curs» (DOGV 9404; PDF p. 473-480; text desxifrat, vegeu verificacio-manual.md) · https://dogv.gva.es/datos/2022/08/12/pdf/2022_7578.pdf · sha256 4ff3fd47cff508963a994bd74ac624f2bb9c47c37f346f06c21dbdb71ce64d9c",
+      "font_es": "Decreto 108/2022, anexo II, Valenciano: Lengua y Literatura I y II, 5. Criterios de evaluación, columna «2º BACH.» (DOGV 9404; PDF p. 1055-1062; texto descifrado, véase verificacio-manual.md) · https://dogv.gva.es/datos/2022/08/12/pdf/2022_7578.pdf · sha256 4ff3fd47cff508963a994bd74ac624f2bb9c47c37f346f06c21dbdb71ce64d9c"
+    },
+    {
+      "etapa": "BAT",
+      "materia": "valencia-llengua-literatura",
+      "tram": "BAT-2",
+      "cursos": [
+        "2BAT"
+      ],
+      "competencia": "CE7",
+      "codi": "7.4",
+      "text_va": "Demostrar empatia i respecte per les necessitats, idees i motivacions d’altres interlocutors, afegint argumentacions amb capacitat crítica i creativa.",
+      "text_es": "Demostrar empatía y respeto por las necesidades, ideas y motivaciones de otros interlocutores, añadiendo argumentaciones con capacidad crítica y creativa.",
+      "font_va": "Decret 108/2022, annex II, Valencià: Llengua i Literatura I i II, 5. Criteris d'avaluació, columna «2n curs» (DOGV 9404; PDF p. 473-480; text desxifrat, vegeu verificacio-manual.md) · https://dogv.gva.es/datos/2022/08/12/pdf/2022_7578.pdf · sha256 4ff3fd47cff508963a994bd74ac624f2bb9c47c37f346f06c21dbdb71ce64d9c",
+      "font_es": "Decreto 108/2022, anexo II, Valenciano: Lengua y Literatura I y II, 5. Criterios de evaluación, columna «2º BACH.» (DOGV 9404; PDF p. 1055-1062; texto descifrado, véase verificacio-manual.md) · https://dogv.gva.es/datos/2022/08/12/pdf/2022_7578.pdf · sha256 4ff3fd47cff508963a994bd74ac624f2bb9c47c37f346f06c21dbdb71ce64d9c"
+    },
+    {
+      "etapa": "BAT",
+      "materia": "valencia-llengua-literatura",
+      "tram": "BAT-2",
+      "cursos": [
+        "2BAT"
+      ],
+      "competencia": "CE8",
+      "codi": "8.1",
+      "text_va": "Mediar en situacions quotidianes de l’àmbit personal, social, professional, acadèmic i dels mitjans de comunicació, resumint la informació essencial, comprenent i argumentant els diferents punt de vista i proposant vies d’actuació per a resoldre la situació.",
+      "text_es": "Mediar en situaciones cotidianas del ámbito personal, social, profesional, académico y de los medios de comunicación, resumiendo la información esencial, comprendiendo y argumentando los diferentes puntos de vista y proponiendo vías de actuación para resolver la situación.",
+      "font_va": "Decret 108/2022, annex II, Valencià: Llengua i Literatura I i II, 5. Criteris d'avaluació, columna «2n curs» (DOGV 9404; PDF p. 473-480; text desxifrat, vegeu verificacio-manual.md) · https://dogv.gva.es/datos/2022/08/12/pdf/2022_7578.pdf · sha256 4ff3fd47cff508963a994bd74ac624f2bb9c47c37f346f06c21dbdb71ce64d9c",
+      "font_es": "Decreto 108/2022, anexo II, Valenciano: Lengua y Literatura I y II, 5. Criterios de evaluación, columna «2º BACH.» (DOGV 9404; PDF p. 1055-1062; texto descifrado, véase verificacio-manual.md) · https://dogv.gva.es/datos/2022/08/12/pdf/2022_7578.pdf · sha256 4ff3fd47cff508963a994bd74ac624f2bb9c47c37f346f06c21dbdb71ce64d9c"
+    },
+    {
+      "etapa": "BAT",
+      "materia": "valencia-llengua-literatura",
+      "tram": "BAT-2",
+      "cursos": [
+        "2BAT"
+      ],
+      "competencia": "CE8",
+      "codi": "8.2",
+      "text_va": "Interpretar, parafrasejar, resumir o traduir textos, conceptes i situacions complexes, combinant el repertori lingüístic propi L2-L2, L2-L1, L1-L2 i adequant-se als registres de la llengua, amb iniciativa i creativitat.",
+      "text_es": "Interpretar, parafrasear, resumir o traducir textos, conceptos y situaciones complejas, combinando el repertorio lingüístico propio L2-L2, L2-L1, L1-L2 y adecuándose a los registros de la lengua, con iniciativa y creatividad.",
+      "font_va": "Decret 108/2022, annex II, Valencià: Llengua i Literatura I i II, 5. Criteris d'avaluació, columna «2n curs» (DOGV 9404; PDF p. 473-480; text desxifrat, vegeu verificacio-manual.md) · https://dogv.gva.es/datos/2022/08/12/pdf/2022_7578.pdf · sha256 4ff3fd47cff508963a994bd74ac624f2bb9c47c37f346f06c21dbdb71ce64d9c",
+      "font_es": "Decreto 108/2022, anexo II, Valenciano: Lengua y Literatura I y II, 5. Criterios de evaluación, columna «2º BACH.» (DOGV 9404; PDF p. 1055-1062; texto descifrado, véase verificacio-manual.md) · https://dogv.gva.es/datos/2022/08/12/pdf/2022_7578.pdf · sha256 4ff3fd47cff508963a994bd74ac624f2bb9c47c37f346f06c21dbdb71ce64d9c"
+    },
+    {
+      "etapa": "BAT",
+      "materia": "valencia-llengua-literatura",
+      "tram": "BAT-2",
+      "cursos": [
+        "2BAT"
+      ],
+      "competencia": "CE8",
+      "codi": "8.3",
+      "text_va": "Transmetre oralment la idea, els punts principals i altres dades rellevants de situacions comunicatives relatives a temes d’interés general, personal o d’actualitat amb estructura clara i en una varietat estàndard.",
+      "text_es": "Transmitir oralmente la idea, los puntos principales y otros datos relevantes de situaciones comunicativas relativas a temas de interés general, personal o de actualidad con estructura clara y en una variedad estándar.",
+      "font_va": "Decret 108/2022, annex II, Valencià: Llengua i Literatura I i II, 5. Criteris d'avaluació, columna «2n curs» (DOGV 9404; PDF p. 473-480; text desxifrat, vegeu verificacio-manual.md) · https://dogv.gva.es/datos/2022/08/12/pdf/2022_7578.pdf · sha256 4ff3fd47cff508963a994bd74ac624f2bb9c47c37f346f06c21dbdb71ce64d9c",
+      "font_es": "Decreto 108/2022, anexo II, Valenciano: Lengua y Literatura I y II, 5. Criterios de evaluación, columna «2º BACH.» (DOGV 9404; PDF p. 1055-1062; texto descifrado, véase verificacio-manual.md) · https://dogv.gva.es/datos/2022/08/12/pdf/2022_7578.pdf · sha256 4ff3fd47cff508963a994bd74ac624f2bb9c47c37f346f06c21dbdb71ce64d9c"
+    },
+    {
+      "etapa": "BAT",
+      "materia": "valencia-llengua-literatura",
+      "tram": "BAT-2",
+      "cursos": [
+        "2BAT"
+      ],
+      "competencia": "CE8",
+      "codi": "8.4",
+      "text_va": "Transmetre per escrit la idea, els punts principals i altres dades rellevants de situacions comunicatives relatives a temes d’interés general, personal o d’actualitat, amb estructura clara i en una varietat estàndard.",
+      "text_es": "Transmitir por escrito la idea, los puntos principales y otros datos relevantes de situaciones comunicativas relativas a temas de interés general, personal o de actualidad, con estructura clara y en una variedad estándar.",
+      "font_va": "Decret 108/2022, annex II, Valencià: Llengua i Literatura I i II, 5. Criteris d'avaluació, columna «2n curs» (DOGV 9404; PDF p. 473-480; text desxifrat, vegeu verificacio-manual.md) · https://dogv.gva.es/datos/2022/08/12/pdf/2022_7578.pdf · sha256 4ff3fd47cff508963a994bd74ac624f2bb9c47c37f346f06c21dbdb71ce64d9c",
+      "font_es": "Decreto 108/2022, anexo II, Valenciano: Lengua y Literatura I y II, 5. Criterios de evaluación, columna «2º BACH.» (DOGV 9404; PDF p. 1055-1062; texto descifrado, véase verificacio-manual.md) · https://dogv.gva.es/datos/2022/08/12/pdf/2022_7578.pdf · sha256 4ff3fd47cff508963a994bd74ac624f2bb9c47c37f346f06c21dbdb71ce64d9c"
+    },
+    {
+      "etapa": "BAT",
+      "materia": "valencia-llengua-literatura",
+      "tram": "BAT-2",
+      "cursos": [
+        "2BAT"
+      ],
+      "competencia": "CE8",
+      "codi": "8.5",
+      "text_va": "Seleccionar i utilitzar estratègies de simplificació, adaptació i reformulació de la llengua amb la finalitat que faciliten la comprensió, expressió oral i escrita de situacions comunicatives en les diferents llengües L2-L2, L2-L1 I L1-L2, fent-ho amb adequació a la intenció, al context i a les diferents tipologies textuals, i amb recursos i suports analògics i/o digitals.",
+      "text_es": "Seleccionar y utilizar estrategias de simplificación, adaptación y reformulación de la lengua con la finalidad de que faciliten la comprensión, expresión oral y escrita de situaciones comunicativas en las diferentes lenguas L2-L2, L2-L1 Y L1-L2, haciéndolo con adecuación a la intención, al contexto y a las diferentes tipologías textuales, y con recursos y soportes analógicos y/o digitales.",
+      "font_va": "Decret 108/2022, annex II, Valencià: Llengua i Literatura I i II, 5. Criteris d'avaluació, columna «2n curs» (DOGV 9404; PDF p. 473-480; text desxifrat, vegeu verificacio-manual.md) · https://dogv.gva.es/datos/2022/08/12/pdf/2022_7578.pdf · sha256 4ff3fd47cff508963a994bd74ac624f2bb9c47c37f346f06c21dbdb71ce64d9c",
+      "font_es": "Decreto 108/2022, anexo II, Valenciano: Lengua y Literatura I y II, 5. Criterios de evaluación, columna «2º BACH.» (DOGV 9404; PDF p. 1055-1062; texto descifrado, véase verificacio-manual.md) · https://dogv.gva.es/datos/2022/08/12/pdf/2022_7578.pdf · sha256 4ff3fd47cff508963a994bd74ac624f2bb9c47c37f346f06c21dbdb71ce64d9c"
+    },
+    {
+      "etapa": "BAT",
+      "materia": "valencia-llengua-literatura",
+      "tram": "BAT-2",
+      "cursos": [
+        "2BAT"
+      ],
+      "competencia": "CE9",
+      "codi": "9.1",
+      "text_va": "Localitzar, seleccionar, interpretar i contrastar críticament informació progressivament complexa procedent de diferents fonts avaluant-ne la fiabilitat i detectant-ne la intenció comunicativa i els possibles biaixos mediàtics o informacionals.",
+      "text_es": "Localizar, seleccionar, interpretar y contrastar críticamente información progresivamente compleja procedente de diferentes fuentes evaluando su fiabilidad y detectando la intención comunicativa y los posibles sesgos mediáticos o informacionales.",
+      "font_va": "Decret 108/2022, annex II, Valencià: Llengua i Literatura I i II, 5. Criteris d'avaluació, columna «2n curs» (DOGV 9404; PDF p. 473-480; text desxifrat, vegeu verificacio-manual.md) · https://dogv.gva.es/datos/2022/08/12/pdf/2022_7578.pdf · sha256 4ff3fd47cff508963a994bd74ac624f2bb9c47c37f346f06c21dbdb71ce64d9c",
+      "font_es": "Decreto 108/2022, anexo II, Valenciano: Lengua y Literatura I y II, 5. Criterios de evaluación, columna «2º BACH.» (DOGV 9404; PDF p. 1055-1062; texto descifrado, véase verificacio-manual.md) · https://dogv.gva.es/datos/2022/08/12/pdf/2022_7578.pdf · sha256 4ff3fd47cff508963a994bd74ac624f2bb9c47c37f346f06c21dbdb71ce64d9c"
+    },
+    {
+      "etapa": "BAT",
+      "materia": "valencia-llengua-literatura",
+      "tram": "BAT-2",
+      "cursos": [
+        "2BAT"
+      ],
+      "competencia": "CE9",
+      "codi": "9.2",
+      "text_va": "Reelaborar de manera pertinent, creativa i ètica, la informació progressivament complexa prèviament localitzada en diferents fonts, seleccionada, interpretada i contrastada; connectar-la amb experiències i coneixements previs; i organitzar-la amb adequació, coherència i cohesió.",
+      "text_es": "Reelaborar de manera pertinente, creativa y ética, la información progresivamente compleja previamente localizada en diferentes fuentes, seleccionada, interpretada y contrastada; conectarla con experiencias y conocimientos previos; organizarla con adecuación, coherencia y cohesión.",
+      "font_va": "Decret 108/2022, annex II, Valencià: Llengua i Literatura I i II, 5. Criteris d'avaluació, columna «2n curs» (DOGV 9404; PDF p. 473-480; text desxifrat, vegeu verificacio-manual.md) · https://dogv.gva.es/datos/2022/08/12/pdf/2022_7578.pdf · sha256 4ff3fd47cff508963a994bd74ac624f2bb9c47c37f346f06c21dbdb71ce64d9c",
+      "font_es": "Decreto 108/2022, anexo II, Valenciano: Lengua y Literatura I y II, 5. Criterios de evaluación, columna «2º BACH.» (DOGV 9404; PDF p. 1055-1062; texto descifrado, véase verificacio-manual.md) · https://dogv.gva.es/datos/2022/08/12/pdf/2022_7578.pdf · sha256 4ff3fd47cff508963a994bd74ac624f2bb9c47c37f346f06c21dbdb71ce64d9c"
+    },
+    {
+      "etapa": "BAT",
+      "materia": "valencia-llengua-literatura",
+      "tram": "BAT-2",
+      "cursos": [
+        "2BAT"
+      ],
+      "competencia": "CE9",
+      "codi": "9.3",
+      "text_va": "Comunicar la informació progressivament complexa prèviament localitzada, seleccionada, interpretada, contrastada i reelaborada, de manera argumentada, ètica i creativa, usant diferents codis i adaptant el canal oral, escrit o multimodal al context.",
+      "text_es": "Comunicar la información progresivamente compleja previamente localizada, seleccionada, interpretada, contrastada y reelaborada, de manera argumentada, ética y creativa, usando diferentes códigos y adaptando el canal oral, escrito o multimodal al contexto.",
+      "font_va": "Decret 108/2022, annex II, Valencià: Llengua i Literatura I i II, 5. Criteris d'avaluació, columna «2n curs» (DOGV 9404; PDF p. 473-480; text desxifrat, vegeu verificacio-manual.md) · https://dogv.gva.es/datos/2022/08/12/pdf/2022_7578.pdf · sha256 4ff3fd47cff508963a994bd74ac624f2bb9c47c37f346f06c21dbdb71ce64d9c",
+      "font_es": "Decreto 108/2022, anexo II, Valenciano: Lengua y Literatura I y II, 5. Criterios de evaluación, columna «2º BACH.» (DOGV 9404; PDF p. 1055-1062; texto descifrado, véase verificacio-manual.md) · https://dogv.gva.es/datos/2022/08/12/pdf/2022_7578.pdf · sha256 4ff3fd47cff508963a994bd74ac624f2bb9c47c37f346f06c21dbdb71ce64d9c"
+    },
+    {
+      "etapa": "BAT",
+      "materia": "valencia-llengua-literatura",
+      "tram": "BAT-2",
+      "cursos": [
+        "2BAT"
+      ],
+      "competencia": "CE10",
+      "codi": "10.1",
+      "text_va": "Llegir obres i textos de temàtiques, gèneres i funcions diferents i en formats multimodals, analògics i digitals tot seleccionant amb autonomia i criteris propis coherents aquells que millor s’ajusten en cada moment vital als seus gustos, interessos i necessitats personals.",
+      "text_es": "Leer obras y textos de temáticas, géneros y funciones diferentes y en formatos multimodales, analógicos y digitales seleccionando con autonomía y criterios propios coherentes aquellos que mejor se ajusten en cada momento vital a sus gustos, intereses y necesidades personales.",
+      "font_va": "Decret 108/2022, annex II, Valencià: Llengua i Literatura I i II, 5. Criteris d'avaluació, columna «2n curs» (DOGV 9404; PDF p. 473-480; text desxifrat, vegeu verificacio-manual.md) · https://dogv.gva.es/datos/2022/08/12/pdf/2022_7578.pdf · sha256 4ff3fd47cff508963a994bd74ac624f2bb9c47c37f346f06c21dbdb71ce64d9c",
+      "font_es": "Decreto 108/2022, anexo II, Valenciano: Lengua y Literatura I y II, 5. Criterios de evaluación, columna «2º BACH.» (DOGV 9404; PDF p. 1055-1062; texto descifrado, véase verificacio-manual.md) · https://dogv.gva.es/datos/2022/08/12/pdf/2022_7578.pdf · sha256 4ff3fd47cff508963a994bd74ac624f2bb9c47c37f346f06c21dbdb71ce64d9c"
+    },
+    {
+      "etapa": "BAT",
+      "materia": "valencia-llengua-literatura",
+      "tram": "BAT-2",
+      "cursos": [
+        "2BAT"
+      ],
+      "competencia": "CE10",
+      "codi": "10.2",
+      "text_va": "Deixar constància del propi itinerari lector i cultural amb justificació argumentada dels criteris de selecció de les lectures, les formes d'accés i la interpretació dels contextos socioculturals literaris i les experiències lectores particulars acumulades.",
+      "text_es": "Dejar constancia del propio itinerario lector y cultural con justificación argumentada de los criterios de selección de las lecturas, las formas de acceso y la interpretación de los contextos socioculturales literarios y las experiencias lectoras particulares acumuladas.",
+      "font_va": "Decret 108/2022, annex II, Valencià: Llengua i Literatura I i II, 5. Criteris d'avaluació, columna «2n curs» (DOGV 9404; PDF p. 473-480; text desxifrat, vegeu verificacio-manual.md) · https://dogv.gva.es/datos/2022/08/12/pdf/2022_7578.pdf · sha256 4ff3fd47cff508963a994bd74ac624f2bb9c47c37f346f06c21dbdb71ce64d9c",
+      "font_es": "Decreto 108/2022, anexo II, Valenciano: Lengua y Literatura I y II, 5. Criterios de evaluación, columna «2º BACH.» (DOGV 9404; PDF p. 1055-1062; texto descifrado, véase verificacio-manual.md) · https://dogv.gva.es/datos/2022/08/12/pdf/2022_7578.pdf · sha256 4ff3fd47cff508963a994bd74ac624f2bb9c47c37f346f06c21dbdb71ce64d9c"
+    },
+    {
+      "etapa": "BAT",
+      "materia": "valencia-llengua-literatura",
+      "tram": "BAT-2",
+      "cursos": [
+        "2BAT"
+      ],
+      "competencia": "CE10",
+      "codi": "10.3",
+      "text_va": "Compartir, de manera autònoma, les experiències de lectura en suports diversos i utilitzant el metallenguatge literari adequat, tot relacionant les obres llegides amb la pròpia experiència biogràfica, lectora i cultural, i amb altres tipus d’experiències artístiques i culturals.",
+      "text_es": "Compartir, de manera autónoma, las experiencias de lectura en soportes diversos y utilizando el metalenguaje literario adecuado, relacionando las obras leídas con la propia experiencia biográfica, lectora y cultural, y con otros tipos de experiencias artísticas y culturales.",
+      "font_va": "Decret 108/2022, annex II, Valencià: Llengua i Literatura I i II, 5. Criteris d'avaluació, columna «2n curs» (DOGV 9404; PDF p. 473-480; text desxifrat, vegeu verificacio-manual.md) · https://dogv.gva.es/datos/2022/08/12/pdf/2022_7578.pdf · sha256 4ff3fd47cff508963a994bd74ac624f2bb9c47c37f346f06c21dbdb71ce64d9c",
+      "font_es": "Decreto 108/2022, anexo II, Valenciano: Lengua y Literatura I y II, 5. Criterios de evaluación, columna «2º BACH.» (DOGV 9404; PDF p. 1055-1062; texto descifrado, véase verificacio-manual.md) · https://dogv.gva.es/datos/2022/08/12/pdf/2022_7578.pdf · sha256 4ff3fd47cff508963a994bd74ac624f2bb9c47c37f346f06c21dbdb71ce64d9c"
+    },
+    {
+      "etapa": "BAT",
+      "materia": "valencia-llengua-literatura",
+      "tram": "BAT-2",
+      "cursos": [
+        "2BAT"
+      ],
+      "competencia": "CE11",
+      "codi": "11.1",
+      "text_va": "Llegir, analitzar i interpretar obres literàries, a través de l’anàlisi dels elements interns i externs, de la seua relació amb la significació i el context sociohistòric, fent ús d’un metallenguatge apropiat.",
+      "text_es": "Leer, analizar e interpretar obras literarias, a través del análisis de los elementos internos y externos, de su relación con la significación y el contexto sociohistórico, haciendo uso de un metalenguaje apropiado.",
+      "font_va": "Decret 108/2022, annex II, Valencià: Llengua i Literatura I i II, 5. Criteris d'avaluació, columna «2n curs» (DOGV 9404; PDF p. 473-480; text desxifrat, vegeu verificacio-manual.md) · https://dogv.gva.es/datos/2022/08/12/pdf/2022_7578.pdf · sha256 4ff3fd47cff508963a994bd74ac624f2bb9c47c37f346f06c21dbdb71ce64d9c",
+      "font_es": "Decreto 108/2022, anexo II, Valenciano: Lengua y Literatura I y II, 5. Criterios de evaluación, columna «2º BACH.» (DOGV 9404; PDF p. 1055-1062; texto descifrado, véase verificacio-manual.md) · https://dogv.gva.es/datos/2022/08/12/pdf/2022_7578.pdf · sha256 4ff3fd47cff508963a994bd74ac624f2bb9c47c37f346f06c21dbdb71ce64d9c"
+    },
+    {
+      "etapa": "BAT",
+      "materia": "valencia-llengua-literatura",
+      "tram": "BAT-2",
+      "cursos": [
+        "2BAT"
+      ],
+      "competencia": "CE11",
+      "codi": "11.2",
+      "text_va": "Elaborar un discurs crític, estructurat i acadèmic, des de l’anàlisi dels components literaris i les característiques d’estil, establint relacions entre etapes literàries y entre disciplines artístiques, des del segle XIX fins a l’actualitat, a través del treball d’investigació i de fonts documentals fiables i diverses.",
+      "text_es": "Elaborar un discurso crítico, estructurado y académico, desde el análisis de los componentes literarios y las características de estilo, estableciendo relaciones entre etapas literarias, y entre disciplinas artísticas desde el siglo XIX hasta la actualidad, a través del trabajo de investigación y de fuentes documentales fiables y diversas.",
+      "font_va": "Decret 108/2022, annex II, Valencià: Llengua i Literatura I i II, 5. Criteris d'avaluació, columna «2n curs» (DOGV 9404; PDF p. 473-480; text desxifrat, vegeu verificacio-manual.md) · https://dogv.gva.es/datos/2022/08/12/pdf/2022_7578.pdf · sha256 4ff3fd47cff508963a994bd74ac624f2bb9c47c37f346f06c21dbdb71ce64d9c",
+      "font_es": "Decreto 108/2022, anexo II, Valenciano: Lengua y Literatura I y II, 5. Criterios de evaluación, columna «2º BACH.» (DOGV 9404; PDF p. 1055-1062; texto descifrado, véase verificacio-manual.md) · https://dogv.gva.es/datos/2022/08/12/pdf/2022_7578.pdf · sha256 4ff3fd47cff508963a994bd74ac624f2bb9c47c37f346f06c21dbdb71ce64d9c"
+    },
+    {
+      "etapa": "BAT",
+      "materia": "valencia-llengua-literatura",
+      "tram": "BAT-2",
+      "cursos": [
+        "2BAT"
+      ],
+      "competencia": "CE11",
+      "codi": "11.3",
+      "text_va": "Produir textos amb intenció literària, en els diversos gèneres, en suports orals, escrits, multimodals, individualment i col·lectiva, partint de la identificació dels gèneres i dels tòpics literaris, i prenent models d’autors i d’autores rellevants i aportant un estil i punt de vista personals.",
+      "text_es": "Producir textos con intención literaria, en los diversos géneros, en soportes orales, escritos, multimodales, individual y colectivamente, partiendo de la identificación de los géneros y de los tópicos literarios, y tomando modelos de autores y de autoras relevantes y aportando un estilo y punto de vista personales.",
+      "font_va": "Decret 108/2022, annex II, Valencià: Llengua i Literatura I i II, 5. Criteris d'avaluació, columna «2n curs» (DOGV 9404; PDF p. 473-480; text desxifrat, vegeu verificacio-manual.md) · https://dogv.gva.es/datos/2022/08/12/pdf/2022_7578.pdf · sha256 4ff3fd47cff508963a994bd74ac624f2bb9c47c37f346f06c21dbdb71ce64d9c",
+      "font_es": "Decreto 108/2022, anexo II, Valenciano: Lengua y Literatura I y II, 5. Criterios de evaluación, columna «2º BACH.» (DOGV 9404; PDF p. 1055-1062; texto descifrado, véase verificacio-manual.md) · https://dogv.gva.es/datos/2022/08/12/pdf/2022_7578.pdf · sha256 4ff3fd47cff508963a994bd74ac624f2bb9c47c37f346f06c21dbdb71ce64d9c"
+    },
+    {
+      "etapa": "BAT",
+      "materia": "valencia-llengua-literatura",
+      "tram": "BAT-2",
+      "cursos": [
+        "2BAT"
+      ],
+      "competencia": "CE11",
+      "codi": "11.4",
+      "text_va": "Crear, recrear i participar activament en actuacions d’intenció o contingut literari recitals poètics, representacions teatrals, interpretació de textos musicats, exposicions artístiques, performances, partint de models que relacionen altres arts i fan valer el coneixement literari i el plaer cultural, amb responsabilitat i implicació personal.",
+      "text_es": "Crear, recrear y participar activamente en actuaciones de intención o contenido literario recitales poéticos, representaciones teatrales, interpretación de textos musicados, exposiciones artísticas, performances, partiendo de modelos que relacionen otras artes y pongan en valor el conocimiento literario y el placer cultural, con responsabilidad e implicación personal.",
+      "font_va": "Decret 108/2022, annex II, Valencià: Llengua i Literatura I i II, 5. Criteris d'avaluació, columna «2n curs» (DOGV 9404; PDF p. 473-480; text desxifrat, vegeu verificacio-manual.md) · https://dogv.gva.es/datos/2022/08/12/pdf/2022_7578.pdf · sha256 4ff3fd47cff508963a994bd74ac624f2bb9c47c37f346f06c21dbdb71ce64d9c",
+      "font_es": "Decreto 108/2022, anexo II, Valenciano: Lengua y Literatura I y II, 5. Criterios de evaluación, columna «2º BACH.» (DOGV 9404; PDF p. 1055-1062; texto descifrado, véase verificacio-manual.md) · https://dogv.gva.es/datos/2022/08/12/pdf/2022_7578.pdf · sha256 4ff3fd47cff508963a994bd74ac624f2bb9c47c37f346f06c21dbdb71ce64d9c"
+    },
+    {
+      "etapa": "BAT",
+      "materia": "valencia-llengua-literatura",
+      "tram": "BAT-2",
+      "cursos": [
+        "2BAT"
+      ],
+      "competencia": "CE12",
+      "codi": "12.1",
+      "text_va": "Reflexionar de manera guiada, i utilitzant el metallenguatge adequat, sobre les formes lingüístiques presents en discursos orals, escrits i multimodals en contextos personals, socials, acadèmics i professionals, per a comprendre'ls i per a produir-los.",
+      "text_es": "Reflexionar de manera progresivamente autónoma, y utilizando con precisión el metalenguaje adecuado, sobre las formas lingüísticas presentes en discursos orales, escritos y multimodales en contextos personales, sociales, académicos y profesionales, para comprenderlos y para producirlos.",
+      "font_va": "Decret 108/2022, annex II, Valencià: Llengua i Literatura I i II, 5. Criteris d'avaluació, columna «2n curs» (DOGV 9404; PDF p. 473-480; text desxifrat, vegeu verificacio-manual.md) · https://dogv.gva.es/datos/2022/08/12/pdf/2022_7578.pdf · sha256 4ff3fd47cff508963a994bd74ac624f2bb9c47c37f346f06c21dbdb71ce64d9c",
+      "font_es": "Decreto 108/2022, anexo II, Valenciano: Lengua y Literatura I y II, 5. Criterios de evaluación, columna «2º BACH.» (DOGV 9404; PDF p. 1055-1062; texto descifrado, véase verificacio-manual.md) · https://dogv.gva.es/datos/2022/08/12/pdf/2022_7578.pdf · sha256 4ff3fd47cff508963a994bd74ac624f2bb9c47c37f346f06c21dbdb71ce64d9c"
+    },
+    {
+      "etapa": "BAT",
+      "materia": "valencia-llengua-literatura",
+      "tram": "BAT-2",
+      "cursos": [
+        "2BAT"
+      ],
+      "competencia": "CE12",
+      "codi": "12.2",
+      "text_va": "Reflexionar de manera progressivament autònoma, i utilitzant amb precisió el metallenguatge adequat, sobre els usos discursius presents en discursos orals, escrits i multimodals en contextos personals, socials, acadèmics i professionals, per a comprendre'ls i per a produir-los.",
+      "text_es": "Reflexionar de manera progresivamente autónoma, y utilizando con precisión el metalenguaje adecuado, sobre los usos discursivos presentes en discursos orales, escritos y multimodales en contextos personales, sociales, académicos y profesionales, para comprenderlos y para producirlos.",
+      "font_va": "Decret 108/2022, annex II, Valencià: Llengua i Literatura I i II, 5. Criteris d'avaluació, columna «2n curs» (DOGV 9404; PDF p. 473-480; text desxifrat, vegeu verificacio-manual.md) · https://dogv.gva.es/datos/2022/08/12/pdf/2022_7578.pdf · sha256 4ff3fd47cff508963a994bd74ac624f2bb9c47c37f346f06c21dbdb71ce64d9c",
+      "font_es": "Decreto 108/2022, anexo II, Valenciano: Lengua y Literatura I y II, 5. Criterios de evaluación, columna «2º BACH.» (DOGV 9404; PDF p. 1055-1062; texto descifrado, véase verificacio-manual.md) · https://dogv.gva.es/datos/2022/08/12/pdf/2022_7578.pdf · sha256 4ff3fd47cff508963a994bd74ac624f2bb9c47c37f346f06c21dbdb71ce64d9c"
+    },
+    {
+      "etapa": "BAT",
+      "materia": "valencia-llengua-literatura",
+      "tram": "BAT-2",
+      "cursos": [
+        "2BAT"
+      ],
+      "competencia": "CE12",
+      "codi": "12.3",
+      "text_va": "Formular generalitzacions i hipòtesis, de manera progressivament autònoma, sobre aspectes bàsics del funcionament integrat de diverses llengües, per al control de la competència plurilingüe, a partir de la manipulació, la comparació i la transformació d’enunciats fent servir diversos recursos de suport.",
+      "text_es": "Formular generalizaciones e hipótesis, de manera progresivamente autónoma, sobre aspectos básicos del funcionamiento integrado de varias lenguas, para el control de la competencia plurilingüe, a partir de la manipulación, la comparación y la transformación de enunciados utilizando diversos recursos de apoyo.",
+      "font_va": "Decret 108/2022, annex II, Valencià: Llengua i Literatura I i II, 5. Criteris d'avaluació, columna «2n curs» (DOGV 9404; PDF p. 473-480; text desxifrat, vegeu verificacio-manual.md) · https://dogv.gva.es/datos/2022/08/12/pdf/2022_7578.pdf · sha256 4ff3fd47cff508963a994bd74ac624f2bb9c47c37f346f06c21dbdb71ce64d9c",
+      "font_es": "Decreto 108/2022, anexo II, Valenciano: Lengua y Literatura I y II, 5. Criterios de evaluación, columna «2º BACH.» (DOGV 9404; PDF p. 1055-1062; texto descifrado, véase verificacio-manual.md) · https://dogv.gva.es/datos/2022/08/12/pdf/2022_7578.pdf · sha256 4ff3fd47cff508963a994bd74ac624f2bb9c47c37f346f06c21dbdb71ce64d9c"
+    }
+  ]
+}

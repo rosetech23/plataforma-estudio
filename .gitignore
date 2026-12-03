@@ -1,0 +1,39 @@
+# dependències i compilació
+node_modules/
+.next/
+out/
+build/
+*.tsbuildinfo
+next-env.d.ts
+
+# secrets: mai al repositori (és públic)
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# fonts oficials grans: es publiquen com a adjunt de la release «curriculo-fuentes»,
+# amb el seu SHA-256 en data/curriculo/fuentes.json; el script les baixa i les verifica
+data/curriculo/fuentes/*.pdf
+data/curriculo/fuentes/*.odt
+
+# material del professorat i documents interns del departament: MAI ací.
+# Viuen fora del repositori, en ~/.rose-trabajo/plataforma-estudio-privado/
+privat/
+privado/
+material-professorat/
+uploads/
+*.docx
+*.pptx
+!eval/valencia/temes/*.docx
+
+# proves
+test-results/
+playwright-report/
+playwright/.cache/
+coverage/
+
+# sistema
+.DS_Store
+*.log

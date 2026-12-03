@@ -1,0 +1,257 @@
+{
+  "materia": "valencia-llengua-literatura",
+  "nota": "Criteris d'avaluació vigents el curs 2026-2027. ESO: Decret 107/2022 (el Decret 66/2024 no modifica Valencià). 1r de Batxillerat: Decret 103/2026, aplicable des del curs 2026-2027. 2n de Batxillerat: Decret 108/2022 fins al curs 2026-2027 inclòs (el Decret 103/2026 el substituirà el 2027-2028).",
+  "fonts": [
+    {
+      "id": "dogv-2022-7573",
+      "descripcio": "DOGV núm. 9403, 11.08.2022. Decret 107/2022, de 5 d'agost, del Consell, pel qual s'establix l'ordenació i el currículum d'Educació Secundària Obligatòria [2022/7573]. Text bilingüe.",
+      "fitxer": "DOGV-2022_7573.pdf",
+      "url": "https://dogv.gva.es/datos/2022/08/11/pdf/2022_7573.pdf",
+      "sha256": "4c02ac5137f3708eda4f99f901720c4601913133de35a86fba19fbb2b96d0c8d"
+    },
+    {
+      "id": "dogv-2022-7578",
+      "descripcio": "DOGV núm. 9404, 12.08.2022. Decret 108/2022, de 5 d'agost, del Consell, pel qual s'establixen l'ordenació i el currículum de Batxillerat [2022/7578]. Text bilingüe.",
+      "fitxer": "DOGV-2022_7578.pdf",
+      "url": "https://dogv.gva.es/datos/2022/08/12/pdf/2022_7578.pdf",
+      "sha256": "4ff3fd47cff508963a994bd74ac624f2bb9c47c37f346f06c21dbdb71ce64d9c"
+    },
+    {
+      "id": "dogv-2026-21842-va",
+      "descripcio": "DOGV núm. 10396, 02.07.2026. Decret 103/2026, de 26 de juny, del Consell, de modificació del Decret 108/2022 [2026/21842]. Versió en valencià.",
+      "fitxer": "DOGV-2026_21842_va.pdf",
+      "url": "https://dogv.gva.es/datos/2026/07/02/pdf/2026_21842_va.pdf",
+      "sha256": "179e2e566f6b18f4d37dadffcfab3305745a5cc22601586813e4f4d9080a1a49"
+    },
+    {
+      "id": "dogv-2026-21842-es",
+      "descripcio": "DOGV núm. 10396, 02.07.2026. Decreto 103/2026, de 26 de junio, del Consell, de modificación del Decreto 108/2022 [2026/21842]. Versión en castellano.",
+      "fitxer": "DOGV-2026_21842_es.pdf",
+      "url": "https://dogv.gva.es/datos/2026/07/02/pdf/2026_21842_es.pdf",
+      "sha256": "474c220f6079d01ba291dd31b1df7b61e2bdbb063c83aac4c82297d3a571fa9a"
+    }
+  ],
+  "trams": [
+    {
+      "id": "ESO-1-2",
+      "etapa": "ESO",
+      "cursos": [
+        "1ESO",
+        "2ESO"
+      ]
+    },
+    {
+      "id": "ESO-3-4",
+      "etapa": "ESO",
+      "cursos": [
+        "3ESO",
+        "4ESO"
+      ]
+    },
+    {
+      "id": "BAT-1",
+      "etapa": "BAT",
+      "cursos": [
+        "1BAT"
+      ]
+    },
+    {
+      "id": "BAT-2",
+      "etapa": "BAT",
+      "cursos": [
+        "2BAT"
+      ]
+    }
+  ],
+  "blocs": [
+    {
+      "id": "eso-va",
+      "font": "dogv-2022-7573",
+      "idioma": "va",
+      "referencia": "Decret 107/2022, annex II, Valencià: Llengua i Literatura, 6. Criteris d'avaluació (DOGV 9403, p. 42209-42213; PDF p. 458-462)",
+      "pagines": [
+        458,
+        462
+      ],
+      "inici": "^6\\. Criteris d’avaluació",
+      "finals": [
+        "^Annex IV",
+        "^CURRÍCULUM DE LES MATÈRIES OPTATIVES"
+      ],
+      "ignorar": [
+        "^\\d+\\.\\d+\\.\\s*Competència",
+        "^CE?\\s?\\d+\\.\\s+\\D",
+        "d’ESO$"
+      ],
+      "columnes": [
+        {
+          "id": "esquerra",
+          "xMin": 0,
+          "xMax": 300
+        },
+        {
+          "id": "dreta",
+          "xMin": 300,
+          "xMax": 10000
+        }
+      ],
+      "trams": {
+        "esquerra": "ESO-1-2",
+        "dreta": "ESO-3-4"
+      }
+    },
+    {
+      "id": "eso-es",
+      "font": "dogv-2022-7573",
+      "idioma": "es",
+      "referencia": "Decreto 107/2022, anexo II, Valenciano: Lengua y Literatura, 6. Criterios de evaluación (DOGV 9403, p. 42800-42805; PDF p. 1049-1054)",
+      "pagines": [
+        1049,
+        1055
+      ],
+      "inici": "^6\\. Criterios de evaluación",
+      "finals": [
+        "^Anexo IV",
+        "^Annex IV",
+        "^CURRÍCULO DE LAS MATERIAS OPTATIVAS"
+      ],
+      "ignorar": [
+        "^\\d+\\.\\d+\\.\\s*Competencia",
+        "^CE?\\s?\\d+\\.\\s+\\D",
+        "de ESO$"
+      ],
+      "columnes": [
+        {
+          "id": "esquerra",
+          "xMin": 0,
+          "xMax": 300
+        },
+        {
+          "id": "dreta",
+          "xMin": 300,
+          "xMax": 10000
+        }
+      ],
+      "trams": {
+        "esquerra": "ESO-1-2",
+        "dreta": "ESO-3-4"
+      }
+    },
+    {
+      "id": "bat1-va",
+      "font": "dogv-2026-21842-va",
+      "idioma": "va",
+      "referencia": "Decret 103/2026, annex únic, Valencià: Llengua i Literatura I, Criteris d'avaluació (DOGV 10396, p. 396-399)",
+      "pagines": [
+        396,
+        399
+      ],
+      "inici": "^Criteris d’avaluació$",
+      "finals": [
+        "^Sabers bàsics"
+      ],
+      "ignorar": [
+        "^Competència específica \\d+\\.?$",
+        "^Valencià: Llengua i Literatura",
+        "^Llengua Castellana i Literatura"
+      ],
+      "trams": {
+        "unica": "BAT-1"
+      }
+    },
+    {
+      "id": "bat1-es",
+      "font": "dogv-2026-21842-es",
+      "idioma": "es",
+      "referencia": "Decreto 103/2026, anexo único, Valenciano: Lengua y Literatura I, Criterios de evaluación (DOGV 10396, p. 408-411)",
+      "pagines": [
+        408,
+        411
+      ],
+      "inici": "^Criterios de evaluación$",
+      "finals": [
+        "^Saberes básicos"
+      ],
+      "ignorar": [
+        "^Competencia específica \\d+\\.?$",
+        "^Valenciano: Lengua y Literatura",
+        "^Lengua Castellana y Literatura"
+      ],
+      "trams": {
+        "unica": "BAT-1"
+      }
+    },
+    {
+      "id": "bat2-va",
+      "font": "dogv-2022-7578",
+      "idioma": "va",
+      "xifrat": true,
+      "referencia": "Decret 108/2022, annex II, Valencià: Llengua i Literatura I i II, 5. Criteris d'avaluació, columna «2n curs» (DOGV 9404; PDF p. 473-480; text desxifrat, vegeu verificacio-manual.md)",
+      "pagines": [
+        473,
+        481
+      ],
+      "inici": "^5\\.\\s*Criteris d’avaluació",
+      "finals": [
+        "^LLENGUA ESTRANGERA"
+      ],
+      "ignorar": [
+        "^\\d+\\.\\d+\\.?\\s*CE\\s?\\d",
+        "^CE\\s?\\d",
+        "^[12](r|n) curs$",
+        "^1r curs 2n curs$"
+      ],
+      "tallPerTaula": [
+        285,
+        345
+      ],
+      "columnes": [
+        {
+          "id": "esquerra"
+        },
+        {
+          "id": "dreta"
+        }
+      ],
+      "trams": {
+        "dreta": "BAT-2"
+      }
+    },
+    {
+      "id": "bat2-es",
+      "font": "dogv-2022-7578",
+      "idioma": "es",
+      "xifrat": true,
+      "referencia": "Decreto 108/2022, anexo II, Valenciano: Lengua y Literatura I y II, 5. Criterios de evaluación, columna «2º BACH.» (DOGV 9404; PDF p. 1055-1062; texto descifrado, véase verificacio-manual.md)",
+      "pagines": [
+        1055,
+        1063
+      ],
+      "inici": "^5\\.?\\s*Criterios de evaluación",
+      "finals": [
+        "^LENGUA EXTRANJERA"
+      ],
+      "ignorar": [
+        "^\\d+\\.\\d+\\.?\\s*CE\\s?\\d",
+        "^CE\\s?\\d",
+        "^[12]º BACH\\.?$",
+        "^1º BACH\\.? 2º BACH\\.?$"
+      ],
+      "tallPerTaula": [
+        285,
+        345
+      ],
+      "columnes": [
+        {
+          "id": "esquerra"
+        },
+        {
+          "id": "dreta"
+        }
+      ],
+      "trams": {
+        "dreta": "BAT-2"
+      }
+    }
+  ]
+}
