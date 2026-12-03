@@ -1,0 +1,15 @@
+node_modules
+.next
+.git
+.env
+.env.*
+!.env.example
+eval
+e2e
+tests
+playwright-report
+test-results
+data/curriculo/fuentes/*.pdf
+data/curriculo/fuentes/*.odt
+*.log
+.DS_Store

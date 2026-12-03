@@ -2,6 +2,7 @@
   "name": "plataforma-estudio",
   "version": "0.1.0",
   "private": true,
+  "type": "module",
   "license": "EUPL-1.2",
   "description": "Plataforma d'estudi per a departaments didàctics: del material del professorat a exercicis lligats al currículum valencià.",
   "scripts": {
@@ -38,6 +39,7 @@
     "@types/node": "22.20.7",
     "@types/react": "19.3.3",
     "@types/react-dom": "19.3.0",
+    "@xmldom/xmldom": "0.8.15",
     "autoprefixer": "10.7.1",
     "eslint": "9.39.5",
     "eslint-config-next": "16.5.0",
