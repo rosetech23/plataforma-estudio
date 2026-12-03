@@ -1,5 +1,5 @@
 #!/usr/bin/env node
-// Passada 3 de la prova de gramàtica (annex de l'ORACLE.md, 3-12-2026 23:44): només pronoms febles, amb
+// Passada 3 de la prova de gramàtica (annex de l'ORACLE.md, 3-12-2026 23:46): només pronoms febles, amb
 // el text «-us» corregit (9a1da00). Només gemini-3.8-flash i només un conjunt nou (B), un cas per curs.
 //   node eval/gramatica/passada-3.mjs            B (noves) i el lot anònim
 //   node eval/gramatica/passada-3.mjs --puntua   puntua amb passada-3/veredictes/veredictes.json
@@ -159,7 +159,7 @@ function puntua() {
   const cegues = llig(path.join(P2, 'cegues.json'));
   const vs = new Map(llig(path.join(P2, 'veredictes', 'veredictes.json')).map((v) => [v.id, v]));
   const pct = (a, b) => (b ? `${((100 * a) / b).toFixed(1).replace('.', ',')} %` : '—');
-  const linies = ['# Resultat de la passada 3 (gemini-3.8-flash, només pronoms febles, text «-us» corregit)', '', "Oracle: `ORACLE.md` i el seu annex del 3-12-2026 (23:44). Veredictes: `passada-3/veredictes/veredictes.json`, revisats en `passada-3/REVISIO.md`.", ''];
+  const linies = ['# Resultat de la passada 3 (gemini-3.8-flash, només pronoms febles, text «-us» corregit)', '', "Oracle: `ORACLE.md` i el seu annex del 3-12-2026 (23:46). Veredictes: `passada-3/veredictes/veredictes.json`, revisats en `passada-3/REVISIO.md`.", ''];
   linies.push('| Conjunt | Lliurats | Passen | Precisió | Rendiment | Buits bons | Pronoms (passen/lliurats) | Accentuació (passen/lliurats) | Apte |', '|---|---|---|---|---|---|---|---|---|');
   const resum = {};
   for (const conjunt of ['B']) {

@@ -1,0 +1,692 @@
+{
+  "conjunt": "B",
+  "model": "gemini-3.8-flash",
+  "cas": "1ESO-pronoms_febles",
+  "curs": "1ESO",
+  "tram": "ESO-1-2",
+  "tipus": "pronoms_febles",
+  "data": "2026-12-03T22:48:47.837Z",
+  "prompt": {
+    "sistema": "Eres professor o professora de Valencià: Llengua i Literatura en un institut valencià. Prepares exercicis d'omplir buits per al repàs diari de gramàtica: cinc minuts al principi de la classe.\n\nLLENGUA\nEscriu en valencià normatiu de l'Acadèmia Valenciana de la Llengua (AVL), amb les formes pròpies del valencià que s'usen a les aules:\n- Demostratius: este, esta, estos, estes; eixe, eixa, eixos, eixes; aquell, aquella. Mai «aquest» ni «aqueix».\n- Possessius: meu, meua, meus, meues; teu, teua; seu, seua, seues. Mai «meva», «teva» ni «seva».\n- Verbs: eixir (no «sortir»), tindre, vindre, mantindre, obtindre (no «tenir» ni «venir»).\n- Present d'indicatiu: primera persona en -e (parle, pense, cante) i verbs incoatius en -isc, -ix, -ixen (servisc, servix, servixen; patix, oferix, definix, sorgix, complix, seguix). Els acabats en -uir porten dièresi: produïx, construïx, contribuïx, distribuïx, influïx, substituïx. «Llegir» fa llig, lliges, lligen.\n- Subjuntiu: present en -e/-a (parle, pense; tinga, vinga) i imperfet en -ra (parlara, tinguera).\n- Accent tancat on el valencià el porta: també, café, anglés, francés, interés, conéixer, aparéixer, cinqué.\n- Davant d'un infinitiu que expressa finalitat, «per a»: per a resoldre, per a tornar. «Per» + infinitiu només quan expressa causa.\n- El complement directe no porta «a»: «el text anomena la variant baixa…», no «anomena a la variant baixa…».\n- Sense gerundis de posterioritat: «va escriure el llibre i el va publicar», no «va escriure el llibre, publicant-lo».\n- Concordança de gènere i nombre en tots els adjectius i participis.\n- Sense castellanismes ni formes del català central quan el valencià en té una de pròpia.\n\nEXERCICIS\n- Cada exercici és un text curt i coherent, de tres a sis frases, amb els buits marcats amb ___ (tres guions baixos). Si hi ha material, les frases tracten del seu tema, però escrites de nou; si no, d'un tema quotidià adequat a l'edat del curs.\n- L'enunciat comença amb una instrucció d'una línia i, darrere, el text.\n- En «buits», un element per cada buit, en el mateix ordre en què apareixen en el text.\n- Cada buit té una sola resposta correcta, que es deduïx del text sense dubte. Cap distractor no pot ser també correcte.\n- En un mateix exercici, buits variats: no repetisques el mateix cas.\n- Adapta el nivell, la llargària de les frases i el vocabulari al curs.\n- «explicacio»: per què és la correcta, en una frase curta (és per a la professora).\n- Retroalimentació: la regla que es practica, en una o dues frases.\n- Criteri: el codi del criteri que avalua la reflexió sobre la llengua. Si cap no hi encaixa, SENSE_CRITERI. No inventes codis.",
+    "prompt": "Curs: 1r d'ESO.\n\nTIPUS: PRONOMS FEBLES\n- Cada buit és el pronom feble (o la combinació de pronoms) que substituïx un complement. El complement substituït apareix abans en el text, de manera que se'n sàpia la funció, el gènere i el nombre: «He comprat les maduixes i ___ he posat en la nevera» → «les».\n- El buit porta el guionet o l'apòstrof del pronom, i va enganxat al verb com en el text escrit:\n  · darrere del verb: «Vull comprar___.» → «-lo»; «Compra___ ara.» → «'l»;\n  · davant del verb, forma elidida: «___he vist.» → «L'» (sense espai entre el buit i el verb);\n  · davant del verb, forma plena o reforçada: «___ compre.» → «El» (amb espai).\n- Formes (davant de consonant / davant de vocal o h / darrere de consonant o u / darrere de vocal):\n  el, l', -lo, 'l · la, l', -la, -la · ho, ho, -ho, -ho · els, els, -los, 'ls · les, les, -les, -les · li, li, -li, -li · en, n', -ne, 'n · hi, hi, -hi, -hi · em, m', -me, 'm · et, t', -te, 't · es, s', -se, 's · ens, ens, -nos, 'ns · us, us, -vos, -us (amb guionet: «perdre-us»; mai «'us»).\n- Combinacions amb «li» en valencià: li'l, li la, li'ls, li les, li ho, li'n («se li'n va anar»; «dona-li'l»).\n- Distractors: dos o tres formes que són incorrectes en eixe buit: una altra forma del mateix pronom que no va en eixa posició (davant de vocal, «el» en compte de «l'»), o un pronom d'un altre gènere, nombre o funció. Mai una forma que també seria correcta en eixe context: ni «em» i «me» junts, ni «li'l» i «l'hi», ni «us» i «vos».\n- Varia: complement directe, indirecte, «en», «hi», «ho», reflexius, proclítics i enclítics, i alguna combinació.\n\nCriteris d'avaluació del curs (codi: text):\n1.1: Identificar i valorar les llengües d’Espanya i del món, i les varietats lingüístiques de les dues llengües oficials de la Comunitat Valenciana, identificant nocions bàsiques de les llengües i contrastant algunes característiques en discursos orals, escrits i multimodals.\n1.2: Mostrar interés per l’ús del valencià en les diferents situacions comunicatives de l’àmbit personal, social i educatiu, i valorar la seua importància com a llengua pròpia del territori.\n1.3: Mostrar interés i respecte per les varietats lingüístiques, contrastant algunes de les seues característiques en diferents contextos d’ús i identificant expressions d’ús habitual i menys habitual.\n1.4: Identificar prejudicis i estereotips lingüístics a partir de l’observació de la diversitat lingüística de l’entorn, amb una actitud de respecte i valoració de la riquesa cultural, lingüística i dialectal.\n1.5: Reflexionar i exemplificar, amb certa autonomia, aspectes del funcionament de les llengües, a partir de l’observació, la comparació entre aquestes i la manipulació de paraules, oracions i textos de distintes llengües, fent ús del metallenguatge.\n2.1: Escoltar de manera activa, interpretar i valorar, amb progressiva autonomia, textos orals i multimodals de gèneres, tipologies i registres diferents, propis de l’àmbit personal, social i educatiu, reflexionant sobre el contingut i la forma, i avaluant-ne la qualitat i la fiabilitat, així com la idoneïtat del canal utilitzat.\n2.2: Interpretar el sentit global i les idees principals i secundàries de textos orals i multimodals de coneixements ajustats a diferents àmbits del coneixement.\n2.3: Extraure i interpretar informació (explícita i implícita) dels textos orals i multimodals, i dels elements no verbals, i valorar el propòsit del text i la intenció de l’emissor.\n3.1: Llegir, interpretar i valorar, amb progressiva autonomia, textos escrits i multimodals de gèneres, tipologies i registres diferents propis de l’àmbit personal, social i educatiu, per mitjà de l’anàlisi dels elements formals i de contingut propis del nivell educatiu, i avaluant-ne la qualitat i fiabilitat, així com la idoneïtat del canal utilitzat i l’eficàcia dels procediments comunicatius emprats.\n3.2: Aplicar, amb progressiva autonomia, tot tipus d’estratègies per a comprendre el sentit global i la informació específica, distingir les idees principals de les secundàries, obtindre informació literal, interpretar informació explícita i implícita i valorar el propòsit de diferents textos i la intenció de l’emissor.\n3.3: Identificar les tipologies textuals i els gèneres discursius, i reconéixer l’estructura i algunes de les característiques lingüístiques específiques de cada tipus de text.\n3.4: Localitzar, seleccionar i contrastar informació procedent de diferents fonts, avaluant-ne la fiabilitat i pertinença, en diferents textos multimodals en mitjans digitals, amb progressiva autonomia, de l’àmbit personal, social i educatiu.\n3.5: Aplicar, amb progressiva autonomia, tot tipus d’estratègies per a la cerca, selecció, gestió i edició de la informació, en diferents textos multimodals, per a ampliar coneixements de manera responsable, contrastar la informació de fonts de caràcter general, atenent el context i la intenció comunicativa, i utilitzar-la citant-ne les fonts.\n4.1: Produir, amb progressiva autonomia, discursos orals sobre diferents àmbits del coneixement, ajustats a la situació comunicativa i als gèneres discursius de l’àmbit personal, social i educatiu, amb adequació i coherència, fent ús de connectors i aportant el seu propi punt de vista.\n4.2: Produir discursos orals amb una pronunciació correcta i una entonació adequada, utilitzant els elements prosòdics i els recursos no verbals adequats que reforcen el discurs i utilitzant diferents suports audiovisuals.\n4.3: Efectuar produccions orals amb un registre estàndard, un llenguatge no discriminatori i un vocabulari precís i ajustat a la norma, mostrant un bon domini lingüístic i morfosintàctic i reflexionant sobre la llengua i el seu ús.\n4.4: Seleccionar i contrastar informació procedent de diferents fonts, de manera progressivament autònoma, sobre temes de l’àmbit personal, social i educatiu, avaluant-ne la fiabilitat, i compartir oralment els resultats adoptant un punt de vista personal i respectuós amb la propietat intel·lectual.\n5.1: Produir, amb progressiva autonomia, textos escrits i multimodals de gèneres discursius de l’àmbit personal, social i educatiu que responguen a la situació comunicativa amb adequació, coherència, cohesió i correcció, utilitzant elements de cohesió variats.\n5.2: Utilitzar un llenguatge no discriminatori i detectar, de manera progressivament autònoma, els possibles usos manipuladors de la llengua durant el procés de composició escrita.\n5.3: Utilitzar, durant el procés d’escriptura, de manera reflexiva i amb ajuda puntual del professorat, i incorporant progressivament metallenguatge, els coneixements lingüístics, textuals i discursius necessaris en la situació d’aprenentatge.\n5.4: Planificar, textualitzar, revisar i editar, amb progressiva autonomia, durant el procés d’escriptura, mitjançant estratègies gradualment complexes.\n6.1: Interactuar oralment, amb progressiva autonomia, sobre coneixements ajustats a la situació comunicativa de l’àmbit personal, social i educatiu, per mitjà de diferents suports, aplicant l’escolta activa i utilitzant un vocabulari precís i no discriminatori, la cortesia lingüística, l’etiqueta digital i els recursos no verbals que faciliten la construcció d’un discurs consensuat.\n6.2: Identificar i rebutjar, amb ajuda puntual, els usos discriminatoris i manipuladors de la llengua, a partir de la reflexió i l’anàlisi dels elements verbals i no verbals utilitzats en el discurs.\n6.3: Utilitzar, amb ajuda puntual, estratègies per a la gestió dialogada de conflictes en l’àmbit personal, educatiu i social.\n6.4: Interactuar en textos escrits i multimodals de manera asíncrona i síncrona amb progressiva autonomia, mostrant empatia i respecte per les diferents necessitats, idees i motivacions dels interlocutors, utilitzant estratègies per a expressar missatges cohesionats, coherents i adequats amb un vocabulari precís i no discriminatori.\n7.1: Mostrar interés per participar en la solució de problemes de comprensió recíproca entre parlants de llengües o varietats lingüístiques diferents, sobre assumptes diversos de l’àmbit personal, social i educatiu.\n7.2: Comprendre, comunicar i descriure textos de complexitat mitjana en diferents suports, o explicar conceptes, de manera oral o escrita, combinant el seu repertori lingüístic (L1-L1, L1-L2, L2-L1).\n7.3: Seleccionar i aplicar, de manera progressivament autònoma, estratègies de simplificació i adaptació de la llengua, que faciliten la comprensió i expressió oral i escrita de la informació en diferents llengües del seu repertori lingüístic (L1-L1, L1-L2, L2-L1).\n8.1: Llegir obres diverses i textos escrits i multimodals de l’àmbit personal, social i educatiu, seleccionant, amb progressiva autonomia, els que millor s’ajusten en cada moment vital als seus gustos, interessos i necessitats personals.\n8.2: Deixar constància del propi itinerari lector i de les experiències lectores.\n8.3: Compartir les experiències de lectura, en suports diversos, participant en comunitats lectores en l’àmbit educatiu i social, i relacionant el sentit de l’obra amb la pròpia experiència biogràfica i lectora.\n9.1: Llegir i escoltar fragments literaris i obres completes, amb progressiva autonomia i en contextos socioculturals pròxims, tenint en compte els interessos de l’alumne.\n9.2: Interpretar la informació rellevant dels textos literaris, de les obres completes, i aportar conclusions de manera reflexiva.\n9.3: Establir, de manera guiada, vincles entre els textos llegits i altres textos escrits, orals o multimodals, o bé amb altres manifestacions artístiques en funció de temes, tòpics, estructures, llenguatge i valors ètics o estètics, mostrant, a més, implicació i resposta personal del lector en la lectura.\n9.4: Expressar opinió sobre textos i obres literàries, utilitzant alguns recursos retòrics i el metallenguatge literari, amb suport puntual del professorat.\n9.5: Crear textos literaris senzills dels gèneres bàsics (contes, dramatitzacions, poemes, cançons) aplicant els recursos literaris bàsics adequats, amb progressiva autonomia.\n9.6: Participar en manifestacions literàries, recitals i representacions teatrals partint de models.\n\nPrepara 3 exercicis de 6 buits cada un."
+  },
+  "cru": [
+    {
+      "exercicis": [
+        {
+          "criteri": "5.3",
+          "enunciat": "Completa les frases amb el pronom feble o la combinació adequada segons el complement que substituïx.\n\nHem preparat l'experiment sobre les plantes i demà ___explicarem a la classe. La professora vol vore el mural; per tant, hem d'ensenyar___ prompte. Quan vam entrar al laboratori, ___ vam trobar tots els instruments preparats. Després, vam agafar llavors de dacsa i ___ vam plantar tres en un test. Mireia necessitava ajuda i el professor va oferir___ consell. Ella també volia el microscopi xicotet i el professor ___ va deixar.",
+          "buits": [
+            {
+              "correcta": "l'",
+              "distractors": [
+                "el",
+                "la",
+                "li"
+              ],
+              "explicacio": "Substituïx el complement directe masculí singular (l'experiment) davant d'un verb que comença per vocal."
+            },
+            {
+              "correcta": "-lo",
+              "distractors": [
+                "'l",
+                "-la",
+                "-li"
+              ],
+              "explicacio": "Substituïx el complement directe masculí singular (el mural) darrere d'un infinitiu acabat en consonant."
+            },
+            {
+              "correcta": "hi",
+              "distractors": [
+                "en",
+                "ho",
+                "l'"
+              ],
+              "explicacio": "Substituïx el complement circumstancial de lloc introduït per 'a' (al laboratori)."
+            },
+            {
+              "correcta": "en",
+              "distractors": [
+                "les",
+                "hi",
+                "ho"
+              ],
+              "explicacio": "Substituïx el complement directe indeterminat quantificat pel numeral 'tres' (llavors)."
+            },
+            {
+              "correcta": "-li",
+              "distractors": [
+                "-la",
+                "-lo",
+                "-se"
+              ],
+              "explicacio": "Substituïx el complement indirecte singular (a Mireia) darrere d'un verb acabat en consonant."
+            },
+            {
+              "correcta": "li'l",
+              "distractors": [
+                "l'hi",
+                "li la",
+                "el hi"
+              ],
+              "explicacio": "Combinació pronominal de complement indirecte singular (li) i complement directe masculí singular (el) davant de consonant."
+            }
+          ],
+          "retroalimentacio": "Els pronoms febles adopten formes diferents segons si van davant o darrere del verb i segons si entren en contacte amb una vocal o una consonant. La combinació de complement indirecte 'li' amb el directe masculí 'el' dona com a resultat 'li'l'."
+        },
+        {
+          "criteri": "5.3",
+          "enunciat": "Completa el text amb el pronom feble o la combinació de pronoms que corresponga.\n\nCarles ha afinat la guitarra acústica i ara ___ toca amb molta il·lusió. Tinc el cartell del concert; penja___ a la porta de la classe. La directora ha dit que avançarem l'actuació i nosaltres ___ hem celebrat amb aplaudiments. Vam visitar el teatre municipal i tots ___ vam eixir molt contents. Els xiquets van assajar la dansa i van aprendre___ de memòria. Sílvia volia les entrades i el delegat ___ va entregar a primera hora.",
+          "buits": [
+            {
+              "correcta": "la",
+              "distractors": [
+                "l'",
+                "el",
+                "li"
+              ],
+              "explicacio": "Substituïx el complement directe femení singular (la guitarra) davant d'un verb començat en consonant."
+            },
+            {
+              "correcta": "'l",
+              "distractors": [
+                "-lo",
+                "el",
+                "'ns"
+              ],
+              "explicacio": "Substituïx el complement directe masculí singular (el cartell) darrere d'un verb acabat en vocal."
+            },
+            {
+              "correcta": "ho",
+              "distractors": [
+                "l'",
+                "el",
+                "en"
+              ],
+              "explicacio": "Substituïx una oració subordinada que fa funció de complement directe neutre (que avançarem l'actuació)."
+            },
+            {
+              "correcta": "en",
+              "distractors": [
+                "hi",
+                "ho",
+                "n'"
+              ],
+              "explicacio": "Substituïx el complement de lloc de procedència introduït per la preposició 'de' (del teatre municipal)."
+            },
+            {
+              "correcta": "-la",
+              "distractors": [
+                "-lo",
+                "'l",
+                "-les"
+              ],
+              "explicacio": "Substituïx el complement directe femení singular (la dansa) darrere de verb acabat en vocal."
+            },
+            {
+              "correcta": "li les",
+              "distractors": [
+                "les hi",
+                "li la",
+                "li'ls"
+              ],
+              "explicacio": "Combinació del complement indirecte singular (li) i el complement directe femení plural (les)."
+            }
+          ],
+          "retroalimentacio": "El complement directe determinat concorda en gènere i nombre amb el nom que substituïx, mentre que les oracions subordinades se substituïxen pel pronom neutre 'ho'. Darrere de vocal, el pronom masculí 'el' s'apostrofa amb el verb ('l)."
+        },
+        {
+          "criteri": "5.3",
+          "enunciat": "Ompli els buits del text amb els pronoms febles adequats per a cada complement.\n\nA la biblioteca, jo ___he assegut vora la finestra per a llegir tranquil·lament. Vaig triar una novel·la de misteri i vaig obrir___ amb molta curiositat. Hi havia molts còmics antics i els meus amics ___ van triar tres per al cap de setmana. Volíem conéixer la sala d'estudi perquè mai no ___ havíem entrat. En eixir, vam trobar els nostres companys i vam avisar___ de l'horari de tancament. Aitana necessitava el carnet de préstec i la bibliotecària ___ va tramitar a l'instant.",
+          "buits": [
+            {
+              "correcta": "m'",
+              "distractors": [
+                "em",
+                "me",
+                "t'"
+              ],
+              "explicacio": "Forma elidida del pronom reflexiu de primera persona davant d'una forma verbal que comença per vocal."
+            },
+            {
+              "correcta": "-la",
+              "distractors": [
+                "-lo",
+                "'l",
+                "-les"
+              ],
+              "explicacio": "Substituïx el complement directe femení singular (una novel·la) darrere d'infinitiu."
+            },
+            {
+              "correcta": "en",
+              "distractors": [
+                "els",
+                "hi",
+                "ho"
+              ],
+              "explicacio": "Substituïx el complement directe quantificat pel numeral 'tres' (còmics antics)."
+            },
+            {
+              "correcta": "hi",
+              "distractors": [
+                "n'",
+                "l'",
+                "s'"
+              ],
+              "explicacio": "Substituïx el complement circumstancial de lloc introduït per 'a' o 'en' (la sala d'estudi)."
+            },
+            {
+              "correcta": "-los",
+              "distractors": [
+                "'ls",
+                "-les",
+                "-li"
+              ],
+              "explicacio": "Substituïx el complement directe masculí plural (els nostres companys) darrere d'infinitiu acabat en consonant."
+            },
+            {
+              "correcta": "li'l",
+              "distractors": [
+                "l'hi",
+                "li la",
+                "el li"
+              ],
+              "explicacio": "Combinació del complement indirecte singular (li) i el complement directe masculí singular (el carnet)."
+            }
+          ],
+          "retroalimentacio": "Els pronoms reflexius davant de vocal s'elidixen (m', t', s'). Recorda que el pronom 'hi' no s'elidix mai i que la combinació valenciana per a 'a ella/ell el carnet' és 'li'l'."
+        }
+      ]
+    }
+  ],
+  "exercicis": [
+    {
+      "tipus": "pronoms_febles",
+      "criteri": "5.3",
+      "enunciat": "Completa el text amb el pronom feble o la combinació de pronoms que corresponga.\n\nCarles ha afinat la guitarra acústica i ara ___ toca amb molta il·lusió. Tinc el cartell del concert; penja___ a la porta de la classe. La directora ha dit que avançarem l'actuació i nosaltres ___ hem celebrat amb aplaudiments. Vam visitar el teatre municipal i tots ___ vam eixir molt contents. Els xiquets van assajar la dansa i van aprendre___ de memòria. Sílvia volia les entrades i el delegat ___ va entregar a primera hora.",
+      "opcions": null,
+      "solucio": {
+        "desplegables": [
+          {
+            "correcta": "la",
+            "distractors": [
+              "l'",
+              "el",
+              "li"
+            ],
+            "explicacio": "Substituïx el complement directe femení singular (la guitarra) davant d'un verb començat en consonant."
+          },
+          {
+            "correcta": "'l",
+            "distractors": [
+              "-lo",
+              "el",
+              "'ns"
+            ],
+            "explicacio": "Substituïx el complement directe masculí singular (el cartell) darrere d'un verb acabat en vocal."
+          },
+          {
+            "correcta": "ho",
+            "distractors": [
+              "l'",
+              "el",
+              "en"
+            ],
+            "explicacio": "Substituïx una oració subordinada que fa funció de complement directe neutre (que avançarem l'actuació)."
+          },
+          {
+            "correcta": "en",
+            "distractors": [
+              "hi",
+              "ho",
+              "n'"
+            ],
+            "explicacio": "Substituïx el complement de lloc de procedència introduït per la preposició 'de' (del teatre municipal)."
+          },
+          {
+            "correcta": "-la",
+            "distractors": [
+              "-lo",
+              "'l",
+              "-les"
+            ],
+            "explicacio": "Substituïx el complement directe femení singular (la dansa) darrere de verb acabat en vocal."
+          },
+          {
+            "correcta": "li les",
+            "distractors": [
+              "li la",
+              "li'ls"
+            ],
+            "explicacio": "Combinació del complement indirecte singular (li) i el complement directe femení plural (les)."
+          }
+        ]
+      },
+      "retroalimentacio": "Els pronoms febles van davant del verb o darrere, units amb un guionet o un apòstrof: «la compre», «vull comprar-la», «l'he comprada», «compra'l». Davant d'un verb que comença per vocal o h, en general s'apostrofen (m', t', s', l', n'); darrere d'un verb acabat en vocal, s'usen les formes reduïdes ('m, 't, 's, 'l, 'ns, 'ls, 'n), però «us» s'escriu amb guionet: «perdre-us». El pronom concorda en gènere i nombre amb el que substituïx.",
+      "origen": 1,
+      "consultats": [
+        {
+          "buit": 0,
+          "homografs": false
+        },
+        {
+          "buit": 1,
+          "homografs": false
+        },
+        {
+          "buit": 2,
+          "homografs": false
+        },
+        {
+          "buit": 3,
+          "homografs": false
+        },
+        {
+          "buit": 4,
+          "homografs": false
+        },
+        {
+          "buit": 5,
+          "homografs": false
+        }
+      ]
+    },
+    {
+      "tipus": "pronoms_febles",
+      "criteri": "5.3",
+      "enunciat": "Ompli els buits del text amb els pronoms febles adequats per a cada complement.\n\nA la biblioteca, jo ___he assegut vora la finestra per a llegir tranquil·lament. Vaig triar una novel·la de misteri i vaig obrir___ amb molta curiositat. Hi havia molts còmics antics i els meus amics ___ van triar tres per al cap de setmana. Volíem conéixer la sala d'estudi perquè mai no ___ havíem entrat. En eixir, vam trobar els nostres companys i vam avisar___ de l'horari de tancament. Aitana necessitava el carnet de préstec i la bibliotecària ___ va tramitar a l'instant.",
+      "opcions": null,
+      "solucio": {
+        "desplegables": [
+          {
+            "correcta": "m'",
+            "distractors": [
+              "em",
+              "me",
+              "t'"
+            ],
+            "explicacio": "Forma elidida del pronom reflexiu de primera persona davant d'una forma verbal que comença per vocal."
+          },
+          {
+            "correcta": "-la",
+            "distractors": [
+              "-lo",
+              "'l",
+              "-les"
+            ],
+            "explicacio": "Substituïx el complement directe femení singular (una novel·la) darrere d'infinitiu."
+          },
+          {
+            "correcta": "en",
+            "distractors": [
+              "els",
+              "hi",
+              "ho"
+            ],
+            "explicacio": "Substituïx el complement directe quantificat pel numeral 'tres' (còmics antics)."
+          },
+          {
+            "correcta": "hi",
+            "distractors": [
+              "n'",
+              "l'",
+              "s'"
+            ],
+            "explicacio": "Substituïx el complement circumstancial de lloc introduït per 'a' o 'en' (la sala d'estudi)."
+          },
+          {
+            "correcta": "-los",
+            "distractors": [
+              "'ls",
+              "-les",
+              "-li"
+            ],
+            "explicacio": "Substituïx el complement directe masculí plural (els nostres companys) darrere d'infinitiu acabat en consonant."
+          },
+          {
+            "correcta": "li'l",
+            "distractors": [
+              "li la",
+              "el li"
+            ],
+            "explicacio": "Combinació del complement indirecte singular (li) i el complement directe masculí singular (el carnet)."
+          }
+        ]
+      },
+      "retroalimentacio": "Els pronoms febles van davant del verb o darrere, units amb un guionet o un apòstrof: «la compre», «vull comprar-la», «l'he comprada», «compra'l». Davant d'un verb que comença per vocal o h, en general s'apostrofen (m', t', s', l', n'); darrere d'un verb acabat en vocal, s'usen les formes reduïdes ('m, 't, 's, 'l, 'ns, 'ls, 'n), però «us» s'escriu amb guionet: «perdre-us». El pronom concorda en gènere i nombre amb el que substituïx.",
+      "origen": 2,
+      "consultats": [
+        {
+          "buit": 0,
+          "homografs": false
+        },
+        {
+          "buit": 1,
+          "homografs": false
+        },
+        {
+          "buit": 2,
+          "homografs": false
+        },
+        {
+          "buit": 3,
+          "homografs": false
+        },
+        {
+          "buit": 4,
+          "homografs": false
+        },
+        {
+          "buit": 5,
+          "homografs": false
+        }
+      ]
+    }
+  ],
+  "lliurats": 2,
+  "rebutjats": [
+    {
+      "exercici": 0,
+      "motiu": "segona_comprovacio",
+      "buit": 1,
+      "forma": "-lo",
+      "triada": null
+    }
+  ],
+  "tancats": [],
+  "correccions": [],
+  "desacords": [
+    {
+      "exercici": 0,
+      "buit": 1,
+      "correcta": "-lo",
+      "triada": null,
+      "fraseCorrecta": false,
+      "origen": 0,
+      "homografs": false
+    }
+  ],
+  "segona": {
+    "consultes": [
+      {
+        "id": "0.0",
+        "frase": "Hem preparat l'experiment sobre les plantes i demà ___explicarem a la classe.",
+        "opcions": [
+          "el",
+          "l'",
+          "la",
+          "li"
+        ]
+      },
+      {
+        "id": "0.1",
+        "frase": "La professora vol vore el mural; per tant, hem d'ensenyar___ prompte.",
+        "opcions": [
+          "-la",
+          "-li",
+          "-lo",
+          "'l"
+        ]
+      },
+      {
+        "id": "0.2",
+        "frase": "Quan vam entrar al laboratori, ___ vam trobar tots els instruments preparats.",
+        "opcions": [
+          "en",
+          "hi",
+          "ho",
+          "l'"
+        ]
+      },
+      {
+        "id": "0.3",
+        "frase": "Després, vam agafar llavors de dacsa i ___ vam plantar tres en un test.",
+        "opcions": [
+          "en",
+          "hi",
+          "ho",
+          "les"
+        ]
+      },
+      {
+        "id": "0.4",
+        "frase": "Mireia necessitava ajuda i el professor va oferir___ consell.",
+        "opcions": [
+          "-la",
+          "-li",
+          "-lo",
+          "-se"
+        ]
+      },
+      {
+        "id": "0.5",
+        "frase": "Ella també volia el microscopi xicotet i el professor ___ va deixar.",
+        "opcions": [
+          "el hi",
+          "li la",
+          "li'l"
+        ]
+      },
+      {
+        "id": "1.0",
+        "frase": "Carles ha afinat la guitarra acústica i ara ___ toca amb molta il·lusió.",
+        "opcions": [
+          "el",
+          "l'",
+          "la",
+          "li"
+        ]
+      },
+      {
+        "id": "1.1",
+        "frase": "Tinc el cartell del concert; penja___ a la porta de la classe.",
+        "opcions": [
+          "-lo",
+          "'l",
+          "'ns",
+          "el"
+        ]
+      },
+      {
+        "id": "1.2",
+        "frase": "La directora ha dit que avançarem l'actuació i nosaltres ___ hem celebrat amb aplaudiments.",
+        "opcions": [
+          "el",
+          "en",
+          "ho",
+          "l'"
+        ]
+      },
+      {
+        "id": "1.3",
+        "frase": "Vam visitar el teatre municipal i tots ___ vam eixir molt contents.",
+        "opcions": [
+          "en",
+          "hi",
+          "ho",
+          "n'"
+        ]
+      },
+      {
+        "id": "1.4",
+        "frase": "Els xiquets van assajar la dansa i van aprendre___ de memòria.",
+        "opcions": [
+          "-la",
+          "-les",
+          "-lo",
+          "'l"
+        ]
+      },
+      {
+        "id": "1.5",
+        "frase": "Sílvia volia les entrades i el delegat ___ va entregar a primera hora.",
+        "opcions": [
+          "li la",
+          "li les",
+          "li'ls"
+        ]
+      },
+      {
+        "id": "2.0",
+        "frase": "A la biblioteca, jo ___he assegut vora la finestra per a llegir tranquil·lament.",
+        "opcions": [
+          "em",
+          "m'",
+          "me",
+          "t'"
+        ]
+      },
+      {
+        "id": "2.1",
+        "frase": "Vaig triar una novel·la de misteri i vaig obrir___ amb molta curiositat.",
+        "opcions": [
+          "-la",
+          "-les",
+          "-lo",
+          "'l"
+        ]
+      },
+      {
+        "id": "2.2",
+        "frase": "Hi havia molts còmics antics i els meus amics ___ van triar tres per al cap de setmana.",
+        "opcions": [
+          "els",
+          "en",
+          "hi",
+          "ho"
+        ]
+      },
+      {
+        "id": "2.3",
+        "frase": "Volíem conéixer la sala d'estudi perquè mai no ___ havíem entrat.",
+        "opcions": [
+          "hi",
+          "l'",
+          "n'",
+          "s'"
+        ]
+      },
+      {
+        "id": "2.4",
+        "frase": "En eixir, vam trobar els nostres companys i vam avisar___ de l'horari de tancament.",
+        "opcions": [
+          "-les",
+          "-li",
+          "-los",
+          "'ls"
+        ]
+      },
+      {
+        "id": "2.5",
+        "frase": "Aitana necessitava el carnet de préstec i la bibliotecària ___ va tramitar a l'instant.",
+        "opcions": [
+          "el li",
+          "li la",
+          "li'l"
+        ]
+      }
+    ],
+    "veredictes": {
+      "0.0": {
+        "forma": "l'",
+        "fraseCorrecta": true
+      },
+      "0.1": {
+        "forma": null,
+        "fraseCorrecta": false
+      },
+      "0.2": {
+        "forma": "hi",
+        "fraseCorrecta": true
+      },
+      "0.3": {
+        "forma": "en",
+        "fraseCorrecta": true
+      },
+      "0.4": {
+        "forma": "-li",
+        "fraseCorrecta": true
+      },
+      "0.5": {
+        "forma": "li'l",
+        "fraseCorrecta": true
+      },
+      "1.0": {
+        "forma": "la",
+        "fraseCorrecta": true
+      },
+      "1.1": {
+        "forma": "'l",
+        "fraseCorrecta": true
+      },
+      "1.2": {
+        "forma": "ho",
+        "fraseCorrecta": true
+      },
+      "1.3": {
+        "forma": "en",
+        "fraseCorrecta": true
+      },
+      "1.4": {
+        "forma": "-la",
+        "fraseCorrecta": true
+      },
+      "1.5": {
+        "forma": "li les",
+        "fraseCorrecta": true
+      },
+      "2.0": {
+        "forma": "m'",
+        "fraseCorrecta": true
+      },
+      "2.1": {
+        "forma": "-la",
+        "fraseCorrecta": true
+      },
+      "2.2": {
+        "forma": "en",
+        "fraseCorrecta": true
+      },
+      "2.3": {
+        "forma": "hi",
+        "fraseCorrecta": true
+      },
+      "2.4": {
+        "forma": "-los",
+        "fraseCorrecta": true
+      },
+      "2.5": {
+        "forma": "li'l",
+        "fraseCorrecta": true
+      }
+    }
+  },
+  "crides": [
+    {
+      "model": "gemini-3.8-flash",
+      "ok": true,
+      "inici": "2026-12-03T22:47:28.109Z",
+      "ms": 58193,
+      "entrada": 3849,
+      "eixida": 1968,
+      "raonament": 4788,
+      "cache": 2132,
+      "costUsd": 0.026783,
+      "us": "generacio"
+    },
+    {
+      "model": "gemini-3.1-pro-preview",
+      "ok": true,
+      "inici": "2026-12-03T22:48:26.317Z",
+      "ms": 21519,
+      "entrada": 1064,
+      "eixida": 632,
+      "raonament": 2857,
+      "cache": 0,
+      "costUsd": 0.043996,
+      "us": "segona_comprovacio"
+    }
+  ],
+  "costUsd": 0.070779,
+  "ms": 58207
+}

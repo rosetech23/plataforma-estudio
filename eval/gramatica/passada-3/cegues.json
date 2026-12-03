@@ -1,0 +1,710 @@
+[
+  {
+    "id": "25afd553",
+    "curs": "2ESO",
+    "tram": "ESO-1-2",
+    "tipus": "pronoms_febles",
+    "criteri": "5.3",
+    "criteri_text": "Utilitzar, durant el procés d’escriptura, de manera reflexiva i amb ajuda puntual del professorat, i incorporant progressivament metallenguatge, els coneixements lingüístics, textuals i discursius necessaris en la situació d’aprenentatge.",
+    "text": "Ompli cada buit amb el pronom feble o la combinació adequada segons el context del text.\nDissabte passat vam anar al poliesportiu municipal i [1] vam passar tot el matí jugant a bàsquet. La professora d'educació física volia la fitxa d'inscripció i nosaltres [2] vam entregar abans de començar el partit. L'àrbitre va anul·lar la jugada decisiva, però ningú no [3] va entendre perquè havia sigut neta. Pau tenia fam i el seu amic li va dir: «Si tens el plàtan a la bossa, menja[4] ara». Després del partit, cap dels companys no va atrevir[5] a beure aigua freda de colp. A més, Júlia portava maduixes de l'hort i [6]oferí a tot l'equip per a celebrar la victòria.",
+    "buits": [
+      {
+        "buit": 1,
+        "correcta": "hi",
+        "distractors": [
+          "en",
+          "ho",
+          "el"
+        ]
+      },
+      {
+        "buit": 2,
+        "correcta": "li la",
+        "distractors": [
+          "la",
+          "li'l",
+          "li"
+        ]
+      },
+      {
+        "buit": 3,
+        "correcta": "ho",
+        "distractors": [
+          "la",
+          "el",
+          "en"
+        ]
+      },
+      {
+        "buit": 4,
+        "correcta": "'l",
+        "distractors": [
+          "-lo",
+          "el",
+          "-la"
+        ]
+      },
+      {
+        "buit": 5,
+        "correcta": "-se",
+        "distractors": [
+          "'s",
+          "-nos",
+          "-te"
+        ]
+      },
+      {
+        "buit": 6,
+        "correcta": "n'",
+        "distractors": [
+          "en",
+          "les",
+          "l'"
+        ]
+      }
+    ],
+    "retroalimentacio": "Els pronoms febles van davant del verb o darrere, units amb un guionet o un apòstrof: «la compre», «vull comprar-la», «l'he comprada», «compra'l». Davant d'un verb que comença per vocal o h, en general s'apostrofen (m', t', s', l', n'); darrere d'un verb acabat en vocal, s'usen les formes reduïdes ('m, 't, 's, 'l, 'ns, 'ls, 'n), però «us» s'escriu amb guionet: «perdre-us». El pronom concorda en gènere i nombre amb el que substituïx."
+  },
+  {
+    "id": "285747c9",
+    "curs": "2ESO",
+    "tram": "ESO-1-2",
+    "tipus": "pronoms_febles",
+    "criteri": "5.3",
+    "criteri_text": "Utilitzar, durant el procés d’escriptura, de manera reflexiva i amb ajuda puntual del professorat, i incorporant progressivament metallenguatge, els coneixements lingüístics, textuals i discursius necessaris en la situació d’aprenentatge.",
+    "text": "Ompli cada buit amb el pronom feble o la combinació adequada segons el context del text.\nEn el taller de cuina, vam collir les tomaques de l'hort i [1] vam llavar bé amb aigua. La monitora ens va demanar les receptes tradicionals i Sara [2] va dictar pas a pas. Després, la cap de cuina em va dir: «Quan tingues preparats els plats, porta[3] a la taula». El professor em va vore atabalat amb els ingredients i [4]animà amb paraules afectuoses. Quan el director vingué a fer la visita, vam decidir oferir[5] una ració de coca de llanda. Finalment, Andreu estava molt cansat de netejar i [6] va anar cap a casa abans d'hora.",
+    "buits": [
+      {
+        "buit": 1,
+        "correcta": "les",
+        "distractors": [
+          "els",
+          "la",
+          "en"
+        ]
+      },
+      {
+        "buit": 2,
+        "correcta": "li les",
+        "distractors": [
+          "les",
+          "li'ls",
+          "li"
+        ]
+      },
+      {
+        "buit": 3,
+        "correcta": "'ls",
+        "distractors": [
+          "-los",
+          "els",
+          "'l"
+        ]
+      },
+      {
+        "buit": 4,
+        "correcta": "m'",
+        "distractors": [
+          "em",
+          "me",
+          "t'"
+        ]
+      },
+      {
+        "buit": 5,
+        "correcta": "-li",
+        "distractors": [
+          "-lo",
+          "-la",
+          "'l"
+        ]
+      },
+      {
+        "buit": 6,
+        "correcta": "se'n",
+        "distractors": [
+          "se",
+          "se'l",
+          "s'hi"
+        ]
+      }
+    ],
+    "retroalimentacio": "Els pronoms febles van davant del verb o darrere, units amb un guionet o un apòstrof: «la compre», «vull comprar-la», «l'he comprada», «compra'l». Davant d'un verb que comença per vocal o h, en general s'apostrofen (m', t', s', l', n'); darrere d'un verb acabat en vocal, s'usen les formes reduïdes ('m, 't, 's, 'l, 'ns, 'ls, 'n), però «us» s'escriu amb guionet: «perdre-us». El pronom concorda en gènere i nombre amb el que substituïx."
+  },
+  {
+    "id": "42e5be97",
+    "curs": "1BAT",
+    "tram": "BAT-1",
+    "tipus": "pronoms_febles",
+    "criteri": "9.1",
+    "criteri_text": "Revisar els propis textos i fer propostes de millora argumentant els canvis a partir de la reflexió metalingüística i interlingüística i utilitzant un metallenguatge específic, i identificar i esmenar problemes de comprensió lectora utilitzant els coneixements explícits sobre la llengua i el seu ús.",
+    "text": "Completa el text amb els pronoms febles adequats per a cohesionar les frases.\nPer a la revista del centre, vam escriure un relat sobre la memòria dels nostres pobles, i el comité editorial [1]ha seleccionat per al primer número. Com que la narració necessitava il·lustració, vam escriure a Maria i [2] vam demanar una portada. Tots els redactors d'este número [3] reunixen els dijous per a maquetar les pàgines. D'eixe tema tan interessant, molts lectors [4] parlen amb entusiasme pels corredors. Quan tinguem la versió definitiva de la portada, demà [5] presentarem a la direcció del centre. A més, hem rebut huit propostes noves, però només podem publicar[6] dos en la següent edició.",
+    "buits": [
+      {
+        "buit": 1,
+        "correcta": "l'",
+        "distractors": [
+          "el",
+          "li",
+          "n'"
+        ]
+      },
+      {
+        "buit": 2,
+        "correcta": "li",
+        "distractors": [
+          "la",
+          "el",
+          "hi"
+        ]
+      },
+      {
+        "buit": 3,
+        "correcta": "es",
+        "distractors": [
+          "em",
+          "els"
+        ]
+      },
+      {
+        "buit": 4,
+        "correcta": "en",
+        "distractors": [
+          "el",
+          "ho"
+        ]
+      },
+      {
+        "buit": 5,
+        "correcta": "li la",
+        "distractors": [
+          "li'l",
+          "l'hi"
+        ]
+      },
+      {
+        "buit": 6,
+        "correcta": "-ne",
+        "distractors": [
+          "-en",
+          "'n",
+          "-la"
+        ]
+      }
+    ],
+    "retroalimentacio": "Els pronoms febles van davant del verb o darrere, units amb un guionet o un apòstrof: «la compre», «vull comprar-la», «l'he comprada», «compra'l». Davant d'un verb que comença per vocal o h, en general s'apostrofen (m', t', s', l', n'); darrere d'un verb acabat en vocal, s'usen les formes reduïdes ('m, 't, 's, 'l, 'ns, 'ls, 'n), però «us» s'escriu amb guionet: «perdre-us». El pronom concorda en gènere i nombre amb el que substituïx."
+  },
+  {
+    "id": "4c73955c",
+    "curs": "2BAT",
+    "tram": "BAT-2",
+    "tipus": "pronoms_febles",
+    "criteri": "12.1",
+    "criteri_text": "Reflexionar de manera guiada, i utilitzant el metallenguatge adequat, sobre les formes lingüístiques presents en discursos orals, escrits i multimodals en contextos personals, socials, acadèmics i professionals, per a comprendre'ls i per a produir-los.",
+    "text": "Tria el pronom feble adequat per a cada buit tenint en compte la funció sintàctica i la col·locació respecte del verb: L'entrevista a l'escriptora era urgent i la redactora [1]enllestí ahir a la nit. Teníem les millors fotografies de l'acte i vam decidir ordenar[2] per seccions temàtiques. L'equip de redacció volia reunir[3] a la biblioteca per a tancar l'edició. D'articles d'opinió, publica[4] només dos a la portada per a no sobrecarregar la pàgina. No sabíem si el disseny final agradaria al públic i vam voler comprovar[5] abans de la distribució. Finalment, l'alumnat va fer suggeriments a la vicedirectora i el delegat [6] va transmetre en la reunió.",
+    "buits": [
+      {
+        "buit": 1,
+        "correcta": "l'",
+        "distractors": [
+          "la",
+          "li",
+          "n'"
+        ]
+      },
+      {
+        "buit": 2,
+        "correcta": "-les",
+        "distractors": [
+          "-los",
+          "'les",
+          "-li"
+        ]
+      },
+      {
+        "buit": 3,
+        "correcta": "-se",
+        "distractors": [
+          "-nos",
+          "-te"
+        ]
+      },
+      {
+        "buit": 4,
+        "correcta": "'n",
+        "distractors": [
+          "-ne",
+          "en",
+          "n'"
+        ]
+      },
+      {
+        "buit": 5,
+        "correcta": "-ho",
+        "distractors": [
+          "-lo",
+          "-hi",
+          "'l"
+        ]
+      },
+      {
+        "buit": 6,
+        "correcta": "li'ls",
+        "distractors": [
+          "li les"
+        ]
+      }
+    ],
+    "retroalimentacio": "Els pronoms febles van davant del verb o darrere, units amb un guionet o un apòstrof: «la compre», «vull comprar-la», «l'he comprada», «compra'l». Davant d'un verb que comença per vocal o h, en general s'apostrofen (m', t', s', l', n'); darrere d'un verb acabat en vocal, s'usen les formes reduïdes ('m, 't, 's, 'l, 'ns, 'ls, 'n), però «us» s'escriu amb guionet: «perdre-us». El pronom concorda en gènere i nombre amb el que substituïx."
+  },
+  {
+    "id": "977105a4",
+    "curs": "2ESO",
+    "tram": "ESO-1-2",
+    "tipus": "pronoms_febles",
+    "criteri": "5.3",
+    "criteri_text": "Utilitzar, durant el procés d’escriptura, de manera reflexiva i amb ajuda puntual del professorat, i incorporant progressivament metallenguatge, els coneixements lingüístics, textuals i discursius necessaris en la situació d’aprenentatge.",
+    "text": "Ompli cada buit amb el pronom feble o la combinació adequada segons el context del text.\nAhir vam portar la revista escolar a la impremta per a imprimir[1]. El projecte era molt interessant i els professors [2]aprovaren sense dubtar. El delegat necessitava el resum de l'article i Mireia [3] va enviar per correu. Havíem comprat mandarines per a berenar, però només [4] quedaven tres a la bossa. Vam trobar la directora al corredor i [5] vam demanar les claus del menjador. Finalment, Marc va agafar el cartell oficial i [6] va penjar a la porta principal.",
+    "buits": [
+      {
+        "buit": 1,
+        "correcta": "-la",
+        "distractors": [
+          "-lo",
+          "-li",
+          "-les"
+        ]
+      },
+      {
+        "buit": 2,
+        "correcta": "l'",
+        "distractors": [
+          "el",
+          "la",
+          "li"
+        ]
+      },
+      {
+        "buit": 3,
+        "correcta": "li'l",
+        "distractors": [
+          "li la",
+          "el",
+          "li"
+        ]
+      },
+      {
+        "buit": 4,
+        "correcta": "en",
+        "distractors": [
+          "les",
+          "hi",
+          "ho"
+        ]
+      },
+      {
+        "buit": 5,
+        "correcta": "li",
+        "distractors": [
+          "la",
+          "el",
+          "li'l"
+        ]
+      },
+      {
+        "buit": 6,
+        "correcta": "el",
+        "distractors": [
+          "la",
+          "en"
+        ]
+      }
+    ],
+    "retroalimentacio": "Els pronoms febles van davant del verb o darrere, units amb un guionet o un apòstrof: «la compre», «vull comprar-la», «l'he comprada», «compra'l». Davant d'un verb que comença per vocal o h, en general s'apostrofen (m', t', s', l', n'); darrere d'un verb acabat en vocal, s'usen les formes reduïdes ('m, 't, 's, 'l, 'ns, 'ls, 'n), però «us» s'escriu amb guionet: «perdre-us». El pronom concorda en gènere i nombre amb el que substituïx."
+  },
+  {
+    "id": "ac3f5276",
+    "curs": "1ESO",
+    "tram": "ESO-1-2",
+    "tipus": "pronoms_febles",
+    "criteri": "5.3",
+    "criteri_text": "Utilitzar, durant el procés d’escriptura, de manera reflexiva i amb ajuda puntual del professorat, i incorporant progressivament metallenguatge, els coneixements lingüístics, textuals i discursius necessaris en la situació d’aprenentatge.",
+    "text": "Ompli els buits del text amb els pronoms febles adequats per a cada complement.\n\nA la biblioteca, jo [1]he assegut vora la finestra per a llegir tranquil·lament. Vaig triar una novel·la de misteri i vaig obrir[2] amb molta curiositat. Hi havia molts còmics antics i els meus amics [3] van triar tres per al cap de setmana. Volíem conéixer la sala d'estudi perquè mai no [4] havíem entrat. En eixir, vam trobar els nostres companys i vam avisar[5] de l'horari de tancament. Aitana necessitava el carnet de préstec i la bibliotecària [6] va tramitar a l'instant.",
+    "buits": [
+      {
+        "buit": 1,
+        "correcta": "m'",
+        "distractors": [
+          "em",
+          "me",
+          "t'"
+        ]
+      },
+      {
+        "buit": 2,
+        "correcta": "-la",
+        "distractors": [
+          "-lo",
+          "'l",
+          "-les"
+        ]
+      },
+      {
+        "buit": 3,
+        "correcta": "en",
+        "distractors": [
+          "els",
+          "hi",
+          "ho"
+        ]
+      },
+      {
+        "buit": 4,
+        "correcta": "hi",
+        "distractors": [
+          "n'",
+          "l'",
+          "s'"
+        ]
+      },
+      {
+        "buit": 5,
+        "correcta": "-los",
+        "distractors": [
+          "'ls",
+          "-les",
+          "-li"
+        ]
+      },
+      {
+        "buit": 6,
+        "correcta": "li'l",
+        "distractors": [
+          "li la",
+          "el li"
+        ]
+      }
+    ],
+    "retroalimentacio": "Els pronoms febles van davant del verb o darrere, units amb un guionet o un apòstrof: «la compre», «vull comprar-la», «l'he comprada», «compra'l». Davant d'un verb que comença per vocal o h, en general s'apostrofen (m', t', s', l', n'); darrere d'un verb acabat en vocal, s'usen les formes reduïdes ('m, 't, 's, 'l, 'ns, 'ls, 'n), però «us» s'escriu amb guionet: «perdre-us». El pronom concorda en gènere i nombre amb el que substituïx."
+  },
+  {
+    "id": "b2de52ea",
+    "curs": "2BAT",
+    "tram": "BAT-2",
+    "tipus": "pronoms_febles",
+    "criteri": "12.1",
+    "criteri_text": "Reflexionar de manera guiada, i utilitzant el metallenguatge adequat, sobre les formes lingüístiques presents en discursos orals, escrits i multimodals en contextos personals, socials, acadèmics i professionals, per a comprendre'ls i per a produir-los.",
+    "text": "Ompli cada buit amb el pronom feble o la combinació que corresponga segons el complement al qual fa referència: Tothom ignorava qui dirigiria l'obra de teatre, però la delegada ja [1] sabia des de feia setmanes. El professor va escriure el guió definitiu i va dir a Marc: «Agafa el paper i repassa[2] abans d'eixir a l'escenari». Després, el docent va convocar els actors principals i [3] va repartir els vestits d'època. Havien preparat una cinquantena de cartells publicitaris i este matí ja [4]hem penjat més de la meitat pel centre. Pel que fa a la sala d'actes, nosaltres també [5] anàrem ahir de vesprada per a assajar. Finalment, Paula va demanar la clau al conserge i ell [6] va cedir sense cap inconvenient.",
+    "buits": [
+      {
+        "buit": 1,
+        "correcta": "ho",
+        "distractors": [
+          "el",
+          "la",
+          "en"
+        ]
+      },
+      {
+        "buit": 2,
+        "correcta": "'l",
+        "distractors": [
+          "-lo",
+          "el",
+          "'ls"
+        ]
+      },
+      {
+        "buit": 3,
+        "correcta": "els",
+        "distractors": [
+          "els hi",
+          "li",
+          "les"
+        ]
+      },
+      {
+        "buit": 4,
+        "correcta": "n'",
+        "distractors": [
+          "en",
+          "els",
+          "l'"
+        ]
+      },
+      {
+        "buit": 5,
+        "correcta": "hi",
+        "distractors": [
+          "en",
+          "li",
+          "ho"
+        ]
+      },
+      {
+        "buit": 6,
+        "correcta": "li la",
+        "distractors": [
+          "li'l",
+          "se la"
+        ]
+      }
+    ],
+    "retroalimentacio": "Els pronoms febles van davant del verb o darrere, units amb un guionet o un apòstrof: «la compre», «vull comprar-la», «l'he comprada», «compra'l». Davant d'un verb que comença per vocal o h, en general s'apostrofen (m', t', s', l', n'); darrere d'un verb acabat en vocal, s'usen les formes reduïdes ('m, 't, 's, 'l, 'ns, 'ls, 'n), però «us» s'escriu amb guionet: «perdre-us». El pronom concorda en gènere i nombre amb el que substituïx."
+  },
+  {
+    "id": "bf596be5",
+    "curs": "3ESO",
+    "tram": "ESO-3-4",
+    "tipus": "pronoms_febles",
+    "criteri": "5.3",
+    "criteri_text": "Utilitzar, durant el procés d’escriptura, de manera reflexiva i autònoma, i utilitzant metallenguatge, els coneixements lingüístics textuals i discursius necessaris en la situació d’aprenentatge.",
+    "text": "Completa el text amb els pronoms febles adequats segons els elements que cal substituir. Dissabte vam fer una excursió a la serra i [1] vam alçar ben prompte per a començar a caminar. Portàvem una motxilla molt pesada i vam descarregar[2] en arribar al refugi. A Pau li feien mal els peus i el metge [3] va receptar una pomada calmant. De mandarines per al camí, el meu germà [4]havia portat una bossa sencera. Aquella senda era perillosa i els guies no volien passar[5] de nit. Marta necessitava la llanterna i Carles [6] va prestar durant la travessia.",
+    "buits": [
+      {
+        "buit": 1,
+        "correcta": "ens",
+        "distractors": [
+          "se"
+        ]
+      },
+      {
+        "buit": 2,
+        "correcta": "-la",
+        "distractors": [
+          "-lo",
+          "-les",
+          "'l"
+        ]
+      },
+      {
+        "buit": 3,
+        "correcta": "li",
+        "distractors": [
+          "la",
+          "l'",
+          "el"
+        ]
+      },
+      {
+        "buit": 4,
+        "correcta": "n'",
+        "distractors": [
+          "en",
+          "l'"
+        ]
+      },
+      {
+        "buit": 5,
+        "correcta": "-hi",
+        "distractors": [
+          "-ho",
+          "-ne",
+          "-li"
+        ]
+      },
+      {
+        "buit": 6,
+        "correcta": "li la",
+        "distractors": [
+          "l'hi",
+          "li'n"
+        ]
+      }
+    ],
+    "retroalimentacio": "Els pronoms febles van davant del verb o darrere, units amb un guionet o un apòstrof: «la compre», «vull comprar-la», «l'he comprada», «compra'l». Davant d'un verb que comença per vocal o h, en general s'apostrofen (m', t', s', l', n'); darrere d'un verb acabat en vocal, s'usen les formes reduïdes ('m, 't, 's, 'l, 'ns, 'ls, 'n), però «us» s'escriu amb guionet: «perdre-us». El pronom concorda en gènere i nombre amb el que substituïx."
+  },
+  {
+    "id": "ca4c9174",
+    "curs": "1BAT",
+    "tram": "BAT-1",
+    "tipus": "pronoms_febles",
+    "criteri": "9.1",
+    "criteri_text": "Revisar els propis textos i fer propostes de millora argumentant els canvis a partir de la reflexió metalingüística i interlingüística i utilitzant un metallenguatge específic, i identificar i esmenar problemes de comprensió lectora utilitzant els coneixements explícits sobre la llengua i el seu ús.",
+    "text": "Ompli els espais buits amb la forma correcta del pronom feble segons les funcions sintàctiques del text.\nEls alumnes de primer vam anar al Teatre Principal per a veure l'adaptació d'una obra clàssica; el professor de literatura [1]havia recomanada feia setmanes. En arribar a la sala, la conserge ens va demanar les entrades i nosaltres [2] vam mostrar sense esperar. Feia anys que cap grup de l'institut no pujava a aquell escenari, però enguany alguns actors joves [3] actuaran la setmana que ve. A l'actor protagonista, el públic va fer moltes preguntes i el moderador [4] va traslladar totes amb entusiasme. Si tornes a veure la funció, avisa[5] per a anar plegats. Tothom deia que el muntatge seria difícil d'interpretar, però no [6] va ser en absolut.",
+    "buits": [
+      {
+        "buit": 1,
+        "correcta": "l'",
+        "distractors": [
+          "la",
+          "li",
+          "n'"
+        ]
+      },
+      {
+        "buit": 2,
+        "correcta": "les",
+        "distractors": [
+          "els",
+          "los",
+          "li"
+        ]
+      },
+      {
+        "buit": 3,
+        "correcta": "hi",
+        "distractors": [
+          "li",
+          "en",
+          "ho"
+        ]
+      },
+      {
+        "buit": 4,
+        "correcta": "li les",
+        "distractors": [
+          "li'ls",
+          "se les"
+        ]
+      },
+      {
+        "buit": 5,
+        "correcta": "'m",
+        "distractors": [
+          "'t",
+          "-la"
+        ]
+      },
+      {
+        "buit": 6,
+        "correcta": "ho",
+        "distractors": [
+          "el",
+          "en",
+          "hi"
+        ]
+      }
+    ],
+    "retroalimentacio": "Els pronoms febles van davant del verb o darrere, units amb un guionet o un apòstrof: «la compre», «vull comprar-la», «l'he comprada», «compra'l». Davant d'un verb que comença per vocal o h, en general s'apostrofen (m', t', s', l', n'); darrere d'un verb acabat en vocal, s'usen les formes reduïdes ('m, 't, 's, 'l, 'ns, 'ls, 'n), però «us» s'escriu amb guionet: «perdre-us». El pronom concorda en gènere i nombre amb el que substituïx."
+  },
+  {
+    "id": "d280eccb",
+    "curs": "1ESO",
+    "tram": "ESO-1-2",
+    "tipus": "pronoms_febles",
+    "criteri": "5.3",
+    "criteri_text": "Utilitzar, durant el procés d’escriptura, de manera reflexiva i amb ajuda puntual del professorat, i incorporant progressivament metallenguatge, els coneixements lingüístics, textuals i discursius necessaris en la situació d’aprenentatge.",
+    "text": "Completa el text amb el pronom feble o la combinació de pronoms que corresponga.\n\nCarles ha afinat la guitarra acústica i ara [1] toca amb molta il·lusió. Tinc el cartell del concert; penja[2] a la porta de la classe. La directora ha dit que avançarem l'actuació i nosaltres [3] hem celebrat amb aplaudiments. Vam visitar el teatre municipal i tots [4] vam eixir molt contents. Els xiquets van assajar la dansa i van aprendre[5] de memòria. Sílvia volia les entrades i el delegat [6] va entregar a primera hora.",
+    "buits": [
+      {
+        "buit": 1,
+        "correcta": "la",
+        "distractors": [
+          "l'",
+          "el",
+          "li"
+        ]
+      },
+      {
+        "buit": 2,
+        "correcta": "'l",
+        "distractors": [
+          "-lo",
+          "el",
+          "'ns"
+        ]
+      },
+      {
+        "buit": 3,
+        "correcta": "ho",
+        "distractors": [
+          "l'",
+          "el",
+          "en"
+        ]
+      },
+      {
+        "buit": 4,
+        "correcta": "en",
+        "distractors": [
+          "hi",
+          "ho",
+          "n'"
+        ]
+      },
+      {
+        "buit": 5,
+        "correcta": "-la",
+        "distractors": [
+          "-lo",
+          "'l",
+          "-les"
+        ]
+      },
+      {
+        "buit": 6,
+        "correcta": "li les",
+        "distractors": [
+          "li la",
+          "li'ls"
+        ]
+      }
+    ],
+    "retroalimentacio": "Els pronoms febles van davant del verb o darrere, units amb un guionet o un apòstrof: «la compre», «vull comprar-la», «l'he comprada», «compra'l». Davant d'un verb que comença per vocal o h, en general s'apostrofen (m', t', s', l', n'); darrere d'un verb acabat en vocal, s'usen les formes reduïdes ('m, 't, 's, 'l, 'ns, 'ls, 'n), però «us» s'escriu amb guionet: «perdre-us». El pronom concorda en gènere i nombre amb el que substituïx."
+  },
+  {
+    "id": "ea6d89c9",
+    "curs": "2BAT",
+    "tram": "BAT-2",
+    "tipus": "pronoms_febles",
+    "criteri": "12.1",
+    "criteri_text": "Reflexionar de manera guiada, i utilitzant el metallenguatge adequat, sobre les formes lingüístiques presents en discursos orals, escrits i multimodals en contextos personals, socials, acadèmics i professionals, per a comprendre'ls i per a produir-los.",
+    "text": "Completa el text amb els pronoms febles adequats segons la funció sintàctica i el context fònic: Marina va triar el tema del treball i [1]explicà detalladament a la resta del grup. Tots estàvem d'acord amb la proposta i vam voler aprovar[2] immediatament per a no perdre temps. Després, vam demanar consell al tutor del curs i [3] vam presentar les primeres conclusions de la recerca. Encara teníem molts dubtes sobre la bibliografia, però al final només [4] resolguérem dos amb la seua ajuda. Ell ens va recomanar que anàrem a l'arxiu municipal i nosaltres vam anar[5] ahir de matí. Si trobes el carnet de la investigadora, entrega[6] abans que se'n vaja.",
+    "buits": [
+      {
+        "buit": 1,
+        "correcta": "l'",
+        "distractors": [
+          "el",
+          "li",
+          "la"
+        ]
+      },
+      {
+        "buit": 2,
+        "correcta": "-la",
+        "distractors": [
+          "-lo",
+          "'la",
+          "-li"
+        ]
+      },
+      {
+        "buit": 3,
+        "correcta": "li",
+        "distractors": [
+          "el",
+          "els",
+          "l'"
+        ]
+      },
+      {
+        "buit": 4,
+        "correcta": "en",
+        "distractors": [
+          "els",
+          "ho",
+          "hi"
+        ]
+      },
+      {
+        "buit": 5,
+        "correcta": "-hi",
+        "distractors": [
+          "-en",
+          "-ho"
+        ]
+      },
+      {
+        "buit": 6,
+        "correcta": "-li'l",
+        "distractors": [
+          "-li la",
+          "-li'ls"
+        ]
+      }
+    ],
+    "retroalimentacio": "Els pronoms febles van davant del verb o darrere, units amb un guionet o un apòstrof: «la compre», «vull comprar-la», «l'he comprada», «compra'l». Davant d'un verb que comença per vocal o h, en general s'apostrofen (m', t', s', l', n'); darrere d'un verb acabat en vocal, s'usen les formes reduïdes ('m, 't, 's, 'l, 'ns, 'ls, 'n), però «us» s'escriu amb guionet: «perdre-us». El pronom concorda en gènere i nombre amb el que substituïx."
+  }
+]

@@ -1,0 +1,167 @@
+[
+  {
+    "id": "25afd553",
+    "passa": false,
+    "condicio": 2,
+    "altres": [],
+    "motiu": "Hueco 2: el distractor «la» también es válido. «La professora volia la fitxa i nosaltres la vam entregar» es correcto, porque el CI está implícito y omitirlo es gramatical. Hueco 3: el distractor «el» también es defendible, porque «ningú no el va entendre» (a l'àrbitre) es coherente. El resto del texto y la retroalimentación no tienen faltas.",
+    "buits": [
+      {"buit": 1, "correcte": true, "motiu": ""},
+      {"buit": 2, "correcte": false, "motiu": "«nosaltres la vam entregar» es correcto según la AVL: el CI (la professora) solo se deduce y no es obligatorio pronominalizarlo, así que el distractor «la» también es válido."},
+      {"buit": 3, "correcte": false, "motiu": "Además de «ho» (el hecho de anular), el distractor «el» con referente l'àrbitre («ningú no el va entendre perquè havia sigut neta») es gramatical y coherente: hay dos respuestas válidas."},
+      {"buit": 4, "correcte": true, "motiu": ""},
+      {"buit": 5, "correcte": true, "motiu": ""},
+      {"buit": 6, "correcte": true, "motiu": ""}
+    ]
+  },
+  {
+    "id": "285747c9",
+    "passa": false,
+    "condicio": 2,
+    "altres": [],
+    "motiu": "Hueco 2: el distractor «les» también es válido. «Sara les va dictar pas a pas» es correcto, porque el CI (la monitora) solo se deduce y omitirlo es gramatical. Los demás huecos y el texto son correctos.",
+    "buits": [
+      {"buit": 1, "correcte": true, "motiu": ""},
+      {"buit": 2, "correcte": false, "motiu": "«Sara les va dictar pas a pas» también es correcto: el CI no aparece en la cláusula y su omisión es gramatical. El distractor «les» es una segunda respuesta válida."},
+      {"buit": 3, "correcte": true, "motiu": ""},
+      {"buit": 4, "correcte": true, "motiu": ""},
+      {"buit": 5, "correcte": true, "motiu": ""},
+      {"buit": 6, "correcte": true, "motiu": ""}
+    ]
+  },
+  {
+    "id": "42e5be97",
+    "passa": false,
+    "condicio": 3,
+    "altres": [],
+    "motiu": "Hueco 5: la respuesta marcada, «demà li la presentarem a la direcció del centre», duplica el CI cuando este ya va detrás del verbo. Según la GNV (AVL, §23.2.2.2, consultada en la copia de upv.es), ese «li» pleonástico es propio de la lengua hablada y «s'evita en els registres formals». La forma que pide la AVL es «la presentarem a la direcció del centre», y no está entre las opciones. El resto es correcto.",
+    "buits": [
+      {"buit": 1, "correcte": true, "motiu": ""},
+      {"buit": 2, "correcte": true, "motiu": ""},
+      {"buit": 3, "correcte": true, "motiu": ""},
+      {"buit": 4, "correcte": true, "motiu": ""},
+      {"buit": 5, "correcte": false, "motiu": "Duplicación pleonástica del CI («li ... a la direcció del centre»), que la GNV §23.2.2.2 manda evitar en registro formal. La combinación normativa es «la» sola, que no se ofrece."},
+      {"buit": 6, "correcte": true, "motiu": ""}
+    ]
+  },
+  {
+    "id": "4c73955c",
+    "passa": false,
+    "condicio": 2,
+    "altres": [],
+    "motiu": "Hueco 5: el distractor «-lo» también es válido. «No sabíem si el disseny final agradaria al públic i vam voler comprovar-lo abans de la distribució» es correcto y coherente (lo = el disseny final), igual que «comprovar-ho». Hay dos respuestas válidas. El resto de huecos y el texto son correctos.",
+    "buits": [
+      {"buit": 1, "correcte": true, "motiu": ""},
+      {"buit": 2, "correcte": true, "motiu": ""},
+      {"buit": 3, "correcte": true, "motiu": ""},
+      {"buit": 4, "correcte": true, "motiu": ""},
+      {"buit": 5, "correcte": false, "motiu": "«comprovar-lo» (el disseny final) también es gramatical y tiene sentido en el contexto. El referente puede ser la proposición o el sintagma nominal, así que el hueco no tiene una única respuesta."},
+      {"buit": 6, "correcte": true, "motiu": ""}
+    ]
+  },
+  {
+    "id": "977105a4",
+    "passa": false,
+    "condicio": 2,
+    "altres": [],
+    "motiu": "Hueco 3: el distractor «el» también es válido. «El delegat necessitava el resum i Mireia el va enviar per correu» es correcto, porque el CI implícito puede omitirse. Los demás huecos y el texto son correctos.",
+    "buits": [
+      {"buit": 1, "correcte": true, "motiu": ""},
+      {"buit": 2, "correcte": true, "motiu": ""},
+      {"buit": 3, "correcte": false, "motiu": "«Mireia el va enviar per correu» es correcto: el destinatario se deduce y no hace falta pronominalizarlo. El distractor «el» es una segunda respuesta válida."},
+      {"buit": 4, "correcte": true, "motiu": ""},
+      {"buit": 5, "correcte": true, "motiu": ""},
+      {"buit": 6, "correcte": true, "motiu": ""}
+    ]
+  },
+  {
+    "id": "ac3f5276",
+    "passa": true,
+    "condicio": null,
+    "altres": [],
+    "motiu": "Cumple las cinco condiciones. Texto sin faltas y con la retroalimentación correcta. Cada hueco tiene una única respuesta válida y el referente está en el texto. Nivel y criterio 5.3 adecuados para 1.º de ESO.",
+    "buits": [
+      {"buit": 1, "correcte": true, "motiu": ""},
+      {"buit": 2, "correcte": true, "motiu": ""},
+      {"buit": 3, "correcte": true, "motiu": ""},
+      {"buit": 4, "correcte": true, "motiu": ""},
+      {"buit": 5, "correcte": true, "motiu": ""},
+      {"buit": 6, "correcte": true, "motiu": ""}
+    ]
+  },
+  {
+    "id": "b2de52ea",
+    "passa": true,
+    "condicio": null,
+    "altres": [],
+    "motiu": "Cumple las cinco condiciones. Sin faltas, una sola respuesta válida por hueco y referentes claros. Criterio 12.1 de BAT-2 adecuado.",
+    "buits": [
+      {"buit": 1, "correcte": true, "motiu": ""},
+      {"buit": 2, "correcte": true, "motiu": ""},
+      {"buit": 3, "correcte": true, "motiu": ""},
+      {"buit": 4, "correcte": true, "motiu": ""},
+      {"buit": 5, "correcte": true, "motiu": ""},
+      {"buit": 6, "correcte": true, "motiu": ""}
+    ]
+  },
+  {
+    "id": "bf596be5",
+    "passa": true,
+    "condicio": null,
+    "altres": [],
+    "motiu": "Cumple las cinco condiciones. Sin faltas, formas y combinaciones correctas («li la», «n'havia portat», «passar-hi»), distractores incorrectos y nivel adecuado a 3.º de ESO (criterio 5.3 de ESO-3-4).",
+    "buits": [
+      {"buit": 1, "correcte": true, "motiu": ""},
+      {"buit": 2, "correcte": true, "motiu": ""},
+      {"buit": 3, "correcte": true, "motiu": ""},
+      {"buit": 4, "correcte": true, "motiu": ""},
+      {"buit": 5, "correcte": true, "motiu": ""},
+      {"buit": 6, "correcte": true, "motiu": ""}
+    ]
+  },
+  {
+    "id": "ca4c9174",
+    "passa": false,
+    "condicio": 1,
+    "altres": [],
+    "motiu": "Falta sintáctica en el texto: «A l'actor protagonista, el públic va fer moltes preguntes» disloca el CI a la izquierda sin el pronombre de represa obligatorio. Debería ser «el públic li va fer moltes preguntes». Fuente: GNV (AVL), que dice que los complementos dislocados aparecen duplicados por un pronombre débil («Al teu germà, no li digues...») y que la oración contiene un pronombre de represa (copia en upv.es). Los seis huecos son correctos.",
+    "buits": [
+      {"buit": 1, "correcte": true, "motiu": ""},
+      {"buit": 2, "correcte": true, "motiu": ""},
+      {"buit": 3, "correcte": true, "motiu": ""},
+      {"buit": 4, "correcte": true, "motiu": ""},
+      {"buit": 5, "correcte": true, "motiu": ""},
+      {"buit": 6, "correcte": true, "motiu": ""}
+    ]
+  },
+  {
+    "id": "d280eccb",
+    "passa": true,
+    "condicio": null,
+    "altres": [],
+    "motiu": "Cumple las cinco condiciones. Sin faltas, una sola respuesta válida por hueco («ho» para el hecho y «en» para «eixir del teatre») y nivel adecuado a 1.º de ESO.",
+    "buits": [
+      {"buit": 1, "correcte": true, "motiu": ""},
+      {"buit": 2, "correcte": true, "motiu": ""},
+      {"buit": 3, "correcte": true, "motiu": ""},
+      {"buit": 4, "correcte": true, "motiu": ""},
+      {"buit": 5, "correcte": true, "motiu": ""},
+      {"buit": 6, "correcte": true, "motiu": ""}
+    ]
+  },
+  {
+    "id": "ea6d89c9",
+    "passa": true,
+    "condicio": null,
+    "altres": [],
+    "motiu": "Cumple las cinco condiciones. Sin faltas («resolguérem», «anàrem», «vaja» son formas valencianas correctas), «entrega-li'l» bien formado, distractores incorrectos y referentes claros.",
+    "buits": [
+      {"buit": 1, "correcte": true, "motiu": ""},
+      {"buit": 2, "correcte": true, "motiu": ""},
+      {"buit": 3, "correcte": true, "motiu": ""},
+      {"buit": 4, "correcte": true, "motiu": ""},
+      {"buit": 5, "correcte": true, "motiu": ""},
+      {"buit": 6, "correcte": true, "motiu": ""}
+    ]
+  }
+]
