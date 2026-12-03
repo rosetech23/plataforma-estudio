@@ -133,3 +133,59 @@ condicions, i cada buit ha de complir les seues.
 - `eixides/cegues.json` i `eixides/clau.json`: el lot anònim i la clau.
 - `veredictes/veredictes.json`, `REVISIO.md` i `RESULTAT.md`.
 - Les ordres: `node eval/gramatica/run.mjs` (generar) i `node eval/gramatica/run.mjs --puntua`.
+
+---
+
+## Annex del 3-12-2026, 23:21 — passada 2 (porta nova)
+
+Escrit **abans de generar cap eixida de la passada 2** (el commit d'este annex és anterior al de
+`passada-2/`). Les cinc condicions, el jutge nou amb context net, la revisió de les faltes i el llindar
+(**precisió ≥ 90 % i almenys 12 lliurats de 18**) **no canvien**.
+
+### Per què
+
+1. a7 va trobar que «historia» passava com a correcta: el diccionari l'accepta perquè és una forma
+   d'historiar. En 27 dels 72 buits d'accentuació de la passada 1, les dos formes eren paraules.
+2. Rosa, 3-12 a les 21:31: els accents dubtosos no poden esperar l'aprovació de la professora, perquè
+   la plataforma ha de funcionar sense que ningú aprove cada exercici.
+3. Passada 1 (dalt i `RESULTAT.md`): Flash 13/15 (86,7 %), **no apte**. Les dos faltes de Flash són de
+   pronom segons el context.
+
+### Què canvia en la porta (`src/`, mateix codi per a l'aplicació i per a la prova)
+
+1. **Accentuació, regla 2.** Una variant que el diccionari accepta i que no és una doble accentuació
+   (els homògrafs: història/historia, més/mes, què/que) **ara sí és distractor**: és el que més
+   interessa ensenyar (Rosa, 21:25). El buit passa per la segona comprovació. Les dobles accentuacions
+   (café/cafè) continuen fora.
+2. **Diacrítics suprimits** (reforma de 2016; el DNV escriu «dona» sense accent): si la correcta n'és
+   un (dóna, sóc, fóra…), l'exercici no ix; com a opció, no s'oferixen mai.
+3. **Segona comprovació** (nova). Una crida nova, a temperatura 0, que **no veu la resposta del
+   generador**, tria la forma de cada buit de pronoms i de cada buit d'accentuació amb homògrafs (les
+   opcions, en ordre alfabètic, o «dubte»). També diu si la frase, amb la seua forma, és correcta. Si no
+   coincidix, si dubta o si marca la frase, l'exercici no ix.
+   - Model: gemini-3.1-pro-preview, distint del generador.
+   - Banc previ: `segona/`, amb l'oracle `casos.json` escrit abans. Flash i Pro van fer 32/32.
+4. **Retroalimentació**: un text fix i revisat per tipus (`regles-gramatica.ts`), no el de la IA. El
+   jutge el veu i el jutja com la resta (condició 1).
+5. En l'aplicació, si en falten, es demanen més (una ronda més). **En la prova no**: una crida per cas,
+   com en la passada 1, perquè el rendiment siga comparable.
+
+### La prova
+
+- **Només gemini-3.8-flash**, que és el model de la demo (decisió de 83).
+- **Conjunt A, reverificades**: les mateixes eixides crues de Flash de la passada 1, per la porta nova,
+  sense generar res.
+  - Té biaix: la porta es va decidir després de vore els veredictes d'estes eixides.
+- **Conjunt B, noves**: una generació nova de Flash amb la cadena nova (el prompt d'accentuació admet
+  homògrafs). Són 6 crides de 3 exercicis de 6 buits, igual que en la passada 1.
+- Els dos conjunts van en **un sol lot anònim**, i la clau diu de quin conjunt és cada exercici. El
+  jutge veu el mateix que en la passada 1: el text amb els buits numerats, les opcions, la correcta
+  marcada i la retroalimentació.
+- Es puntua cada conjunt per separat amb el llindar de dalt.
+  - **Mana B**, perquè no té biaix. A es dona per a comparar.
+  - Si B no arriba, la demo ix amb el percentatge real i es diu (pla B de 83).
+- **Mètrica de l'accentuació** (per a a7):
+  - dels buits d'accentuació que passen el filtre, quants tenen la resposta correcta segons el jutge,
+    i, d'ells, quants tenien homògrafs;
+  - quants buits i quants exercicis ha descartat la segona comprovació.
+- **Gasto**: el límit total de 1,60 $ continua.
