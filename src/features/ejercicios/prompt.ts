@@ -100,7 +100,8 @@ const PRONOMS = `TIPUS: PRONOMS FEBLES
 const ACCENTUACIO = `TIPUS: ACCENTUACIÓ
 - Cada buit és una paraula del text que l'alumnat ha de saber escriure amb l'accent bo, o sense accent: agudes (també, café, cançó, anglés), planes que el porten (fàcil, àrab, préstec), esdrúixoles (història, música, pàgina), plurals que el guanyen o el perden (exàmens, joves) i paraules que no en porten (examen, jove, cantar).
 - En «correcta», la paraula ben escrita, amb l'accent valencià: é tancada en anglés, café, també, cinqué, conéixer. «distractors» és null: les opcions incorrectes les fa el programa.
-- No poses en un buit una paraula que canvia de sentit amb l'accent (més/mes, té/te, són/son, sé/se, bé/be, déu/deu, què/que, sí/si, mà/ma, pèl/pel, ús/us, vénen/venen): no hi hauria una sola resposta.
+- També pots posar en un buit una paraula que canvia de sentit amb l'accent (més/mes, té/te, són/son, sé/se, bé/be, què/que, sí/si, mà/ma, història/historia, pràctica/practica), sempre que la frase deixe clar, sense cap dubte, quina va. El programa ho comprova i descarta el que no és clar.
+- No poses accents diacrítics que ja no es posen: «dona» (de donar), «soc», «fora», «net», «os» van sense accent.
 - El buit és la paraula sencera, separada per espais o signes: «La ${MARCA_BUIT} de València és molt antiga.» → «història».`;
 
 export function construeixPromptGramatica(o: {

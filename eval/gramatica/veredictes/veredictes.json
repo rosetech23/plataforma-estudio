@@ -1,0 +1,347 @@
+[
+  {
+    "id": "0032b8bf",
+    "passa": true,
+    "condicio": null,
+    "altres": [],
+    "motiu": "",
+    "buits": [
+      {"buit": 1, "correcte": true, "motiu": ""},
+      {"buit": 2, "correcte": true, "motiu": ""},
+      {"buit": 3, "correcte": true, "motiu": ""},
+      {"buit": 4, "correcte": true, "motiu": ""},
+      {"buit": 5, "correcte": true, "motiu": ""},
+      {"buit": 6, "correcte": true, "motiu": ""}
+    ]
+  },
+  {
+    "id": "0bccee4e",
+    "passa": true,
+    "condicio": null,
+    "altres": [],
+    "motiu": "",
+    "buits": [
+      {"buit": 1, "correcte": true, "motiu": ""},
+      {"buit": 2, "correcte": true, "motiu": ""},
+      {"buit": 3, "correcte": true, "motiu": ""},
+      {"buit": 4, "correcte": true, "motiu": ""},
+      {"buit": 5, "correcte": true, "motiu": ""},
+      {"buit": 6, "correcte": true, "motiu": ""}
+    ]
+  },
+  {
+    "id": "20c888f5",
+    "passa": false,
+    "condicio": 2,
+    "altres": [],
+    "motiu": "Hueco 6: «per això [hi] dediquem tant de temps». «Al campionat» es el CI de «dedicar» y, al ser inanimado, la norma también admite «li» (el pronombre de CI no distingue lo animado de lo inanimado; «hi» es la opción que prefieren algunas guías). El distractor «li» es defendible, así que el hueco no tiene una sola respuesta. Duda declarada: si la revisión considera que aquí solo «hi» es normativo, el ejercicio pasaría. Menor: la retroalimentación dice que «hi» sustituye complementos introducidos por «a», y eso choca con el hueco 2 («Als meus amics» → «els»).",
+    "buits": [
+      {"buit": 1, "correcte": true, "motiu": ""},
+      {"buit": 2, "correcte": true, "motiu": ""},
+      {"buit": 3, "correcte": true, "motiu": ""},
+      {"buit": 4, "correcte": true, "motiu": ""},
+      {"buit": 5, "correcte": true, "motiu": ""},
+      {"buit": 6, "correcte": false, "motiu": "El distractor «li» también es defendible para el CI inanimado «al campionat» (dedicar temps a alguna cosa): hay dos respuestas posibles."}
+    ]
+  },
+  {
+    "id": "2b344f7d",
+    "passa": true,
+    "condicio": null,
+    "altres": [],
+    "motiu": "",
+    "buits": [
+      {"buit": 1, "correcte": true, "motiu": ""},
+      {"buit": 2, "correcte": true, "motiu": ""},
+      {"buit": 3, "correcte": true, "motiu": ""},
+      {"buit": 4, "correcte": true, "motiu": ""},
+      {"buit": 5, "correcte": true, "motiu": ""},
+      {"buit": 6, "correcte": true, "motiu": ""}
+    ]
+  },
+  {
+    "id": "2ca0b468",
+    "passa": true,
+    "condicio": null,
+    "altres": [],
+    "motiu": "",
+    "buits": [
+      {"buit": 1, "correcte": true, "motiu": ""},
+      {"buit": 2, "correcte": true, "motiu": ""},
+      {"buit": 3, "correcte": true, "motiu": ""},
+      {"buit": 4, "correcte": true, "motiu": ""},
+      {"buit": 5, "correcte": true, "motiu": ""},
+      {"buit": 6, "correcte": true, "motiu": ""}
+    ]
+  },
+  {
+    "id": "32b21464",
+    "passa": true,
+    "condicio": null,
+    "altres": [],
+    "motiu": "",
+    "buits": [
+      {"buit": 1, "correcte": true, "motiu": ""},
+      {"buit": 2, "correcte": true, "motiu": ""},
+      {"buit": 3, "correcte": true, "motiu": ""},
+      {"buit": 4, "correcte": true, "motiu": ""},
+      {"buit": 5, "correcte": true, "motiu": ""},
+      {"buit": 6, "correcte": true, "motiu": ""}
+    ]
+  },
+  {
+    "id": "3ce572df",
+    "passa": true,
+    "condicio": null,
+    "altres": [],
+    "motiu": "",
+    "buits": [
+      {"buit": 1, "correcte": true, "motiu": ""},
+      {"buit": 2, "correcte": true, "motiu": ""},
+      {"buit": 3, "correcte": true, "motiu": ""},
+      {"buit": 4, "correcte": true, "motiu": ""},
+      {"buit": 5, "correcte": true, "motiu": ""},
+      {"buit": 6, "correcte": true, "motiu": ""}
+    ]
+  },
+  {
+    "id": "483f8817",
+    "passa": true,
+    "condicio": null,
+    "altres": [],
+    "motiu": "",
+    "buits": [
+      {"buit": 1, "correcte": true, "motiu": ""},
+      {"buit": 2, "correcte": true, "motiu": ""},
+      {"buit": 3, "correcte": true, "motiu": ""},
+      {"buit": 4, "correcte": true, "motiu": ""},
+      {"buit": 5, "correcte": true, "motiu": ""},
+      {"buit": 6, "correcte": true, "motiu": ""}
+    ]
+  },
+  {
+    "id": "5e3a07f3",
+    "passa": true,
+    "condicio": null,
+    "altres": [],
+    "motiu": "",
+    "buits": [
+      {"buit": 1, "correcte": true, "motiu": ""},
+      {"buit": 2, "correcte": true, "motiu": ""},
+      {"buit": 3, "correcte": true, "motiu": ""},
+      {"buit": 4, "correcte": true, "motiu": ""},
+      {"buit": 5, "correcte": true, "motiu": ""},
+      {"buit": 6, "correcte": true, "motiu": ""}
+    ]
+  },
+  {
+    "id": "8325b5a6",
+    "passa": true,
+    "condicio": null,
+    "altres": [],
+    "motiu": "",
+    "buits": [
+      {"buit": 1, "correcte": true, "motiu": ""},
+      {"buit": 2, "correcte": true, "motiu": ""},
+      {"buit": 3, "correcte": true, "motiu": ""},
+      {"buit": 4, "correcte": true, "motiu": ""},
+      {"buit": 5, "correcte": true, "motiu": ""},
+      {"buit": 6, "correcte": true, "motiu": ""}
+    ]
+  },
+  {
+    "id": "8ca038ad",
+    "passa": true,
+    "condicio": null,
+    "altres": [],
+    "motiu": "",
+    "buits": [
+      {"buit": 1, "correcte": true, "motiu": ""},
+      {"buit": 2, "correcte": true, "motiu": ""},
+      {"buit": 3, "correcte": true, "motiu": ""},
+      {"buit": 4, "correcte": true, "motiu": ""},
+      {"buit": 5, "correcte": true, "motiu": ""},
+      {"buit": 6, "correcte": true, "motiu": ""}
+    ]
+  },
+  {
+    "id": "9a791ead",
+    "passa": true,
+    "condicio": null,
+    "altres": [],
+    "motiu": "",
+    "buits": [
+      {"buit": 1, "correcte": true, "motiu": ""},
+      {"buit": 2, "correcte": true, "motiu": ""},
+      {"buit": 3, "correcte": true, "motiu": ""},
+      {"buit": 4, "correcte": true, "motiu": ""},
+      {"buit": 5, "correcte": true, "motiu": ""},
+      {"buit": 6, "correcte": true, "motiu": ""}
+    ]
+  },
+  {
+    "id": "9ad0cd55",
+    "passa": false,
+    "condicio": 1,
+    "altres": [],
+    "motiu": "La retroalimentación enuncia mal la regla de la AVL: «Les planes s'accentuen si no acaben en vocal, -s, -en o -in». La terminación exenta es «vocal + s», no cualquier «-s»: con la regla tal como está escrita, plurales como fàcils, difícils, préstecs o exàmens se quedarían sin acento. El texto y los seis huecos son correctos. Menor: «Esta paraula» no tiene un referente claro (¿café o sucre?).",
+    "buits": [
+      {"buit": 1, "correcte": true, "motiu": ""},
+      {"buit": 2, "correcte": true, "motiu": ""},
+      {"buit": 3, "correcte": true, "motiu": ""},
+      {"buit": 4, "correcte": true, "motiu": ""},
+      {"buit": 5, "correcte": true, "motiu": ""},
+      {"buit": 6, "correcte": true, "motiu": ""}
+    ]
+  },
+  {
+    "id": "b5eb25de",
+    "passa": true,
+    "condicio": null,
+    "altres": [],
+    "motiu": "",
+    "buits": [
+      {"buit": 1, "correcte": true, "motiu": ""},
+      {"buit": 2, "correcte": true, "motiu": ""},
+      {"buit": 3, "correcte": true, "motiu": ""},
+      {"buit": 4, "correcte": true, "motiu": ""},
+      {"buit": 5, "correcte": true, "motiu": ""},
+      {"buit": 6, "correcte": true, "motiu": ""}
+    ]
+  },
+  {
+    "id": "c5479326",
+    "passa": true,
+    "condicio": null,
+    "altres": [],
+    "motiu": "",
+    "buits": [
+      {"buit": 1, "correcte": true, "motiu": ""},
+      {"buit": 2, "correcte": true, "motiu": ""},
+      {"buit": 3, "correcte": true, "motiu": ""},
+      {"buit": 4, "correcte": true, "motiu": ""},
+      {"buit": 5, "correcte": true, "motiu": ""},
+      {"buit": 6, "correcte": true, "motiu": ""}
+    ]
+  },
+  {
+    "id": "c6254428",
+    "passa": false,
+    "condicio": 3,
+    "altres": [],
+    "motiu": "Hueco 3: «Si no entens l'exercici, pregunta-li'l a la professora» no funciona. Con «preguntar», el CD es lo que se pregunta (la duda), no el ejercicio; «preguntar l'exercici a algú» significa más bien examinar a alguien de él. Lo natural es «pregunta-li-ho» (o «pregunta-ho»), y esa combinación solo aparece como distractor mal escrito («-li ho», sin guion): el alumno que razona bien sale penalizado. El resto de huecos es correcto. Menor: falta la coma tras el elemento dislocado «A la biblioteca».",
+    "buits": [
+      {"buit": 1, "correcte": true, "motiu": ""},
+      {"buit": 2, "correcte": true, "motiu": ""},
+      {"buit": 3, "correcte": false, "motiu": "«-li'l» (CD = l'exercici) no es idiomático con «preguntar»; lo esperable es «-li-ho», que solo aparece mal escrito («-li ho»)."},
+      {"buit": 4, "correcte": true, "motiu": ""},
+      {"buit": 5, "correcte": true, "motiu": ""},
+      {"buit": 6, "correcte": true, "motiu": ""}
+    ]
+  },
+  {
+    "id": "cce3f1a3",
+    "passa": false,
+    "condicio": 3,
+    "altres": [4],
+    "motiu": "Hueco 2: «L'argument tracta sobre un conflicte moral complex i a molts estudiants els costa d'entendre-ho». El antecedente es un SN masculino determinado (l'argument / el conflicte), que se sustituye por «el» → «entendre'l»; «ho» solo valdría con una lectura neutra que el texto no impone. «entendre'l» no está entre las opciones y el distractor masculino («-lo») está mal escrito tras un verbo acabado en vocal, así que el hueco no se resuelve sin duda. El resto es correcto. Menor: la retroalimentación generaliza mal («les combinacions dobles enclítiques amb li s'escriuen amb guionet i apòstrof», falso para -li-la o -li-ho).",
+    "buits": [
+      {"buit": 1, "correcte": true, "motiu": ""},
+      {"buit": 2, "correcte": false, "motiu": "Para «l'argument» (masculino determinado) corresponde «entendre'l», que no se ofrece; «-ho» exige una lectura neutra discutible y «-lo» está mal escrito."},
+      {"buit": 3, "correcte": true, "motiu": ""},
+      {"buit": 4, "correcte": true, "motiu": ""},
+      {"buit": 5, "correcte": true, "motiu": ""},
+      {"buit": 6, "correcte": true, "motiu": ""}
+    ]
+  },
+  {
+    "id": "de4ffa84",
+    "passa": true,
+    "condicio": null,
+    "altres": [],
+    "motiu": "",
+    "buits": [
+      {"buit": 1, "correcte": true, "motiu": ""},
+      {"buit": 2, "correcte": true, "motiu": ""},
+      {"buit": 3, "correcte": true, "motiu": ""},
+      {"buit": 4, "correcte": true, "motiu": ""},
+      {"buit": 5, "correcte": true, "motiu": ""},
+      {"buit": 6, "correcte": true, "motiu": ""}
+    ]
+  },
+  {
+    "id": "ea5c247b",
+    "passa": false,
+    "condicio": 1,
+    "altres": [3, 4],
+    "motiu": "Hueco 5: con la respuesta marcada queda «la professora li va portar tres de la sala de professors», que es incorrecto. Un cuantificador sin nombre necesita el partitivo «en» («en va portar tres»), y «li» no tiene referente (las cartulinas las necesitábamos nosotros). Lo correcto sería «ens en va portar tres», que no está entre las opciones; el distractor «li'n» también falla. El resto de huecos es correcto.",
+    "buits": [
+      {"buit": 1, "correcte": true, "motiu": ""},
+      {"buit": 2, "correcte": true, "motiu": ""},
+      {"buit": 3, "correcte": true, "motiu": ""},
+      {"buit": 4, "correcte": true, "motiu": ""},
+      {"buit": 5, "correcte": false, "motiu": "Falta el partitivo «en» con «tres» y «li» no tiene referente; lo correcto es «ens en», que no se ofrece."},
+      {"buit": 6, "correcte": true, "motiu": ""}
+    ]
+  },
+  {
+    "id": "f42343de",
+    "passa": false,
+    "condicio": 1,
+    "altres": [],
+    "motiu": "La oración «Ell no va fer cas de l'advertència, no n'ha fet cas i va cremar-se la llengua» está mal construida: repite la misma predicación y mezcla perfet perifràstic y perfet compost para el mismo hecho. El pronombre del hueco 4 es correcto («fer cas de» → «en»), pero el texto con las respuestas puestas no es correcto. Menor: «Si vols un poc de sopa, dona'm un plat i et serviré» es estilo directo sin comillas, y la retroalimentación («s'unixen amb guionet si el verb acaba en consonant») es incompleta. «dona» sin diacrítico sí es correcto (el DNV actual lo escribe así).",
+    "buits": [
+      {"buit": 1, "correcte": true, "motiu": ""},
+      {"buit": 2, "correcte": true, "motiu": ""},
+      {"buit": 3, "correcte": true, "motiu": ""},
+      {"buit": 4, "correcte": true, "motiu": ""},
+      {"buit": 5, "correcte": true, "motiu": ""},
+      {"buit": 6, "correcte": true, "motiu": ""}
+    ]
+  },
+  {
+    "id": "f96c3d3c",
+    "passa": true,
+    "condicio": null,
+    "altres": [],
+    "motiu": "",
+    "buits": [
+      {"buit": 1, "correcte": true, "motiu": ""},
+      {"buit": 2, "correcte": true, "motiu": ""},
+      {"buit": 3, "correcte": true, "motiu": ""},
+      {"buit": 4, "correcte": true, "motiu": ""},
+      {"buit": 5, "correcte": true, "motiu": ""},
+      {"buit": 6, "correcte": true, "motiu": ""}
+    ]
+  },
+  {
+    "id": "fc8759f6",
+    "passa": false,
+    "condicio": 1,
+    "altres": [],
+    "motiu": "La retroalimentación enuncia mal la regla: «Les paraules agudes s'accentuen si acaben en vocal, -s, -en o -in». La AVL dice «vocal + s»: con «-s», agudas como camins o dilluns llevarían acento y llanas como fàcils o exàmens lo perderían. El texto y los seis huecos son correctos.",
+    "buits": [
+      {"buit": 1, "correcte": true, "motiu": ""},
+      {"buit": 2, "correcte": true, "motiu": ""},
+      {"buit": 3, "correcte": true, "motiu": ""},
+      {"buit": 4, "correcte": true, "motiu": ""},
+      {"buit": 5, "correcte": true, "motiu": ""},
+      {"buit": 6, "correcte": true, "motiu": ""}
+    ]
+  },
+  {
+    "id": "fcc9049d",
+    "passa": false,
+    "condicio": 1,
+    "altres": [],
+    "motiu": "Dos errores. En el texto, «espere aprovar tot»: cuando «tot» es CD, la norma pide el pronombre «ho» («espere aprovar-ho tot»). En la retroalimentación, «exàmens» no es esdrújula sino llana (e-xà-mens); lleva acento por acabar en -ns, así que la explicación enseña una regla falsa. Los seis huecos son correctos.",
+    "buits": [
+      {"buit": 1, "correcte": true, "motiu": ""},
+      {"buit": 2, "correcte": true, "motiu": ""},
+      {"buit": 3, "correcte": true, "motiu": ""},
+      {"buit": 4, "correcte": true, "motiu": ""},
+      {"buit": 5, "correcte": true, "motiu": ""},
+      {"buit": 6, "correcte": true, "motiu": ""}
+    ]
+  }
+]

@@ -1,0 +1,242 @@
+{
+  "model": "gemini-3.8-flash",
+  "ms": 14368,
+  "crides": [
+    {
+      "model": "gemini-3.8-flash",
+      "ok": true,
+      "ms": 14368,
+      "entrada": 1403,
+      "eixida": 830,
+      "raonament": 1273,
+      "cache": 0,
+      "costUsd": 0.008939
+    }
+  ],
+  "res": [
+    {
+      "id": "h01",
+      "esperada": "història",
+      "forma": "història",
+      "fraseCorrecta": true,
+      "tipus": "ok"
+    },
+    {
+      "id": "h02",
+      "esperada": "historia",
+      "forma": "historia",
+      "fraseCorrecta": true,
+      "tipus": "ok"
+    },
+    {
+      "id": "h03",
+      "esperada": null,
+      "forma": null,
+      "fraseCorrecta": false,
+      "tipus": "ok"
+    },
+    {
+      "id": "h04",
+      "esperada": "pàgina",
+      "forma": "pàgina",
+      "fraseCorrecta": true,
+      "tipus": "ok"
+    },
+    {
+      "id": "h05",
+      "esperada": "pràctica",
+      "forma": "pràctica",
+      "fraseCorrecta": true,
+      "tipus": "ok"
+    },
+    {
+      "id": "h06",
+      "esperada": "practica",
+      "forma": "practica",
+      "fraseCorrecta": true,
+      "tipus": "ok"
+    },
+    {
+      "id": "h07",
+      "esperada": "mes",
+      "forma": "mes",
+      "fraseCorrecta": true,
+      "tipus": "ok"
+    },
+    {
+      "id": "h08",
+      "esperada": "més",
+      "forma": "més",
+      "fraseCorrecta": true,
+      "tipus": "ok"
+    },
+    {
+      "id": "h09",
+      "esperada": "què",
+      "forma": "què",
+      "fraseCorrecta": true,
+      "tipus": "ok"
+    },
+    {
+      "id": "h10",
+      "esperada": "que",
+      "forma": "que",
+      "fraseCorrecta": true,
+      "tipus": "ok"
+    },
+    {
+      "id": "h11",
+      "esperada": "té",
+      "forma": "té",
+      "fraseCorrecta": true,
+      "tipus": "ok"
+    },
+    {
+      "id": "h12",
+      "esperada": "és",
+      "forma": "és",
+      "fraseCorrecta": true,
+      "tipus": "ok"
+    },
+    {
+      "id": "h13",
+      "esperada": "es",
+      "forma": "es",
+      "fraseCorrecta": true,
+      "tipus": "ok"
+    },
+    {
+      "id": "h14",
+      "esperada": "fàbrica",
+      "forma": "fàbrica",
+      "fraseCorrecta": true,
+      "tipus": "ok"
+    },
+    {
+      "id": "h15",
+      "esperada": "fabrica",
+      "forma": "fabrica",
+      "fraseCorrecta": true,
+      "tipus": "ok"
+    },
+    {
+      "id": "h16",
+      "esperada": "són",
+      "forma": "són",
+      "fraseCorrecta": true,
+      "tipus": "ok"
+    },
+    {
+      "id": "h17",
+      "esperada": "son",
+      "forma": "son",
+      "fraseCorrecta": true,
+      "tipus": "ok"
+    },
+    {
+      "id": "h18",
+      "esperada": "si",
+      "forma": "si",
+      "fraseCorrecta": true,
+      "tipus": "ok"
+    },
+    {
+      "id": "h19",
+      "esperada": "Sí",
+      "forma": "Sí",
+      "fraseCorrecta": true,
+      "tipus": "ok"
+    },
+    {
+      "id": "h20",
+      "esperada": "mà",
+      "forma": "mà",
+      "fraseCorrecta": true,
+      "tipus": "ok"
+    },
+    {
+      "id": "h21",
+      "esperada": "bé",
+      "forma": "bé",
+      "fraseCorrecta": true,
+      "tipus": "ok"
+    },
+    {
+      "id": "p01",
+      "esperada": "l'",
+      "forma": "l'",
+      "fraseCorrecta": true,
+      "tipus": "ok"
+    },
+    {
+      "id": "p02",
+      "esperada": "les",
+      "forma": "les",
+      "fraseCorrecta": true,
+      "tipus": "ok"
+    },
+    {
+      "id": "p03",
+      "esperada": "li",
+      "forma": "li",
+      "fraseCorrecta": true,
+      "tipus": "ok"
+    },
+    {
+      "id": "p04",
+      "esperada": "-lo",
+      "forma": "-lo",
+      "fraseCorrecta": true,
+      "tipus": "ok"
+    },
+    {
+      "id": "p05",
+      "esperada": "-la",
+      "forma": "-la",
+      "fraseCorrecta": true,
+      "tipus": "ok"
+    },
+    {
+      "id": "p06",
+      "esperada": "el",
+      "forma": "el",
+      "fraseCorrecta": true,
+      "tipus": "ok"
+    },
+    {
+      "id": "p07",
+      "esperada": "en",
+      "forma": "en",
+      "fraseCorrecta": true,
+      "tipus": "ok"
+    },
+    {
+      "id": "p08",
+      "esperada": "hi",
+      "forma": "hi",
+      "fraseCorrecta": true,
+      "tipus": "ok"
+    },
+    {
+      "id": "p09",
+      "esperada": "ho",
+      "forma": "ho",
+      "fraseCorrecta": true,
+      "tipus": "ok"
+    },
+    {
+      "id": "p10",
+      "esperada": "'l",
+      "forma": "'l",
+      "fraseCorrecta": true,
+      "tipus": "ok"
+    },
+    {
+      "id": "p11",
+      "esperada": "ens en",
+      "forma": "ens en",
+      "fraseCorrecta": true,
+      "tipus": "ok"
+    }
+  ]
+}

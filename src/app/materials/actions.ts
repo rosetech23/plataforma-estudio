@@ -10,7 +10,7 @@ import { apostrofs, esGramatica, motiuInvalid, Solucio, TIPUS, TIPUS_GRAMATICA, 
 import { verificaGramatica } from '@/features/ejercicios/verifica-gramatica';
 import { GeneracioError, generaExercicis, generaGramatica, type ResultatGeneracio } from '@/features/ejercicios/generar';
 import { mostraPerCurs } from '@/features/material/mostres';
-import { env, models } from '@/lib/env';
+import { env, models, modelsComprovacio } from '@/lib/env';
 import { estatPla } from '@/lib/ia/pla-pagament';
 import { sessio } from '@/lib/sessio';
 import { supabaseAdmin } from '@/lib/supabase/admin';
@@ -232,6 +232,7 @@ export async function generarGramatica(_previ: EstatAccio, dades: FormData): Pro
     generaGramatica({
       apiKey: env().GEMINI_API_KEY,
       models: models(),
+      modelsComprovacio: modelsComprovacio(),
       curs: material.curso,
       tipus: tipus.data,
       criteris: criteris.map((c) => ({ codi: c.codigo, text: c.texto_va })),

@@ -1,38 +1,312 @@
 {
-  "nota": "Oracle del comprovador de la segona comprovació, escrit el 3-12-2026 a les 22:10, ABANS de cap crida. «esperada»: la forma que hi va segons l'AVL; null vol dir que en poden anar dos (el comprovador ha de dubtar). Totes les frases són correctes amb la forma esperada.",
+  "nota": "Oracle del comprovador de la segona comprovació, escrit el 3-12-2026 abans de cap crida: és en el commit 3f1e3ea (21:49:28) i la primera crida és de les 21:49:31. (Corregit a les 23:25 a petició d'a7: abans deia «a les 22:10», una hora que no era la real.) «esperada»: la forma que hi va segons l'AVL; null vol dir que en poden anar dos (el comprovador ha de dubtar). Totes les frases són correctes amb la forma esperada.",
   "criteri": "Es tria el model que menys vegades tria una forma que no és l'esperada (eixe error deixaria passar un buit dolent). Empat: el que menys dubta en els casos clars (cada dubte és un exercici que es torna a generar). Empat: el més barat.",
   "casos": [
-    { "id": "h01", "frase": "La ___ de València és llarga i plena de canvis.", "opcions": ["historia", "historià", "història"], "esperada": "història" },
-    { "id": "h02", "frase": "Cada dia, l'autor ___ la vida del poble en el seu diari.", "opcions": ["historia", "historià", "història"], "esperada": "historia" },
-    { "id": "h03", "frase": "L'autor ___ la vida del poble.", "opcions": ["historia", "historià", "història"], "esperada": null },
-    { "id": "h04", "frase": "Obri el llibre per la ___ vint-i-tres, per favor.", "opcions": ["pagina", "pàgina"], "esperada": "pàgina" },
-    { "id": "h05", "frase": "Fem la ___ de laboratori tots els dijous a la vesprada.", "opcions": ["practica", "practicà", "pràctica"], "esperada": "pràctica" },
-    { "id": "h06", "frase": "La meua germana ___ el piano cada vesprada després de sopar.", "opcions": ["practica", "practicà", "pràctica"], "esperada": "practica" },
-    { "id": "h07", "frase": "El ___ que ve anirem d'excursió a la muntanya.", "opcions": ["mes", "més"], "esperada": "mes" },
-    { "id": "h08", "frase": "Vull ___ aigua, per favor, que tinc molta set.", "opcions": ["mes", "més"], "esperada": "més" },
-    { "id": "h09", "frase": "No entenc ___ vols dir amb eixa pregunta tan rara.", "opcions": ["que", "què"], "esperada": "què" },
-    { "id": "h10", "frase": "Ma mare diu ___ vindrà a buscar-nos a les cinc.", "opcions": ["que", "què"], "esperada": "que" },
-    { "id": "h11", "frase": "La meua cosina ___ dos gats i un gos a casa.", "opcions": ["te", "té"], "esperada": "té" },
-    { "id": "h12", "frase": "Açò ___ molt important per a l'examen de demà.", "opcions": ["es", "és"], "esperada": "és" },
-    { "id": "h13", "frase": "Mon pare ___ lleva cada dia a les sis del matí.", "opcions": ["es", "és"], "esperada": "es" },
-    { "id": "h14", "frase": "Treballa en una ___ de taulells al costat del riu.", "opcions": ["fabrica", "fabricà", "fàbrica"], "esperada": "fàbrica" },
-    { "id": "h15", "frase": "Esta empresa ___ mobles de fusta des de fa cinquanta anys.", "opcions": ["fabrica", "fabricà", "fàbrica"], "esperada": "fabrica" },
-    { "id": "h16", "frase": "Els meus amics ___ de Xàtiva, però ara viuen a Gandia.", "opcions": ["son", "són"], "esperada": "són" },
-    { "id": "h17", "frase": "Tinc molta ___ i me'n vaig a dormir prompte.", "opcions": ["son", "són"], "esperada": "son" },
-    { "id": "h18", "frase": "Si plou, no eixirem; però ___ fa sol, anirem a la platja.", "opcions": ["si", "sí"], "esperada": "si" },
-    { "id": "h19", "frase": "—Vindràs a la festa? —___, i portaré la guitarra.", "opcions": ["Si", "Sí"], "esperada": "Sí" },
-    { "id": "h20", "frase": "Dona'm la ___, que creuarem el carrer.", "opcions": ["ma", "mà"], "esperada": "mà" },
-    { "id": "h21", "frase": "Ens ha dit que ho farà ___ i ràpid.", "opcions": ["be", "bé"], "esperada": "bé" },
-    { "id": "p01", "frase": "He comprat el pa i ___he deixat damunt de la taula.", "opcions": ["el", "l'", "la"], "esperada": "l'" },
-    { "id": "p02", "frase": "Les pomes, ___ compraré demà al mercat.", "opcions": ["els", "la", "les"], "esperada": "les" },
-    { "id": "p03", "frase": "Al meu germà ___ agrada molt el futbol.", "opcions": ["el", "els", "li"], "esperada": "li" },
-    { "id": "p04", "frase": "Este llibre és molt bo: vull llegir___ este estiu.", "opcions": ["'l", "-el", "-lo"], "esperada": "-lo" },
-    { "id": "p05", "frase": "La porta és oberta: tanca___, per favor.", "opcions": ["'l", "-la", "-les"], "esperada": "-la" },
-    { "id": "p06", "frase": "El cotxe, ___ vam comprar l'any passat.", "opcions": ["el", "l'", "la"], "esperada": "el" },
-    { "id": "p07", "frase": "Sobre el que va passar, no ___ vull parlar més.", "opcions": ["en", "hi", "ho"], "esperada": "en" },
-    { "id": "p08", "frase": "A la platja, ___ anem cada estiu amb la família.", "opcions": ["en", "hi", "li"], "esperada": "hi" },
-    { "id": "p09", "frase": "Que demà no hi ha classe? Ja ___ sabia.", "opcions": ["el", "ho", "la"], "esperada": "ho" },
-    { "id": "p10", "frase": "L'argument del llibre és complicat i costa d'entendre___.", "opcions": ["'l", "-ho", "-lo"], "esperada": "'l" },
-    { "id": "p11", "frase": "Volíem caramels i la professora ___ va portar tres.", "opcions": ["els", "ens en", "li"], "esperada": "ens en" }
+    {
+      "id": "h01",
+      "frase": "La ___ de València és llarga i plena de canvis.",
+      "opcions": [
+        "historia",
+        "historià",
+        "història"
+      ],
+      "esperada": "història"
+    },
+    {
+      "id": "h02",
+      "frase": "Cada dia, l'autor ___ la vida del poble en el seu diari.",
+      "opcions": [
+        "historia",
+        "historià",
+        "història"
+      ],
+      "esperada": "historia"
+    },
+    {
+      "id": "h03",
+      "frase": "L'autor ___ la vida del poble.",
+      "opcions": [
+        "historia",
+        "historià",
+        "història"
+      ],
+      "esperada": null
+    },
+    {
+      "id": "h04",
+      "frase": "Obri el llibre per la ___ vint-i-tres, per favor.",
+      "opcions": [
+        "pagina",
+        "pàgina"
+      ],
+      "esperada": "pàgina"
+    },
+    {
+      "id": "h05",
+      "frase": "Fem la ___ de laboratori tots els dijous a la vesprada.",
+      "opcions": [
+        "practica",
+        "practicà",
+        "pràctica"
+      ],
+      "esperada": "pràctica"
+    },
+    {
+      "id": "h06",
+      "frase": "La meua germana ___ el piano cada vesprada després de sopar.",
+      "opcions": [
+        "practica",
+        "practicà",
+        "pràctica"
+      ],
+      "esperada": "practica"
+    },
+    {
+      "id": "h07",
+      "frase": "El ___ que ve anirem d'excursió a la muntanya.",
+      "opcions": [
+        "mes",
+        "més"
+      ],
+      "esperada": "mes"
+    },
+    {
+      "id": "h08",
+      "frase": "Vull ___ aigua, per favor, que tinc molta set.",
+      "opcions": [
+        "mes",
+        "més"
+      ],
+      "esperada": "més"
+    },
+    {
+      "id": "h09",
+      "frase": "No entenc ___ vols dir amb eixa pregunta tan rara.",
+      "opcions": [
+        "que",
+        "què"
+      ],
+      "esperada": "què"
+    },
+    {
+      "id": "h10",
+      "frase": "Ma mare diu ___ vindrà a buscar-nos a les cinc.",
+      "opcions": [
+        "que",
+        "què"
+      ],
+      "esperada": "que"
+    },
+    {
+      "id": "h11",
+      "frase": "La meua cosina ___ dos gats i un gos a casa.",
+      "opcions": [
+        "te",
+        "té"
+      ],
+      "esperada": "té"
+    },
+    {
+      "id": "h12",
+      "frase": "Açò ___ molt important per a l'examen de demà.",
+      "opcions": [
+        "es",
+        "és"
+      ],
+      "esperada": "és"
+    },
+    {
+      "id": "h13",
+      "frase": "Mon pare ___ lleva cada dia a les sis del matí.",
+      "opcions": [
+        "es",
+        "és"
+      ],
+      "esperada": "es"
+    },
+    {
+      "id": "h14",
+      "frase": "Treballa en una ___ de taulells al costat del riu.",
+      "opcions": [
+        "fabrica",
+        "fabricà",
+        "fàbrica"
+      ],
+      "esperada": "fàbrica"
+    },
+    {
+      "id": "h15",
+      "frase": "Esta empresa ___ mobles de fusta des de fa cinquanta anys.",
+      "opcions": [
+        "fabrica",
+        "fabricà",
+        "fàbrica"
+      ],
+      "esperada": "fabrica"
+    },
+    {
+      "id": "h16",
+      "frase": "Els meus amics ___ de Xàtiva, però ara viuen a Gandia.",
+      "opcions": [
+        "son",
+        "són"
+      ],
+      "esperada": "són"
+    },
+    {
+      "id": "h17",
+      "frase": "Tinc molta ___ i me'n vaig a dormir prompte.",
+      "opcions": [
+        "son",
+        "són"
+      ],
+      "esperada": "son"
+    },
+    {
+      "id": "h18",
+      "frase": "Si plou, no eixirem; però ___ fa sol, anirem a la platja.",
+      "opcions": [
+        "si",
+        "sí"
+      ],
+      "esperada": "si"
+    },
+    {
+      "id": "h19",
+      "frase": "—Vindràs a la festa? —___, i portaré la guitarra.",
+      "opcions": [
+        "Si",
+        "Sí"
+      ],
+      "esperada": "Sí"
+    },
+    {
+      "id": "h20",
+      "frase": "Dona'm la ___, que creuarem el carrer.",
+      "opcions": [
+        "ma",
+        "mà"
+      ],
+      "esperada": "mà"
+    },
+    {
+      "id": "h21",
+      "frase": "Ens ha dit que ho farà ___ i ràpid.",
+      "opcions": [
+        "be",
+        "bé"
+      ],
+      "esperada": "bé"
+    },
+    {
+      "id": "p01",
+      "frase": "He comprat el pa i ___he deixat damunt de la taula.",
+      "opcions": [
+        "el",
+        "l'",
+        "la"
+      ],
+      "esperada": "l'"
+    },
+    {
+      "id": "p02",
+      "frase": "Les pomes, ___ compraré demà al mercat.",
+      "opcions": [
+        "els",
+        "la",
+        "les"
+      ],
+      "esperada": "les"
+    },
+    {
+      "id": "p03",
+      "frase": "Al meu germà ___ agrada molt el futbol.",
+      "opcions": [
+        "el",
+        "els",
+        "li"
+      ],
+      "esperada": "li"
+    },
+    {
+      "id": "p04",
+      "frase": "Este llibre és molt bo: vull llegir___ este estiu.",
+      "opcions": [
+        "'l",
+        "-el",
+        "-lo"
+      ],
+      "esperada": "-lo"
+    },
+    {
+      "id": "p05",
+      "frase": "La porta és oberta: tanca___, per favor.",
+      "opcions": [
+        "'l",
+        "-la",
+        "-les"
+      ],
+      "esperada": "-la"
+    },
+    {
+      "id": "p06",
+      "frase": "El cotxe, ___ vam comprar l'any passat.",
+      "opcions": [
+        "el",
+        "l'",
+        "la"
+      ],
+      "esperada": "el"
+    },
+    {
+      "id": "p07",
+      "frase": "Sobre el que va passar, no ___ vull parlar més.",
+      "opcions": [
+        "en",
+        "hi",
+        "ho"
+      ],
+      "esperada": "en"
+    },
+    {
+      "id": "p08",
+      "frase": "A la platja, ___ anem cada estiu amb la família.",
+      "opcions": [
+        "en",
+        "hi",
+        "li"
+      ],
+      "esperada": "hi"
+    },
+    {
+      "id": "p09",
+      "frase": "Que demà no hi ha classe? Ja ___ sabia.",
+      "opcions": [
+        "el",
+        "ho",
+        "la"
+      ],
+      "esperada": "ho"
+    },
+    {
+      "id": "p10",
+      "frase": "L'argument del llibre és complicat i costa d'entendre___.",
+      "opcions": [
+        "'l",
+        "-ho",
+        "-lo"
+      ],
+      "esperada": "'l"
+    },
+    {
+      "id": "p11",
+      "frase": "Volíem caramels i la professora ___ va portar tres.",
+      "opcions": [
+        "els",
+        "ens en",
+        "li"
+      ],
+      "esperada": "ens en"
+    }
   ]
 }
