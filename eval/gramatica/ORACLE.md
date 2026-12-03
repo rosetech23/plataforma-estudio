@@ -189,3 +189,46 @@ Escrit **abans de generar cap eixida de la passada 2** (el commit d'este annex �
     i, d'ells, quants tenien homògrafs;
   - quants buits i quants exercicis ha descartat la segona comprovació.
 - **Gasto**: el límit total de 1,60 $ continua.
+
+## Annex del 3-12-2026, 23:46 — passada 3 (només pronoms febles)
+
+Escrit **abans de generar cap eixida de la passada 3** (el commit d'este annex és anterior al de
+`passada-3/`). Les cinc condicions, el jutge nou amb context net, la revisió de les faltes i el llindar
+(**precisió ≥ 90 % i almenys 12 lliurats de 18**) **no canvien**.
+
+### Per què
+
+1. Passada 2: B 8/13 (61,5 %), **no apte**. Els 156 buits van ser correctes. Les 9 faltes eren totes
+   de pronoms, per la condició 1: el text fix de la regla deia «'us», i el DNV escriu «perdre-us».
+2. Decisió de 83 (3-12, 23:42): els pronoms febles només naixen aprovats si passen una prova nova amb el
+   text corregit. Si no la passen, naixen «propuesto» i els revisa la professora. L'accentuació naix
+   aprovada amb el que ja s'ha mesurat (102/102 buits, 29/29 homògrafs).
+
+### Què ha canviat en la porta des de la passada 2
+
+- Commit 9a1da00 (en producció en e453223):
+  - text fix: «us» darrere del verb amb guionet («perdre-us»);
+  - la taula de formes del prompt també diu «-us»;
+  - `esFormaPronom` rebutja «'us», de manera que un buit així ja no passa.
+- **Errata d'este oracle**: la regla 1 de la comprovació determinista (dalt) llista «'us» entre les
+  formes reduïdes. No es reescriu, perquè és el text del jutge. La porta és ara més estricta que eixa
+  llista: només pot llevar exercicis, mai afegir-ne.
+- **Per al jutge, des d'esta passada: «us» darrere del verb va amb guionet (DNV: «perdre-us»).** «'us»
+  és una falta, tant en un buit com en la retroalimentació. Totes les altres formes de la regla 1 continuen
+  igual.
+
+### La prova
+
+- **Només pronoms febles, només gemini-3.8-flash i només un conjunt nou** (B). No hi ha reverificades.
+- **6 casos, un per curs**: 1ESO i 2ESO (tram ESO-1-2), 3ESO i 4ESO (ESO-3-4), 1BAT (BAT-1) i 2BAT
+  (BAT-2).
+  - Una crida per cas de 3 exercicis de 6 buits, com en les passades 1 i 2, que fan **18 demanats**.
+  - Sense ronda extra, a diferència de l'aplicació.
+- La mateixa cadena que l'aplicació: generació, porta determinista i segona comprovació
+  (gemini-3.1-pro-preview).
+- Un sol lot anònim. El jutge veu el mateix que en la passada 2.
+- **Risc conegut i escrit abans**: en la passada 2, B va lliurar 5 dels 9 pronoms demanats, perquè la
+  segona comprovació en va descartar 4. Si el rendiment es repetix, la prova pot no arribar a 12
+  lliurats encara que la precisió siga alta. **El llindar no es toca**, i es reporta el que es mesure.
+- **Gasto**: límit total de 2,60 $ per a totes les proves (+1,00 $, decisió de 83). Si s'hi acosta, es
+  para i es reporta el que s'haja mesurat. No es lleven casos.
