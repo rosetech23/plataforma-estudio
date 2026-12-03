@@ -56,12 +56,17 @@ const Material = z.object({
 
 // La generació es fa després de respondre (after): es guarden els exercicis, el consum i l'estat del
 // material. La comparteixen els exercicis del tema i els de gramàtica.
+// Estat amb què naixen: els del tema, «propuesto» (la professora els aprova abans d'exportar); els de
+// gramàtica, «aprobado», perquè només es guarden els que han passat el diccionari i la segona
+// comprovació (decisió de Rosa, 3-12: res de la gramàtica espera la professora). Sense revisado_por:
+// els ha aprovat el sistema, no una persona.
 type MaterialGen = { id: string; departamento_id: string; curso: Curs; unidad_id: string | null };
 function enSegonPla(
   material: MaterialGen,
   userId: string,
   idPerCodi: Map<string, string>,
   errorBuit: 'cap_exercici' | 'cap_gramatica',
+  estat: 'propuesto' | 'aprobado',
   genera: (onFase: (fase: 'generant' | 'comprovant') => Promise<void>) => Promise<ResultatGeneracio>,
 ) {
   const user = { id: userId };
@@ -86,6 +91,7 @@ function enSegonPla(
         solucion: e.solucio,
         retroalimentacion: e.retroalimentacio,
         idioma: 'va',
+        estado: estat,
         modelo: r.model,
         creado_por: user.id,
         orden: i,
@@ -140,6 +146,17 @@ function enSegonPla(
 // En encarregar una generació: primer es llig el tema (o el curs, en un repàs sense tema).
 const INICI_GENERACIO = () => ({ estado: 'generando', error: null, progreso: 'llegint', generacion_inicio: new Date().toISOString() });
 
+// Marca el material com a «generando» amb la sessió del professor. Si no s'ha pogut (permís, RLS),
+// no es genera: abans fallava en silenci i la pàgina no mostrava mai el progrés.
+async function iniciaGeneracio(sb: Awaited<ReturnType<typeof sessio>>['sb'], id: string): Promise<boolean> {
+  const { data, error } = await sb.from('materiales').update(INICI_GENERACIO()).eq('id', id).select('id');
+  if (error || data?.length !== 1) {
+    console.error(`iniciaGeneracio ${id}: ${error ? `${error.code} ${error.message}` : 'cap fila actualitzada'}`);
+    return false;
+  }
+  return true;
+}
+
 export type EstatAccio = { ok: boolean; error?: string; buit?: number; forma?: string } | null;
 
 // Encarrega la generació i torna de seguida: la feina es fa després de respondre (after) i la
@@ -182,10 +199,10 @@ export async function generar(_previ: EstatAccio, dades: FormData): Promise<Esta
     if (fila) unitat = { numero: fila.numero, titol: fila.titulo, criteris: fila.criterios };
   }
 
-  await sb.from('materiales').update(INICI_GENERACIO()).eq('id', material.id);
+  if (!(await iniciaGeneracio(sb, material.id))) return { ok: false, error: 'servidor' };
   const idPerCodi = new Map(criteris.map((c) => [c.codigo, c.id]));
 
-  enSegonPla(material, user.id, idPerCodi, 'cap_exercici', (onFase) =>
+  enSegonPla(material, user.id, idPerCodi, 'cap_exercici', 'propuesto', (onFase) =>
     generaExercicis({
       onFase,
       apiKey: env().GEMINI_API_KEY,
@@ -235,8 +252,8 @@ export async function generarGramatica(_previ: EstatAccio, dades: FormData): Pro
   const criteris = z.array(z.object({ id: z.string(), codigo: z.string(), texto_va: z.string() })).parse(crits ?? []);
   if (criteris.length === 0) return { ok: false, error: 'sense_criteris' };
 
-  await sb.from('materiales').update(INICI_GENERACIO()).eq('id', material.id);
-  enSegonPla(material, user.id, new Map(criteris.map((c) => [c.codigo, c.id])), 'cap_gramatica', (onFase) =>
+  if (!(await iniciaGeneracio(sb, material.id))) return { ok: false, error: 'servidor' };
+  enSegonPla(material, user.id, new Map(criteris.map((c) => [c.codigo, c.id])), 'cap_gramatica', 'aprobado', (onFase) =>
     generaGramatica({
       onFase,
       apiKey: env().GEMINI_API_KEY,

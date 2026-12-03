@@ -112,6 +112,23 @@ describe.skipIf(!URL_ || !ANON || !SERVEI)('RLS entre departaments', () => {
     expect(mat).toHaveLength(1);
   });
 
+  it('B pot marcar el seu material com a «generando» amb el progrés (com fan generar i generarGramatica)', async () => {
+    const inici = new Date().toISOString();
+    const { data, error } = await b
+      .from('materiales')
+      .update({ estado: 'generando', error: null, progreso: 'llegint', generacion_inicio: inici })
+      .eq('id', ids.matB)
+      .select('id');
+    expect(error).toBeNull();
+    expect(data).toHaveLength(1);
+    const { data: real } = await admin.from('materiales').select('estado, progreso').eq('id', ids.matB).single();
+    expect(real).toEqual({ estado: 'generando', progreso: 'llegint' });
+    // A, en canvi, no pot tocar-lo.
+    const intent = await a.from('materiales').update({ progreso: 'generant' }).eq('id', ids.matB).select('id');
+    expect(intent.data ?? []).toEqual([]);
+    await admin.from('materiales').update({ estado: 'extraido', progreso: null, generacion_inicio: null }).eq('id', ids.matB);
+  });
+
   it('A no veu el banc de B, ni el seu material, ni el departament', async () => {
     const { data: ex, error } = await a.from('ejercicios').select('id').eq('departamento_id', ids.depB);
     expect(error).toBeNull();

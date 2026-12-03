@@ -100,13 +100,19 @@ test('flux complet en producció', async ({ page, browser, request }) => {
     await expect(page.getByTestId('recompte')).toContainText('2 aprovats · 1 descartats');
   });
 
+  // Un exercici del tema que es queda sense aprovar: no ha d'eixir en cap exportació.
+  let docxSenseAprovar = '';
   await test.step('DOCX: pujar, generar i aprovar-ne un', async () => {
     await pujaTema(page, `E2E DOCX ${ARA}`, '2BAT', path.join(FIXTURES, 'diglossia.docx'), 'diglòssia');
     const n = await generaIEspera(page);
     console.log(`DOCX: ${n} exercicis`);
     expect(n).toBeGreaterThanOrEqual(3);
+    // Els del tema naixen proposats: cal aprovar-los.
+    await expect(page.getByTestId('exercici').nth(1).getByTestId('estat')).toHaveText('Per revisar');
+    docxSenseAprovar = await page.getByTestId('exercici').nth(1).getByTestId('enunciat').inputValue();
     await page.getByTestId('exercici').nth(0).getByTestId('aprovar').click();
     await expect(page.getByTestId('exercici').nth(0).getByTestId('estat')).toHaveText('Aprovat');
+    await expect(page.getByTestId('exercici').nth(1).getByTestId('estat')).toHaveText('Per revisar');
   });
 
   await test.step('banc del departament: només els 3 aprovats', async () => {
@@ -140,7 +146,9 @@ test('flux complet en producció', async ({ page, browser, request }) => {
     expect(xml).toContain('(revisat en la prova)');
   });
 
-  await test.step('gramàtica: repàs sense tema, pronoms febles comprovats, aprovar-ne un', async () => {
+  // Decisió de Rosa (3-12): la gramàtica que passa el diccionari i la segona comprovació naix aprovada.
+  let nGramatica = 0;
+  await test.step('gramàtica: repàs sense tema, pronoms febles comprovats, naixen aprovats', async () => {
     await page.goto('/materials');
     const repas = page.getByTestId('repas-gramatica');
     await repas.getByLabel('Curs', { exact: true }).selectOption('1ESO');
@@ -152,19 +160,21 @@ test('flux complet en producció', async ({ page, browser, request }) => {
     await expect(page.getByTestId('generant')).toBeVisible();
     await expect(page.getByTestId('exercici').first()).toBeVisible({ timeout: ESPERA_GENERACIO });
     await expect(page.getByTestId('generant')).toHaveCount(0);
-    const n = await page.getByTestId('exercici').count();
-    console.log(`gramàtica: ${n} exercicis de pronoms febles`);
+    nGramatica = await page.getByTestId('exercici').count();
+    console.log(`gramàtica: ${nGramatica} exercicis de pronoms febles`);
+    expect(nGramatica).toBeGreaterThanOrEqual(1);
     const primer = page.getByTestId('exercici').nth(0);
     // Cada buit és un desplegable, i la correcta ha passat la comprovació amb el diccionari.
     expect(await primer.getByTestId('vista-previa').locator('select').count()).toBeGreaterThanOrEqual(3);
     await expect(primer.getByTestId('solucions-gramatica')).toBeVisible();
-    await primer.getByTestId('aprovar').click();
-    await expect(page.getByTestId('exercici').nth(0).getByTestId('estat')).toHaveText('Aprovat');
+    // Tots aprovats sense tocar res: cap no espera la professora.
+    const estats = await page.getByTestId('exercici').getByTestId('estat').allTextContents();
+    expect(estats).toEqual(Array(nGramatica).fill('Aprovat'));
   });
 
-  await test.step('el Cloze de gramàtica ix en Moodle XML', async () => {
+  await test.step('el Cloze de gramàtica ix en Moodle XML sense aprovar-lo a mà; el tema sense aprovar, no', async () => {
     await page.goto('/banc');
-    await expect(page.getByTestId('banc-recompte')).toHaveText('4 exercicis aprovats');
+    await expect(page.getByTestId('banc-recompte')).toHaveText(`${3 + nGramatica} exercicis aprovats`);
     const [baixada] = await Promise.all([page.waitForEvent('download'), page.getByTestId('export-xml').click()]);
     const fitxer = path.join(FIXTURES, `gramatica-${baixada.suggestedFilename()}`);
     await baixada.saveAs(fitxer);
@@ -176,6 +186,12 @@ test('flux complet en producció', async ({ page, browser, request }) => {
     const ambDesplegables = cloze.filter((q) => (q.getElementsByTagName('questiontext')[0]?.textContent ?? '').includes(':MULTICHOICE_S:='));
     expect(ambDesplegables.length).toBeGreaterThanOrEqual(1);
     expect(xml).toContain(`$course$/top/${DEPARTAMENT_PROVA} · 1ESO`);
+    // Ixen els 3 del tema aprovats a mà i tots els de gramàtica; l'exercici del tema per revisar, no.
+    const preguntes = Array.from(doc.getElementsByTagName('question')).filter((q) => q.getAttribute('type') !== 'category');
+    expect(preguntes).toHaveLength(3 + nGramatica);
+    expect(docxSenseAprovar.length).toBeGreaterThan(0);
+    const enunciats = preguntes.map((q) => q.getElementsByTagName('questiontext')[0]?.textContent ?? '');
+    expect(enunciats.some((t) => t.includes(docxSenseAprovar))).toBe(false);
   });
 
   await test.step('canviar d\'idioma', async () => {
