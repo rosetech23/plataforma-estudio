@@ -99,10 +99,12 @@ export async function generaExercicis(o: {
   nombre: number;
   temperatura?: number;
   timeoutMs?: number;
+  onFase?: (fase: 'generant' | 'comprovant') => unknown;
 }): Promise<ResultatGeneracio> {
   const google = createGoogleGenerativeAI({ apiKey: o.apiKey });
   const t0 = Date.now();
   const trossos = trosseja(o.material);
+  await o.onFase?.('generant');
   const total = trossos.reduce((s, t) => s + t.length, 0);
   const res: ResultatGeneracio = {
     exercicis: [],
@@ -170,6 +172,7 @@ export async function generaExercicis(o: {
     }
     if (!fet) throw new GeneracioError(missatgeDe(darrerError), res.crides);
   }
+  await o.onFase?.('comprovant');
   res.ms = Date.now() - t0;
   return res;
 }

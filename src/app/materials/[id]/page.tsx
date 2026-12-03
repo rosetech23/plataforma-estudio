@@ -9,6 +9,7 @@ import { llenguaDe } from '@/i18n/config';
 import { sessio } from '@/lib/sessio';
 import { BotoGenerar } from './boto-generar';
 import { BotoGramatica } from './boto-gramatica';
+import { Progres } from './progres';
 import { Refresca } from './refresca';
 import { TargetaExercici } from './targeta-exercici';
 
@@ -23,6 +24,8 @@ const Material = z.object({
   nombre_fichero: z.string().nullable(),
   tipo_fichero: z.string().nullable(),
   unidad: z.object({ numero: z.number(), titulo: z.string() }).nullable(),
+  progreso: z.enum(['llegint', 'generant', 'comprovant']).nullable(),
+  generacion_inicio: z.string().nullable(),
 });
 const Criteri = z.object({ codigo: z.string(), texto_va: z.string(), texto_es: z.string() });
 const MOSTRA_TEXT = 4000;
@@ -35,7 +38,7 @@ export default async function PaginaMaterial({ params }: { params: Promise<{ id:
 
   const { data } = await sb
     .from('materiales')
-    .select('id, titulo, curso, estado, error, texto, muestra_publica, nombre_fichero, tipo_fichero, unidad:unidades(numero, titulo)')
+    .select('id, titulo, curso, estado, error, texto, muestra_publica, nombre_fichero, tipo_fichero, progreso, generacion_inicio, unidad:unidades(numero, titulo)')
     .eq('id', id)
     .maybeSingle();
   const m = Material.safeParse(data);
@@ -90,9 +93,20 @@ export default async function PaginaMaterial({ params }: { params: Promise<{ id:
         )}
         <div className="mt-4 flex flex-wrap items-center gap-4">
           {material.estado === 'generando' ? (
-            <p role="status" className="text-sm font-medium text-teal-800" data-testid="generant">
-              {t('generant')}
-            </p>
+            <Progres
+              fase={material.progreso}
+              inici={material.generacion_inicio}
+              textos={{
+                titol: t('generant'),
+                passos: {
+                  llegint: senseTema ? t('progres_llegint_curs') : t('progres_llegint'),
+                  generant: t('progres_generant'),
+                  comprovant: t('progres_comprovant'),
+                },
+                aprox: t('progres_aprox'),
+                temps: t('progres_temps', { s: '{s}' }),
+              }}
+            />
           ) : senseTema ? null : (
             <BotoGenerar materialId={material.id} hiHaExercicis={exercicis.length > 0} />
           )}

@@ -28,6 +28,10 @@ async function pujaTema(page: Page, titol: string, curs: string, fitxer: string,
 async function generaIEspera(page: Page): Promise<number> {
   await page.getByRole('button', { name: 'Genera exercicis', exact: true }).click();
   await expect(page.getByTestId('generant')).toBeVisible();
+  // Els passos de la generació es veuen (llegint el tema → generant → comprovant) i el temps corre.
+  await expect(page.getByTestId('generant')).toHaveAttribute('data-fase', /^(llegint|generant|comprovant)$/);
+  await expect(page.getByTestId('pas-comprovant')).toBeVisible();
+  await expect(page.getByTestId('generant')).toContainText('aprox. 1 minut');
   // La pàgina es refresca sola cada 3 s mentre genera.
   await expect(page.getByTestId('exercici').first()).toBeVisible({ timeout: ESPERA_GENERACIO });
   await expect(page.getByTestId('generant')).toHaveCount(0);

@@ -62,14 +62,18 @@ function enSegonPla(
   userId: string,
   idPerCodi: Map<string, string>,
   errorBuit: 'cap_exercici' | 'cap_gramatica',
-  genera: () => Promise<ResultatGeneracio>,
+  genera: (onFase: (fase: 'generant' | 'comprovant') => Promise<void>) => Promise<ResultatGeneracio>,
 ) {
   const user = { id: userId };
   after(async () => {
     const admin = supabaseAdmin();
     const t0 = Date.now();
+    // El pas en què va, per a la pantalla de progrés. Si falla l'escriptura, la generació continua.
+    const onFase = async (fase: 'generant' | 'comprovant') => {
+      await admin.from('materiales').update({ progreso: fase }).eq('id', material.id);
+    };
     try {
-      const r = await genera();
+      const r = await genera(onFase);
       const files = r.exercicis.map((e, i) => ({
         departamento_id: material.departamento_id,
         material_id: material.id,
@@ -105,7 +109,7 @@ function enSegonPla(
       });
       await admin
         .from('materiales')
-        .update({ estado: files.length ? 'generado' : 'error', error: files.length ? null : errorBuit })
+        .update({ estado: files.length ? 'generado' : 'error', error: files.length ? null : errorBuit, progreso: null })
         .eq('id', material.id);
     } catch (e) {
       const missatge = e instanceof Error ? e.message : String(e);
@@ -128,10 +132,13 @@ function enSegonPla(
       });
       // Codi traduïble per a la interfície: sense saldo, o error genèric de generació.
       const codi = /prepayment credits are depleted|402/i.test(missatge) ? 'sense_saldo' : missatge.slice(0, 500);
-      await admin.from('materiales').update({ estado: 'error', error: codi }).eq('id', material.id);
+      await admin.from('materiales').update({ estado: 'error', error: codi, progreso: null }).eq('id', material.id);
     }
   });
 }
+
+// En encarregar una generació: primer es llig el tema (o el curs, en un repàs sense tema).
+const INICI_GENERACIO = () => ({ estado: 'generando', error: null, progreso: 'llegint', generacion_inicio: new Date().toISOString() });
 
 export type EstatAccio = { ok: boolean; error?: string; buit?: number; forma?: string } | null;
 
@@ -175,11 +182,12 @@ export async function generar(_previ: EstatAccio, dades: FormData): Promise<Esta
     if (fila) unitat = { numero: fila.numero, titol: fila.titulo, criteris: fila.criterios };
   }
 
-  await sb.from('materiales').update({ estado: 'generando', error: null }).eq('id', material.id);
+  await sb.from('materiales').update(INICI_GENERACIO()).eq('id', material.id);
   const idPerCodi = new Map(criteris.map((c) => [c.codigo, c.id]));
 
-  enSegonPla(material, user.id, idPerCodi, 'cap_exercici', () =>
+  enSegonPla(material, user.id, idPerCodi, 'cap_exercici', (onFase) =>
     generaExercicis({
+      onFase,
       apiKey: env().GEMINI_API_KEY,
       models: models(),
       curs: material.curso,
@@ -227,9 +235,10 @@ export async function generarGramatica(_previ: EstatAccio, dades: FormData): Pro
   const criteris = z.array(z.object({ id: z.string(), codigo: z.string(), texto_va: z.string() })).parse(crits ?? []);
   if (criteris.length === 0) return { ok: false, error: 'sense_criteris' };
 
-  await sb.from('materiales').update({ estado: 'generando', error: null }).eq('id', material.id);
-  enSegonPla(material, user.id, new Map(criteris.map((c) => [c.codigo, c.id])), 'cap_gramatica', () =>
+  await sb.from('materiales').update(INICI_GENERACIO()).eq('id', material.id);
+  enSegonPla(material, user.id, new Map(criteris.map((c) => [c.codigo, c.id])), 'cap_gramatica', (onFase) =>
     generaGramatica({
+      onFase,
       apiKey: env().GEMINI_API_KEY,
       models: models(),
       modelsComprovacio: modelsComprovacio(),

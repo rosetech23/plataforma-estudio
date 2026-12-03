@@ -69,7 +69,7 @@
     "mostra_publica": "muestra pública",
     "text_extret": "Texto extraído ({caracters} caracteres)",
     "text_extret_ajuda": "Comprueba que es el texto del tema. Si falta alguna parte, vuelve a subirlo o pega el texto.",
-    "generant": "Generando ejercicios… Puede tardar un minuto; la página se actualiza sola.",
+    "generant": "Generando ejercicios: la página se actualiza sola.",
     "error_cap_exercici": "La IA no ha devuelto ningún ejercicio válido. Vuelve a intentarlo.",
     "error_generacio": "No se han podido generar los ejercicios (la IA ha fallado o ha tardado demasiado). Vuelve a intentarlo.",
     "exercicis": "Ejercicios",
@@ -91,7 +91,13 @@
     "gramatica_generar": "Genera ejercicios de gramática",
     "repas_sense_tema": "Repaso de gramática: frases nuevas adecuadas al curso, sin tema.",
     "error_cap_gramatica": "Ningún ejercicio ha pasado la comprobación. Vuelve a intentarlo.",
-    "error_tipus_gramatica": "Elige el tipo de ejercicio."
+    "error_tipus_gramatica": "Elige el tipo de ejercicio.",
+    "progres_llegint": "Leyendo el tema",
+    "progres_llegint_curs": "Preparando el repaso",
+    "progres_generant": "Generando",
+    "progres_comprovant": "Comprobando",
+    "progres_aprox": "Suele tardar aprox. 1 minuto",
+    "progres_temps": "hace {s} s"
   },
   "exercici": {
     "tipus_test": "Test",
