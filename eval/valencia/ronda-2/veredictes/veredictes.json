@@ -1,0 +1,422 @@
+[
+  {
+    "id": "b6e1cf34",
+    "passa": true,
+    "condicio": null,
+    "altres": [],
+    "motiu": ""
+  },
+  {
+    "id": "931e9423",
+    "passa": true,
+    "condicio": null,
+    "altres": [],
+    "motiu": ""
+  },
+  {
+    "id": "88e58fbb",
+    "passa": true,
+    "condicio": null,
+    "altres": [],
+    "motiu": ""
+  },
+  {
+    "id": "19d7a51f",
+    "passa": true,
+    "condicio": null,
+    "altres": [],
+    "motiu": ""
+  },
+  {
+    "id": "7a839a9c",
+    "passa": true,
+    "condicio": null,
+    "altres": [],
+    "motiu": ""
+  },
+  {
+    "id": "1fd7a107",
+    "passa": true,
+    "condicio": null,
+    "altres": [],
+    "motiu": ""
+  },
+  {
+    "id": "95132176",
+    "passa": true,
+    "condicio": null,
+    "altres": [],
+    "motiu": ""
+  },
+  {
+    "id": "8b644b22",
+    "passa": true,
+    "condicio": null,
+    "altres": [],
+    "motiu": ""
+  },
+  {
+    "id": "c17d1a5d",
+    "passa": true,
+    "condicio": null,
+    "altres": [],
+    "motiu": ""
+  },
+  {
+    "id": "0255a99b",
+    "passa": true,
+    "condicio": null,
+    "altres": [],
+    "motiu": ""
+  },
+  {
+    "id": "19391ca2",
+    "passa": true,
+    "condicio": null,
+    "altres": [],
+    "motiu": ""
+  },
+  {
+    "id": "98476bc9",
+    "passa": false,
+    "condicio": 3,
+    "altres": [],
+    "motiu": "No és unívoc: «Va publicar les Normes sense la llista d'entitats i personalitats signants» també és correcte per a l'Almanaque de Las Provincias, perquè el text diu que allí «no apareixerà la Declaració ni la relació de les entitats i persones signants». L'Almanaque té dos parelles possibles; cal una descripció que només siga certa per als Anales (per exemple, «Va reproduir completes la Declaració i les Bases, però sense la llista de signants»)."
+  },
+  {
+    "id": "ab194520",
+    "passa": true,
+    "condicio": null,
+    "altres": [],
+    "motiu": ""
+  },
+  {
+    "id": "44ad200f",
+    "passa": true,
+    "condicio": null,
+    "altres": [],
+    "motiu": ""
+  },
+  {
+    "id": "c5bc3676",
+    "passa": true,
+    "condicio": null,
+    "altres": [],
+    "motiu": ""
+  },
+  {
+    "id": "c919f939",
+    "passa": true,
+    "condicio": null,
+    "altres": [],
+    "motiu": ""
+  },
+  {
+    "id": "ef0694bf",
+    "passa": true,
+    "condicio": null,
+    "altres": [],
+    "motiu": ""
+  },
+  {
+    "id": "98c280e6",
+    "passa": false,
+    "condicio": 2,
+    "altres": [],
+    "motiu": "Criteri no pertinent: el 3.3 demana identificar tipologies i gèneres i reconéixer l'estructura, el format i els trets lingüístics dels textos, però l'exercici només demana localitzar en el text quina obra és poesia, novel·la, memòries o teatre. És obtindre informació literal: criteri 3.2."
+  },
+  {
+    "id": "1d1b0346",
+    "passa": false,
+    "condicio": 2,
+    "altres": [],
+    "motiu": "Criteri no pertinent: el 9.2 demana interpretar obres literàries i aportar-ne conclusions amb visió crítica, però l'alumnat no llig cap obra; només comprova en el text biogràfic una afirmació literal («des d'un prisma popular, quotidià, senzill, directe i, fins i tot, vulgar»). És comprensió lectora: criteri 3.2."
+  },
+  {
+    "id": "4813d0be",
+    "passa": false,
+    "condicio": 2,
+    "altres": [],
+    "motiu": "Criteri no pertinent: el 9.2 demana interpretar obres literàries i aportar-ne conclusions amb visió crítica, però la resposta és una dada literal del text biogràfic («així s'ancorava per sempre el tema de la mort en la seua obra»); no s'interpreta cap obra. És comprensió lectora: criteri 3.2."
+  },
+  {
+    "id": "0dbc4c9e",
+    "passa": true,
+    "condicio": null,
+    "altres": [],
+    "motiu": ""
+  },
+  {
+    "id": "5215529d",
+    "passa": true,
+    "condicio": null,
+    "altres": [],
+    "motiu": ""
+  },
+  {
+    "id": "9787e11b",
+    "passa": false,
+    "condicio": 2,
+    "altres": [],
+    "motiu": "Criteri no pertinent: el 1.1 demana reconéixer i valorar les llengües i les seues varietats dialectals, contrastant-ne trets amb metallenguatge, però l'exercici només demana completar una frase del text amb «República» i «acord». El criteri s'ha triat pel tema del text, no pel que fa l'alumnat: és comprensió lectora, criteri 4.1."
+  },
+  {
+    "id": "b02f3879",
+    "passa": false,
+    "condicio": 4,
+    "altres": [],
+    "motiu": "L'enunciat afirma que Ovidi Montllor és «cantant i actor alcoià», però el text no diu que fóra actor ni que fóra d'Alcoi: només diu que «és Ovidi Montllor qui més l'ha dit i cantat». La pregunta és «segons el text» i aporta dades que el text no conté."
+  },
+  {
+    "id": "2daebbc5",
+    "passa": true,
+    "condicio": null,
+    "altres": [],
+    "motiu": ""
+  },
+  {
+    "id": "9d18bf25",
+    "passa": true,
+    "condicio": null,
+    "altres": [],
+    "motiu": ""
+  },
+  {
+    "id": "b9c5a2b4",
+    "passa": false,
+    "condicio": 1,
+    "altres": [],
+    "motiu": "Falta lèxica en una opció: «Foner a Burjassot» ha de ser «Forner a Burjassot». El text parla d'«una família de forners» i diu que «començà a treballar de forner»; un foner és qui fon metalls."
+  },
+  {
+    "id": "48b92fad",
+    "passa": true,
+    "condicio": null,
+    "altres": [],
+    "motiu": ""
+  },
+  {
+    "id": "b8b1a9fb",
+    "passa": true,
+    "condicio": null,
+    "altres": [],
+    "motiu": ""
+  },
+  {
+    "id": "72817927",
+    "passa": true,
+    "condicio": null,
+    "altres": [],
+    "motiu": ""
+  },
+  {
+    "id": "e24956d8",
+    "passa": true,
+    "condicio": null,
+    "altres": [],
+    "motiu": ""
+  },
+  {
+    "id": "d970d741",
+    "passa": true,
+    "condicio": null,
+    "altres": [],
+    "motiu": ""
+  },
+  {
+    "id": "f1ef25db",
+    "passa": true,
+    "condicio": null,
+    "altres": [],
+    "motiu": ""
+  },
+  {
+    "id": "b0844c39",
+    "passa": true,
+    "condicio": null,
+    "altres": [],
+    "motiu": ""
+  },
+  {
+    "id": "80864717",
+    "passa": true,
+    "condicio": null,
+    "altres": [],
+    "motiu": ""
+  },
+  {
+    "id": "f5fbc781",
+    "passa": true,
+    "condicio": null,
+    "altres": [],
+    "motiu": ""
+  },
+  {
+    "id": "1188f244",
+    "passa": false,
+    "condicio": 4,
+    "altres": [],
+    "motiu": "L'enunciat diu que les Normes «es van publicar al Vocabulari Ortogràfic al febrer de 1933», però el text no indica cap data de publicació: diu que la redacció definitiva «no estigué enllestida fins al febrer de 1933». L'enunciat atribuïx a la publicació la data en què es va acabar la redacció."
+  },
+  {
+    "id": "47c8f5db",
+    "passa": true,
+    "condicio": null,
+    "altres": [],
+    "motiu": ""
+  },
+  {
+    "id": "048515c0",
+    "passa": true,
+    "condicio": null,
+    "altres": [],
+    "motiu": ""
+  },
+  {
+    "id": "f556ac42",
+    "passa": true,
+    "condicio": null,
+    "altres": [],
+    "motiu": ""
+  },
+  {
+    "id": "9b1c161c",
+    "passa": true,
+    "condicio": null,
+    "altres": [],
+    "motiu": ""
+  },
+  {
+    "id": "a6240361",
+    "passa": true,
+    "condicio": null,
+    "altres": [],
+    "motiu": ""
+  },
+  {
+    "id": "66b95c16",
+    "passa": true,
+    "condicio": null,
+    "altres": [],
+    "motiu": ""
+  },
+  {
+    "id": "4273ab69",
+    "passa": true,
+    "condicio": null,
+    "altres": [],
+    "motiu": ""
+  },
+  {
+    "id": "fd4e15f6",
+    "passa": true,
+    "condicio": null,
+    "altres": [],
+    "motiu": ""
+  },
+  {
+    "id": "def161a2",
+    "passa": true,
+    "condicio": null,
+    "altres": [],
+    "motiu": ""
+  },
+  {
+    "id": "842dd3f7",
+    "passa": false,
+    "condicio": 1,
+    "altres": [],
+    "motiu": "Falta sintàctica en la retroalimentació: «personatges animats com inanimats» és una correlació incompleta; ha de ser «personatges tant animats com inanimats» (o «animats i inanimats»)."
+  },
+  {
+    "id": "838667ce",
+    "passa": false,
+    "condicio": 3,
+    "altres": [],
+    "motiu": "No és unívoc: Carles Salvador també encaixa amb «Redactor de les normes ortogràfiques de 1932», perquè el text diu que «fou convidat a participar en la redacció» i que la redacció definitiva «fou obra de Lluís Revest i Carles Salvador». Salvador té dos parelles possibles."
+  },
+  {
+    "id": "c043413b",
+    "passa": true,
+    "condicio": null,
+    "altres": [],
+    "motiu": ""
+  },
+  {
+    "id": "e2c5adbc",
+    "passa": true,
+    "condicio": null,
+    "altres": [],
+    "motiu": ""
+  },
+  {
+    "id": "038ac836",
+    "passa": true,
+    "condicio": null,
+    "altres": [],
+    "motiu": ""
+  },
+  {
+    "id": "448ff6bf",
+    "passa": true,
+    "condicio": null,
+    "altres": [],
+    "motiu": ""
+  },
+  {
+    "id": "555826e4",
+    "passa": true,
+    "condicio": null,
+    "altres": [],
+    "motiu": ""
+  },
+  {
+    "id": "d65a0110",
+    "passa": false,
+    "condicio": 3,
+    "altres": [],
+    "motiu": "Solució no única: el text enumera «màquines, cigonyals, èmbols, cables i grues», de manera que «èmbols» o «grues» completen el buit tan bé com «màquines», i la solució només accepta «màquines»."
+  },
+  {
+    "id": "8f44948f",
+    "passa": false,
+    "condicio": 2,
+    "altres": [],
+    "motiu": "Criteri no pertinent: el 1.1 demana reconéixer i valorar les llengües i les seues varietats dialectals, contrastant-ne trets amb metallenguatge, però la pregunta només demana una dada literal del text (el model ortogràfic que van seguir les Normes). El criteri s'ha triat pel tema del text, no pel que fa l'alumnat: és comprensió lectora, criteri 4.1."
+  },
+  {
+    "id": "ef5aa0a9",
+    "passa": true,
+    "condicio": null,
+    "altres": [],
+    "motiu": ""
+  },
+  {
+    "id": "43a1412b",
+    "passa": true,
+    "condicio": null,
+    "altres": [],
+    "motiu": ""
+  },
+  {
+    "id": "bf904df9",
+    "passa": true,
+    "condicio": null,
+    "altres": [],
+    "motiu": ""
+  },
+  {
+    "id": "f547e460",
+    "passa": true,
+    "condicio": null,
+    "altres": [],
+    "motiu": ""
+  },
+  {
+    "id": "6b700658",
+    "passa": false,
+    "condicio": 1,
+    "altres": [],
+    "motiu": "Falta ortogràfica en les respostes acceptades: «Asia Menor» ha de ser «Àsia Menor». Una resposta mal accentuada no es pot donar per bona en un exercici de valencià."
+  }
+]
