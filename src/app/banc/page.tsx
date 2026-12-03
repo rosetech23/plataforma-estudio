@@ -35,6 +35,8 @@ export default async function Banc({ searchParams }: { searchParams: Promise<{ c
     .eq('estado', 'aprobado')
     .order('curso')
     .order('creado')
+    .order('orden')
+    .order('id')
     .limit(1000);
   if (curs) consulta = consulta.eq('curso', curs);
   const [{ data }, { data: crits }] = await Promise.all([

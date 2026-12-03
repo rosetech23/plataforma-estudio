@@ -41,7 +41,7 @@ export default async function PaginaMaterial({ params }: { params: Promise<{ id:
   const material = m.data;
 
   const [{ data: exs }, { data: crits }] = await Promise.all([
-    sb.from('ejercicios').select(SELECT_EXERCICI).eq('material_id', id).order('creado'),
+    sb.from('ejercicios').select(SELECT_EXERCICI).eq('material_id', id).order('creado').order('orden').order('id'),
     sb.from('criterios').select('codigo, texto_va, texto_es').contains('cursos', [material.curso]).order('codigo'),
   ]);
   const exercicis = z.array(FilaExercici).parse(exs ?? []);

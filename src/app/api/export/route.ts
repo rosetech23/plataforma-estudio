@@ -31,6 +31,8 @@ export async function GET(request: Request) {
     .eq('departamento_id', departament.id)
     .eq('estado', 'aprobado')
     .order('creado')
+    .order('orden')
+    .order('id')
     .limit(1000);
   if (ids.length) consulta = consulta.in('id', ids);
   else if (esCurs(curs)) consulta = consulta.eq('curso', curs);

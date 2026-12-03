@@ -109,7 +109,7 @@ export async function generar(_previ: EstatAccio, dades: FormData): Promise<Esta
         material: material.texto,
         nombre: NOMBRE_EXERCICIS,
       });
-      const files = r.exercicis.map((e) => ({
+      const files = r.exercicis.map((e, i) => ({
         departamento_id: material.departamento_id,
         material_id: material.id,
         criterio_id: e.criteri ? (idPerCodi.get(e.criteri) ?? null) : null,
@@ -123,6 +123,7 @@ export async function generar(_previ: EstatAccio, dades: FormData): Promise<Esta
         idioma: 'va',
         modelo: r.model,
         creado_por: user.id,
+        orden: i,
       }));
       if (files.length) {
         const { error } = await admin.from('ejercicios').insert(files);
