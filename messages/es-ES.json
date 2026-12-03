@@ -177,6 +177,7 @@
     "recompte": "{n} ejercicios aprobados",
     "exportar_gift": "Exportar en GIFT",
     "exportar_xml": "Exportar en Moodle XML",
+    "exportar_diari": "Repaso diario (5 min por día)",
     "exportar_ajuda": "Si no marcas ninguno, se exportan todos los del filtro. En Aules: Banco de preguntas → Importar. Cada criterio sale en una categoría propia. Los ejercicios con más de un hueco solo salen en Moodle XML.",
     "criteri": "Criterio",
     "selecciona": "Selecciona el ejercicio",

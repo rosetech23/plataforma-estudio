@@ -1,6 +1,7 @@
 import { getLocale, getTranslations } from 'next-intl/server';
 import { z } from 'zod';
 import { CURSOS, NOM_CURS, esCurs, type Curs } from '@/features/curriculo/cursos';
+import { esGramatica } from '@/features/ejercicios/esquema';
 import { FilaExercici, SELECT_EXERCICI } from '@/features/ejercicios/files';
 import { comparaCriteri, noCapEnGift } from '@/features/export-aules/tipus';
 import { llenguaDe } from '@/i18n/config';
@@ -47,6 +48,7 @@ export default async function Banc({ searchParams }: { searchParams: Promise<{ c
   const exercicis = z.array(FilaExercici).parse(data ?? []);
   // Abans de descarregar es diu què no eixirà en GIFT: res no es queda fora en silenci.
   const noCabenGift = exercicis.filter((e) => noCapEnGift({ solucio: e.solucion }));
+  const hiHaGramatica = exercicis.some((e) => esGramatica(e.tipo));
   const criteris = z.array(Criteri).parse(crits ?? []);
   const textCriteri = (codi: string, c: string) => {
     const k = criteris.find((x) => x.codigo === codi && x.cursos.includes(c));
@@ -111,6 +113,11 @@ export default async function Banc({ searchParams }: { searchParams: Promise<{ c
             <button name="format" value="xml" className="boto" data-testid="export-xml">
               {t('exportar_xml')}
             </button>
+            {hiHaGramatica && (
+              <button name="format" value="diari" className="boto-secundari" data-testid="export-diari">
+                {t('exportar_diari')}
+              </button>
+            )}
             <p className="w-full text-xs text-stone-500">{t('exportar_ajuda')}</p>
           </div>
           {claus.map((clau) => {

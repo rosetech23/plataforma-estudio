@@ -3,16 +3,18 @@ import { esCurs } from '@/features/curriculo/cursos';
 import { aExercici, FilaExercici, SELECT_EXERCICI } from '@/features/ejercicios/files';
 import { exportaGift } from '@/features/export-aules/gift';
 import { exportaMoodleXml } from '@/features/export-aules/moodle-xml';
+import { exportaRepasDiari } from '@/features/export-aules/repas-diari';
 import type { ExerciciExport } from '@/features/export-aules/tipus';
 import { supabaseServidor } from '@/lib/supabase/server';
 
 export const dynamic = 'force-dynamic';
 
 // Exporta exercicis aprovats del banc. Sense «ids», exporta tots els del filtre (curs).
+// format=diari: el «Repàs diari» de gramàtica, una categoria per dia (repas-diari.ts).
 export async function GET(request: Request) {
   const url = new URL(request.url);
   const format = url.searchParams.get('format');
-  if (format !== 'gift' && format !== 'xml') return Response.json({ error: 'format' }, { status: 400 });
+  if (format !== 'gift' && format !== 'xml' && format !== 'diari') return Response.json({ error: 'format' }, { status: 400 });
   const ids = url.searchParams.getAll('ids').filter((x) => /^[0-9a-f-]{36}$/i.test(x));
   const curs = url.searchParams.get('curs');
 
@@ -49,6 +51,16 @@ export async function GET(request: Request) {
       headers: {
         'Content-Type': 'text/plain; charset=utf-8',
         'Content-Disposition': `attachment; filename="banc${sufix}-${data_}.gift.txt"`,
+        'Cache-Control': 'no-store',
+      },
+    });
+  }
+  if (format === 'diari') {
+    const { text } = exportaRepasDiari(exercicis);
+    return new Response(text, {
+      headers: {
+        'Content-Type': 'application/xml; charset=utf-8',
+        'Content-Disposition': `attachment; filename="repas-diari${sufix}-${data_}.xml"`,
         'Cache-Control': 'no-store',
       },
     });

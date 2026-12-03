@@ -194,6 +194,26 @@ test('flux complet en producció', async ({ page, browser, request }) => {
     expect(enunciats.some((t) => t.includes(docxSenseAprovar))).toBe(false);
   });
 
+  await test.step('Repàs diari: una categoria per dia, només gramàtica', async () => {
+    const [baixada] = await Promise.all([page.waitForEvent('download'), page.getByTestId('export-diari').click()]);
+    expect(baixada.suggestedFilename()).toMatch(/^repas-diari-.*\.xml$/);
+    const fitxer = path.join(FIXTURES, baixada.suggestedFilename());
+    await baixada.saveAs(fitxer);
+    const xml = fs.readFileSync(fitxer, 'utf8');
+    const errors: string[] = [];
+    const doc = new DOMParser({ errorHandler: { warning: () => {}, error: (m: string) => errors.push(m), fatalError: (m: string) => errors.push(m) } }).parseFromString(xml, 'text/xml');
+    expect(errors).toEqual([]);
+    const totes = Array.from(doc.getElementsByTagName('question'));
+    const categories = totes.filter((q) => q.getAttribute('type') === 'category').map((q) => q.getElementsByTagName('category')[0]?.textContent?.trim() ?? '');
+    console.log(`Repàs diari: ${categories.length} dies`);
+    expect(categories.length).toBeGreaterThanOrEqual(1);
+    expect(categories[0]).toContain(`$course$/top/${DEPARTAMENT_PROVA} · 1ESO/Repàs diari/Dia 01`);
+    const preguntes = totes.filter((q) => q.getAttribute('type') !== 'category');
+    // Tots els de gramàtica i cap del tema.
+    expect(preguntes).toHaveLength(nGramatica);
+    expect(preguntes.every((q) => q.getAttribute('type') === 'cloze')).toBe(true);
+  });
+
   await test.step('canviar d\'idioma', async () => {
     await page.getByRole('button', { name: 'Castellano' }).click();
     await expect(page.getByRole('heading', { name: 'Banco de ejercicios' })).toBeVisible();

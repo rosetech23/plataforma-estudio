@@ -1,6 +1,7 @@
 import { DOMParser } from '@xmldom/xmldom';
 import { describe, expect, it } from 'vitest';
 import { alternatives, escapaCloze, exportaMoodleXml } from '@/features/export-aules/moodle-xml';
+import { diesDeRepas, exportaRepasDiari } from '@/features/export-aules/repas-diari';
 import type { ExerciciExport } from '@/features/export-aules/tipus';
 import { EXERCICIS, GRAMATICA } from './fixtures';
 
@@ -148,5 +149,44 @@ describe('accentuació amb homògrafs (història/historia)', () => {
     expect(r.omesos).toEqual([]);
     expect(r.text).toContain('{1:MULTICHOICE_S:=història~historia~história}');
     expect(r.text).not.toContain('NO-HA-D-EIXIR');
+  });
+});
+
+describe('Repàs diari: una categoria per dia, ~5 minuts de pronoms febles i accentuació', () => {
+  // Exercicis de 6 buits, com els que genera l'aplicació.
+  const sis = (g: ExerciciExport, id: string, curs: ExerciciExport['curs'] = '2ESO'): ExerciciExport => ({
+    ...g,
+    id,
+    curs,
+    solucio: { desplegables: Array.from({ length: 6 }, () => ({ correcta: g.tipus === 'accentuacio' ? 'café' : "L'", distractors: g.tipus === 'accentuacio' ? ['cafe'] : ['El', 'La'] })) },
+  });
+  const [P, A] = GRAMATICA as [ExerciciExport, ExerciciExport];
+
+  it('cada dia porta un de pronoms i un d\'accentuació (12 buits), numerat i per curs', () => {
+    const es = [sis(P, 'p1'), sis(P, 'p2'), sis(A, 'a1'), sis(A, 'a2'), sis(P, 'p3', '1ESO'), sis(A, 'a3', '1ESO')];
+    const dies = diesDeRepas(es);
+    expect(dies.map(([c]) => c)).toEqual([
+      '$course$/top/Valencià · 1ESO/Repàs diari/Dia 01',
+      '$course$/top/Valencià · 2ESO/Repàs diari/Dia 01',
+      '$course$/top/Valencià · 2ESO/Repàs diari/Dia 02',
+    ]);
+    for (const [, llista] of dies) expect(llista.map((e) => e.tipus).sort()).toEqual(['accentuacio', 'pronoms_febles']);
+  });
+
+  it('si s\'acaba un tipus, l\'altre continua; exercicis curts s\'ajunten fins a 3 per dia', () => {
+    const dies = diesDeRepas([sis(P, 'p1'), sis(P, 'p2'), sis(P, 'p3'), sis(A, 'a1')]);
+    expect(dies.map(([, l]) => l.map((e) => e.id))).toEqual([['p1', 'a1'], ['p2', 'p3']]);
+    const curts = diesDeRepas([P, P, P, P].map((g, i) => ({ ...g, id: `c${i}` }))); // 3 buits cadascun
+    expect(curts.map(([, l]) => l.length)).toEqual([3, 1]);
+  });
+
+  it('només entra la gramàtica, i el fitxer és Moodle XML vàlid amb Cloze', () => {
+    const { text, omesos, dies } = exportaRepasDiari([...EXERCICIS, sis(P, 'p1'), sis(A, 'a1')]);
+    expect(omesos).toEqual([]);
+    expect(dies).toBe(1);
+    const { doc, errors } = parseja(text);
+    expect(errors).toEqual([]);
+    const preguntes = Array.from(doc.getElementsByTagName('question')).filter((q) => q.getAttribute('type') !== 'category');
+    expect(preguntes.map((q) => q.getAttribute('type'))).toEqual(['cloze', 'cloze']);
   });
 });

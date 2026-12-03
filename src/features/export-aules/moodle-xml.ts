@@ -142,9 +142,14 @@ function pregunta(e: ExerciciExport, n: number): string | null {
 }
 
 export function exportaMoodleXml(es: ExerciciExport[]): { text: string; omesos: string[] } {
+  return xmlPerCategories(perCategoria(es));
+}
+
+// El fitxer Moodle XML d'unes categories ja fetes (cada una amb les seues preguntes, en ordre).
+export function xmlPerCategories(grups: [string, ExerciciExport[]][]): { text: string; omesos: string[] } {
   const parts = ['<?xml version="1.0" encoding="UTF-8"?>', '<quiz>'];
   const omesos: string[] = [];
-  for (const [cat, llista] of perCategoria(es)) {
+  for (const [cat, llista] of grups) {
     parts.push(
       '  <question type="category">',
       `    <category>${text(cat)}</category>`,

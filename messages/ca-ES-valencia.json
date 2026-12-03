@@ -177,6 +177,7 @@
     "recompte": "{n} exercicis aprovats",
     "exportar_gift": "Exporta en GIFT",
     "exportar_xml": "Exporta en Moodle XML",
+    "exportar_diari": "Repàs diari (5 min per dia)",
     "exportar_ajuda": "Si no en marques cap, s’exporten tots els del filtre. En Aules: Banc de preguntes → Importa. Cada criteri ix en una categoria pròpia. Els exercicis amb més d’un buit només ixen en Moodle XML.",
     "criteri": "Criteri",
     "selecciona": "Selecciona l’exercici",
