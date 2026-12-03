@@ -15,6 +15,9 @@ export const PREUS: Record<string, Preu> = {
   'gemini-3.1-pro-preview': { entrada: 2, eixida: 12, cache: 0.2 },
 };
 
+// Multiplicador del preu a partir de l'1-1-2027, segons la mateixa pàgina (només per a projeccions).
+export const MULTIPLICADOR_2027: Record<string, number> = { 'gemini-3.6-flash': 2, 'gemini-3.8-flash': 2 };
+
 export type Consum = { entrada: number; eixida: number; raonament: number; cache: number };
 
 export function consumDe(u: LanguageModelUsage | undefined): Consum {

@@ -3,6 +3,7 @@
 import { generateObject, NoObjectGeneratedError, RetryError } from 'ai';
 import { createGoogleGenerativeAI } from '@ai-sdk/google';
 import type { Curs } from '../curriculo/cursos.ts';
+import { corregixExercici, type Canvi } from './corrector-valencia.ts';
 import { esquemaIA, normalitza, type Exercici } from './esquema.ts';
 import { consumDe, costUsd, type Consum } from './preus.ts';
 import { construeixPrompt, SISTEMA, type CriteriPrompt, type UnitatPrompt } from './prompt.ts';
@@ -52,7 +53,15 @@ export type ResultatGeneracio = {
   ms: number;
   prompts: { sistema: string; prompt: string }[];
   crus: unknown[];
+  // Formes centrals que el corrector ha canviat, per exercici (posició en «exercicis»).
+  correccions: { exercici: number; canvis: Canvi[] }[];
 };
+
+// Raonament de cada model. Pro, en «low»: costa i tarda menys, i en la prova fa la mateixa feina.
+// Els Flash, amb el valor per defecte de Google (raonament dinàmic).
+function opcionsModel(model: string) {
+  return model.includes('-pro') ? { google: { thinkingConfig: { thinkingLevel: 'low' as const } } } : undefined;
+}
 
 // Sense «parameter properties»: Node executa este fitxer directament (eval) i només admet sintaxi esborrable.
 export class GeneracioError extends Error {
@@ -96,6 +105,7 @@ export async function generaExercicis(o: {
     ms: 0,
     prompts: [],
     crus: [],
+    correccions: [],
   };
   const registra = (model: string, inici: number, consum: Consum, ok: boolean, error?: string) => {
     const crida: Crida = { model, ok, inici: new Date(inici).toISOString(), ms: Date.now() - inici, ...consum, costUsd: costUsd(model, consum) };
@@ -122,6 +132,7 @@ export async function generaExercicis(o: {
           system: SISTEMA,
           prompt,
           temperature: o.temperatura ?? 0.4,
+          providerOptions: opcionsModel(model),
           maxRetries: 2,
           abortSignal: AbortSignal.timeout(o.timeoutMs ?? 240_000),
         });
@@ -130,8 +141,14 @@ export async function generaExercicis(o: {
         res.crus.push(r.object);
         for (const x of r.object.exercicis) {
           const e = normalitza(x);
-          if (e) res.exercicis.push(e);
-          else res.descartats++;
+          if (!e) {
+            res.descartats++;
+            continue;
+          }
+          // Les formes centrals unívoques es corregixen ací, en la mateixa funció que usa la prova.
+          const { exercici, canvis } = corregixExercici(e);
+          if (canvis.length) res.correccions.push({ exercici: res.exercicis.length, canvis });
+          res.exercicis.push(exercici);
         }
         fet = true;
         break;

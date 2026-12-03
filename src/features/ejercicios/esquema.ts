@@ -29,21 +29,33 @@ export type Exercici = {
   retroalimentacio: string;
 };
 
-// Esquema de l'eixida de la IA: un sol objecte pla amb camps opcionals per tipus. El criteri és un
-// enum amb els codis del curs, perquè la IA no en puga inventar cap.
+// Esquema de l'eixida de la IA: un sol objecte pla. El criteri és un enum amb els codis del curs,
+// perquè la IA no en puga inventar cap. Tots els camps són obligatoris i els que no toquen al tipus
+// van a null: en la ronda 1 de la prova, amb els camps de la solució opcionals, la IA es deixava
+// «opcio_correcta» en alguns tests i l'exercici es perdia (5 de 30 en gemini-3.8-flash).
 export function esquemaIA(codis: string[]) {
   const valors = [...new Set([...codis, SENSE_CRITERI])] as [string, ...string[]];
   return z.object({
     exercicis: z.array(
       z.object({
         tipus: z.enum(TIPUS),
-        criteri: z.enum(valors),
+        criteri: z.enum(valors).describe('Codi del criteri que avalua el que ha de fer l\'alumnat per a respondre.'),
         enunciat: z.string(),
-        opcions: z.array(z.string()).optional(),
-        opcio_correcta: z.number().int().optional(),
-        vertader: z.boolean().optional(),
-        respostes: z.array(z.string()).optional(),
-        parelles: z.array(z.object({ esquerra: z.string(), dreta: z.string() })).optional(),
+        opcions: z.array(z.string()).nullable().describe('Només en test: les quatre opcions. En els altres tipus, null.'),
+        opcio_correcta: z
+          .number()
+          .int()
+          .nullable()
+          .describe('Obligatori en test: posició de l\'opció correcta, començant per 0. En els altres tipus, null.'),
+        vertader: z.boolean().nullable().describe('Només en vertader_fals: true o false. En els altres tipus, null.'),
+        respostes: z
+          .array(z.string())
+          .nullable()
+          .describe('En resposta_curta, les respostes acceptables; en omplir_buits, la de cada buit en ordre. En els altres tipus, null.'),
+        parelles: z
+          .array(z.object({ esquerra: z.string(), dreta: z.string() }))
+          .nullable()
+          .describe('Només en emparellar: de 3 a 6 parelles. En els altres tipus, null.'),
         retroalimentacio: z.string(),
       }),
     ),
