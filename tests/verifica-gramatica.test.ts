@@ -149,6 +149,9 @@ describe('pronoms febles', () => {
   it('formes vàlides i no vàlides', () => {
     for (const f of ["l'", "'ls", '-lo', "li'l", "l'hi", 'li ho', "se n'", "-me'l", 'els hi', "n'hi", 'Li ho', "L'"]) expect(esFormaPronom(f)).toBe(true);
     for (const f of ['lol', 'li-x', 'compra', '', "l''", '-', 'el llibre']) expect(esFormaPronom(f)).toBe(false);
+    // «us» darrere del verb, amb guionet (DNV: «perdre-us»); apostrofat, no (ho va trobar el jutge de la passada 2).
+    expect(esFormaPronom('-us')).toBe(true);
+    for (const f of ["'us", "'us-en"]) expect(esFormaPronom(f)).toBe(false);
   });
 
   const text = "He comprat el llibre i ___he llegit. Vull regalar___ a Pau. Compra___ tu també. Els fills? ___ he vist.";

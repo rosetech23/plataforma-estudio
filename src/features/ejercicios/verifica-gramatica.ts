@@ -174,6 +174,8 @@ export function esFormaPronom(f: string): boolean {
   const x = f.toLowerCase();
   if (!FORMA_PRONOM.test(x)) return false;
   // El guionet només va darrere del verb: «li-ho dic» no s'escriu així.
+  // «us» darrere del verb va amb guionet («perdre-us», DNV), mai apostrofat: «'us» no és forma vàlida.
+  if (/'us(?![a-z])/.test(x)) return false;
   if (classe(x) !== 'encl' && x.includes('-')) return false;
   const ps = peces(x);
   return ps.length >= 1 && ps.length <= 3 && ps.every((p) => PECES.has(p));
