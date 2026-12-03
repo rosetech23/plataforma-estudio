@@ -1,0 +1,6 @@
+{
+  "nota": "Estimació a l'alça del cost de les 5 crides de cas que es van llançar per accident a les 23:44:55 i que es van perdre quan el procés va morir (EPIPE). No hi ha registre real; es compta 0,09 $ per cas (el màxim d'un cas de pronoms en la passada 2 va ser 0,0844 $) perquè el límit de gasto no en quede curt.",
+  "crides": [
+    { "model": "gemini-3.8-flash + gemini-3.1-pro-preview", "us": "perduda_estimacio", "facturada": true, "costUsd": 0.45 }
+  ]
+}
