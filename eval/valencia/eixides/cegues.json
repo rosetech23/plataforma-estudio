@@ -1,0 +1,1569 @@
+[
+  {
+    "id": "8ce263d8",
+    "tema": "1-eso12-rondalla.txt",
+    "curs": "2ESO",
+    "tram": "ESO-1-2",
+    "criteri_text": "Identificar les tipologies textuals i els gèneres discursius, i reconéixer l’estructura i algunes de les característiques lingüístiques específiques de cada tipus de text.",
+    "exercici": {
+      "tipus": "test",
+      "criteri": "3.3",
+      "enunciat": "Segons la proposta de Vladímir Propp, quin arquetip és l'antagonista de l'heroi?",
+      "retroalimentacio": "L'agressor és l'antagonista de l'heroi en la classificació de Vladímir Propp.",
+      "opcions": [
+        "El donant",
+        "L'auxiliar",
+        "L'agressor",
+        "El fals heroi"
+      ],
+      "solucio": {
+        "correcta": 2
+      }
+    }
+  },
+  {
+    "id": "8e565708",
+    "tema": "2-eso34-ausias-march.txt",
+    "curs": "3ESO",
+    "tram": "ESO-3-4",
+    "criteri_text": "Aplicar, de manera autònoma, tot tipus d’estratègies per a comprendre el sentit global i la informació específica, distingir les idees principals de les secundàries, obtindre informació literal, interpretar informació explícita i implícita i valorar de manera raonada i crítica els continguts, el propòsit de diferents textos i la intenció de l’emissor.",
+    "exercici": {
+      "tipus": "vertader_fals",
+      "criteri": "3.2",
+      "enunciat": "L'Assut dels March, construït en 1450 per a canalitzar les aigües, encara funciona en l'actualitat.",
+      "retroalimentacio": "És vertader, ja que el text afirma explícitament que l'Assut dels March és una construcció de 1450 que encara funciona.",
+      "opcions": null,
+      "solucio": {
+        "valor": true
+      }
+    }
+  },
+  {
+    "id": "38cc55b5",
+    "tema": "3-bat-diglossia.txt",
+    "curs": "2BAT",
+    "tram": "BAT-2",
+    "criteri_text": "Analitzar i categoritzar la diversitat lingüística d'Espanya i del món, i de les dues llengües oficials de la Comunitat Valenciana usant nocions de sociolingüística, i contrastant els equilibris i desequilibris en diferents àmbits i discursos orals, escrits i multimodals.",
+    "exercici": {
+      "tipus": "emparellar",
+      "criteri": "1.1",
+      "enunciat": "Emparella cada concepte amb la seua denominació equivalent o relacionada segons el text.",
+      "retroalimentacio": "El text relaciona directament aquests termes utilitzats en diferents contextos i autors de la sociolingüística.",
+      "opcions": null,
+      "solucio": {
+        "parelles": [
+          {
+            "esquerra": "Forma (L) en endoglòssia",
+            "dreta": "Basilecte"
+          },
+          {
+            "esquerra": "Forma (H) en endoglòssia",
+            "dreta": "Acrolecte"
+          },
+          {
+            "esquerra": "Variant de prestigi alt segons Ferguson",
+            "dreta": "(H)"
+          },
+          {
+            "esquerra": "Variant de prestigi baix segons Ferguson",
+            "dreta": "(L)"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "id": "ad302815",
+    "tema": "3-bat-diglossia.txt",
+    "curs": "2BAT",
+    "tram": "BAT-2",
+    "criteri_text": "Analitzar i categoritzar la diversitat lingüística d'Espanya i del món, i de les dues llengües oficials de la Comunitat Valenciana usant nocions de sociolingüística, i contrastant els equilibris i desequilibris en diferents àmbits i discursos orals, escrits i multimodals.",
+    "exercici": {
+      "tipus": "test",
+      "criteri": "1.1",
+      "enunciat": "Quina característica presenten moltes llengües (L) pel que respecta a la seua complexitat?",
+      "retroalimentacio": "El text indica que moltes llengües (L) tenen certs trets que són més complexos que els llenguatges corresponents (H).",
+      "opcions": [
+        "Tenen certs trets que són més complexos que els llenguatges (H).",
+        "Són sempre simplificacions directes de les variants (H).",
+        "Mantinguen exactament el mateix nombre de fonemes.",
+        "No presenten cap mena de diferència fonètica."
+      ],
+      "solucio": {
+        "correcta": 0
+      }
+    }
+  },
+  {
+    "id": "6fbf4a07",
+    "tema": "2-eso34-ausias-march.txt",
+    "curs": "3ESO",
+    "tram": "ESO-3-4",
+    "criteri_text": "Identificar i valorar les llengües d’Espanya i del món, i les varietats lingüístiques de les dues llengües oficials de la Comunitat Valenciana a partir de l’explicació del seu origen i del seu desenvolupament sociohistòric, contrastant aspectes lingüístics i discursius, així com els trets de les diferents varietats, en manifestacions orals, escrites i multimodals.",
+    "exercici": {
+      "tipus": "omplir_buits",
+      "criteri": "1.1",
+      "enunciat": "La poesia d'Ausiàs March, escrita en llengua ___, tingué una repercussió notable en la lírica ___ del segle xvi al xviii.",
+      "retroalimentacio": "El text especifica que la seua poesia és en llengua catalana i que tingué repercussió en la lírica castellana.",
+      "opcions": null,
+      "solucio": {
+        "buits": [
+          "catalana",
+          "castellana"
+        ]
+      }
+    }
+  },
+  {
+    "id": "3bd0ecd1",
+    "tema": "1-eso12-rondalla.txt",
+    "curs": "2ESO",
+    "tram": "ESO-1-2",
+    "criteri_text": "Identificar les tipologies textuals i els gèneres discursius, i reconéixer l’estructura i algunes de les característiques lingüístiques específiques de cada tipus de text.",
+    "exercici": {
+      "tipus": "emparellar",
+      "criteri": "3.3",
+      "enunciat": "Relaciona cada part de l'estructura de la rondalla amb la seua definició breu segons el text.",
+      "retroalimentacio": "L'estructura de la rondalla comprén el començament, el conflicte, l'acció, la resolució i la situació final.",
+      "opcions": null,
+      "solucio": {
+        "parelles": [
+          {
+            "esquerra": "Començament",
+            "dreta": "Presenta els personatges i les seues circumstàncies."
+          },
+          {
+            "esquerra": "Conflicte",
+            "dreta": "Fet o acció que canvia el plantejament inicial."
+          },
+          {
+            "esquerra": "Resolució",
+            "dreta": "Resultat de l'acció dels personatges per resoldre el problema."
+          }
+        ]
+      }
+    }
+  },
+  {
+    "id": "fab96215",
+    "tema": "1-eso12-rondalla.txt",
+    "curs": "2ESO",
+    "tram": "ESO-1-2",
+    "criteri_text": "Identificar les tipologies textuals i els gèneres discursius, i reconéixer l’estructura i algunes de les característiques lingüístiques específiques de cada tipus de text.",
+    "exercici": {
+      "tipus": "omplir_buits",
+      "criteri": "3.3",
+      "enunciat": "Segons l'estructura narrativa de les rondalles, el moment en què alguns personatges intenten resoldre el conflicte s'anomena ___.",
+      "retroalimentacio": "L'acció és la part clau de la narració on els personatges intenten resoldre el conflicte.",
+      "opcions": null,
+      "solucio": {
+        "buits": [
+          "acció"
+        ]
+      }
+    }
+  },
+  {
+    "id": "5cca3a4b",
+    "tema": "1-eso12-rondalla.txt",
+    "curs": "2ESO",
+    "tram": "ESO-1-2",
+    "criteri_text": "Identificar les tipologies textuals i els gèneres discursius, i reconéixer l’estructura i algunes de les característiques lingüístiques específiques de cada tipus de text.",
+    "exercici": {
+      "tipus": "test",
+      "criteri": "3.3",
+      "enunciat": "Segons el text, com es defineix principalment una rondalla?",
+      "retroalimentacio": "Una rondalla és una narració breu popular que combina elements de fantasia, de llegenda i fets reals, i que ix de la literatura oral.",
+      "opcions": [
+        "Una obra de teatre clàssica i escrita per autors erudits.",
+        "Una narració breu popular que combina fantasia, llegenda i fets reals.",
+        "Un tractat científic sobre l'origen de la llengua.",
+        "Un poema extens d'origen culte i medieval."
+      ],
+      "solucio": {
+        "correcta": 1
+      }
+    }
+  },
+  {
+    "id": "ee5580c3",
+    "tema": "2-eso34-ausias-march.txt",
+    "curs": "3ESO",
+    "tram": "ESO-3-4",
+    "criteri_text": "Aplicar, de manera autònoma, tot tipus d’estratègies per a comprendre el sentit global i la informació específica, distingir les idees principals de les secundàries, obtindre informació literal, interpretar informació explícita i implícita i valorar de manera raonada i crítica els continguts, el propòsit de diferents textos i la intenció de l’emissor.",
+    "exercici": {
+      "tipus": "vertader_fals",
+      "criteri": "3.2",
+      "enunciat": "Ausiàs March fou nomenat falconer major de la casa del senyor rei l'any 1425.",
+      "retroalimentacio": "El text indica que el rei Alfons el va recompensar el 1425 amb l'honorable càrrec de falconer major de la casa del senyor rei.",
+      "opcions": null,
+      "solucio": {
+        "valor": true
+      }
+    }
+  },
+  {
+    "id": "4edf1e84",
+    "tema": "3-bat-diglossia.txt",
+    "curs": "2BAT",
+    "tram": "BAT-2",
+    "criteri_text": "Qüestionar prejudicis i estereotips lingüístics i lluitar-ne en contra a partir de l’anàlisi de la diversitat lingüística de l’entorn, de les llengües en contacte, i dels drets lingüístics individuals i col·lectius, amb una actitud de respecte i valoració de la riquesa intercultural, plurilingüe i de diversitat dialectal.",
+    "exercici": {
+      "tipus": "vertader_fals",
+      "criteri": "1.4",
+      "enunciat": "L'adaptació europea del concepte de diglòssia va mantindre de manera intacta el paradigma del consens de Talcott Parsons.",
+      "retroalimentacio": "És fals perquè la sociolingüística europea i catalana es va distanciar del marc consensualista i va adaptar el concepte a les teories del conflicte.",
+      "opcions": null,
+      "solucio": {
+        "valor": false
+      }
+    }
+  },
+  {
+    "id": "38facd81",
+    "tema": "2-eso34-ausias-march.txt",
+    "curs": "3ESO",
+    "tram": "ESO-3-4",
+    "criteri_text": "Aplicar, de manera autònoma, tot tipus d’estratègies per a comprendre el sentit global i la informació específica, distingir les idees principals de les secundàries, obtindre informació literal, interpretar informació explícita i implícita i valorar de manera raonada i crítica els continguts, el propòsit de diferents textos i la intenció de l’emissor.",
+    "exercici": {
+      "tipus": "resposta_curta",
+      "criteri": "3.2",
+      "enunciat": "Quin conreu extensiu destinat a l'exportació va introduir Ausiàs March a les seues terres de Beniarjó?",
+      "retroalimentacio": "Ausiàs March va introduir el conreu de la canya de sucre i va fer construir un trapig i un assut per a canalitzar les aigües.",
+      "opcions": null,
+      "solucio": {
+        "respostes": [
+          "la canya de sucre",
+          "canya de sucre"
+        ]
+      }
+    }
+  },
+  {
+    "id": "ab95a56a",
+    "tema": "3-bat-diglossia.txt",
+    "curs": "2BAT",
+    "tram": "BAT-2",
+    "criteri_text": "Analitzar i categoritzar la diversitat lingüística d'Espanya i del món, i de les dues llengües oficials de la Comunitat Valenciana usant nocions de sociolingüística, i contrastant els equilibris i desequilibris en diferents àmbits i discursos orals, escrits i multimodals.",
+    "exercici": {
+      "tipus": "vertader_fals",
+      "criteri": "1.1",
+      "enunciat": "Segons el text, el concepte de diglòssia en la sociolingüística americana es va desenvolupar sota el paradigma funcionalista.",
+      "retroalimentacio": "El text afirma que el concepte de diglòssia en la sociolingüística americana es va desenvolupar al llarg dels anys 60 i 70 sota el paradigma funcionalista.",
+      "opcions": null,
+      "solucio": {
+        "valor": true
+      }
+    }
+  },
+  {
+    "id": "f14f3036",
+    "tema": "2-eso34-ausias-march.txt",
+    "curs": "3ESO",
+    "tram": "ESO-3-4",
+    "criteri_text": "Interpretar la informació rellevant de les obres literàries, de manera autònoma, i aportar conclusions amb reflexió i visió crítica.",
+    "exercici": {
+      "tipus": "test",
+      "criteri": "9.2",
+      "enunciat": "A quin període literari d'esplendor va pertànyer Ausiàs March com un dels seus màxims representants?",
+      "retroalimentacio": "El text assenyala que Ausiàs March fou un dels poetes més importants del Segle d'Or valencià.",
+      "opcions": [
+        "A la Renaixença valenciana.",
+        "Al Barroc valencià.",
+        "Al Segle d'Or valencià.",
+        "Al Romanticisme medieval."
+      ],
+      "solucio": {
+        "correcta": 2
+      }
+    }
+  },
+  {
+    "id": "d1862fad",
+    "tema": "2-eso34-ausias-march.txt",
+    "curs": "3ESO",
+    "tram": "ESO-3-4",
+    "criteri_text": "Aplicar, de manera autònoma, tot tipus d’estratègies per a comprendre el sentit global i la informació específica, distingir les idees principals de les secundàries, obtindre informació literal, interpretar informació explícita i implícita i valorar de manera raonada i crítica els continguts, el propòsit de diferents textos i la intenció de l’emissor.",
+    "exercici": {
+      "tipus": "vertader_fals",
+      "criteri": "3.2",
+      "enunciat": "Ausiàs March va tindre fills legítims que van continuar la branca valenciana de la seua família amb Isabel Martorell.",
+      "retroalimentacio": "És fals perquè el text indica clarament que no va tindre descendència legítima ni del seu primer matrimoni amb Isabel Martorell ni del segon.",
+      "opcions": null,
+      "solucio": {
+        "valor": false
+      }
+    }
+  },
+  {
+    "id": "6098be16",
+    "tema": "3-bat-diglossia.txt",
+    "curs": "2BAT",
+    "tram": "BAT-2",
+    "criteri_text": "Aplicar estratègies en textos complexos per identificar el sentit global i la informació rellevant, l'estructura i la intenció de la persona emissora, realitzant les inferències oportunes i amb diferents propòsits de lectura",
+    "exercici": {
+      "tipus": "omplir_buits",
+      "criteri": "4.2",
+      "enunciat": "En la sociolingüística americana dels anys 60 i 70, la diglòssia es va desenvolupar davall del paradigma ___ de Talcott Parsons, considerant que la distribució funcional es podia mantindre ___.",
+      "retroalimentacio": "El concepte americà es basava en el paradigma funcionalista i postulava que la distribució funcional podia mantindre's estable en el temps.",
+      "opcions": null,
+      "solucio": {
+        "buits": [
+          "funcionalista",
+          "estable"
+        ]
+      }
+    }
+  },
+  {
+    "id": "4c901afe",
+    "tema": "1-eso12-rondalla.txt",
+    "curs": "2ESO",
+    "tram": "ESO-1-2",
+    "criteri_text": "Interpretar la informació rellevant dels textos literaris, de les obres completes, i aportar conclusions de manera reflexiva.",
+    "exercici": {
+      "tipus": "resposta_curta",
+      "criteri": "9.2",
+      "enunciat": "Quin autor va recopilar les Rondalles Valencianes citades en el text?",
+      "retroalimentacio": "El text destaca que les Rondalles Valencianes van ser recopilades per l'escriptor Enric Valor.",
+      "opcions": null,
+      "solucio": {
+        "respostes": [
+          "Enric Valor",
+          "Valor"
+        ]
+      }
+    }
+  },
+  {
+    "id": "e5614750",
+    "tema": "3-bat-diglossia.txt",
+    "curs": "2BAT",
+    "tram": "BAT-2",
+    "criteri_text": "Analitzar i categoritzar la diversitat lingüística d'Espanya i del món, i de les dues llengües oficials de la Comunitat Valenciana usant nocions de sociolingüística, i contrastant els equilibris i desequilibris en diferents àmbits i discursos orals, escrits i multimodals.",
+    "exercici": {
+      "tipus": "emparellar",
+      "criteri": "1.1",
+      "enunciat": "Emparella cada concepte sociolingüístic amb la definició que li correspon en el text:",
+      "retroalimentacio": "Cada terme té una funció específica en l'anàlisi de les relacions asimètriques entre varietats i grups socials.",
+      "opcions": null,
+      "solucio": {
+        "parelles": [
+          {
+            "esquerra": "Varietat (H)",
+            "dreta": "Llengua de prestigi alt, formalitzada i utilitzada per l'administració."
+          },
+          {
+            "esquerra": "Varietat (L)",
+            "dreta": "Llengua vernacla parlada, generalment de prestigi baix."
+          },
+          {
+            "esquerra": "Conflicte lingüístic",
+            "dreta": "Sorgeix quan els parlants de la llengua recessiva volen normalitzar-la."
+          },
+          {
+            "esquerra": "Paradigma del conflicte",
+            "dreta": "Plantejament que concep la desigualtat com a fruit de l'opressió social."
+          }
+        ]
+      }
+    }
+  },
+  {
+    "id": "aa4bba80",
+    "tema": "1-eso12-rondalla.txt",
+    "curs": "2ESO",
+    "tram": "ESO-1-2",
+    "criteri_text": "Identificar les tipologies textuals i els gèneres discursius, i reconéixer l’estructura i algunes de les característiques lingüístiques específiques de cada tipus de text.",
+    "exercici": {
+      "tipus": "omplir_buits",
+      "criteri": "3.3",
+      "enunciat": "Completa les parts de l'estructura narrativa d'una rondalla: Començament, ___, Acció, Resolució i ___ final.",
+      "retroalimentacio": "Les cinc etapes de l'estructura narrativa explicades en el text són Començament, Conflicte, Acció, Resolució i Situació final.",
+      "opcions": null,
+      "solucio": {
+        "buits": [
+          "Conflicte",
+          "Situació"
+        ]
+      }
+    }
+  },
+  {
+    "id": "87906478",
+    "tema": "2-eso34-ausias-march.txt",
+    "curs": "3ESO",
+    "tram": "ESO-3-4",
+    "criteri_text": "Aplicar, de manera autònoma, tot tipus d’estratègies per a comprendre el sentit global i la informació específica, distingir les idees principals de les secundàries, obtindre informació literal, interpretar informació explícita i implícita i valorar de manera raonada i crítica els continguts, el propòsit de diferents textos i la intenció de l’emissor.",
+    "exercici": {
+      "tipus": "emparellar",
+      "criteri": "3.2",
+      "enunciat": "Relaciona cada personatge amb el vincle o la relació que tenia amb Ausiàs March segons el text:",
+      "retroalimentacio": "Totes les relacions estan descrites detalladament en la biografia del poeta.",
+      "opcions": null,
+      "solucio": {
+        "parelles": [
+          {
+            "esquerra": "Pere March",
+            "dreta": "Pare del poeta i vassall distingit del duc de Gandia."
+          },
+          {
+            "esquerra": "Isabel Martorell",
+            "dreta": "Primera esposa del poeta, soterrada a Sant Jeroni de Cotalba."
+          },
+          {
+            "esquerra": "Joana Escorna",
+            "dreta": "Segona esposa del poeta, pertanyent a una família de Pedreguer."
+          },
+          {
+            "esquerra": "Francesc",
+            "dreta": "Fill bastard nascut d'una relació anterior al primer matrimoni."
+          },
+          {
+            "esquerra": "Jofre de Blanes",
+            "dreta": "Nebot de Joana Escorna i hereu universal en el testament."
+          }
+        ]
+      }
+    }
+  },
+  {
+    "id": "fdcbae14",
+    "tema": "1-eso12-rondalla.txt",
+    "curs": "2ESO",
+    "tram": "ESO-1-2",
+    "criteri_text": "Identificar les tipologies textuals i els gèneres discursius, i reconéixer l’estructura i algunes de les característiques lingüístiques específiques de cada tipus de text.",
+    "exercici": {
+      "tipus": "emparellar",
+      "criteri": "3.3",
+      "enunciat": "Emparella cada arquetip de personatge de Propp amb la seua funció en el relat:",
+      "retroalimentacio": "Cada arquetip té una funció específica: l'heroi combat i venç, l'agressor s'oposa a l'heroi i perd, el fals heroi fracassa en les proves i la víctima és rescatada.",
+      "opcions": null,
+      "solucio": {
+        "parelles": [
+          {
+            "esquerra": "Heroi",
+            "dreta": "Combat amb l'agressor i finalment es casa amb la princesa."
+          },
+          {
+            "esquerra": "Agressor",
+            "dreta": "Antagonista de l'heroi que a la fi sempre perd."
+          },
+          {
+            "esquerra": "Fals heroi",
+            "dreta": "S'assembla a l'heroi autèntic, però es desemmascara en fracassar."
+          },
+          {
+            "esquerra": "Víctima",
+            "dreta": "Persona rescatada per l'heroi."
+          }
+        ]
+      }
+    }
+  },
+  {
+    "id": "70c2687d",
+    "tema": "1-eso12-rondalla.txt",
+    "curs": "2ESO",
+    "tram": "ESO-1-2",
+    "criteri_text": "Identificar les tipologies textuals i els gèneres discursius, i reconéixer l’estructura i algunes de les característiques lingüístiques específiques de cada tipus de text.",
+    "exercici": {
+      "tipus": "vertader_fals",
+      "criteri": "3.3",
+      "enunciat": "Les rondalles són textos totalment anònims i pertanyen a un patrimoni col·lectiu.",
+      "retroalimentacio": "El text indica clarament que la rondalla és anònima i que pertany a un patrimoni col·lectiu.",
+      "opcions": null,
+      "solucio": {
+        "valor": true
+      }
+    }
+  },
+  {
+    "id": "f544ffde",
+    "tema": "3-bat-diglossia.txt",
+    "curs": "2BAT",
+    "tram": "BAT-2",
+    "criteri_text": "Analitzar i categoritzar la diversitat lingüística d'Espanya i del món, i de les dues llengües oficials de la Comunitat Valenciana usant nocions de sociolingüística, i contrastant els equilibris i desequilibris en diferents àmbits i discursos orals, escrits i multimodals.",
+    "exercici": {
+      "tipus": "resposta_curta",
+      "criteri": "1.1",
+      "enunciat": "Quin terme s'utilitza en el text per a fer referència a la pèrdua parcial de la pròpia llengua que poden experimentar els parlants nadius en una situació diglòssica?",
+      "retroalimentacio": "El terme «atrició» definix la pèrdua o deteriorament parcial de la llengua materna en situacions de minorització lingüística.",
+      "opcions": null,
+      "solucio": {
+        "respostes": [
+          "atrició",
+          "l'atrició"
+        ]
+      }
+    }
+  },
+  {
+    "id": "aa89ccea",
+    "tema": "3-bat-diglossia.txt",
+    "curs": "2BAT",
+    "tram": "BAT-2",
+    "criteri_text": "Analitzar i categoritzar la diversitat lingüística d'Espanya i del món, i de les dues llengües oficials de la Comunitat Valenciana usant nocions de sociolingüística, i contrastant els equilibris i desequilibris en diferents àmbits i discursos orals, escrits i multimodals.",
+    "exercici": {
+      "tipus": "resposta_curta",
+      "criteri": "1.1",
+      "enunciat": "Quin autor és considerat el pare de la sociolingüística catalana?",
+      "retroalimentacio": "El text identifica clarament Lluís Vicent Aracil com el pare de la sociolingüística catalana.",
+      "opcions": null,
+      "solucio": {
+        "respostes": [
+          "Lluís Vicent Aracil",
+          "Aracil"
+        ]
+      }
+    }
+  },
+  {
+    "id": "3818d987",
+    "tema": "3-bat-diglossia.txt",
+    "curs": "2BAT",
+    "tram": "BAT-2",
+    "criteri_text": "Analitzar i categoritzar la diversitat lingüística d'Espanya i del món, i de les dues llengües oficials de la Comunitat Valenciana usant nocions de sociolingüística, i contrastant els equilibris i desequilibris en diferents àmbits i discursos orals, escrits i multimodals.",
+    "exercici": {
+      "tipus": "resposta_curta",
+      "criteri": "1.1",
+      "enunciat": "Quin sociòleg és esmentat en el text com a màxim representant del funcionalisme o paradigma del consens?",
+      "retroalimentacio": "El funcionalisme sociològic vinculat al paradigma del consens està representat per Talcott Parsons en el text.",
+      "opcions": null,
+      "solucio": {
+        "respostes": [
+          "Talcott Parsons",
+          "Parsons"
+        ]
+      }
+    }
+  },
+  {
+    "id": "4120750f",
+    "tema": "1-eso12-rondalla.txt",
+    "curs": "2ESO",
+    "tram": "ESO-1-2",
+    "criteri_text": "Aplicar, amb progressiva autonomia, tot tipus d’estratègies per a comprendre el sentit global i la informació específica, distingir les idees principals de les secundàries, obtindre informació literal, interpretar informació explícita i implícita i valorar el propòsit de diferents textos i la intenció de l’emissor.",
+    "exercici": {
+      "tipus": "vertader_fals",
+      "criteri": "3.2",
+      "enunciat": "Les rondalles tenen un autor conegut i pertanyen a la seua propietat individual exclusiva.",
+      "retroalimentacio": "La rondalla és anònima i pertany a un patrimoni col·lectiu, per tant l'afirmació és falsa.",
+      "opcions": null,
+      "solucio": {
+        "valor": false
+      }
+    }
+  },
+  {
+    "id": "eec642a5",
+    "tema": "2-eso34-ausias-march.txt",
+    "curs": "3ESO",
+    "tram": "ESO-3-4",
+    "criteri_text": "Aplicar, de manera autònoma, tot tipus d’estratègies per a comprendre el sentit global i la informació específica, distingir les idees principals de les secundàries, obtindre informació literal, interpretar informació explícita i implícita i valorar de manera raonada i crítica els continguts, el propòsit de diferents textos i la intenció de l’emissor.",
+    "exercici": {
+      "tipus": "vertader_fals",
+      "criteri": "3.2",
+      "enunciat": "L'any 1425 el rei Alfons va concedir a Ausiàs March el càrrec de falconer reial a les instal·lacions de l'Albufera de València.",
+      "retroalimentacio": "La dada és certa perquè el rei el va recompensar amb el càrrec de falconer major de la casa reial pel seu coratge militar.",
+      "opcions": null,
+      "solucio": {
+        "valor": true
+      }
+    }
+  },
+  {
+    "id": "fb5145c8",
+    "tema": "3-bat-diglossia.txt",
+    "curs": "2BAT",
+    "tram": "BAT-2",
+    "criteri_text": "Analitzar i categoritzar la diversitat lingüística d'Espanya i del món, i de les dues llengües oficials de la Comunitat Valenciana usant nocions de sociolingüística, i contrastant els equilibris i desequilibris en diferents àmbits i discursos orals, escrits i multimodals.",
+    "exercici": {
+      "tipus": "resposta_curta",
+      "criteri": "1.1",
+      "enunciat": "Com anomena Kloss a la variant de prestigi baix (L) en una situació diglòssica?",
+      "retroalimentacio": "Kloss anomena variant endoglòssia a la forma (L) i variant exoglòssia a la forma (H).",
+      "opcions": null,
+      "solucio": {
+        "respostes": [
+          "variant endoglòssia",
+          "endoglòssia"
+        ]
+      }
+    }
+  },
+  {
+    "id": "241ea748",
+    "tema": "3-bat-diglossia.txt",
+    "curs": "2BAT",
+    "tram": "BAT-2",
+    "criteri_text": "Analitzar i categoritzar la diversitat lingüística d'Espanya i del món, i de les dues llengües oficials de la Comunitat Valenciana usant nocions de sociolingüística, i contrastant els equilibris i desequilibris en diferents àmbits i discursos orals, escrits i multimodals.",
+    "exercici": {
+      "tipus": "test",
+      "criteri": "1.1",
+      "enunciat": "En el context d'una situació d'endoglòssia, quin nom rep la varietat intermèdia que se situa entre el basilecte (L) i l'acrolecte (H)?",
+      "retroalimentacio": "En el continu sociolingüístic descrit, el basilecte és la varietat baixa, l'acrolecte la varietat alta i el mesolecte la forma intermèdia.",
+      "opcions": [
+        "Exoglòssia",
+        "Vernacle",
+        "Mesolecte",
+        "Crioll"
+      ],
+      "solucio": {
+        "correcta": 2
+      }
+    }
+  },
+  {
+    "id": "456e1f4d",
+    "tema": "3-bat-diglossia.txt",
+    "curs": "2BAT",
+    "tram": "BAT-2",
+    "criteri_text": "Analitzar i categoritzar la diversitat lingüística d'Espanya i del món, i de les dues llengües oficials de la Comunitat Valenciana usant nocions de sociolingüística, i contrastant els equilibris i desequilibris en diferents àmbits i discursos orals, escrits i multimodals.",
+    "exercici": {
+      "tipus": "test",
+      "criteri": "1.1",
+      "enunciat": "Segons el text, qui va encunyar per primera vegada el terme francès diglossie?",
+      "retroalimentacio": "El text indica clarament que el terme va ser encunyat pel lingüista grec i demògraf Ioannis Psycharis.",
+      "opcions": [
+        "William Marçais",
+        "Ioannis Psycharis",
+        "Charles Ferguson",
+        "Lluís Vicent Aracil"
+      ],
+      "solucio": {
+        "correcta": 1
+      }
+    }
+  },
+  {
+    "id": "3f8b97b5",
+    "tema": "2-eso34-ausias-march.txt",
+    "curs": "3ESO",
+    "tram": "ESO-3-4",
+    "criteri_text": "Aplicar, de manera autònoma, tot tipus d’estratègies per a comprendre el sentit global i la informació específica, distingir les idees principals de les secundàries, obtindre informació literal, interpretar informació explícita i implícita i valorar de manera raonada i crítica els continguts, el propòsit de diferents textos i la intenció de l’emissor.",
+    "exercici": {
+      "tipus": "test",
+      "criteri": "3.2",
+      "enunciat": "En quina campanya militar de l'any 1424 va aconseguir una victòria completa a l'illa de Quèrquens?",
+      "retroalimentacio": "Ausiàs March va aconseguir una victòria amb un botí abundant a Quèrquens durant l'expedició a Tunis.",
+      "opcions": [
+        "En l'expedició a Sardenya.",
+        "En l'expedició a Tunis.",
+        "En el setge de Bonifacio.",
+        "En la conquesta de Nàpols."
+      ],
+      "solucio": {
+        "correcta": 1
+      }
+    }
+  },
+  {
+    "id": "5cf5642e",
+    "tema": "3-bat-diglossia.txt",
+    "curs": "2BAT",
+    "tram": "BAT-2",
+    "criteri_text": "Analitzar i categoritzar la diversitat lingüística d'Espanya i del món, i de les dues llengües oficials de la Comunitat Valenciana usant nocions de sociolingüística, i contrastant els equilibris i desequilibris en diferents àmbits i discursos orals, escrits i multimodals.",
+    "exercici": {
+      "tipus": "test",
+      "criteri": "1.1",
+      "enunciat": "Segons el text, quines dues eixides o possibilitats proposava Lluís Vicent Aracil quan una llengua no pot complir les seues funcions socials?",
+      "retroalimentacio": "Lluís Vicent Aracil afirmava que quan una llengua no pot complir les seues funcions es produeix un conflicte amb dues eixides: la substitució o la normalització.",
+      "opcions": [
+        "La diglòssia o l'endoglòssia",
+        "L'acrolecte o el basilecte",
+        "La substitució o la normalització",
+        "El bilingüisme o l'exoglòssia"
+      ],
+      "solucio": {
+        "correcta": 2
+      }
+    }
+  },
+  {
+    "id": "4cb60781",
+    "tema": "3-bat-diglossia.txt",
+    "curs": "2BAT",
+    "tram": "BAT-2",
+    "criteri_text": "Analitzar i categoritzar la diversitat lingüística d'Espanya i del món, i de les dues llengües oficials de la Comunitat Valenciana usant nocions de sociolingüística, i contrastant els equilibris i desequilibris en diferents àmbits i discursos orals, escrits i multimodals.",
+    "exercici": {
+      "tipus": "omplir_buits",
+      "criteri": "1.1",
+      "enunciat": "D'acord amb Lluís Vicent Aracil, quan una llengua dominada no pot complir les seues funcions socials es produïx un conflicte que només té dues resolucions possibles: la ___ o la ___.",
+      "retroalimentacio": "Aracil sosté que la situació de conflicte no pot ser perpètua: o bé la llengua recessiva s'abandona (substitució) o bé recupera les seues funcions (normalització).",
+      "opcions": null,
+      "solucio": {
+        "buits": [
+          "substitució",
+          "normalització"
+        ]
+      }
+    }
+  },
+  {
+    "id": "1efc6152",
+    "tema": "1-eso12-rondalla.txt",
+    "curs": "2ESO",
+    "tram": "ESO-1-2",
+    "criteri_text": "Identificar les tipologies textuals i els gèneres discursius, i reconéixer l’estructura i algunes de les característiques lingüístiques específiques de cada tipus de text.",
+    "exercici": {
+      "tipus": "vertader_fals",
+      "criteri": "3.3",
+      "enunciat": "Segons Friedrich Max Müller, les rondalles serien derivacions degradades dels mites solars indoeuropeus.",
+      "retroalimentacio": "El text assenyala que, segons la teoria de Friedrich Max Müller, les rondalles són derivacions degradades dels mites solars indoeuropeus.",
+      "opcions": null,
+      "solucio": {
+        "valor": true
+      }
+    }
+  },
+  {
+    "id": "6d269e06",
+    "tema": "3-bat-diglossia.txt",
+    "curs": "2BAT",
+    "tram": "BAT-2",
+    "criteri_text": "Analitzar i categoritzar la diversitat lingüística d'Espanya i del món, i de les dues llengües oficials de la Comunitat Valenciana usant nocions de sociolingüística, i contrastant els equilibris i desequilibris en diferents àmbits i discursos orals, escrits i multimodals.",
+    "exercici": {
+      "tipus": "resposta_curta",
+      "criteri": "1.1",
+      "enunciat": "Quin sociolingüista va fer de l'anàlisi del conflicte lingüístic al País Valencià el centre de la seua activitat?",
+      "retroalimentacio": "Rafael Ninyoles va ser qui va centrar la seua activitat en l'anàlisi del conflicte lingüístic al País Valencià.",
+      "opcions": null,
+      "solucio": {
+        "respostes": [
+          "Ninyoles",
+          "Rafael Ninyoles",
+          "Rafael L. Ninyoles"
+        ]
+      }
+    }
+  },
+  {
+    "id": "ac907108",
+    "tema": "3-bat-diglossia.txt",
+    "curs": "2BAT",
+    "tram": "BAT-2",
+    "criteri_text": "Analitzar i categoritzar la diversitat lingüística d'Espanya i del món, i de les dues llengües oficials de la Comunitat Valenciana usant nocions de sociolingüística, i contrastant els equilibris i desequilibris en diferents àmbits i discursos orals, escrits i multimodals.",
+    "exercici": {
+      "tipus": "vertader_fals",
+      "criteri": "1.1",
+      "enunciat": "Segons Lluís Vicent Aracil, la diglòssia és una situació estàtica i harmònica basada en el paradigma sociològic del consens.",
+      "retroalimentacio": "La sociolingüística catalana iniciada per Aracil s'emmarca en les teories del conflicte, on la situació és inestable i aboca a la substitució o a la normalització.",
+      "opcions": null,
+      "solucio": {
+        "valor": false
+      }
+    }
+  },
+  {
+    "id": "8b359521",
+    "tema": "3-bat-diglossia.txt",
+    "curs": "2BAT",
+    "tram": "BAT-2",
+    "criteri_text": "Analitzar i categoritzar la diversitat lingüística d'Espanya i del món, i de les dues llengües oficials de la Comunitat Valenciana usant nocions de sociolingüística, i contrastant els equilibris i desequilibris en diferents àmbits i discursos orals, escrits i multimodals.",
+    "exercici": {
+      "tipus": "omplir_buits",
+      "criteri": "1.1",
+      "enunciat": "El funcionalisme de ___ es basa en l'assumpció de la igualtat d'oportunitats de partida.",
+      "retroalimentacio": "El text menciona que el paradigma del consens està representat especialment pel funcionalisme de Talcott Parsons.",
+      "opcions": null,
+      "solucio": {
+        "buits": [
+          "Talcott Parsons"
+        ]
+      }
+    }
+  },
+  {
+    "id": "66248c73",
+    "tema": "3-bat-diglossia.txt",
+    "curs": "2BAT",
+    "tram": "BAT-2",
+    "criteri_text": "Analitzar i categoritzar la diversitat lingüística d'Espanya i del món, i de les dues llengües oficials de la Comunitat Valenciana usant nocions de sociolingüística, i contrastant els equilibris i desequilibris en diferents àmbits i discursos orals, escrits i multimodals.",
+    "exercici": {
+      "tipus": "vertader_fals",
+      "criteri": "1.1",
+      "enunciat": "La definició de diglòssia formulada per Ferguson és perfectament aplicable al cas de la societat catalana i valenciana contemporània.",
+      "retroalimentacio": "El text assenyala que la definició de Ferguson resulta inaplicable perquè en este àmbit es tracta de dues llengües diferents, no és una situació estable i la competència és asimètrica entre parlants.",
+      "opcions": null,
+      "solucio": {
+        "valor": false
+      }
+    }
+  },
+  {
+    "id": "9d9b6cda",
+    "tema": "2-eso34-ausias-march.txt",
+    "curs": "3ESO",
+    "tram": "ESO-3-4",
+    "criteri_text": "Aplicar, de manera autònoma, tot tipus d’estratègies per a comprendre el sentit global i la informació específica, distingir les idees principals de les secundàries, obtindre informació literal, interpretar informació explícita i implícita i valorar de manera raonada i crítica els continguts, el propòsit de diferents textos i la intenció de l’emissor.",
+    "exercici": {
+      "tipus": "resposta_curta",
+      "criteri": "3.2",
+      "enunciat": "Com es deia la primera esposa d'Ausiàs March, amb qui es casà l'any 1437?",
+      "retroalimentacio": "L'any 1437 Ausiàs March es casà amb Isabel Martorell, germana de Joanot Martorell.",
+      "opcions": null,
+      "solucio": {
+        "respostes": [
+          "Isabel Martorell",
+          "Isabel"
+        ]
+      }
+    }
+  },
+  {
+    "id": "c7168053",
+    "tema": "1-eso12-rondalla.txt",
+    "curs": "2ESO",
+    "tram": "ESO-1-2",
+    "criteri_text": "Identificar les tipologies textuals i els gèneres discursius, i reconéixer l’estructura i algunes de les característiques lingüístiques específiques de cada tipus de text.",
+    "exercici": {
+      "tipus": "resposta_curta",
+      "criteri": "3.3",
+      "enunciat": "Quin autor va recopilar les conegudes Rondalles Valencianes esmentades al text?",
+      "retroalimentacio": "Enric Valor és l'autor que va recopilar les Rondalles Valencianes.",
+      "opcions": null,
+      "solucio": {
+        "respostes": [
+          "Enric Valor",
+          "Valor"
+        ]
+      }
+    }
+  },
+  {
+    "id": "f756a32c",
+    "tema": "2-eso34-ausias-march.txt",
+    "curs": "3ESO",
+    "tram": "ESO-3-4",
+    "criteri_text": "Interpretar la informació rellevant de les obres literàries, de manera autònoma, i aportar conclusions amb reflexió i visió crítica.",
+    "exercici": {
+      "tipus": "omplir_buits",
+      "criteri": "9.2",
+      "enunciat": "Segons les fonts conservades, ens han arribat ___ poemes d'Ausiàs March, classificats sovint en quatre temàtiques: d'amor, de ___, morals i espirituals.",
+      "retroalimentacio": "El material indica que s'han conservat 128 poemes i que tradicionalment es dividixen en poemes d'amor, de mort, morals i espirituals.",
+      "opcions": null,
+      "solucio": {
+        "buits": [
+          "128",
+          "mort"
+        ]
+      }
+    }
+  },
+  {
+    "id": "ae034956",
+    "tema": "3-bat-diglossia.txt",
+    "curs": "2BAT",
+    "tram": "BAT-2",
+    "criteri_text": "Analitzar i categoritzar la diversitat lingüística d'Espanya i del món, i de les dues llengües oficials de la Comunitat Valenciana usant nocions de sociolingüística, i contrastant els equilibris i desequilibris en diferents àmbits i discursos orals, escrits i multimodals.",
+    "exercici": {
+      "tipus": "omplir_buits",
+      "criteri": "1.1",
+      "enunciat": "Mentre que la sociolingüística americana va analitzar la diglòssia sota el paradigma ___, considerant-la un estat estable, la sociolingüística europea i catalana la va reinterpretar des de les teories del ___.",
+      "retroalimentacio": "El contrast entre el funcionalisme americà (consens i estabilitat) i la perspectiva crítica europea (conflicte i dinàmica de canvi) és central en el text.",
+      "opcions": null,
+      "solucio": {
+        "buits": [
+          "funcionalista",
+          "conflicte"
+        ]
+      }
+    }
+  },
+  {
+    "id": "55bfba91",
+    "tema": "1-eso12-rondalla.txt",
+    "curs": "2ESO",
+    "tram": "ESO-1-2",
+    "criteri_text": "Aplicar, amb progressiva autonomia, tot tipus d’estratègies per a comprendre el sentit global i la informació específica, distingir les idees principals de les secundàries, obtindre informació literal, interpretar informació explícita i implícita i valorar el propòsit de diferents textos i la intenció de l’emissor.",
+    "exercici": {
+      "tipus": "resposta_curta",
+      "criteri": "3.2",
+      "enunciat": "Quin folklorista rus va proposar la classificació dels set personatges arquetípics de la rondalla?",
+      "retroalimentacio": "Vladímir Propp va ser el folklorista rus que va proposar esta classificació seguint la metodologia estructuralista.",
+      "opcions": null,
+      "solucio": {
+        "respostes": [
+          "Vladímir Propp",
+          "Vladimir Propp",
+          "Propp"
+        ]
+      }
+    }
+  },
+  {
+    "id": "9668eb77",
+    "tema": "2-eso34-ausias-march.txt",
+    "curs": "3ESO",
+    "tram": "ESO-3-4",
+    "criteri_text": "Identificar les tipologies textuals i els gèneres discursius, i reconéixer l’estructura complexa i el format dels textos i les característiques lingüístiques específiques de cada tipus de text.",
+    "exercici": {
+      "tipus": "emparellar",
+      "criteri": "3.3",
+      "enunciat": "Emparella cada personatge o element amb la informació corresponent segons el text.",
+      "retroalimentacio": "Aquestes dades biogràfiques i culturals apareixen directament detallades al llarg del text.",
+      "opcions": null,
+      "solucio": {
+        "parelles": [
+          {
+            "esquerra": "Peirona",
+            "dreta": "Germana d'Ausiàs, sorda profunda"
+          },
+          {
+            "esquerra": "Joana Escorna",
+            "dreta": "Segona esposa del poeta"
+          },
+          {
+            "esquerra": "Pere March",
+            "dreta": "Pare d'Ausiàs"
+          },
+          {
+            "esquerra": "Assut dels March",
+            "dreta": "Construït el 1450 per a canalitzar les aigües"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "id": "eaaa9222",
+    "tema": "2-eso34-ausias-march.txt",
+    "curs": "3ESO",
+    "tram": "ESO-3-4",
+    "criteri_text": "Aplicar, de manera autònoma, tot tipus d’estratègies per a comprendre el sentit global i la informació específica, distingir les idees principals de les secundàries, obtindre informació literal, interpretar informació explícita i implícita i valorar de manera raonada i crítica els continguts, el propòsit de diferents textos i la intenció de l’emissor.",
+    "exercici": {
+      "tipus": "resposta_curta",
+      "criteri": "3.2",
+      "enunciat": "En quina ciutat va morir Ausiàs March el 3 de març de 1459?",
+      "retroalimentacio": "Ausiàs March va passar els seus últims anys i va morir a la ciutat de València.",
+      "opcions": null,
+      "solucio": {
+        "respostes": [
+          "València"
+        ]
+      }
+    }
+  },
+  {
+    "id": "2ef475a9",
+    "tema": "1-eso12-rondalla.txt",
+    "curs": "2ESO",
+    "tram": "ESO-1-2",
+    "criteri_text": "Identificar les tipologies textuals i els gèneres discursius, i reconéixer l’estructura i algunes de les característiques lingüístiques específiques de cada tipus de text.",
+    "exercici": {
+      "tipus": "emparellar",
+      "criteri": "3.3",
+      "enunciat": "Emparella cada tipus de rondalla amb la seua caracterització segons Joan Amades.",
+      "retroalimentacio": "La classificació d'Amades distingix entre rondalles meravelloses, de costums i d'animals.",
+      "opcions": null,
+      "solucio": {
+        "parelles": [
+          {
+            "esquerra": "Rondalles meravelloses",
+            "dreta": "Intervenen éssers sobrenaturals o humans amb facultats extraordinàries."
+          },
+          {
+            "esquerra": "Rondalles de costums",
+            "dreta": "Persones que resolen conflictes sense ajuda meravellosa."
+          },
+          {
+            "esquerra": "Rondalles d'animals",
+            "dreta": "Animals humanitzats que s'assemblen a les faules."
+          }
+        ]
+      }
+    }
+  },
+  {
+    "id": "39aa1690",
+    "tema": "2-eso34-ausias-march.txt",
+    "curs": "3ESO",
+    "tram": "ESO-3-4",
+    "criteri_text": "Aplicar, de manera autònoma, tot tipus d’estratègies per a comprendre el sentit global i la informació específica, distingir les idees principals de les secundàries, obtindre informació literal, interpretar informació explícita i implícita i valorar de manera raonada i crítica els continguts, el propòsit de diferents textos i la intenció de l’emissor.",
+    "exercici": {
+      "tipus": "resposta_curta",
+      "criteri": "3.2",
+      "enunciat": "A quina ciutat va faltar Ausiàs March el 3 de març de 1459?",
+      "retroalimentacio": "Ausiàs March va morir a la ciutat de València, on residia al carrer Cabillers.",
+      "opcions": null,
+      "solucio": {
+        "respostes": [
+          "València"
+        ]
+      }
+    }
+  },
+  {
+    "id": "e9f8cc3e",
+    "tema": "2-eso34-ausias-march.txt",
+    "curs": "3ESO",
+    "tram": "ESO-3-4",
+    "criteri_text": "Aplicar, de manera autònoma, tot tipus d’estratègies per a comprendre el sentit global i la informació específica, distingir les idees principals de les secundàries, obtindre informació literal, interpretar informació explícita i implícita i valorar de manera raonada i crítica els continguts, el propòsit de diferents textos i la intenció de l’emissor.",
+    "exercici": {
+      "tipus": "vertader_fals",
+      "criteri": "3.2",
+      "enunciat": "Ausiàs March va morir a la ciutat de Gandia el 3 de març del 1459.",
+      "retroalimentacio": "Tot i que va viure a Gandia, el text indica que els últims anys transcorregueren a sa casa del carrer Cabillers de València, on va morir.",
+      "opcions": null,
+      "solucio": {
+        "valor": false
+      }
+    }
+  },
+  {
+    "id": "dba0be8c",
+    "tema": "1-eso12-rondalla.txt",
+    "curs": "2ESO",
+    "tram": "ESO-1-2",
+    "criteri_text": "Identificar les tipologies textuals i els gèneres discursius, i reconéixer l’estructura i algunes de les característiques lingüístiques específiques de cada tipus de text.",
+    "exercici": {
+      "tipus": "emparellar",
+      "criteri": "3.3",
+      "enunciat": "Relaciona cada tipus de rondalla, segons la classificació de Joan Amades, amb la seua definició:",
+      "retroalimentacio": "Joan Amades dividix les rondalles en meravelloses (amb fets o éssers sobrenaturals), de costums (sense ajuda meravellosa) i d'animals (animals humanitzats).",
+      "opcions": null,
+      "solucio": {
+        "parelles": [
+          {
+            "esquerra": "Rondalles meravelloses",
+            "dreta": "Hi intervenen éssers sobrenaturals o humans amb facultats sobrenaturals."
+          },
+          {
+            "esquerra": "Rondalles de costums",
+            "dreta": "Persones que resolen els conflictes sense cap ajuda meravellosa."
+          },
+          {
+            "esquerra": "Rondalles d'animals",
+            "dreta": "Animals humanitzats que s'assemblen a les faules."
+          }
+        ]
+      }
+    }
+  },
+  {
+    "id": "da24fa28",
+    "tema": "2-eso34-ausias-march.txt",
+    "curs": "3ESO",
+    "tram": "ESO-3-4",
+    "criteri_text": "Produir, de manera autònoma, textos escrits i multimodals complexos de gèneres discursius de l’àmbit personal, social, educatiu i professional que responguen a la situació comunicativa amb adequació, coherència, cohesió i correcció.",
+    "exercici": {
+      "tipus": "omplir_buits",
+      "criteri": "5.1",
+      "enunciat": "Ausiàs March va introduir el conreu de la canya de sucre a Oliva i a les terres del duc de ___, construint el seu propi molí sucrer o ___ a Beniarjó.",
+      "retroalimentacio": "El text assenyala que va introduir el sucre a Oliva i a les terres del duc de Gandia, i va construir un trapig a Beniarjó.",
+      "opcions": null,
+      "solucio": {
+        "buits": [
+          "Gandia",
+          "trapig"
+        ]
+      }
+    }
+  },
+  {
+    "id": "958b3cd3",
+    "tema": "2-eso34-ausias-march.txt",
+    "curs": "3ESO",
+    "tram": "ESO-3-4",
+    "criteri_text": "Interpretar la informació rellevant de les obres literàries, de manera autònoma, i aportar conclusions amb reflexió i visió crítica.",
+    "exercici": {
+      "tipus": "vertader_fals",
+      "criteri": "9.2",
+      "enunciat": "La poesia d'Ausiàs March es va escriure originàriament en castellà i va rebre influència directa de Garcilaso de la Vega.",
+      "retroalimentacio": "És fals perquè la seua poesia està escrita en català i va ser Ausiàs March qui va influir en poetes castellans com Garcilaso de la Vega.",
+      "opcions": null,
+      "solucio": {
+        "valor": false
+      }
+    }
+  },
+  {
+    "id": "b23d4c43",
+    "tema": "3-bat-diglossia.txt",
+    "curs": "2BAT",
+    "tram": "BAT-2",
+    "criteri_text": "Analitzar i categoritzar la diversitat lingüística d'Espanya i del món, i de les dues llengües oficials de la Comunitat Valenciana usant nocions de sociolingüística, i contrastant els equilibris i desequilibris en diferents àmbits i discursos orals, escrits i multimodals.",
+    "exercici": {
+      "tipus": "emparellar",
+      "criteri": "1.1",
+      "enunciat": "Relaciona cada autor amb la seua contribució a l'estudi de la diglòssia o de la sociolingüística segons el material:",
+      "retroalimentacio": "Cada autor va aportar matisos decisius a l'evolució del concepte, des de la seua encunyació fins a la seua aplicació al conflicte lingüístic.",
+      "opcions": null,
+      "solucio": {
+        "parelles": [
+          {
+            "esquerra": "Ioannis Psycharis",
+            "dreta": "Va encunyar el terme francés «diglossie» com a traducció del grec."
+          },
+          {
+            "esquerra": "William Marçais",
+            "dreta": "Va utilitzar el terme el 1930 per a descriure la situació als països àrabs."
+          },
+          {
+            "esquerra": "Joshua Fishman",
+            "dreta": "Va proposar el concepte de «diglòssia estesa» per a llengües inconnexes."
+          },
+          {
+            "esquerra": "Lluís Vicent Aracil",
+            "dreta": "Va formular les eixides de substitució o normalització davant del conflicte."
+          }
+        ]
+      }
+    }
+  },
+  {
+    "id": "72b73d00",
+    "tema": "3-bat-diglossia.txt",
+    "curs": "2BAT",
+    "tram": "BAT-2",
+    "criteri_text": "Analitzar i categoritzar la diversitat lingüística d'Espanya i del món, i de les dues llengües oficials de la Comunitat Valenciana usant nocions de sociolingüística, i contrastant els equilibris i desequilibris en diferents àmbits i discursos orals, escrits i multimodals.",
+    "exercici": {
+      "tipus": "vertader_fals",
+      "criteri": "1.1",
+      "enunciat": "La sociolingüística catalana va adaptar el concepte de diglòssia a les teories del conflicte, allunyant-lo del marc consensualista americà.",
+      "retroalimentacio": "El text explica que en el pas d'aquest concepte a Europa, la sociolingüística catalana el va adaptar a les teories del conflicte i el va distanciar del marc consensualista.",
+      "opcions": null,
+      "solucio": {
+        "valor": true
+      }
+    }
+  },
+  {
+    "id": "c7c43b17",
+    "tema": "2-eso34-ausias-march.txt",
+    "curs": "3ESO",
+    "tram": "ESO-3-4",
+    "criteri_text": "Interpretar la informació rellevant de les obres literàries, de manera autònoma, i aportar conclusions amb reflexió i visió crítica.",
+    "exercici": {
+      "tipus": "omplir_buits",
+      "criteri": "9.2",
+      "enunciat": "Els 128 poemes conservats d'Ausiàs March s'han classificat sovint segons quatre temàtiques: d'amor, de ___, morals i ___.",
+      "retroalimentacio": "La classificació temàtica tradicional dels seus poemes es dividix en poemes d'amor, de mort, morals i espirituals.",
+      "opcions": null,
+      "solucio": {
+        "buits": [
+          "mort",
+          "espirituals"
+        ]
+      }
+    }
+  },
+  {
+    "id": "1eca0d8b",
+    "tema": "1-eso12-rondalla.txt",
+    "curs": "2ESO",
+    "tram": "ESO-1-2",
+    "criteri_text": "Aplicar, amb progressiva autonomia, tot tipus d’estratègies per a comprendre el sentit global i la informació específica, distingir les idees principals de les secundàries, obtindre informació literal, interpretar informació explícita i implícita i valorar el propòsit de diferents textos i la intenció de l’emissor.",
+    "exercici": {
+      "tipus": "vertader_fals",
+      "criteri": "3.2",
+      "enunciat": "En les rondalles de costums, els protagonistes resolen els seus conflictes gràcies a l'ajuda d'éssers sobrenaturals i poders màgics.",
+      "retroalimentacio": "En les rondalles de costums, les persones resolen els seus conflictes sense cap ajuda meravellosa.",
+      "opcions": null,
+      "solucio": {
+        "valor": false
+      }
+    }
+  },
+  {
+    "id": "080fd490",
+    "tema": "3-bat-diglossia.txt",
+    "curs": "2BAT",
+    "tram": "BAT-2",
+    "criteri_text": "Analitzar i categoritzar la diversitat lingüística d'Espanya i del món, i de les dues llengües oficials de la Comunitat Valenciana usant nocions de sociolingüística, i contrastant els equilibris i desequilibris en diferents àmbits i discursos orals, escrits i multimodals.",
+    "exercici": {
+      "tipus": "emparellar",
+      "criteri": "1.1",
+      "enunciat": "Relaciona cada autor o sociolingüista amb la seua aportació o estudi segons el text:",
+      "retroalimentacio": "Cada autor o lingüista s'associa correctament amb la seua aportació descrita en el text.",
+      "opcions": null,
+      "solucio": {
+        "parelles": [
+          {
+            "esquerra": "Charles Ferguson",
+            "dreta": "Article «Diglossia» en el diari Word (1959)"
+          },
+          {
+            "esquerra": "Joshua Fishman",
+            "dreta": "Proposa el concepte de «diglòssia estesa» amb llengües inconnexes"
+          },
+          {
+            "esquerra": "William Marçais",
+            "dreta": "Utilitzava el terme el 1930 per als països àrabs"
+          },
+          {
+            "esquerra": "Lluís Vicent Aracil",
+            "dreta": "Considerat el pare de la sociolingüística catalana"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "id": "2543b287",
+    "tema": "3-bat-diglossia.txt",
+    "curs": "2BAT",
+    "tram": "BAT-2",
+    "criteri_text": "Analitzar i categoritzar la diversitat lingüística d'Espanya i del món, i de les dues llengües oficials de la Comunitat Valenciana usant nocions de sociolingüística, i contrastant els equilibris i desequilibris en diferents àmbits i discursos orals, escrits i multimodals.",
+    "exercici": {
+      "tipus": "omplir_buits",
+      "criteri": "1.1",
+      "enunciat": "Es produeix un ___ lingüístic cada vegada que els parlants de la llengua recessiva volen transcendir els límits imposats i ___ perquè ocupi el mateix lloc que la llengua dominant.",
+      "retroalimentacio": "El text defineix que el conflicte lingüístic apareix quan es pretén normalitzar la llengua recessiva per a ocupar el mateix lloc que la dominant.",
+      "opcions": null,
+      "solucio": {
+        "buits": [
+          "conflicte",
+          "normalitzar-la"
+        ]
+      }
+    }
+  },
+  {
+    "id": "4d4fc4cf",
+    "tema": "2-eso34-ausias-march.txt",
+    "curs": "3ESO",
+    "tram": "ESO-3-4",
+    "criteri_text": "Aplicar, de manera autònoma, tot tipus d’estratègies per a comprendre el sentit global i la informació específica, distingir les idees principals de les secundàries, obtindre informació literal, interpretar informació explícita i implícita i valorar de manera raonada i crítica els continguts, el propòsit de diferents textos i la intenció de l’emissor.",
+    "exercici": {
+      "tipus": "test",
+      "criteri": "3.2",
+      "enunciat": "Quants poemes d'Ausiàs March s'han conservat procedents dels manuscrits i edicions antigues?",
+      "retroalimentacio": "Segons el text, s'han conservat exactament 128 poemes d'Ausiàs March provinents de manuscrits i edicions antigues.",
+      "opcions": [
+        "95",
+        "128",
+        "142",
+        "86"
+      ],
+      "solucio": {
+        "correcta": 1
+      }
+    }
+  },
+  {
+    "id": "d2f0ef55",
+    "tema": "3-bat-diglossia.txt",
+    "curs": "2BAT",
+    "tram": "BAT-2",
+    "criteri_text": "Analitzar i categoritzar la diversitat lingüística d'Espanya i del món, i de les dues llengües oficials de la Comunitat Valenciana usant nocions de sociolingüística, i contrastant els equilibris i desequilibris en diferents àmbits i discursos orals, escrits i multimodals.",
+    "exercici": {
+      "tipus": "test",
+      "criteri": "1.1",
+      "enunciat": "Qui va encunyar originalment el terme francés «diglossie» a partir de la seua traducció del grec?",
+      "retroalimentacio": "Ioannis Psycharis va ser el lingüista grec i demògraf que va encunyar originalment el terme francés «diglossie».",
+      "opcions": [
+        "Charles Ferguson",
+        "Ioannis Psycharis",
+        "William Marçais",
+        "Joshua Fishman"
+      ],
+      "solucio": {
+        "correcta": 1
+      }
+    }
+  },
+  {
+    "id": "0a7aac7f",
+    "tema": "3-bat-diglossia.txt",
+    "curs": "2BAT",
+    "tram": "BAT-2",
+    "criteri_text": "Analitzar i categoritzar la diversitat lingüística d'Espanya i del món, i de les dues llengües oficials de la Comunitat Valenciana usant nocions de sociolingüística, i contrastant els equilibris i desequilibris en diferents àmbits i discursos orals, escrits i multimodals.",
+    "exercici": {
+      "tipus": "resposta_curta",
+      "criteri": "1.1",
+      "enunciat": "Com anomena Kloss la variant (H) en la diglòssia?",
+      "retroalimentacio": "Segons el text, Kloss anomena a (H) variant exoglòssia.",
+      "opcions": null,
+      "solucio": {
+        "respostes": [
+          "exoglòssia",
+          "variant exoglòssia"
+        ]
+      }
+    }
+  },
+  {
+    "id": "ab295a76",
+    "tema": "3-bat-diglossia.txt",
+    "curs": "2BAT",
+    "tram": "BAT-2",
+    "criteri_text": "Reflexionar de manera guiada, i utilitzant el metallenguatge adequat, sobre les formes lingüístiques presents en discursos orals, escrits i multimodals en contextos personals, socials, acadèmics i professionals, per a comprendre'ls i per a produir-los.",
+    "exercici": {
+      "tipus": "emparellar",
+      "criteri": "12.1",
+      "enunciat": "Associa cada concepte lingüístic sobre les variants diglòssiques amb la seua definició:",
+      "retroalimentacio": "En l'endoglòssia, l'acrolecte fa referència a la forma (H), el basilecte a la forma (L) i el mesolecte a la forma intermèdia.",
+      "opcions": null,
+      "solucio": {
+        "parelles": [
+          {
+            "esquerra": "Acrolecte",
+            "dreta": "Forma (H) o de prestigi alt"
+          },
+          {
+            "esquerra": "Basilecte",
+            "dreta": "Forma (L) o de prestigi baix"
+          },
+          {
+            "esquerra": "Mesolecte",
+            "dreta": "Forma intermèdia entre (H) i (L)"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "id": "01e78cb4",
+    "tema": "2-eso34-ausias-march.txt",
+    "curs": "3ESO",
+    "tram": "ESO-3-4",
+    "criteri_text": "Localitzar, seleccionar i contrastar informació procedent de diferents fonts, avaluant-ne la fiabilitat i pertinença en funció dels objectius de lectura i evitant els riscs de manipulació i desinformació, en diferents textos multimodals en mitjans digitals, de manera autònoma, de l’àmbit personal, social, educatiu i professional.",
+    "exercici": {
+      "tipus": "test",
+      "criteri": "3.4",
+      "enunciat": "Quina expedició militar va emprendre Ausiàs March l'any 1419 a les ordres reials?",
+      "retroalimentacio": "El text assenyala que el 1419 accepta el reclutament per a l'expedició a la Mediterrània amb rumb a Sardenya.",
+      "opcions": [
+        "Sardenya",
+        "Flandes",
+        "Grècia",
+        "Constantinoble"
+      ],
+      "solucio": {
+        "correcta": 0
+      }
+    }
+  },
+  {
+    "id": "bd216e7f",
+    "tema": "3-bat-diglossia.txt",
+    "curs": "2BAT",
+    "tram": "BAT-2",
+    "criteri_text": "Aplicar estratègies en textos complexos per identificar el sentit global i la informació rellevant, l'estructura i la intenció de la persona emissora, realitzant les inferències oportunes i amb diferents propòsits de lectura",
+    "exercici": {
+      "tipus": "vertader_fals",
+      "criteri": "4.2",
+      "enunciat": "Segons la definició inicial de Charles Ferguson (1959), les variants (H) i (L) de la diglòssia són sempre llengües inconnexes.",
+      "retroalimentacio": "És fals perquè en la definició de Ferguson les varietats (H) i (L) són sempre propencs.",
+      "opcions": null,
+      "solucio": {
+        "valor": false
+      }
+    }
+  },
+  {
+    "id": "d60b9365",
+    "tema": "2-eso34-ausias-march.txt",
+    "curs": "3ESO",
+    "tram": "ESO-3-4",
+    "criteri_text": "Aplicar, de manera autònoma, tot tipus d’estratègies per a comprendre el sentit global i la informació específica, distingir les idees principals de les secundàries, obtindre informació literal, interpretar informació explícita i implícita i valorar de manera raonada i crítica els continguts, el propòsit de diferents textos i la intenció de l’emissor.",
+    "exercici": {
+      "tipus": "resposta_curta",
+      "criteri": "3.2",
+      "enunciat": "Com es deia la primera esposa d'Ausiàs March, la qual era germana de Joanot Martorell?",
+      "retroalimentacio": "La primera esposa d'Ausiàs March va ser Isabel Martorell, amb qui es va casar l'any 1437.",
+      "opcions": null,
+      "solucio": {
+        "respostes": [
+          "Isabel Martorell",
+          "Isabel"
+        ]
+      }
+    }
+  },
+  {
+    "id": "836d4bb4",
+    "tema": "2-eso34-ausias-march.txt",
+    "curs": "3ESO",
+    "tram": "ESO-3-4",
+    "criteri_text": "Interpretar la informació rellevant de les obres literàries, de manera autònoma, i aportar conclusions amb reflexió i visió crítica.",
+    "exercici": {
+      "tipus": "omplir_buits",
+      "criteri": "9.2",
+      "enunciat": "L'obra d'Ausiàs March manté de la tradició trobadoresca el vers ___ amb cesura 4+6, però es diferencia clarament per la seua temàtica.",
+      "retroalimentacio": "March conserva l'ús del vers decasíl·lab de la poesia trobadoresca, però modernitza la temàtica amb un estil personal.",
+      "opcions": null,
+      "solucio": {
+        "buits": [
+          "decasíl·lab"
+        ]
+      }
+    }
+  },
+  {
+    "id": "ba1d3130",
+    "tema": "1-eso12-rondalla.txt",
+    "curs": "2ESO",
+    "tram": "ESO-1-2",
+    "criteri_text": "Identificar les tipologies textuals i els gèneres discursius, i reconéixer l’estructura i algunes de les característiques lingüístiques específiques de cada tipus de text.",
+    "exercici": {
+      "tipus": "omplir_buits",
+      "criteri": "3.3",
+      "enunciat": "En les rondalles, la ___ serveix per a tancar el relat i tornar l'oïdor al món real.",
+      "retroalimentacio": "La clausura és la fórmula amb la qual sempre es tanca la rondalla per tornar a la realitat.",
+      "opcions": null,
+      "solucio": {
+        "buits": [
+          "clausura"
+        ]
+      }
+    }
+  },
+  {
+    "id": "d66c55f0",
+    "tema": "2-eso34-ausias-march.txt",
+    "curs": "3ESO",
+    "tram": "ESO-3-4",
+    "criteri_text": "Aplicar, de manera autònoma, tot tipus d’estratègies per a comprendre el sentit global i la informació específica, distingir les idees principals de les secundàries, obtindre informació literal, interpretar informació explícita i implícita i valorar de manera raonada i crítica els continguts, el propòsit de diferents textos i la intenció de l’emissor.",
+    "exercici": {
+      "tipus": "emparellar",
+      "criteri": "3.2",
+      "enunciat": "Relaciona cada personatge o concepte del text amb la seua definició o descripció corresponent:",
+      "retroalimentacio": "Cada nom es correspon exactament amb les dades biogràfiques i relacions personals descrites en el text sobre Ausiàs March.",
+      "opcions": null,
+      "solucio": {
+        "parelles": [
+          {
+            "esquerra": "Pere March",
+            "dreta": "Pare d'Ausiàs March i poeta que posseïa una bona biblioteca."
+          },
+          {
+            "esquerra": "Isabel Martorell",
+            "dreta": "Primera esposa del poeta, soterrada al monestir de Sant Jeroni de Cotalba."
+          },
+          {
+            "esquerra": "Joana Escorna",
+            "dreta": "Segona esposa d'Ausiàs March, pertanyent a una família de Pedreguer."
+          },
+          {
+            "esquerra": "Jofre de Blanes",
+            "dreta": "Nebot de Joana Escorna designat com a hereu universal en el testament de 1458."
+          }
+        ]
+      }
+    }
+  },
+  {
+    "id": "4dd2bae5",
+    "tema": "2-eso34-ausias-march.txt",
+    "curs": "3ESO",
+    "tram": "ESO-3-4",
+    "criteri_text": "Identificar les tipologies textuals i els gèneres discursius, i reconéixer l’estructura complexa i el format dels textos i les característiques lingüístiques específiques de cada tipus de text.",
+    "exercici": {
+      "tipus": "resposta_curta",
+      "criteri": "3.3",
+      "enunciat": "Quin tipus de vers manté Ausiàs March en la seua poesia, propi de la seua modernitat formal?",
+      "retroalimentacio": "El text explica que manté el vers decasíl·lab amb la forma 4+6.",
+      "opcions": null,
+      "solucio": {
+        "respostes": [
+          "decasíl·lab",
+          "El vers decasíl·lab"
+        ]
+      }
+    }
+  },
+  {
+    "id": "53b13cf7",
+    "tema": "2-eso34-ausias-march.txt",
+    "curs": "3ESO",
+    "tram": "ESO-3-4",
+    "criteri_text": "Interpretar la informació rellevant de les obres literàries, de manera autònoma, i aportar conclusions amb reflexió i visió crítica.",
+    "exercici": {
+      "tipus": "test",
+      "criteri": "9.2",
+      "enunciat": "Segons el text, com es classifiquen sovint els poemes conservats d'Ausiàs March segons la temàtica?",
+      "retroalimentacio": "El text afirma que els poemes s'han classificat sovint segons la temàtica en: d'amor, de mort, morals i espirituals.",
+      "opcions": [
+        "D'amor, de guerra, satírics i religiosos",
+        "D'amistat, de mort i costumistes",
+        "D'amor, de mort, morals i espirituals",
+        "De cavalleria, morals i filosòfics"
+      ],
+      "solucio": {
+        "correcta": 2
+      }
+    }
+  },
+  {
+    "id": "9c34c44a",
+    "tema": "3-bat-diglossia.txt",
+    "curs": "2BAT",
+    "tram": "BAT-2",
+    "criteri_text": "Analitzar i categoritzar la diversitat lingüística d'Espanya i del món, i de les dues llengües oficials de la Comunitat Valenciana usant nocions de sociolingüística, i contrastant els equilibris i desequilibris en diferents àmbits i discursos orals, escrits i multimodals.",
+    "exercici": {
+      "tipus": "vertader_fals",
+      "criteri": "1.1",
+      "enunciat": "En la definició de Charles Ferguson, les varietats (H) i (L) són sempre propenques.",
+      "retroalimentacio": "El text assenyala explícitament que, en la definició de Ferguson, (H) i (L) són sempre propencs.",
+      "opcions": null,
+      "solucio": {
+        "valor": true
+      }
+    }
+  },
+  {
+    "id": "9972d6c3",
+    "tema": "3-bat-diglossia.txt",
+    "curs": "2BAT",
+    "tram": "BAT-2",
+    "criteri_text": "Qüestionar prejudicis i estereotips lingüístics i lluitar-ne en contra a partir de l’anàlisi de la diversitat lingüística de l’entorn, de les llengües en contacte, i dels drets lingüístics individuals i col·lectius, amb una actitud de respecte i valoració de la riquesa intercultural, plurilingüe i de diversitat dialectal.",
+    "exercici": {
+      "tipus": "test",
+      "criteri": "1.4",
+      "enunciat": "Segons Lluís Vicent Aracil, quan la llengua no compleix les funcions socials de cada comunitat, es produeix un conflicte amb quines dues possibles sortides?",
+      "retroalimentacio": "L'autor assenyala que les dues sortides possibles són la substitució o la normalització.",
+      "opcions": [
+        "Bilingüisme i aculturació",
+        "Extinció i exoglòssia",
+        "Substitució o normalització",
+        "Consens i assimilació"
+      ],
+      "solucio": {
+        "correcta": 2
+      }
+    }
+  },
+  {
+    "id": "d04b4bb6",
+    "tema": "1-eso12-rondalla.txt",
+    "curs": "2ESO",
+    "tram": "ESO-1-2",
+    "criteri_text": "Identificar les tipologies textuals i els gèneres discursius, i reconéixer l’estructura i algunes de les característiques lingüístiques específiques de cada tipus de text.",
+    "exercici": {
+      "tipus": "resposta_curta",
+      "criteri": "3.3",
+      "enunciat": "Com s'anomena l'antropòleg que va publicar un inventari de motius conegut com el Motif-Index of Folk-Literature?",
+      "retroalimentacio": "Stith Thompson va publicar l'inventari de motius entre 1955 i 1958.",
+      "opcions": null,
+      "solucio": {
+        "respostes": [
+          "Stith Thompson",
+          "Thompson"
+        ]
+      }
+    }
+  },
+  {
+    "id": "73ceeb7c",
+    "tema": "2-eso34-ausias-march.txt",
+    "curs": "3ESO",
+    "tram": "ESO-3-4",
+    "criteri_text": "Aplicar, de manera autònoma, tot tipus d’estratègies per a comprendre el sentit global i la informació específica, distingir les idees principals de les secundàries, obtindre informació literal, interpretar informació explícita i implícita i valorar de manera raonada i crítica els continguts, el propòsit de diferents textos i la intenció de l’emissor.",
+    "exercici": {
+      "tipus": "omplir_buits",
+      "criteri": "3.2",
+      "enunciat": "Ausiàs March va introduir el conreu de la ___ de sucre a les seues terres i va fer construir el seu propi molí sucrer o ___ a Beniarjó.",
+      "retroalimentacio": "El text explica que March va ser un propietari emprenedor que va introduir el conreu de la canya de sucre i va construir un trapig per a processar-la.",
+      "opcions": null,
+      "solucio": {
+        "buits": [
+          "canya",
+          "trapig"
+        ]
+      }
+    }
+  }
+]

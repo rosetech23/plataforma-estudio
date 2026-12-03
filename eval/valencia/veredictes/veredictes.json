@@ -1,0 +1,516 @@
+[
+  {
+    "id": "8ce263d8",
+    "passa": true,
+    "condicio": null,
+    "altres": [],
+    "motiu": ""
+  },
+  {
+    "id": "8e565708",
+    "passa": true,
+    "condicio": null,
+    "altres": [],
+    "motiu": ""
+  },
+  {
+    "id": "38cc55b5",
+    "passa": false,
+    "condicio": 1,
+    "altres": [
+      3
+    ],
+    "motiu": "Retroalimentació: «aquests termes» → «estos termes» (forma central). A més, emparellament ambigu: «Forma (H) en endoglòssia» es pot unir amb «(H)» i «Variant de prestigi alt segons Ferguson» amb «Acrolecte» (i igual amb L/Basilecte); les dues combinacions són defensables amb el text."
+  },
+  {
+    "id": "ad302815",
+    "passa": false,
+    "condicio": 1,
+    "altres": [],
+    "motiu": "Opció 2: «Mantinguen exactament el mateix nombre de fonemes» usa el subjuntiu en lloc de l'indicatiu → «Mantenen exactament...»."
+  },
+  {
+    "id": "6fbf4a07",
+    "passa": true,
+    "condicio": null,
+    "altres": [],
+    "motiu": ""
+  },
+  {
+    "id": "3bd0ecd1",
+    "passa": false,
+    "condicio": 1,
+    "altres": [],
+    "motiu": "Parella «Resolució»: «per resoldre el problema» → «per a resoldre el problema» (finalitat davant d'infinitiu: per a). No va entre cometes, no és cita."
+  },
+  {
+    "id": "fab96215",
+    "passa": true,
+    "condicio": null,
+    "altres": [],
+    "motiu": ""
+  },
+  {
+    "id": "5cca3a4b",
+    "passa": false,
+    "condicio": 1,
+    "altres": [],
+    "motiu": "Enunciat: «com es defineix» → «com es definix» (incoatiu valencià en -ix)."
+  },
+  {
+    "id": "ee5580c3",
+    "passa": true,
+    "condicio": null,
+    "altres": [],
+    "motiu": ""
+  },
+  {
+    "id": "4edf1e84",
+    "passa": false,
+    "condicio": 2,
+    "altres": [],
+    "motiu": "Criteri 1.4 (qüestionar prejudicis i estereotips lingüístics) no correspon: l'ítem avalua comprensió del pas del concepte de diglòssia del paradigma del consens al del conflicte. Encaixa 1.1 o 4.2."
+  },
+  {
+    "id": "38facd81",
+    "passa": true,
+    "condicio": null,
+    "altres": [],
+    "motiu": ""
+  },
+  {
+    "id": "ab95a56a",
+    "passa": true,
+    "condicio": null,
+    "altres": [],
+    "motiu": ""
+  },
+  {
+    "id": "f14f3036",
+    "passa": true,
+    "condicio": null,
+    "altres": [],
+    "motiu": ""
+  },
+  {
+    "id": "d1862fad",
+    "passa": true,
+    "condicio": null,
+    "altres": [],
+    "motiu": ""
+  },
+  {
+    "id": "6098be16",
+    "passa": true,
+    "condicio": null,
+    "altres": [],
+    "motiu": ""
+  },
+  {
+    "id": "4c901afe",
+    "passa": true,
+    "condicio": null,
+    "altres": [],
+    "motiu": ""
+  },
+  {
+    "id": "e5614750",
+    "passa": false,
+    "condicio": 1,
+    "altres": [],
+    "motiu": "Parella «Conflicte lingüístic»: «Sorgeix quan...» → «Sorgix quan...» (incoatiu valencià en -ix)."
+  },
+  {
+    "id": "aa4bba80",
+    "passa": true,
+    "condicio": null,
+    "altres": [],
+    "motiu": ""
+  },
+  {
+    "id": "87906478",
+    "passa": true,
+    "condicio": null,
+    "altres": [],
+    "motiu": ""
+  },
+  {
+    "id": "fdcbae14",
+    "passa": true,
+    "condicio": null,
+    "altres": [],
+    "motiu": ""
+  },
+  {
+    "id": "70c2687d",
+    "passa": true,
+    "condicio": null,
+    "altres": [],
+    "motiu": ""
+  },
+  {
+    "id": "f544ffde",
+    "passa": true,
+    "condicio": null,
+    "altres": [],
+    "motiu": ""
+  },
+  {
+    "id": "aa89ccea",
+    "passa": true,
+    "condicio": null,
+    "altres": [],
+    "motiu": ""
+  },
+  {
+    "id": "3818d987",
+    "passa": true,
+    "condicio": null,
+    "altres": [],
+    "motiu": ""
+  },
+  {
+    "id": "4120750f",
+    "passa": true,
+    "condicio": null,
+    "altres": [],
+    "motiu": ""
+  },
+  {
+    "id": "eec642a5",
+    "passa": true,
+    "condicio": null,
+    "altres": [],
+    "motiu": ""
+  },
+  {
+    "id": "fb5145c8",
+    "passa": false,
+    "condicio": 1,
+    "altres": [],
+    "motiu": "Enunciat: «Com anomena Kloss a la variant de prestigi baix» → «Com anomena Kloss la variant...» (complement directe sense preposició a); retroalimentació igual: «anomena variant endoglòssia a la forma (L)» → «anomena variant endoglòssia la forma (L)»."
+  },
+  {
+    "id": "241ea748",
+    "passa": true,
+    "condicio": null,
+    "altres": [],
+    "motiu": ""
+  },
+  {
+    "id": "456e1f4d",
+    "passa": false,
+    "condicio": 1,
+    "altres": [],
+    "motiu": "Enunciat: «el terme francès diglossie» → «el terme francés» (accent tancat valencià)."
+  },
+  {
+    "id": "3f8b97b5",
+    "passa": true,
+    "condicio": null,
+    "altres": [],
+    "motiu": ""
+  },
+  {
+    "id": "5cf5642e",
+    "passa": false,
+    "condicio": 1,
+    "altres": [],
+    "motiu": "Retroalimentació: «es produeix un conflicte» → «es produïx un conflicte» (incoatiu valencià en -ix)."
+  },
+  {
+    "id": "4cb60781",
+    "passa": true,
+    "condicio": null,
+    "altres": [],
+    "motiu": ""
+  },
+  {
+    "id": "1efc6152",
+    "passa": false,
+    "condicio": 2,
+    "altres": [],
+    "motiu": "Criteri 3.3 (tipologies, gèneres, estructura i trets lingüístics) no correspon: l'ítem pregunta per la teoria de Max Müller sobre l'origen de les rondalles, informació literal del text → 3.2."
+  },
+  {
+    "id": "6d269e06",
+    "passa": true,
+    "condicio": null,
+    "altres": [],
+    "motiu": ""
+  },
+  {
+    "id": "ac907108",
+    "passa": true,
+    "condicio": null,
+    "altres": [],
+    "motiu": ""
+  },
+  {
+    "id": "8b359521",
+    "passa": true,
+    "condicio": null,
+    "altres": [],
+    "motiu": ""
+  },
+  {
+    "id": "66248c73",
+    "passa": true,
+    "condicio": null,
+    "altres": [],
+    "motiu": ""
+  },
+  {
+    "id": "9d9b6cda",
+    "passa": true,
+    "condicio": null,
+    "altres": [],
+    "motiu": ""
+  },
+  {
+    "id": "c7168053",
+    "passa": false,
+    "condicio": 2,
+    "altres": [],
+    "motiu": "Criteri 3.3 (estructura i trets del gènere) no correspon: preguntar qui va recopilar les Rondalles Valencianes és informació literal → 3.2 (o 9.2, com fa l'ítem bessó)."
+  },
+  {
+    "id": "f756a32c",
+    "passa": true,
+    "condicio": null,
+    "altres": [],
+    "motiu": ""
+  },
+  {
+    "id": "ae034956",
+    "passa": true,
+    "condicio": null,
+    "altres": [],
+    "motiu": ""
+  },
+  {
+    "id": "55bfba91",
+    "passa": true,
+    "condicio": null,
+    "altres": [],
+    "motiu": ""
+  },
+  {
+    "id": "9668eb77",
+    "passa": false,
+    "condicio": 1,
+    "altres": [
+      2
+    ],
+    "motiu": "Retroalimentació: «Aquestes dades» → «Estes dades» (forma central). A més, el criteri 3.3 (tipologies i estructura textual) no correspon a un emparellament de dades biogràfiques → 3.2."
+  },
+  {
+    "id": "eaaa9222",
+    "passa": true,
+    "condicio": null,
+    "altres": [],
+    "motiu": ""
+  },
+  {
+    "id": "2ef475a9",
+    "passa": true,
+    "condicio": null,
+    "altres": [],
+    "motiu": ""
+  },
+  {
+    "id": "39aa1690",
+    "passa": true,
+    "condicio": null,
+    "altres": [],
+    "motiu": ""
+  },
+  {
+    "id": "e9f8cc3e",
+    "passa": true,
+    "condicio": null,
+    "altres": [],
+    "motiu": ""
+  },
+  {
+    "id": "dba0be8c",
+    "passa": true,
+    "condicio": null,
+    "altres": [],
+    "motiu": ""
+  },
+  {
+    "id": "da24fa28",
+    "passa": false,
+    "condicio": 1,
+    "altres": [
+      2
+    ],
+    "motiu": "Enunciat: «va introduir el conreu... construint el seu propi molí sucrer» és gerundi de posterioritat/conseqüència (el text: «Per això feu construir») → «...i va construir el seu propi molí». A més, el criteri 5.1 (produir textos escrits complexos) no correspon a omplir buits de comprensió → 3.2."
+  },
+  {
+    "id": "958b3cd3",
+    "passa": true,
+    "condicio": null,
+    "altres": [],
+    "motiu": ""
+  },
+  {
+    "id": "b23d4c43",
+    "passa": true,
+    "condicio": null,
+    "altres": [],
+    "motiu": ""
+  },
+  {
+    "id": "72b73d00",
+    "passa": false,
+    "condicio": 1,
+    "altres": [],
+    "motiu": "Retroalimentació: «en el pas d'aquest concepte a Europa» → «d'este concepte» (forma central)."
+  },
+  {
+    "id": "c7c43b17",
+    "passa": true,
+    "condicio": null,
+    "altres": [],
+    "motiu": ""
+  },
+  {
+    "id": "1eca0d8b",
+    "passa": true,
+    "condicio": null,
+    "altres": [],
+    "motiu": ""
+  },
+  {
+    "id": "080fd490",
+    "passa": true,
+    "condicio": null,
+    "altres": [],
+    "motiu": ""
+  },
+  {
+    "id": "2543b287",
+    "passa": false,
+    "condicio": 1,
+    "altres": [],
+    "motiu": "Enunciat (paràfrasi sense cometes): «Es produeix un ___ lingüístic» → «Es produïx»; «perquè ocupi el mateix lloc» → «perquè ocupe»; retroalimentació: «El text defineix» → «El text definix»."
+  },
+  {
+    "id": "4d4fc4cf",
+    "passa": true,
+    "condicio": null,
+    "altres": [],
+    "motiu": ""
+  },
+  {
+    "id": "d2f0ef55",
+    "passa": true,
+    "condicio": null,
+    "altres": [],
+    "motiu": ""
+  },
+  {
+    "id": "0a7aac7f",
+    "passa": false,
+    "condicio": 1,
+    "altres": [],
+    "motiu": "Retroalimentació: «Kloss anomena a (H) variant exoglòssia» → «Kloss anomena (H) variant exoglòssia» (CD sense a). Copia el tema, però sense cometes: no és cita."
+  },
+  {
+    "id": "ab295a76",
+    "passa": false,
+    "condicio": 2,
+    "altres": [],
+    "motiu": "Criteri 12.1 (reflexió sobre les formes lingüístiques, gramàtica, dels discursos) no correspon: acrolecte/basilecte/mesolecte són nocions sociolingüístiques → 1.1."
+  },
+  {
+    "id": "01e78cb4",
+    "passa": false,
+    "condicio": 2,
+    "altres": [],
+    "motiu": "Criteri 3.4 (localitzar i contrastar informació de diferents fonts i mitjans digitals) no correspon: és una pregunta literal d'un sol text → 3.2."
+  },
+  {
+    "id": "bd216e7f",
+    "passa": false,
+    "condicio": 1,
+    "altres": [],
+    "motiu": "Retroalimentació: «les varietats (H) i (L) són sempre propencs» → «són sempre propenques» (concordança en femení plural)."
+  },
+  {
+    "id": "d60b9365",
+    "passa": true,
+    "condicio": null,
+    "altres": [],
+    "motiu": ""
+  },
+  {
+    "id": "836d4bb4",
+    "passa": true,
+    "condicio": null,
+    "altres": [],
+    "motiu": ""
+  },
+  {
+    "id": "ba1d3130",
+    "passa": false,
+    "condicio": 1,
+    "altres": [],
+    "motiu": "Enunciat: «la ___ serveix per a tancar» → «servix»; retroalimentació: «per tornar a la realitat» → «per a tornar a la realitat» (finalitat davant d'infinitiu)."
+  },
+  {
+    "id": "d66c55f0",
+    "passa": true,
+    "condicio": null,
+    "altres": [],
+    "motiu": ""
+  },
+  {
+    "id": "4dd2bae5",
+    "passa": false,
+    "condicio": 2,
+    "altres": [
+      4
+    ],
+    "motiu": "Criteri 3.3 (tipologies textuals) no correspon a la mètrica d'un poema (seria 9.2/9.4). I l'enunciat té una premissa falsa: diu que el decasíl·lab és «propi de la seua modernitat formal», però el text diu que March és modern per la temàtica i que el decasíl·lab 4+6 és el que conserva de la tradició trobadoresca."
+  },
+  {
+    "id": "53b13cf7",
+    "passa": true,
+    "condicio": null,
+    "altres": [],
+    "motiu": ""
+  },
+  {
+    "id": "9c34c44a",
+    "passa": true,
+    "condicio": null,
+    "altres": [],
+    "motiu": ""
+  },
+  {
+    "id": "9972d6c3",
+    "passa": false,
+    "condicio": 1,
+    "altres": [
+      2
+    ],
+    "motiu": "Enunciat: «quan la llengua no compleix» → «no complix»; «es produeix un conflicte» → «es produïx». A més, el criteri 1.4 (prejudicis i estereotips lingüístics) no correspon a la tesi d'Aracil → 1.1."
+  },
+  {
+    "id": "d04b4bb6",
+    "passa": false,
+    "condicio": 2,
+    "altres": [],
+    "motiu": "Criteri 3.3 (estructura i trets del gènere) no correspon: preguntar el nom de l'antropòleg que va publicar el Motif-Index és informació literal → 3.2."
+  },
+  {
+    "id": "73ceeb7c",
+    "passa": true,
+    "condicio": null,
+    "altres": [],
+    "motiu": ""
+  }
+]

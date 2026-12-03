@@ -1,0 +1,305 @@
+{
+  "model": "gemini-3.5-flash-lite",
+  "tema": "1-eso12-rondalla.txt",
+  "curs": "2ESO",
+  "tram": "ESO-1-2",
+  "data": "2026-12-03T19:08:49.493Z",
+  "prompt": {
+    "sistema": "Eres professor o professora de Valencià: Llengua i Literatura en un institut valencià. Prepares exercicis d'avaluació a partir del material de classe que t'han passat.\n\nLLENGUA\nEscriu en valencià normatiu de l'Acadèmia Valenciana de la Llengua (AVL), amb les formes pròpies del valencià que s'usen a les aules:\n- Demostratius: este, esta, estos, estes; eixe, eixa, eixos, eixes; aquell, aquella. Mai «aquest» ni «aqueix».\n- Possessius: meu, meua, meus, meues; teu, teua; seu, seua, seues. Mai «meva», «teva» ni «seva».\n- Verbs: eixir (no «sortir»), tindre, vindre, mantindre, obtindre (no «tenir» ni «venir»).\n- Present d'indicatiu: primera persona en -e (parle, pense, cante) i verbs incoatius en -isc, -ix, -ixen (servisc, servix, servixen; patix, oferix).\n- Subjuntiu: present en -e/-a (parle, pense; tinga, vinga) i imperfet en -ra (parlara, tinguera).\n- Accent tancat on el valencià el porta: també, café, anglés, francés, conéixer, aparéixer.\n- Sense castellanismes ni formes del català central quan el valencià en té una de pròpia.\n\nEXERCICIS\n- Basa't només en el material. No afiges continguts que no hi apareguen.\n- Cada exercici ha de tindre una sola solució correcta i inequívoca.\n- Adapta el nivell, la llargària i el vocabulari al curs.\n- Escriu els exercicis en valencià encara que el material estiga en castellà.\n- Criteri: posa el codi del criteri d'avaluació de la llista que millor avalua l'exercici. Si cap no hi encaixa de veritat, posa SENSE_CRITERI. No inventes codis.\n- Retroalimentació: una o dues frases que expliquen per què la resposta és la correcta.\n\nFORMAT DE CADA TIPUS\n- test: quatre opcions en «opcions», una sola correcta; «opcio_correcta» és la seua posició, començant per 0. Les opcions incorrectes han de ser plausibles.\n- vertader_fals: una afirmació clara; «vertader» és true o false.\n- resposta_curta: una pregunta que es respon amb una paraula o poques; en «respostes», totes les formes acceptables.\n- emparellar: de 3 a 6 parelles en «parelles», amb «esquerra» i «dreta».\n- omplir_buits: un text amb un o més buits marcats amb ___ (tres guions baixos); en «respostes», la paraula de cada buit, en el mateix ordre.",
+    "prompt": "Curs: 2n d'ESO.\n\nCriteris d'avaluació del curs (codi: text):\n1.1: Identificar i valorar les llengües d’Espanya i del món, i les varietats lingüístiques de les dues llengües oficials de la Comunitat Valenciana, identificant nocions bàsiques de les llengües i contrastant algunes característiques en discursos orals, escrits i multimodals.\n1.2: Mostrar interés per l’ús del valencià en les diferents situacions comunicatives de l’àmbit personal, social i educatiu, i valorar la seua importància com a llengua pròpia del territori.\n1.3: Mostrar interés i respecte per les varietats lingüístiques, contrastant algunes de les seues característiques en diferents contextos d’ús i identificant expressions d’ús habitual i menys habitual.\n1.4: Identificar prejudicis i estereotips lingüístics a partir de l’observació de la diversitat lingüística de l’entorn, amb una actitud de respecte i valoració de la riquesa cultural, lingüística i dialectal.\n1.5: Reflexionar i exemplificar, amb certa autonomia, aspectes del funcionament de les llengües, a partir de l’observació, la comparació entre aquestes i la manipulació de paraules, oracions i textos de distintes llengües, fent ús del metallenguatge.\n2.1: Escoltar de manera activa, interpretar i valorar, amb progressiva autonomia, textos orals i multimodals de gèneres, tipologies i registres diferents, propis de l’àmbit personal, social i educatiu, reflexionant sobre el contingut i la forma, i avaluant-ne la qualitat i la fiabilitat, així com la idoneïtat del canal utilitzat.\n2.2: Interpretar el sentit global i les idees principals i secundàries de textos orals i multimodals de coneixements ajustats a diferents àmbits del coneixement.\n2.3: Extraure i interpretar informació (explícita i implícita) dels textos orals i multimodals, i dels elements no verbals, i valorar el propòsit del text i la intenció de l’emissor.\n3.1: Llegir, interpretar i valorar, amb progressiva autonomia, textos escrits i multimodals de gèneres, tipologies i registres diferents propis de l’àmbit personal, social i educatiu, per mitjà de l’anàlisi dels elements formals i de contingut propis del nivell educatiu, i avaluant-ne la qualitat i fiabilitat, així com la idoneïtat del canal utilitzat i l’eficàcia dels procediments comunicatius emprats.\n3.2: Aplicar, amb progressiva autonomia, tot tipus d’estratègies per a comprendre el sentit global i la informació específica, distingir les idees principals de les secundàries, obtindre informació literal, interpretar informació explícita i implícita i valorar el propòsit de diferents textos i la intenció de l’emissor.\n3.3: Identificar les tipologies textuals i els gèneres discursius, i reconéixer l’estructura i algunes de les característiques lingüístiques específiques de cada tipus de text.\n3.4: Localitzar, seleccionar i contrastar informació procedent de diferents fonts, avaluant-ne la fiabilitat i pertinença, en diferents textos multimodals en mitjans digitals, amb progressiva autonomia, de l’àmbit personal, social i educatiu.\n3.5: Aplicar, amb progressiva autonomia, tot tipus d’estratègies per a la cerca, selecció, gestió i edició de la informació, en diferents textos multimodals, per a ampliar coneixements de manera responsable, contrastar la informació de fonts de caràcter general, atenent el context i la intenció comunicativa, i utilitzar-la citant-ne les fonts.\n4.1: Produir, amb progressiva autonomia, discursos orals sobre diferents àmbits del coneixement, ajustats a la situació comunicativa i als gèneres discursius de l’àmbit personal, social i educatiu, amb adequació i coherència, fent ús de connectors i aportant el seu propi punt de vista.\n4.2: Produir discursos orals amb una pronunciació correcta i una entonació adequada, utilitzant els elements prosòdics i els recursos no verbals adequats que reforcen el discurs i utilitzant diferents suports audiovisuals.\n4.3: Efectuar produccions orals amb un registre estàndard, un llenguatge no discriminatori i un vocabulari precís i ajustat a la norma, mostrant un bon domini lingüístic i morfosintàctic i reflexionant sobre la llengua i el seu ús.\n4.4: Seleccionar i contrastar informació procedent de diferents fonts, de manera progressivament autònoma, sobre temes de l’àmbit personal, social i educatiu, avaluant-ne la fiabilitat, i compartir oralment els resultats adoptant un punt de vista personal i respectuós amb la propietat intel·lectual.\n5.1: Produir, amb progressiva autonomia, textos escrits i multimodals de gèneres discursius de l’àmbit personal, social i educatiu que responguen a la situació comunicativa amb adequació, coherència, cohesió i correcció, utilitzant elements de cohesió variats.\n5.2: Utilitzar un llenguatge no discriminatori i detectar, de manera progressivament autònoma, els possibles usos manipuladors de la llengua durant el procés de composició escrita.\n5.3: Utilitzar, durant el procés d’escriptura, de manera reflexiva i amb ajuda puntual del professorat, i incorporant progressivament metallenguatge, els coneixements lingüístics, textuals i discursius necessaris en la situació d’aprenentatge.\n5.4: Planificar, textualitzar, revisar i editar, amb progressiva autonomia, durant el procés d’escriptura, mitjançant estratègies gradualment complexes.\n6.1: Interactuar oralment, amb progressiva autonomia, sobre coneixements ajustats a la situació comunicativa de l’àmbit personal, social i educatiu, per mitjà de diferents suports, aplicant l’escolta activa i utilitzant un vocabulari precís i no discriminatori, la cortesia lingüística, l’etiqueta digital i els recursos no verbals que faciliten la construcció d’un discurs consensuat.\n6.2: Identificar i rebutjar, amb ajuda puntual, els usos discriminatoris i manipuladors de la llengua, a partir de la reflexió i l’anàlisi dels elements verbals i no verbals utilitzats en el discurs.\n6.3: Utilitzar, amb ajuda puntual, estratègies per a la gestió dialogada de conflictes en l’àmbit personal, educatiu i social.\n6.4: Interactuar en textos escrits i multimodals de manera asíncrona i síncrona amb progressiva autonomia, mostrant empatia i respecte per les diferents necessitats, idees i motivacions dels interlocutors, utilitzant estratègies per a expressar missatges cohesionats, coherents i adequats amb un vocabulari precís i no discriminatori.\n7.1: Mostrar interés per participar en la solució de problemes de comprensió recíproca entre parlants de llengües o varietats lingüístiques diferents, sobre assumptes diversos de l’àmbit personal, social i educatiu.\n7.2: Comprendre, comunicar i descriure textos de complexitat mitjana en diferents suports, o explicar conceptes, de manera oral o escrita, combinant el seu repertori lingüístic (L1-L1, L1-L2, L2-L1).\n7.3: Seleccionar i aplicar, de manera progressivament autònoma, estratègies de simplificació i adaptació de la llengua, que faciliten la comprensió i expressió oral i escrita de la informació en diferents llengües del seu repertori lingüístic (L1-L1, L1-L2, L2-L1).\n8.1: Llegir obres diverses i textos escrits i multimodals de l’àmbit personal, social i educatiu, seleccionant, amb progressiva autonomia, els que millor s’ajusten en cada moment vital als seus gustos, interessos i necessitats personals.\n8.2: Deixar constància del propi itinerari lector i de les experiències lectores.\n8.3: Compartir les experiències de lectura, en suports diversos, participant en comunitats lectores en l’àmbit educatiu i social, i relacionant el sentit de l’obra amb la pròpia experiència biogràfica i lectora.\n9.1: Llegir i escoltar fragments literaris i obres completes, amb progressiva autonomia i en contextos socioculturals pròxims, tenint en compte els interessos de l’alumne.\n9.2: Interpretar la informació rellevant dels textos literaris, de les obres completes, i aportar conclusions de manera reflexiva.\n9.3: Establir, de manera guiada, vincles entre els textos llegits i altres textos escrits, orals o multimodals, o bé amb altres manifestacions artístiques en funció de temes, tòpics, estructures, llenguatge i valors ètics o estètics, mostrant, a més, implicació i resposta personal del lector en la lectura.\n9.4: Expressar opinió sobre textos i obres literàries, utilitzant alguns recursos retòrics i el metallenguatge literari, amb suport puntual del professorat.\n9.5: Crear textos literaris senzills dels gèneres bàsics (contes, dramatitzacions, poemes, cançons) aplicant els recursos literaris bàsics adequats, amb progressiva autonomia.\n9.6: Participar en manifestacions literàries, recitals i representacions teatrals partint de models.\n\nPrepara 10 exercicis variats sobre el material, amb un exercici de cada tipus com a mínim.\n\nMATERIAL\n<<<\nUna rondalla és una narració breu popular que combina elements de fantasia, de llegenda i fets reals, que ix de la literatura oral. La trama sol ser molt senzilla, amb situacions i personatges comuns a tots els pobles i cultures; els personatges, plans, i el temps i l'espai indeterminats. La rondalla és anònima, a més, les rondalles pertanyen a un patrimoni col·lectiu. Són universals en el sentit que els seus trets essencials es retroben amb poques variacions moltes cultures i alhora són profundament locals, perquè s'adapten a les característiques de cada comunitat.\nSi avui es classifiquen en la narrativa per a infants, segons Joan Amades (1890-1950) «van constituir, al seu dia, la concreció de tota la saviesa humana, al recer de la qual van formar-se totes les valors més humanes, i el sentir espiritual forjat a travé de centenars i àdhuc de milers de generacions viscudes en totes les latitudes i arreu del planeta». L'estructura fixa amb elements repetitius, en permetia la transmissió oral, l'únic mitjà en temps no gaire llunyans, quan encara no hi havia llibres empresos. Solen tenir una fi feliç, després d'unes peripècies el bons són recabalats i el dolents castigats. Ho narren «d’una manera literàriament atractiva, engrescadora, plaent per a qui les escolta o les llegeix, sense feixugues i explícites consideracions morals».\nEn català, destaquen l'Aplec de rondalles mallorquines d'en Jordi des Racó recopilades per Mossèn Alcover i les Rondalles Valencianes, recopilades per Enric Valor, les Rondalles del Vallespir recollides per Esteve Casaponça i Les cent millors rondalles populars de Joan Amades.\nAmades les classifica en tres menes.\n\nRondalles meravelloses amb dues subcategories. En la primera hi intervenen éssers sobrenaturals i sobrehumans i en la segona hi actuen humans dotats de facultats sobrenaturals, sense que hi intervingui cap ésser fantàstic.\nRondalles de costums, amb persones que resolen els conflictes sense cap ajuda meravellosa, encara que «resulti extravagant i il·lògic».\nRondalles d'animals, amb animals humanitzats, que s'assemblen a les faules.\n\nCaracterístiques\nLa rondalla té una estructura fixa, tant en els personatges com en les paraules per obrir i tancar-la.\n\nEstructura narrativa\n\nComençament: presenten els personatges de la narració i les seves circumstàncies.\nConflicte: qualsevol fet o acció que canvia el plantejament inicial.\nAcció: aquesta és la part clau de la narració, l'equiparable al nus de l'obra. Moment en el qual alguns personatges intenten resoldre el conflicte.\nResolució: és el resultat de l'acció dels personatges per resoldre el problema.\nSituació final: en la part final de la rondalla, tornem a la situació estable del principi, però diferent.\n\nPersonatges\nEn tota rondalla hi sol haver set menes de personatges, encara que no sempre hi apareixen tots. Aquesta classificació va ser proposada pel folklorista rus Vladímir Propp, seguint la metodologia estructuralista. Els arquetips són:\n\nL'heroi encarregat de reaccionar davant de les exigències del donant per poder disposar de l'objecte màgic que els ajudarà a combatre amb l'antagonista, l'agressor. Aquest serà l'encarregat de combatre amb l'heroi o participa en el combat final. L'heroi al final de l'obra es casa amb la princesa, que simbolitza el premi per la victòria. Amb aquest matrimoni l'heroi esdevé un ésser madur i poderós.\nL'agressor és l'antagonista de l'heroi. A la fi, l'agressor sempre perd.\nEl donant que dona l'objecte màgic a l'heroi, figura molt habitual en les rondalles meravelles.\nLa princesa apareix en les rondalles meravelloses i sempre exigeix tasques més difícils i arriscades, que servirà per desemmascarar el fals heroi, i fer sobresaltar l'heroi de tots els altres personatges. A la fi, la princesa es casa amb l'heroi.\nEls auxiliars de l'heroi ajuden l'heroi durant l'aventura. En les rondalles meravelloses tenen poders màgics o sobrenaturals.\nEl fals heroi s'assembla a l'heroi autèntic, però en fracassar en les tasques exigides es desemmascara.\nLa víctima és la persona rescatada per l'heroi.\n\nMotius\nLes rondalles són construïdes amb motius o tòpics literaris. Són petites unitats de sentit: el déu disfressat d'humà, la poció que fa invencible o invisible, l'infant abandonat que és fill de rei, la cambra prohibida, l'enigma per resoldre, els tres intents abans de reeixir, el monstre invencible que té una feblesa, l'estafador que sembla guanyar, però és castigat a la fi… L'antropòleg Stith Thompson (1885-1976) ha publicat entre 1955 i 1958 un inventari de motius conegut com el Motif-Index of Folk-Literature que permet classificar aquests motius en vint-i-cinc categories.\n\nObertura\nLes rondalles tenen una àmplia gamma de fórmules fixes per a obrir i tancar el relat. Aquesta entrada és un mètode per a endinsar-se en el món on tot és possible i deixar enrere la realitat. Sempre comença amb una fórmula d'encapçalament:\n\nHi havia un vegada…\nHi havia un rei que tenia una filla molt preciosa.\nAixò era un homo que li deien en Salom…, Això eren tres germanes fadrines, que estaven totes soletes\nAixò era i no era, una vila on hi vivia un pobre pescador…\nVet aquí que en aquell temps les bèsties parlaven i les persones callaven,\nAçò vol dir que era una viuda que tenia un fill que es deia Pere, Això vol dir que era un ca pagès que mai havia baixat a Vila\nVol dir que, fa molts anys, una dona vella i malgarbada…\nL'any tirurany, en un lloc de tramuntana, hi van néixer tres germans bessons…\nFa anys i panys, hi havia un fillet que…\nVet aquíen aquells tempsdels set molinersque tres eren lladresi quatre usurersregnava el rei Burrango.\nDe vegades hi ha una fórmula que se va repetint enmig del relat:\n\nCamina, caminaràs, i ben lluny arribaràs.\nSoldatet, bon soldatet, si em volguessis fer una caritat, que tu ets jove i jo sóc vellet\n\nClausura\nSempre es tanca la rondalla amb una fórmula de clausura, que torna l'oïdor al món real:\n\nI tots van viure en pau i alegria. I de segur que, si no són morts, encara són vius.\nVan tenir tres fills: el gran va morir ric, el mitjà va morir pobre, el petit va morir penjat, i vet aquí el conte acabat.\nI qui no ho vulgui creure, que ho vagi a veure.\nTot això que us he explicat ha passat o no ha passat; si no ha passat és mentida, si ha passat és veritat ; I val més creure-ho, que anar-ho a veure.\nI heus aquí un cas com un cabàs! Un home va caure d'esquena, es va trencar el nas.\nI així ho van fer ! I encara ho fan si no s'han aturat, i mentrestant, el conte és acabat.\nI la rondalla ja està dita; si t’ha agradat, menja-te-la frita.\nI no sé què més va passar,perquè jo allí els vaig deixari aquí m'en vaig venirper poder-vos-ho explicar,perquè si no hagués vingutno ho haurieu sabut.\nConte contat, ja està acabat ; qui se'l creu, anirà al cel ; qui no s'ho creurà, a l'infern a cremar.\nI davall sa porta hi ha un fus; acabat, amén, Jesús.\nI catacric, catacracel conte està acabati catacrac i catacricel conte ja està dit.\nI cric i crac, el conte és acabat, i si no és mentida, és veritat.\nVet ací un gat, vet aquí un gosvet ací el conte fos.Vet ací un gos, vet ací un gati vet aquí el conte acabat!\nI el qui no ho vulgui creureno beurà vi de la carabassani soritrà a ballar a la plaça.\nAquí passa un gos, aquí passa un gat, aquest conte ja s'ha fos.\nI el qui no vulgui creureaquesta rondalla veraque el seu capse li torna de cera.\nI el gall va fer quicquiriquic, i el conte ja està dit.\nI el gall va fer cacaracac, el conte està acabat.\nI tururut, tururutla guilla ha vingut se l'ha emportatha passat per un foratallí dintre ha restat.\nUn conte us he contat, i res no m'heu donat ; si us ha agradat, bé, i si no, també.\nUna reina tenia tres filles:\nuna mandarina,\nuna taronja,\nuna melmelada,\ni aquesta història s'ha acabada.\n\nAltres característiques de les rondalles\nRegistre col·loquial\nFrases curtes i de sintaxi simple.\nVocabulari bàsic de fàcil comprensió.\nFórmules repetitives al llarg de l'explicació.\nExpressions que s'afegeixen a la narració per a mantenir l'atenció de la mainada.\nÚs d'onomatopeies i embarbussaments.\n\nInterpretacions de les rondalles\nAl llarg del temps s'han proposat diverses teories sobre el significat de les rondalles, sobre el com, sobre el quan i sobre per què han sorgit aquestes narracions. El 1856, el filòleg Friedrich Max Müller va publicar una teoria mítica o indoeuropea va a mitjan segle xix Comparative Mythology, An Essay que era fruit de recerques de filologia comparativa. Segons aquesta teoria les rondalles serien derivacions degradades dels mites solars indoeuropeus: el cel, la nit, l'albada, el sol i els fenòmens meteorològics. Primer hi va haver el mite primitiu, després les llegendes i posteriorment l'aparició de les rondalles. Abans de la formulació d'aquesta teoria ja hi havia indicis que l'afavorien, ja que els germans Grimm havien posat en relleu les semblances entre les rondalles europees, perses i índiques, i havien postulat l'existència d'un folklore i un pensament comú indoeuropeu.(Josep Temporal, Galàxia Propp)\n\nReferències\n\nBibliografia\nAmades i Gelats, Joan. Les cent millors rondalles populars (facsímil electrònic en línia).  Barcelona: Selecta, 1948, p. 300. \nRos, Carlos. Rondalla de rondalles a imitació del cuento de cuentos de Don Francisco de Quevedo y de la Historia de Histories de Don Diego de Torres.  València: Monfort, 1776. \nOriol i Carazo, Carme; Pujol, Josep M. Índex tipològic de la rondalla catalana.  Barcelona: Generalitat de Catalunya, Departament de Cultura, 2003, p. 405 (Materials d'Etnologia de Catalunya). ISBN 978-84-393-6214-2. \nOriol Carazo, Carme «La catalogació de les rondalles en el context internacional». Revista d'etnologia de Catalunya, 31, 2007, p. 91–98. ISSN: 1132-6581.\nTemporal, Josep. Rondalla meravellosa i filosofia. Una fonamentació antropolo-gicoètica.  Manacor: Món de Llibres, 2014. ISBN 9788461689583. \nValriu i Llinàs, Caterina. «La rondalla». A: Joan Soler i Amigó. Tradicionari. Enciclopèdia de la cultura popular de Catalunya. edició digital.  Barcelona: Grup Enciclopèdia, 2005-2008. \n\nEnllaços externs\nValor, Enric. «Rondalles als Països Catalans». Rondallística.\n«Rondalles catalanes de Ramon Llull».\n«Cercador de rondalles catalanes».\nViccionari\n\n>>>"
+  },
+  "cru": [
+    {
+      "exercicis": [
+        {
+          "tipus": "test",
+          "criteri": "3.3",
+          "enunciat": "Segons el text, com es defineix principalment una rondalla?",
+          "opcions": [
+            "Una obra de teatre clàssica i escrita per autors erudits.",
+            "Una narració breu popular que combina fantasia, llegenda i fets reals.",
+            "Un tractat científic sobre l'origen de la llengua.",
+            "Un poema extens d'origen culte i medieval."
+          ],
+          "opcio_correcta": 1,
+          "retroalimentacio": "Una rondalla és una narració breu popular que combina elements de fantasia, de llegenda i fets reals, i que ix de la literatura oral."
+        },
+        {
+          "tipus": "vertader_fals",
+          "criteri": "3.3",
+          "enunciat": "Les rondalles són textos totalment anònims i pertanyen a un patrimoni col·lectiu.",
+          "vertader": true,
+          "retroalimentacio": "El text indica clarament que la rondalla és anònima i que pertany a un patrimoni col·lectiu."
+        },
+        {
+          "tipus": "resposta_curta",
+          "criteri": "3.3",
+          "enunciat": "Quin autor va recopilar les conegudes Rondalles Valencianes esmentades al text?",
+          "respostes": [
+            "Enric Valor",
+            "Valor"
+          ],
+          "retroalimentacio": "Enric Valor és l'autor que va recopilar les Rondalles Valencianes."
+        },
+        {
+          "tipus": "emparellar",
+          "criteri": "3.3",
+          "enunciat": "Emparella cada tipus de rondalla amb la seua caracterització segons Joan Amades.",
+          "parelles": [
+            {
+              "esquerra": "Rondalles meravelloses",
+              "dreta": "Intervenen éssers sobrenaturals o humans amb facultats extraordinàries."
+            },
+            {
+              "esquerra": "Rondalles de costums",
+              "dreta": "Persones que resolen conflictes sense ajuda meravellosa."
+            },
+            {
+              "esquerra": "Rondalles d'animals",
+              "dreta": "Animals humanitzats que s'assemblen a les faules."
+            }
+          ],
+          "retroalimentacio": "La classificació d'Amades distingix entre rondalles meravelloses, de costums i d'animals."
+        },
+        {
+          "tipus": "omplir_buits",
+          "criteri": "3.3",
+          "enunciat": "Segons l'estructura narrativa de les rondalles, el moment en què alguns personatges intenten resoldre el conflicte s'anomena ___.",
+          "respostes": [
+            "acció"
+          ],
+          "retroalimentacio": "L'acció és la part clau de la narració on els personatges intenten resoldre el conflicte."
+        },
+        {
+          "tipus": "test",
+          "criteri": "3.3",
+          "enunciat": "Segons la proposta de Vladímir Propp, quin arquetip és l'antagonista de l'heroi?",
+          "opcions": [
+            "El donant",
+            "L'auxiliar",
+            "L'agressor",
+            "El fals heroi"
+          ],
+          "opcio_correcta": 2,
+          "retroalimentacio": "L'agressor és l'antagonista de l'heroi en la classificació de Vladímir Propp."
+        },
+        {
+          "tipus": "vertader_fals",
+          "criteri": "3.3",
+          "enunciat": "Segons Friedrich Max Müller, les rondalles serien derivacions degradades dels mites solars indoeuropeus.",
+          "vertader": true,
+          "retroalimentacio": "El text assenyala que, segons la teoria de Friedrich Max Müller, les rondalles són derivacions degradades dels mites solars indoeuropeus."
+        },
+        {
+          "tipus": "resposta_curta",
+          "criteri": "3.3",
+          "enunciat": "Com s'anomena l'antropòleg que va publicar un inventari de motius conegut com el Motif-Index of Folk-Literature?",
+          "respostes": [
+            "Stith Thompson",
+            "Thompson"
+          ],
+          "retroalimentacio": "Stith Thompson va publicar l'inventari de motius entre 1955 i 1958."
+        },
+        {
+          "tipus": "emparellar",
+          "criteri": "3.3",
+          "enunciat": "Relaciona cada part de l'estructura de la rondalla amb la seua definició breu segons el text.",
+          "parelles": [
+            {
+              "esquerra": "Començament",
+              "dreta": "Presenta els personatges i les seues circumstàncies."
+            },
+            {
+              "esquerra": "Conflicte",
+              "dreta": "Fet o acció que canvia el plantejament inicial."
+            },
+            {
+              "esquerra": "Resolució",
+              "dreta": "Resultat de l'acció dels personatges per resoldre el problema."
+            }
+          ],
+          "retroalimentacio": "L'estructura de la rondalla comprén el començament, el conflicte, l'acció, la resolució i la situació final."
+        },
+        {
+          "tipus": "omplir_buits",
+          "criteri": "3.3",
+          "enunciat": "En les rondalles, la ___ serveix per a tancar el relat i tornar l'oïdor al món real.",
+          "respostes": [
+            "clausura"
+          ],
+          "retroalimentacio": "La clausura és la fórmula amb la qual sempre es tanca la rondalla per tornar a la realitat."
+        }
+      ]
+    }
+  ],
+  "exercicis": [
+    {
+      "tipus": "test",
+      "criteri": "3.3",
+      "enunciat": "Segons el text, com es defineix principalment una rondalla?",
+      "retroalimentacio": "Una rondalla és una narració breu popular que combina elements de fantasia, de llegenda i fets reals, i que ix de la literatura oral.",
+      "opcions": [
+        "Una obra de teatre clàssica i escrita per autors erudits.",
+        "Una narració breu popular que combina fantasia, llegenda i fets reals.",
+        "Un tractat científic sobre l'origen de la llengua.",
+        "Un poema extens d'origen culte i medieval."
+      ],
+      "solucio": {
+        "correcta": 1
+      }
+    },
+    {
+      "tipus": "vertader_fals",
+      "criteri": "3.3",
+      "enunciat": "Les rondalles són textos totalment anònims i pertanyen a un patrimoni col·lectiu.",
+      "retroalimentacio": "El text indica clarament que la rondalla és anònima i que pertany a un patrimoni col·lectiu.",
+      "opcions": null,
+      "solucio": {
+        "valor": true
+      }
+    },
+    {
+      "tipus": "resposta_curta",
+      "criteri": "3.3",
+      "enunciat": "Quin autor va recopilar les conegudes Rondalles Valencianes esmentades al text?",
+      "retroalimentacio": "Enric Valor és l'autor que va recopilar les Rondalles Valencianes.",
+      "opcions": null,
+      "solucio": {
+        "respostes": [
+          "Enric Valor",
+          "Valor"
+        ]
+      }
+    },
+    {
+      "tipus": "emparellar",
+      "criteri": "3.3",
+      "enunciat": "Emparella cada tipus de rondalla amb la seua caracterització segons Joan Amades.",
+      "retroalimentacio": "La classificació d'Amades distingix entre rondalles meravelloses, de costums i d'animals.",
+      "opcions": null,
+      "solucio": {
+        "parelles": [
+          {
+            "esquerra": "Rondalles meravelloses",
+            "dreta": "Intervenen éssers sobrenaturals o humans amb facultats extraordinàries."
+          },
+          {
+            "esquerra": "Rondalles de costums",
+            "dreta": "Persones que resolen conflictes sense ajuda meravellosa."
+          },
+          {
+            "esquerra": "Rondalles d'animals",
+            "dreta": "Animals humanitzats que s'assemblen a les faules."
+          }
+        ]
+      }
+    },
+    {
+      "tipus": "omplir_buits",
+      "criteri": "3.3",
+      "enunciat": "Segons l'estructura narrativa de les rondalles, el moment en què alguns personatges intenten resoldre el conflicte s'anomena ___.",
+      "retroalimentacio": "L'acció és la part clau de la narració on els personatges intenten resoldre el conflicte.",
+      "opcions": null,
+      "solucio": {
+        "buits": [
+          "acció"
+        ]
+      }
+    },
+    {
+      "tipus": "test",
+      "criteri": "3.3",
+      "enunciat": "Segons la proposta de Vladímir Propp, quin arquetip és l'antagonista de l'heroi?",
+      "retroalimentacio": "L'agressor és l'antagonista de l'heroi en la classificació de Vladímir Propp.",
+      "opcions": [
+        "El donant",
+        "L'auxiliar",
+        "L'agressor",
+        "El fals heroi"
+      ],
+      "solucio": {
+        "correcta": 2
+      }
+    },
+    {
+      "tipus": "vertader_fals",
+      "criteri": "3.3",
+      "enunciat": "Segons Friedrich Max Müller, les rondalles serien derivacions degradades dels mites solars indoeuropeus.",
+      "retroalimentacio": "El text assenyala que, segons la teoria de Friedrich Max Müller, les rondalles són derivacions degradades dels mites solars indoeuropeus.",
+      "opcions": null,
+      "solucio": {
+        "valor": true
+      }
+    },
+    {
+      "tipus": "resposta_curta",
+      "criteri": "3.3",
+      "enunciat": "Com s'anomena l'antropòleg que va publicar un inventari de motius conegut com el Motif-Index of Folk-Literature?",
+      "retroalimentacio": "Stith Thompson va publicar l'inventari de motius entre 1955 i 1958.",
+      "opcions": null,
+      "solucio": {
+        "respostes": [
+          "Stith Thompson",
+          "Thompson"
+        ]
+      }
+    },
+    {
+      "tipus": "emparellar",
+      "criteri": "3.3",
+      "enunciat": "Relaciona cada part de l'estructura de la rondalla amb la seua definició breu segons el text.",
+      "retroalimentacio": "L'estructura de la rondalla comprén el començament, el conflicte, l'acció, la resolució i la situació final.",
+      "opcions": null,
+      "solucio": {
+        "parelles": [
+          {
+            "esquerra": "Començament",
+            "dreta": "Presenta els personatges i les seues circumstàncies."
+          },
+          {
+            "esquerra": "Conflicte",
+            "dreta": "Fet o acció que canvia el plantejament inicial."
+          },
+          {
+            "esquerra": "Resolució",
+            "dreta": "Resultat de l'acció dels personatges per resoldre el problema."
+          }
+        ]
+      }
+    },
+    {
+      "tipus": "omplir_buits",
+      "criteri": "3.3",
+      "enunciat": "En les rondalles, la ___ serveix per a tancar el relat i tornar l'oïdor al món real.",
+      "retroalimentacio": "La clausura és la fórmula amb la qual sempre es tanca la rondalla per tornar a la realitat.",
+      "opcions": null,
+      "solucio": {
+        "buits": [
+          "clausura"
+        ]
+      }
+    }
+  ],
+  "valids": 10,
+  "descartats": 0,
+  "tokens": {
+    "entrada": 6264,
+    "eixida": 1503,
+    "raonament": 0
+  },
+  "costUsd": 0.005637,
+  "crides": [
+    {
+      "model": "gemini-3.5-flash-lite",
+      "ok": true,
+      "inici": "2026-12-03T19:08:45.521Z",
+      "ms": 3972,
+      "entrada": 6264,
+      "eixida": 1503,
+      "raonament": 0,
+      "cache": 0,
+      "costUsd": 0.005637
+    }
+  ],
+  "ms": 3972
+}

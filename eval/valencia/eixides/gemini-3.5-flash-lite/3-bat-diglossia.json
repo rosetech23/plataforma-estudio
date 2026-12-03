@@ -1,0 +1,294 @@
+{
+  "model": "gemini-3.5-flash-lite",
+  "tema": "3-bat-diglossia.txt",
+  "curs": "2BAT",
+  "tram": "BAT-2",
+  "data": "2026-12-03T19:08:57.021Z",
+  "prompt": {
+    "sistema": "Eres professor o professora de Valencià: Llengua i Literatura en un institut valencià. Prepares exercicis d'avaluació a partir del material de classe que t'han passat.\n\nLLENGUA\nEscriu en valencià normatiu de l'Acadèmia Valenciana de la Llengua (AVL), amb les formes pròpies del valencià que s'usen a les aules:\n- Demostratius: este, esta, estos, estes; eixe, eixa, eixos, eixes; aquell, aquella. Mai «aquest» ni «aqueix».\n- Possessius: meu, meua, meus, meues; teu, teua; seu, seua, seues. Mai «meva», «teva» ni «seva».\n- Verbs: eixir (no «sortir»), tindre, vindre, mantindre, obtindre (no «tenir» ni «venir»).\n- Present d'indicatiu: primera persona en -e (parle, pense, cante) i verbs incoatius en -isc, -ix, -ixen (servisc, servix, servixen; patix, oferix).\n- Subjuntiu: present en -e/-a (parle, pense; tinga, vinga) i imperfet en -ra (parlara, tinguera).\n- Accent tancat on el valencià el porta: també, café, anglés, francés, conéixer, aparéixer.\n- Sense castellanismes ni formes del català central quan el valencià en té una de pròpia.\n\nEXERCICIS\n- Basa't només en el material. No afiges continguts que no hi apareguen.\n- Cada exercici ha de tindre una sola solució correcta i inequívoca.\n- Adapta el nivell, la llargària i el vocabulari al curs.\n- Escriu els exercicis en valencià encara que el material estiga en castellà.\n- Criteri: posa el codi del criteri d'avaluació de la llista que millor avalua l'exercici. Si cap no hi encaixa de veritat, posa SENSE_CRITERI. No inventes codis.\n- Retroalimentació: una o dues frases que expliquen per què la resposta és la correcta.\n\nFORMAT DE CADA TIPUS\n- test: quatre opcions en «opcions», una sola correcta; «opcio_correcta» és la seua posició, començant per 0. Les opcions incorrectes han de ser plausibles.\n- vertader_fals: una afirmació clara; «vertader» és true o false.\n- resposta_curta: una pregunta que es respon amb una paraula o poques; en «respostes», totes les formes acceptables.\n- emparellar: de 3 a 6 parelles en «parelles», amb «esquerra» i «dreta».\n- omplir_buits: un text amb un o més buits marcats amb ___ (tres guions baixos); en «respostes», la paraula de cada buit, en el mateix ordre.",
+    "prompt": "Curs: 2n de Batxillerat.\n\nCriteris d'avaluació del curs (codi: text):\n1.1: Analitzar i categoritzar la diversitat lingüística d'Espanya i del món, i de les dues llengües oficials de la Comunitat Valenciana usant nocions de sociolingüística, i contrastant els equilibris i desequilibris en diferents àmbits i discursos orals, escrits i multimodals.\n1.2: Valorar la importància del coneixement i l'ús del valencià com a llengua pròpia del territori i fer-ne un ús efectiu i conscient en les diferents situacions comunicatives de l’àmbit personal, social, educatiu i professional.\n1.3: Mostrar interés i respecte per les diverses varietats lingüístiques, identificant i contrastant les seues característiques principals, i diferenciant-les d’altres varietats en diferents contextos d’ús.\n1.4: Qüestionar prejudicis i estereotips lingüístics i lluitar-ne en contra a partir de l’anàlisi de la diversitat lingüística de l’entorn, de les llengües en contacte, i dels drets lingüístics individuals i col·lectius, amb una actitud de respecte i valoració de la riquesa intercultural, plurilingüe i de diversitat dialectal.\n2.1: Identificar i rebutjar, de manera autònoma, reflexiva i argumentada, els usos discriminatoris i manipuladors de la llengua a partir de la reflexió i l'anàlisi dels elements verbals i no verbals utilitzats en el discurs.\n2.2: Fer servir de manera progressivament precisa un llenguatge no discriminatori, no manipulatiu, veraç, honest, no agressiu i ètic en els diferents processos de producció discursiva, d'interacció i de mediació, en els àmbits personal, educatiu, social i professional.\n2.3: Fer servir estratègies progressivament complexes per a la gestió dialogada de conflictes i l'organització de tasques cooperatives en els àmbits personal, educatiu, social i professional.\n3.1: Escoltar, interpretar i valorar, de manera pautada, textos orals i multimodals complexos de diferents àmbits, reflexionant sobre el contingut i la forma, i avaluar la seua qualitat, la seva fiabilitat i la idoneïtat del canal utilitzat.\n3.2: Aplicar estratègies variades per a interpretar el sentit global, l'estructura i la informació rellevant de textos orals i multimodals complexos i analitzar la interacció entre els diferents codis.\n3.3: Extraure i interpretar informació dels textos orals i multimodals complexos, dels elements no verbals i prosòdics, identificar incongruències entre text i elements no verbals, valorar de manera crítica i raonada els continguts, el propòsit del text i la intenció de la persona emissora.\n4.1: Llegir, interpretar i valorar, de manera pautada, textos escrits i multimodals complexos, amb atenció preferent a textos acadèmics i dels mitjans de comunicació, avaluant la seua qualitat, fiabilitat i la idoneïtat del canal utilitzat.\n4.2: Aplicar estratègies en textos complexos per identificar el sentit global i la informació rellevant, l'estructura i la intenció de la persona emissora, realitzant les inferències oportunes i amb diferents propòsits de lectura\n4.3: Valorar críticament i de manera autònoma la forma i el contingut dels textos, la intenció de l'emissor i l'eficàcia dels procediments comunicatius usats.\n5.1: Produir discursos orals formals extensos en diferents suports, en els quals es recullen diferents punts de vista, amb rigor, coherència, cohesió i adequació atenent les convencions pròpies dels diferents gèneres discursius.\n5.2: Planificar, assajar i avaluar, de manera autònoma, discursos orals formals sobre temes d'interès científic i cultural i de rellevància acadèmica i social assegurant la seua adequació a la situació comunicativa.\n5.3: Utilitzar durant el seu discurs oral, de manera natural i eficaç, els elements prosòdics, recursos variats verbals i no verbals per captar i mantenir l'atenció de la persona receptora.\n5.4: Realitzar produccions orals formals, estructurades i amb el suport de recursos audiovisuals pertinents, amb fluïdesa i utilitzant un llenguatge ric, no discriminatori i la terminologia pròpia del tema.\n6.1: Produir, de manera autònoma, i amb estil propi, textos acadèmics escrits i multimodals que responguen a la situació comunicativa amb adequació, coherència, cohesió i correcció sobre temes curriculars o d'interès social i cultural.\n6.2: Utilitzar coneixements i estratègies variades per a enriquir els textos, i atendre els aspectes discursius, lingüístics i d'estil, amb precisió lèxica, incloent-hi la terminologia específica corresponent, i la correcció ortogràfica i gramatical.\n6.3: Planificar, textualitzar, revisar i editar, de manera recursiva i autoregulada, durant el procés d'escriptura, utilitzant estratègies variades i recursos de consulta.\n7.1: Interactuar oralment, de manera fluïda i mitjançant diversos suports, en contextos de l’àmbit personal, social, professional, acadèmic i dels mitjans de comunicació, fent servir, amb correcció i creativitat, un llenguatge ric, no discriminatori i respectuós.\n7.2: Implicar-se activament i reflexiva, amb actitud dialogant i d’escolta activa, amb un discurs ben fonamentat.\n7.3: Interactuar mitjançant textos escrits i multimodals de contextos més complexos de l’àmbit personal, social, professional i acadèmic, fent-ho amb coherència, cohesió, adequació i correcció.\n7.4: Demostrar empatia i respecte per les necessitats, idees i motivacions d’altres interlocutors, afegint argumentacions amb capacitat crítica i creativa.\n8.1: Mediar en situacions quotidianes de l’àmbit personal, social, professional, acadèmic i dels mitjans de comunicació, resumint la informació essencial, comprenent i argumentant els diferents punt de vista i proposant vies d’actuació per a resoldre la situació.\n8.2: Interpretar, parafrasejar, resumir o traduir textos, conceptes i situacions complexes, combinant el repertori lingüístic propi L2-L2, L2-L1, L1-L2 i adequant-se als registres de la llengua, amb iniciativa i creativitat.\n8.3: Transmetre oralment la idea, els punts principals i altres dades rellevants de situacions comunicatives relatives a temes d’interés general, personal o d’actualitat amb estructura clara i en una varietat estàndard.\n8.4: Transmetre per escrit la idea, els punts principals i altres dades rellevants de situacions comunicatives relatives a temes d’interés general, personal o d’actualitat, amb estructura clara i en una varietat estàndard.\n8.5: Seleccionar i utilitzar estratègies de simplificació, adaptació i reformulació de la llengua amb la finalitat que faciliten la comprensió, expressió oral i escrita de situacions comunicatives en les diferents llengües L2-L2, L2-L1 I L1-L2, fent-ho amb adequació a la intenció, al context i a les diferents tipologies textuals, i amb recursos i suports analògics i/o digitals.\n9.1: Localitzar, seleccionar, interpretar i contrastar críticament informació progressivament complexa procedent de diferents fonts avaluant-ne la fiabilitat i detectant-ne la intenció comunicativa i els possibles biaixos mediàtics o informacionals.\n9.2: Reelaborar de manera pertinent, creativa i ètica, la informació progressivament complexa prèviament localitzada en diferents fonts, seleccionada, interpretada i contrastada; connectar-la amb experiències i coneixements previs; i organitzar-la amb adequació, coherència i cohesió.\n9.3: Comunicar la informació progressivament complexa prèviament localitzada, seleccionada, interpretada, contrastada i reelaborada, de manera argumentada, ètica i creativa, usant diferents codis i adaptant el canal oral, escrit o multimodal al context.\n10.1: Llegir obres i textos de temàtiques, gèneres i funcions diferents i en formats multimodals, analògics i digitals tot seleccionant amb autonomia i criteris propis coherents aquells que millor s’ajusten en cada moment vital als seus gustos, interessos i necessitats personals.\n10.2: Deixar constància del propi itinerari lector i cultural amb justificació argumentada dels criteris de selecció de les lectures, les formes d'accés i la interpretació dels contextos socioculturals literaris i les experiències lectores particulars acumulades.\n10.3: Compartir, de manera autònoma, les experiències de lectura en suports diversos i utilitzant el metallenguatge literari adequat, tot relacionant les obres llegides amb la pròpia experiència biogràfica, lectora i cultural, i amb altres tipus d’experiències artístiques i culturals.\n11.1: Llegir, analitzar i interpretar obres literàries, a través de l’anàlisi dels elements interns i externs, de la seua relació amb la significació i el context sociohistòric, fent ús d’un metallenguatge apropiat.\n11.2: Elaborar un discurs crític, estructurat i acadèmic, des de l’anàlisi dels components literaris i les característiques d’estil, establint relacions entre etapes literàries y entre disciplines artístiques, des del segle XIX fins a l’actualitat, a través del treball d’investigació i de fonts documentals fiables i diverses.\n11.3: Produir textos amb intenció literària, en els diversos gèneres, en suports orals, escrits, multimodals, individualment i col·lectiva, partint de la identificació dels gèneres i dels tòpics literaris, i prenent models d’autors i d’autores rellevants i aportant un estil i punt de vista personals.\n11.4: Crear, recrear i participar activament en actuacions d’intenció o contingut literari recitals poètics, representacions teatrals, interpretació de textos musicats, exposicions artístiques, performances, partint de models que relacionen altres arts i fan valer el coneixement literari i el plaer cultural, amb responsabilitat i implicació personal.\n12.1: Reflexionar de manera guiada, i utilitzant el metallenguatge adequat, sobre les formes lingüístiques presents en discursos orals, escrits i multimodals en contextos personals, socials, acadèmics i professionals, per a comprendre'ls i per a produir-los.\n12.2: Reflexionar de manera progressivament autònoma, i utilitzant amb precisió el metallenguatge adequat, sobre els usos discursius presents en discursos orals, escrits i multimodals en contextos personals, socials, acadèmics i professionals, per a comprendre'ls i per a produir-los.\n12.3: Formular generalitzacions i hipòtesis, de manera progressivament autònoma, sobre aspectes bàsics del funcionament integrat de diverses llengües, per al control de la competència plurilingüe, a partir de la manipulació, la comparació i la transformació d’enunciats fent servir diversos recursos de suport.\n\nPrepara 10 exercicis variats sobre el material, amb un exercici de cada tipus com a mínim.\n\nMATERIAL\n<<<\nEn lingüística, la diglòssia és una situació que es dona quan hi han dues llengües relacionades de manera propenca, una de prestigi alt, que s'empra generalment pel govern i en texts formals, i una de prestigi baix, que és normalment la llengua vernacla parlada. El llenguatge de prestigi alt tendeix a ser el més formalitzat, i les seves formes i vocabulari sovint interfereixen el vernacle, tanmateix sovint en una forma canviada.\nLa situació sociolingüística és formalment de diglòssia quan la llengua dominada és majoritària en els estrats amb menys poder i prestigi de la societat, mentre que l'altra és pròpia de la classe o grup dominant, així com de l'exercici del poder administratiu.\nEls membres de la classe inferior poden o bé acceptar que les llengües tenen funcions diferents i emprar-les segons la situació, o bé emprendre un procés de naturalització cap a la llengua dominant, assumint-la per a totes les situacions i emprant la llengua dominada només de manera residual. En aquestes situacions, la transmissió intergeneracional de la llengua dominada sempre és complicada i perd parlants a cada generació. En els parlants nadius, també pot produir-se l'atrició o pèrdua parcial de la pròpia llengua.\nEs produeix un conflicte lingüístic cada vegada que els parlants de la llengua recessiva volen transcendir els límits imposats i normalitzar-la perquè ocupi el mateix lloc que la llengua dominant.\nOrigen del terme\nEl terme francès diglossie va ser encunyat primer (com a traducció de διγλωσσία, del grec: bilingüisme) pel lingüista grec i demògraf Ioannis Psycharis. L'arabista William Marçais utilitzava el terme el 1930 per descriure la situació lingüística parlada als països àrabs. A l'article de Charles Ferguson «Diglossia» en el diari Word (1959), la diglòssia es descrivia com una classe de bilingüisme en una societat donada en la qual una de les llengües és (H) (de l'anglès high), és a dir, té prestigi alt, i una altra de les llengües és (L) (de l'anglès low), és a dir, té prestigi baix. En la definició de Ferguson, (H) i (L) són sempre propencs. Joshua Fishman també parla de diglòssia amb llengües inconnexes: «diglòssia estesa» (Fishman, 1967), per exemple Sànscrit com (H) i Kannada com (L) o Alsacià (Elsässisch) a Alsàcia com (L) i Francès com (H). Kloss anomena a (H) variant exoglòssia i a (L) variant endoglòssia.\nEn alguns casos, la natura de la connexió entre (H) i (L) és discutida; per exemple, Crioll Jamaicà com (L) i Anglès Estàndard com (H) a Jamaica.\n(H) és normalment la llengua escrita mentre que (L) és la llengua parlada. (H) és utilitzat en situacions formals, i (L) és utilitzat en situacions informals.\nEn (L) les variants no són solament simplificacions de les variants (H). Moltes (L) llengües tenen certs trets que són més complexos que els llenguatges corresponents (H): alguns dialectes alemanys suïssos tenen /e/, /ɛ/ i /æ/ mentre Alemany Estàndard sols té /e/ i /ɛ/. El crioll jamaicà té menys fonemes vocàlics que l'Anglès estàndard, però té fonemes de /kʲ/ i /ɡʲ/ palatals addicionals.\nAportació europea al concepte de diglòssia\nSegons Boix i Vila (1998) durant els anys 60 i 70 del segle xx una gran part dels debats sociològics van ocupar-se de dos paradigmes de comprensió de la realitat social: el paradigma del conflicte i el paradigma del consens. Per les proposicions conflictivistes, la desigualtat social no és sinó el resultat de l'opressió d'un grup social que domina la resta de la societat. El paradigma del consens, en canvi, representat especialment pel funcionalisme de Talcott Parsons, considera que els sistemes socials són uns ens estructurats de manera complexa en què cadascuna de les institucions té una funció; quan aquesta funció deixa d'existir o passa a acomplir-se de faisó defectuosa, la mateixa dinàmica del sistema l'elimina de faisó espontània. El funcionalisme es basa en l'assumpció de la igualtat d'oportunitats de partida, per tant, les desigualtats no són percebudes com a injustícies sinó com a justa recompensa a l'esforç personal. El concepte de diglòssia en la sociolingüística americana es va desenvolupar al llarg dels anys 60 i 70 sota el paradigma funcionalista. Considerava que la distribució funcional de les llengües que es feia en societats multilingües es podia mantenir estable per un termini llarg de temps. En el pas d'aquest concepte al continent europeu, on la sociolingüística catalana va tenir un pes molt important, es va adaptar a les teories del conflicte.\nLluís Vicent Aracil, considerat el pare de la sociolingüística catalana, lligava la supervivència de la llengua a la seva capacitat per complir les funcions socials de cada comunitat. Quan això no s'esdevé es produeix un conflicte amb dues possibles sortides: o bé l'abandonament de la llengua i el seu reemplaçament per una altra (substitució), o bé la superació d'aquest dèficit (normalització).\nBen aviat aquesta proposta va derivar cap a una interpretació en què la tensió es produïa per la coexistència de dos idiomes en competència per unes mateixes funcions socials, i permeté la consideració de conflicte lingüístic com a modalitat de conflicte social. Aquesta posició és la que adoptà Ninyoles, el qual feu de l'anàlisi del conflicte lingüístic al País Valencià en termes sociològics, ideològics i de psicologia social el centre de la seva activitat.\nL'adaptació europea del concepte de diglòssia implicava el reconeixement de les relacions de poder desigual que mostrava la diglòssia, i va aportar l'estudi de les llengües arrelades territorialment, que eren desplaçades en el contacte amb llengües expansives de l'Estat nació. La sociolingüística europea es va distanciar del punt de vista asincrònic que el concepte tenia al principi, i va destacar que la diglòssia era sols una fase en un procés de canvi social. Per tant, era inestable per naturalesa. Ninyoles afirma que la situació diglòssica, fundada en un desequilibri latent, conté factors d'inestabilitat que amenacen de trencar la suposada funcionalitat del sistema, i que, per tant, comporten un germen de superació. La seva superació passarà pel triomf d'algun dels dos estadis més estables, o bé l'extinció de la llengua en situació de minorització, o bé la reversió d'aquest procés mitjançant la normalització lingüística. Per a ell, les soles situacions viables són aquestes dues, i encara que poden competir i coexistir en el transcurs del temps, constitueixen els termes reals i últims del conflicte.\nD'aquesta manera Ninyoles s'oposava als termes de consens en què Fishman exposava la diglòssia i afirmava que la diglòssia significa la superposició de dos idiomes o varietats lingüístiques —sovint com a expressió d'una jerarquia entre els grups i llur vinculació a un estatus cultural relativament compartimentalitzat.\nTambé altres sociolingüistes catalans posaren en relleu la condició inestable de la diglòssia. Francesc Vallverdú afirmava que la discussió sobre l'existència o no de diglòssia als Països Catalans no pot fer-nos oblidar que el problema de fons és la presència d'un procés de substitució lingüística a favor del castellà, procés que, certament, és contrarestat per un altre de signe contrari de normalització lingüística, però que encara continua actuant. Per a aquests autors la diglòssia és doncs, un indicador d'un conflicte lingüístic que s'insereix en un conflicte social. Ninyoles escriu al respecte: «en parlar de conflicte lingüístic tractem doncs, d'un cas específic de conflicte social en el qual les diferències idiomàtiques poden convertir-se en símbol fonamental d'oposició política. Per bé que no sempre, el fenomen sol coincidir amb diferències de classe i d'estatus. La llengua constitueix l'element de cohesió primària que aguditza la consciència i aclareix la visibilitat d'aquelles diferències. Aquest fenomen sol estar subjacent en els processos de bilingüisme substitutiu o diglòssic. I els seus termes són l'assimilació jeràrquica al grup lingüístic en posició avantatjosa o la normalització lingüística.»\nLa sociolingüística catalana va adoptar el concepte de diglòssia per tal de prendre distància de la pretesa neutralitat amb què el franquisme descrivia, mitjançant el concepte de bilingüisme, l'expansió del castellà en les comunitats perifèriques. Aquesta adaptació del concepte de diglòssia a la realitat europea el va allunyar del marc consensualista per a situar-lo en un marc de relacions de poder desigual i inserit sobretot, en un procés de substitució. Boix i Vila afirmen en el seu Manual de Sociolingüística Catalana: «en un context en què els intel·lectuals del règim franquista exaltaven el bilingüisme \"natural i tradicional\" dels no castellanoparlants per negar-los fins i tot el dret a aprendre la seva llengua, el terme diglòssia permetia denunciar aquesta mitificació barroera del bilingüisme». D'ençà de mitjans dels anys vuitanta, el terme diglòssia ha anat restant postergat en la bibliografia sociolingüística catalana, la qual cada cop més s'hi refereix només en negatiu i per ressaltar que els territoris de llengua catalana no viuen pas una situació de diglòssia. No cal dir que una definició de diglòssia com la de Ferguson resulta inaplicable al cas català: les varietats en contacte són dues llengües, no dues varietats d'una mateixa llengua; la situació sociolingüística catalana no és ni ha estat mai estable, si més no, d'ençà del segle passat; la distribució funcional no es realitza entre A i B en primer lloc, sinó que depèn abans que res de la primera llengua del parlant (els catalanoparlants són bilingües, la gran part dels castellanoparlants no ho són.)\nActualment, arran del procés independentista que viu Catalunya, ha aparegut el debat sobre la posició que la llengua catalana hauria d'ocupar en una futura Catalunya independent, i les posicions conflictivistes i consensualistes han tornat a aflorar. Arran de la publicació del manifest Per un veritable procés de normalització lingüística a la Catalunya independent el grup Koiné ha tornat a posar damunt la taula el possible procés de substitució lingüística de la llengua catalana i els mitjans que haurien d'emprar-se per a temptar de revertir-lo. Com a resposta a aquest manifest, han vist la llum altres opinions i manifestos que el contradeien o el matisaven, deixant així el debat obert per a futures aportacions.\nQuan s'origina una tercera llengua?\nEspecialment en endoglòssia la forma (L) també pot ser anomenada «basilecte», i la forma (H) «acrolecte», i una forma intermèdia «mesolecte». S'ha de remarcar tanmateix que no hi ha cap «mesolecte» en l'alemany parlat de Suïssa i a Luxemburg.\nAlguns exemples\nÉs controvertit si al Paraguai hi ha una forma de diglòssia. Guaraní i castellà són les dues llengües oficials del Paraguai. Alguns erudits sostenen que hi ha paraguaians que de fet no parlen Guaraní. Vegeu: Guaraní. El xinès també ofereix un cas interessant.\n\n>>>"
+  },
+  "cru": [
+    {
+      "exercicis": [
+        {
+          "tipus": "test",
+          "criteri": "1.1",
+          "enunciat": "Segons el text, qui va encunyar per primera vegada el terme francès diglossie?",
+          "opcions": [
+            "William Marçais",
+            "Ioannis Psycharis",
+            "Charles Ferguson",
+            "Lluís Vicent Aracil"
+          ],
+          "opcio_correcta": 1,
+          "retroalimentacio": "El text indica clarament que el terme va ser encunyat pel lingüista grec i demògraf Ioannis Psycharis."
+        },
+        {
+          "tipus": "vertader_fals",
+          "criteri": "1.1",
+          "enunciat": "En la definició de Charles Ferguson, les varietats (H) i (L) són sempre propenques.",
+          "vertader": true,
+          "retroalimentacio": "El text assenyala explícitament que, en la definició de Ferguson, (H) i (L) són sempre propencs."
+        },
+        {
+          "tipus": "resposta_curta",
+          "criteri": "1.1",
+          "enunciat": "Com anomena Kloss la variant (H) en la diglòssia?",
+          "respostes": [
+            "exoglòssia",
+            "variant exoglòssia"
+          ],
+          "retroalimentacio": "Segons el text, Kloss anomena a (H) variant exoglòssia."
+        },
+        {
+          "tipus": "emparellar",
+          "criteri": "1.1",
+          "enunciat": "Emparella cada concepte amb la seua denominació equivalent o relacionada segons el text.",
+          "parelles": [
+            {
+              "esquerra": "Forma (L) en endoglòssia",
+              "dreta": "Basilecte"
+            },
+            {
+              "esquerra": "Forma (H) en endoglòssia",
+              "dreta": "Acrolecte"
+            },
+            {
+              "esquerra": "Variant de prestigi alt segons Ferguson",
+              "dreta": "(H)"
+            },
+            {
+              "esquerra": "Variant de prestigi baix segons Ferguson",
+              "dreta": "(L)"
+            }
+          ],
+          "retroalimentacio": "El text relaciona directament aquests termes utilitzats en diferents contextos i autors de la sociolingüística."
+        },
+        {
+          "tipus": "omplir_buits",
+          "criteri": "1.1",
+          "enunciat": "El funcionalisme de ___ es basa en l'assumpció de la igualtat d'oportunitats de partida.",
+          "respostes": [
+            "Talcott Parsons"
+          ],
+          "retroalimentacio": "El text menciona que el paradigma del consens està representat especialment pel funcionalisme de Talcott Parsons."
+        },
+        {
+          "tipus": "test",
+          "criteri": "1.4",
+          "enunciat": "Segons Lluís Vicent Aracil, quan la llengua no compleix les funcions socials de cada comunitat, es produeix un conflicte amb quines dues possibles sortides?",
+          "opcions": [
+            "Bilingüisme i aculturació",
+            "Extinció i exoglòssia",
+            "Substitució o normalització",
+            "Consens i assimilació"
+          ],
+          "opcio_correcta": 2,
+          "retroalimentacio": "L'autor assenyala que les dues sortides possibles són la substitució o la normalització."
+        },
+        {
+          "tipus": "vertader_fals",
+          "criteri": "1.1",
+          "enunciat": "La sociolingüística catalana va adaptar el concepte de diglòssia a les teories del conflicte, allunyant-lo del marc consensualista americà.",
+          "vertader": true,
+          "retroalimentacio": "El text explica que en el pas d'aquest concepte a Europa, la sociolingüística catalana el va adaptar a les teories del conflicte i el va distanciar del marc consensualista."
+        },
+        {
+          "tipus": "resposta_curta",
+          "criteri": "1.1",
+          "enunciat": "Quin autor és considerat el pare de la sociolingüística catalana?",
+          "respostes": [
+            "Lluís Vicent Aracil",
+            "Aracil"
+          ],
+          "retroalimentacio": "El text identifica clarament Lluís Vicent Aracil com el pare de la sociolingüística catalana."
+        },
+        {
+          "tipus": "test",
+          "criteri": "1.1",
+          "enunciat": "Quina característica presenten moltes llengües (L) pel que respecta a la seua complexitat?",
+          "opcions": [
+            "Tenen certs trets que són més complexos que els llenguatges (H).",
+            "Són sempre simplificacions directes de les variants (H).",
+            "Mantinguen exactament el mateix nombre de fonemes.",
+            "No presenten cap mena de diferència fonètica."
+          ],
+          "opcio_correcta": 0,
+          "retroalimentacio": "El text indica que moltes llengües (L) tenen certs trets que són més complexos que els llenguatges corresponents (H)."
+        },
+        {
+          "tipus": "vertader_fals",
+          "criteri": "1.1",
+          "enunciat": "Segons el text, el concepte de diglòssia en la sociolingüística americana es va desenvolupar sota el paradigma funcionalista.",
+          "vertader": true,
+          "retroalimentacio": "El text afirma que el concepte de diglòssia en la sociolingüística americana es va desenvolupar al llarg dels anys 60 i 70 sota el paradigma funcionalista."
+        }
+      ]
+    }
+  ],
+  "exercicis": [
+    {
+      "tipus": "test",
+      "criteri": "1.1",
+      "enunciat": "Segons el text, qui va encunyar per primera vegada el terme francès diglossie?",
+      "retroalimentacio": "El text indica clarament que el terme va ser encunyat pel lingüista grec i demògraf Ioannis Psycharis.",
+      "opcions": [
+        "William Marçais",
+        "Ioannis Psycharis",
+        "Charles Ferguson",
+        "Lluís Vicent Aracil"
+      ],
+      "solucio": {
+        "correcta": 1
+      }
+    },
+    {
+      "tipus": "vertader_fals",
+      "criteri": "1.1",
+      "enunciat": "En la definició de Charles Ferguson, les varietats (H) i (L) són sempre propenques.",
+      "retroalimentacio": "El text assenyala explícitament que, en la definició de Ferguson, (H) i (L) són sempre propencs.",
+      "opcions": null,
+      "solucio": {
+        "valor": true
+      }
+    },
+    {
+      "tipus": "resposta_curta",
+      "criteri": "1.1",
+      "enunciat": "Com anomena Kloss la variant (H) en la diglòssia?",
+      "retroalimentacio": "Segons el text, Kloss anomena a (H) variant exoglòssia.",
+      "opcions": null,
+      "solucio": {
+        "respostes": [
+          "exoglòssia",
+          "variant exoglòssia"
+        ]
+      }
+    },
+    {
+      "tipus": "emparellar",
+      "criteri": "1.1",
+      "enunciat": "Emparella cada concepte amb la seua denominació equivalent o relacionada segons el text.",
+      "retroalimentacio": "El text relaciona directament aquests termes utilitzats en diferents contextos i autors de la sociolingüística.",
+      "opcions": null,
+      "solucio": {
+        "parelles": [
+          {
+            "esquerra": "Forma (L) en endoglòssia",
+            "dreta": "Basilecte"
+          },
+          {
+            "esquerra": "Forma (H) en endoglòssia",
+            "dreta": "Acrolecte"
+          },
+          {
+            "esquerra": "Variant de prestigi alt segons Ferguson",
+            "dreta": "(H)"
+          },
+          {
+            "esquerra": "Variant de prestigi baix segons Ferguson",
+            "dreta": "(L)"
+          }
+        ]
+      }
+    },
+    {
+      "tipus": "omplir_buits",
+      "criteri": "1.1",
+      "enunciat": "El funcionalisme de ___ es basa en l'assumpció de la igualtat d'oportunitats de partida.",
+      "retroalimentacio": "El text menciona que el paradigma del consens està representat especialment pel funcionalisme de Talcott Parsons.",
+      "opcions": null,
+      "solucio": {
+        "buits": [
+          "Talcott Parsons"
+        ]
+      }
+    },
+    {
+      "tipus": "test",
+      "criteri": "1.4",
+      "enunciat": "Segons Lluís Vicent Aracil, quan la llengua no compleix les funcions socials de cada comunitat, es produeix un conflicte amb quines dues possibles sortides?",
+      "retroalimentacio": "L'autor assenyala que les dues sortides possibles són la substitució o la normalització.",
+      "opcions": [
+        "Bilingüisme i aculturació",
+        "Extinció i exoglòssia",
+        "Substitució o normalització",
+        "Consens i assimilació"
+      ],
+      "solucio": {
+        "correcta": 2
+      }
+    },
+    {
+      "tipus": "vertader_fals",
+      "criteri": "1.1",
+      "enunciat": "La sociolingüística catalana va adaptar el concepte de diglòssia a les teories del conflicte, allunyant-lo del marc consensualista americà.",
+      "retroalimentacio": "El text explica que en el pas d'aquest concepte a Europa, la sociolingüística catalana el va adaptar a les teories del conflicte i el va distanciar del marc consensualista.",
+      "opcions": null,
+      "solucio": {
+        "valor": true
+      }
+    },
+    {
+      "tipus": "resposta_curta",
+      "criteri": "1.1",
+      "enunciat": "Quin autor és considerat el pare de la sociolingüística catalana?",
+      "retroalimentacio": "El text identifica clarament Lluís Vicent Aracil com el pare de la sociolingüística catalana.",
+      "opcions": null,
+      "solucio": {
+        "respostes": [
+          "Lluís Vicent Aracil",
+          "Aracil"
+        ]
+      }
+    },
+    {
+      "tipus": "test",
+      "criteri": "1.1",
+      "enunciat": "Quina característica presenten moltes llengües (L) pel que respecta a la seua complexitat?",
+      "retroalimentacio": "El text indica que moltes llengües (L) tenen certs trets que són més complexos que els llenguatges corresponents (H).",
+      "opcions": [
+        "Tenen certs trets que són més complexos que els llenguatges (H).",
+        "Són sempre simplificacions directes de les variants (H).",
+        "Mantinguen exactament el mateix nombre de fonemes.",
+        "No presenten cap mena de diferència fonètica."
+      ],
+      "solucio": {
+        "correcta": 0
+      }
+    },
+    {
+      "tipus": "vertader_fals",
+      "criteri": "1.1",
+      "enunciat": "Segons el text, el concepte de diglòssia en la sociolingüística americana es va desenvolupar sota el paradigma funcionalista.",
+      "retroalimentacio": "El text afirma que el concepte de diglòssia en la sociolingüística americana es va desenvolupar al llarg dels anys 60 i 70 sota el paradigma funcionalista.",
+      "opcions": null,
+      "solucio": {
+        "valor": true
+      }
+    }
+  ],
+  "valids": 10,
+  "descartats": 0,
+  "tokens": {
+    "entrada": 6701,
+    "eixida": 1480,
+    "raonament": 0
+  },
+  "costUsd": 0.00571,
+  "crides": [
+    {
+      "model": "gemini-3.5-flash-lite",
+      "ok": true,
+      "inici": "2026-12-03T19:08:53.346Z",
+      "ms": 3675,
+      "entrada": 6701,
+      "eixida": 1480,
+      "raonament": 0,
+      "cache": 0,
+      "costUsd": 0.00571
+    }
+  ],
+  "ms": 3675
+}

@@ -1,0 +1,302 @@
+{
+  "model": "gemini-3.5-flash-lite",
+  "tema": "2-eso34-ausias-march.txt",
+  "curs": "3ESO",
+  "tram": "ESO-3-4",
+  "data": "2026-12-03T19:08:53.343Z",
+  "prompt": {
+    "sistema": "Eres professor o professora de Valencià: Llengua i Literatura en un institut valencià. Prepares exercicis d'avaluació a partir del material de classe que t'han passat.\n\nLLENGUA\nEscriu en valencià normatiu de l'Acadèmia Valenciana de la Llengua (AVL), amb les formes pròpies del valencià que s'usen a les aules:\n- Demostratius: este, esta, estos, estes; eixe, eixa, eixos, eixes; aquell, aquella. Mai «aquest» ni «aqueix».\n- Possessius: meu, meua, meus, meues; teu, teua; seu, seua, seues. Mai «meva», «teva» ni «seva».\n- Verbs: eixir (no «sortir»), tindre, vindre, mantindre, obtindre (no «tenir» ni «venir»).\n- Present d'indicatiu: primera persona en -e (parle, pense, cante) i verbs incoatius en -isc, -ix, -ixen (servisc, servix, servixen; patix, oferix).\n- Subjuntiu: present en -e/-a (parle, pense; tinga, vinga) i imperfet en -ra (parlara, tinguera).\n- Accent tancat on el valencià el porta: també, café, anglés, francés, conéixer, aparéixer.\n- Sense castellanismes ni formes del català central quan el valencià en té una de pròpia.\n\nEXERCICIS\n- Basa't només en el material. No afiges continguts que no hi apareguen.\n- Cada exercici ha de tindre una sola solució correcta i inequívoca.\n- Adapta el nivell, la llargària i el vocabulari al curs.\n- Escriu els exercicis en valencià encara que el material estiga en castellà.\n- Criteri: posa el codi del criteri d'avaluació de la llista que millor avalua l'exercici. Si cap no hi encaixa de veritat, posa SENSE_CRITERI. No inventes codis.\n- Retroalimentació: una o dues frases que expliquen per què la resposta és la correcta.\n\nFORMAT DE CADA TIPUS\n- test: quatre opcions en «opcions», una sola correcta; «opcio_correcta» és la seua posició, començant per 0. Les opcions incorrectes han de ser plausibles.\n- vertader_fals: una afirmació clara; «vertader» és true o false.\n- resposta_curta: una pregunta que es respon amb una paraula o poques; en «respostes», totes les formes acceptables.\n- emparellar: de 3 a 6 parelles en «parelles», amb «esquerra» i «dreta».\n- omplir_buits: un text amb un o més buits marcats amb ___ (tres guions baixos); en «respostes», la paraula de cada buit, en el mateix ordre.",
+    "prompt": "Curs: 3r d'ESO.\n\nCriteris d'avaluació del curs (codi: text):\n1.1: Identificar i valorar les llengües d’Espanya i del món, i les varietats lingüístiques de les dues llengües oficials de la Comunitat Valenciana a partir de l’explicació del seu origen i del seu desenvolupament sociohistòric, contrastant aspectes lingüístics i discursius, així com els trets de les diferents varietats, en manifestacions orals, escrites i multimodals.\n1.2: Mostrar interés per l’ús del valencià en les diferents situacions comunicatives de l’àmbit personal, social, educatiu i professional, i valorar la seua importància com a llengua pròpia del territori.\n1.3: Mostrar interés i respecte per les diverses varietats lingüístiques, identificant i contrastant les seues característiques principals i diferenciant-les d’altres varietats en diferents contextos d’ús.\n1.4: Identificar i qüestionar prejudicis i estereotips lingüístics a partir de l’anàlisi de la diversitat lingüística de l’entorn, de les llengües en contacte i dels drets lingüístics individuals i col·lectius, amb una actitud de respecte i valoració de la riquesa cultural, lingüística i dialectal.\n1.5: Formular generalitzacions, amb progressiva autonomia, sobre aspectes del funcionament de les llengües, a partir de la manipulació, la comparació i la transformació d’enunciats, així com també de la formulació d’hipòtesis i la cerca d’exemples, fent ús del metallenguatge específic i consultant diccionaris, manuals i gramàtiques.\n2.1: Escoltar de manera activa, interpretar i valorar, de manera autònoma, textos orals i multimodals de gèneres, tipologies i registres diferents, propis de l’àmbit personal, social, educatiu i professional, reflexionant sobre el contingut i la forma, i avaluant-ne la qualitat i fiabilitat, així com la idoneïtat del canal utilitzat.\n2.2: Interpretar el sentit global i les idees principals i secundàries de textos orals i multimodals de coneixements complexos i ajustats a la situació comunicativa.\n2.3: Extraure i interpretar informació (explícita i implícita) dels textos orals i multimodals, dels elements no verbals i dels elements prosòdics, així com identificar incongruències entre text i elements no verbals, i valorar de manera crítica i raonada els continguts, el propòsit del text i la intenció de l’emissor.\n3.1: Llegir, interpretar i valorar, de manera autònoma, textos escrits i multimodals de gèneres, tipologies i registres diferents propis de l’àmbit personal, social, educatiu i professional, reflexionant sobre el contingut i la forma, i avaluant-ne la qualitat i fiabilitat, així com la idoneïtat del canal utilitzat i l’eficàcia dels procediments comunicatius emprats.\n3.2: Aplicar, de manera autònoma, tot tipus d’estratègies per a comprendre el sentit global i la informació específica, distingir les idees principals de les secundàries, obtindre informació literal, interpretar informació explícita i implícita i valorar de manera raonada i crítica els continguts, el propòsit de diferents textos i la intenció de l’emissor.\n3.3: Identificar les tipologies textuals i els gèneres discursius, i reconéixer l’estructura complexa i el format dels textos i les característiques lingüístiques específiques de cada tipus de text.\n3.4: Localitzar, seleccionar i contrastar informació procedent de diferents fonts, avaluant-ne la fiabilitat i pertinença en funció dels objectius de lectura i evitant els riscs de manipulació i desinformació, en diferents textos multimodals en mitjans digitals, de manera autònoma, de l’àmbit personal, social, educatiu i professional.\n3.5: Aplicar, de manera autònoma, tot tipus d’estratègies per a la cerca, selecció, gestió i edició de la informació, en diferents textos multimodals, per a ampliar coneixements de manera responsable, contrastar i valorar la informació de fonts diverses, atenent el context i la intenció comunicativa, i utilitzar-la citant-ne les fonts i respectant els principis de propietat intel·lectual.\n4.1: Produir, amb autonomia, discursos orals extensos sobre coneixements complexos ajustats a la situació comunicativa i als gèneres discursius de l’àmbit personal, social, educatiu i professional, amb adequació, coherència i cohesió, manifestant una consciència crítica cap al tema.\n4.2: Produir discursos orals amb fluïdesa, una bona pronunciació i entonació, utilitzant de manera eficaç els elements prosòdics, els recursos no verbals i diferents suports audiovisuals que reforcen les idees expressades i que capten l’atenció del receptor.\n4.3: Efectuar produccions orals amb un registre formal, un llenguatge no discriminatori i un vocabulari ric i ajustat a la norma, fent ús d’expressions idiomàtiques, amb un domini òptim de la morfosintaxi, i reflexionant sobre la llengua, el seu ús i el propòsit comunicatiu.\n4.4: Seleccionar i contrastar informació procedent de diferents fonts, de manera autònoma, sobre temes d’interés acadèmic, personal o social, calibrant-ne la fiabilitat i pertinència, i reelaborar-la i comunicar-la de manera creativa adoptant un punt de vista crític i respectant els principis de propietat intel·lectual.\n5.1: Produir, de manera autònoma, textos escrits i multimodals complexos de gèneres discursius de l’àmbit personal, social, educatiu i professional que responguen a la situació comunicativa amb adequació, coherència, cohesió i correcció.\n5.2: Utilitzar un llenguatge no discriminatori i detectar, de manera autònoma, els usos manipuladors de la llengua durant el procés de composició escrita.\n5.3: Utilitzar, durant el procés d’escriptura, de manera reflexiva i autònoma, i utilitzant metallenguatge, els coneixements lingüístics textuals i discursius necessaris en la situació d’aprenentatge.\n5.4: Planificar, textualitzar, revisar i editar, de manera autònoma, durant el procés d’escriptura, utilitzant les estratègies necessàries de manera precisa.\n6.1: Interactuar oralment, amb autonomia, sobre coneixements complexos ajustats a la situació comunicativa de l’àmbit personal, social, educatiu i professional, per mitjà de diferents suports, utilitzant un vocabulari ric, correcte i no discriminatori, i implicant-se de manera activa i reflexiva amb una actitud dialogant i d’escolta per a la construcció d’un discurs comú consensuat.\n6.2: Identificar i rebutjar, de manera autònoma, els usos discriminatoris i manipuladors de la llengua, a partir de la reflexió i l’anàlisi dels elements verbals i no verbals utilitzats en el discurs.\n6.3: Utilitzar estratègies, de manera autònoma, per a la gestió dialogada de conflictes en l’àmbit personal, educatiu i social.\n6.4: Interactuar en textos escrits i multimodals complexos de manera asíncrona i síncrona amb autonomia, mostrant empatia i respecte per les diferents necessitats, idees i motivacions dels interlocutors, amb adequació, coherència, cohesió, correcció i un vocabulari ric i no discriminatori.\n7.1: Mostrar interés per participar en la solució de problemes de comprensió recíproca entre parlants de llengües o varietats lingüístiques diferents, sobre assumptes diversos de l’àmbit personal, social, educatiu i professional.\n7.2: Comprendre, comunicar, descriure i parafrasejar textos d’una certa complexitat en diferents suports, o explicar conceptes, de manera oral o escrita, combinant el seu repertori lingüístic (L1-L1, L1-L2, L2-L1).\n7.3: Seleccionar i aplicar, de manera autònoma, estratègies de simplificació, adaptació i reformulació de la llengua, que faciliten la comprensió i expressió oral i escrita de la informació en diferents llengües del seu repertori lingüístic (L1-L1, L1-L2, L2-L1).\n8.1: Llegir obres diverses i textos escrits i multimodals de l’àmbit personal, social, educatiu i professional, seleccionant de manera autònoma els que millor s’ajusten en cada moment vital als seus gustos, interessos i necessitats personals.\n8.2: Deixar constància del propi itinerari lector i cultural, explicant els criteris de selecció de les lectures, les formes d’accés a la cultura literària i les experiències lectores.\n8.3: Compartir les experiències de lectura, en suports diversos, participant en comunitats lectores en l’àmbit educatiu i social, i relacionant el sentit de l’obra amb la pròpia experiència biogràfica, lectora i cultural.\n9.1: Llegir i escoltar fragments literaris i obres completes, de manera autònoma, tenint en compte els interessos de l’alumne.\n9.2: Interpretar la informació rellevant de les obres literàries, de manera autònoma, i aportar conclusions amb reflexió i visió crítica.\n9.3: Establir, de manera progressivament autònoma, vincles entre els textos llegits i altres textos escrits, orals o multimodals, o bé amb altres manifestacions artístiques en funció de temes, tòpics, estructures, llenguatge i valors ètics o estètics, mostrant, a més, implicació i resposta personal del lector en la lectura.\n9.4: Expressar opinió sobre textos i obres literàries, utilitzant els recursos retòrics fonamentals, el metallenguatge i les característiques dels gèneres, de manera autònoma.\n9.5: Crear textos literaris (relats breus, dramatitzacions, poemes, cançons) aplicant els recursos literaris adequats a cada gènere, de manera autònoma.\n9.6: Organitzar i participar en manifestacions literàries, recitals i representacions teatrals.\n\nPrepara 10 exercicis variats sobre el material, amb un exercici de cada tipus com a mínim.\n\nMATERIAL\n<<<\nAusiàs March o Ausias March, també escrit modernament Ausiàs/Ausias Marc (Regne de València, ca. 1400 - València, 3 de març del 1459), fou un poeta i cavaller valencià medieval, originari d'una família de la petita noblesa amb aficions poètiques. Fou un dels poetes més importants del Segle d'Or valencià. La seua poesia, en llengua catalana, tingué una repercussió notable en la lírica castellana del segle xvi al xviii. S'han conservat 128 poemes d'Ausiàs March provinents dels manuscrits i edicions antigues, que han estat classificats sovint segons la temàtica: d'amor, de mort, morals i espirituals.\nBiografia\nEra fill de Pere March i Elionor Ripoll, casats a València el 2 de setembre de 1379. D'aquesta unió naixeria posteriorment una filla, Peirona (morta el 1472), que era sorda profunda; a més, d'un matrimoni anterior, Pere March tenia altres tres fills i nets.\nPer a Pere March, que tenia quasi 60 anys, aquest fill tardà es degué convertir en el seu preferit, ja que poc abans de morir instituí Ausiàs com a hereu universal dels seus béns, quan només tenia tretze anys, esdevenint el cap de la branca valenciana de la família.\nAusiàs seguí la tradició familiar i rebé educació per a formar-se com a cavaller, unida a una sòlida formació cultural. En aquesta darrera, la intervenció de son pare fou cabdal; aquest era vassall distingit del duc de Gandia, Alfons d'Aragó, i el seu fill, com a aspirant a cavaller, tenia un lloc reservat entre patges i escuders de la cort ducal. Per altra banda, Pere March era un poeta destacat i tenia una bona biblioteca; també influirien en el jove Ausiàs els centres culturals de Sant Jeroni de Cotalba i la cort ducal de Gandia.\nDesprés de la mort del pare el 7 de juny de 1413, Ausiàs, amb tretze anys, quedà sota la tutela de sa mare Elionor. A poc a poc aniria assumint les responsabilitats i honors del seu llinatge. Un exemple d'això és la carta de la Cancelleria, on el rei el convocava com a membre de la noblesa a les corts que se celebrarien el 1415 a la Seu de València. En aquestes corts es jurà com a successor l'infant Alfons, al servei del qual se situà aviat Ausiàs.\nL'expedició a Sardenya\nEl 1419, ja armat cavaller, Ausiàs accepta el reclutament reial per a l'expedició que es preparava a la Mediterrània. Un any després, les naus i galeres feren rumb a Sardenya. Aquesta campanya se solucionà diplomàticament, tornant Sardenya al control reial. Sense guerra, dedicava el temps als plaers, entre els quals hi havia la caça: Ausiàs March era un excel·lent caçador. Ausiàs feu vida cortesana ben a prop del rei Alfons, juntament amb altres destacats cavallers de l'expedició, Jordi de Sant Jordi, Lluís de Vilarrasa o Andreu Febrer. El pròxim objectiu de la campanya era l'illa de Còrsega, el resultat de la qual no fou gaire satisfactori. Es conquerí Calvi, però els genovesos acudiren a l'ajut de la ciutat de Bonifacio, que era assetjada, fent impossible la conquesta de l'illa.\nUna part de les forces de l'expedició es dissolgué amb el permís del rei per als qui volgueren tornar a casa; la part que es quedava amb el rei posà rumb cap a Sicília, i després intentarien la conquesta de Nàpols. Ausiàs March formava part dels qui tornaven a casa.\nL'expedició a Tunis\nQuan arribà a Gandia des de Sicília, en complir la majoria d'edat (vint-i-cinc anys), sa mare li lliurà la possessió de l'herència. No fou fins al 1424 que tornà a embarcar en una nova expedició militar contra les illes de Gerba i Quèrquens, bases de pirates que atacaven Sicília. Fou cap a Gerba on embarcà Ausiàs, a les ordres dels comandants Frederic de Luna i l'infant Pere. Gerba els resultà impossible de conquerir perquè era ben guarnida, en canvi, a Quèrquens la victòria fou completa i s'aconseguí un abundant botí. Encara s'atreviren a atacar la ciutat de Tunis, però aquesta evità l'atac amb nombrosos presents i alliberant molts presoners cristians.\nRetorn a Gandia\nEl 20 d'abril de 1425 el rei agraïa a Ausiàs el seu comportament coratjós en les expedicions en què havia participat. A mitjan octubre, l'armada va tornar a Siracusa, Sicília. Des d'aquí Ausiàs March emprendria el camí de retorn definitiu a casa. Acabada aquesta etapa militar, el rei Alfons el recompensà amb la confirmació i augment dels drets com a senyor de Beniarjó, Pardines i Vernissa, sumant-li l'honorable càrrec de falconer reial (falconer major de la casa del senyor rei), el 1425. Les instal·lacions reials de falconeria es trobaven a l'Albufera de València, Ausiàs s'hi dedicà gustosament en l'exercici del seu càrrec (fins a 1428), que consistia a criar i ensinistrar falcons i enviar-los al rei, a més de tenir cura dels gossos i triar bons cavalls per a la caça. Des de la finalització de les campanyes militars i d'abandonar el càrrec de falconer reial, Ausiàs tornà a les seues terres. Fixà la seua residència a Gandia, on residia sa mare Elionor, malalta, que moriria l'any 1429. A partir d'aleshores, i ja passats la trentena, des de sa casa del carrer Major de Gandia o al palau de Beniarjó, portà una vida sedentària dedicada a la seua administració i millora de la seua herència, a defensar els seus drets feudals, i efectivament, a escriure els seus poemes.\nEls documents signats per Alfons del 20 d'abril de 1425, a més de confirmar-lo com a senyor dels territoris dels March a Beniarjó, li concedia l'Alta justícia, cosa que significa la més alta autoritat dins dels seus dominis, capacitant-lo per a resoldre plets, erigir-hi forques i fer-ne ús. El municipi de Gandia no estigué d'acord amb l'augment de poder d'Ausiàs en un territori que considerava dins del seu terme. Això pot ser una de les causes per les quals el duc Joan II de Navarra concedeix al poeta tota la jurisdicció criminal, l'anomenat mer e mixt imperi, de Beniarjó i Pardines, segurament a conseqüència de l'ajut econòmic d'Ausiàs per a sufragar la guerra contra Castella. Aquesta donació es fa a canvi d'arribar a un acord amb el consistori gandià a l'hora d'exercir els seus drets. L'afer es resol de manera que March no podrà anar contra els drets i jurisdicció de Gandia ni sancionar els crims dels vassalls de la ciutat; en canvi, podrà continuar plantant forques (símbol de la més alta jurisdicció), però només un dia a la setmana: un mer i mixt imperi incomplet, però que almenys li reconeixia els seus drets i privilegis.\nAusiàs governà amb mà de ferro els seus dominis, fent valer sempre els seus drets feudals. A més, fou un propietari ambiciós i emprenedor; mostra d'això és la introducció del conreu de la canya de sucre, conreu extensiu destinat a l'exportació i introduïda a Oliva i a les terres del duc de Gandia, amb la qual cosa obtingué nombrosos beneficis. Per això feu construir el seu propi molí sucrer o trapig a Beniarjó i un assut per a canalitzar les aigües: l'Assut dels March, de 1450, que encara funciona.\nVida amorosa\nLa vida amorosa d'Ausiàs March començà de ben jove; resultat d'una relació anterior al seu primer matrimoni és el naixement del seu fill bastard Francesc. De la seua joventut també data una carta de la reina Maria de 1425 al batlle general de València que ordenava que es busqués un jove (Joanet, fill de Pere Carnisser, notari de Favara) que era en via de perdició en companyia d'Ausiàs March i altres fadrins. També existeix un procés en la Cort de València de l'any 1427 motivat per una ofensa d'Ausiàs a una tal Isabel. Tanmateix, fou sobresegut, però estigué a punt de provocar l'embargament dels seus feus.\nEl 1437 es casà amb Isabel Martorell, provinent de la petita noblesa de Gandia, germana de Joanot Martorell i filla de Francesc Martorell. No tingué descendència d'aquesta primera unió, però sí que n'obtingué un dot considerable. Aquest dot fou problemàtic, ja que, quan Isabel heretà les terres del dot que li pertocaven a l'hora de repartir les terres de la Vall de Xaló, sorgiren desavinences amb Galceran Martorell, el seu cunyat. S'arribà a l'extrem d'un desafiament el 1438, però l'any següent s'arribà a una entesa. Isabel moriria el setembre del mateix any; aleshores Ausiàs prengué possessió com a nou senyor dels llocs de Ràfol de Famut, Benibéder, Cuta, Traella i el Ràfol de Xaló. Isabel Martorell fou soterrada al monestir de Sant Jeroni de Cotalba.\nEl 1443 es tornà a casar, ara amb Joana Escorna, pertanyent a una vella família de Pedreguer. Fou necessària una dispensa papal, ja que tenien un cert grau de parentiu. El dot de Joana consistia en el lloc de Pedreguer, i tenia com a garanties algunes rendes. Joana morí el 1454, i Ausiàs consta en el seu testament com a hereu únic universal.\nEl final de la vida de March\nEl 1450 els March s'havien traslladat de Gandia a València. Visitava les possessions de Beniarjó per a controlar la propietat i el negoci del sucre. Amb cinquanta-set anys veié morir la seua segona esposa; a aquest dolor se li sumava que no tenia descendents legítims que continuaren la branca valenciana de la família March. No comptaven els fills nascuts fora del matrimoni, però sí que eren acceptats i vivien a la casa paterna, mig confosos entre els criats. Eren cinc fills: Francesc, Joan, Joana, Pere i Felip. L'any 1457 Ausiàs envià el seu fill Pere per a desafiar el seu enemic Francesc de Vilanova. L'assumpte acabà amb l'empresonament d'aquest últim, però també amb el del mateix Ausiàs a causa del mateix conflicte.\nEls últims anys del poeta transcorregueren a sa casa del carrer Cabillers de València, envoltat de familiars i servents i ocupant-se encara del seu patrimoni. El 29 d'octubre de 1458 Ausiàs se sentí malalt de gravetat i feu venir el notari Berenguer Cardona per a la redacció del testament. Aquest estipulava que el seu cos fos soterrat a la Catedral de València, a la capella dels March, i sol·licitava que el cos de Joana Escorna fos portat de Sant Jeroni de Cotalba per a ser soterrat amb ell. També nomenava hereu universal Jofre de Blanes, nebot de Joana Escorna, deixant de banda la família dels germans de son pare (Jaume, senyor d'Eramprunyà, i Arnau); deixava diversos llegats a tots els fills bords, excepte al primer, Francesc, que potser ja era mort; als seus escuders els deixava el cavall i les armes que feien servir; dels seus esclaus també se'n recordà: donava la llibertat a Martí Negre i a Iolant, a Marta (la mare del seu fill Francesc) li deixava un llegat; finalment deixava una gran quantitat de misses per a les ànimes d'Isabel Martorell i Joana Escorna. Encara es pogué recuperar, i del testament definitiu (que s'ha perdut) només sabem que el 3 de març de 1459 el modificava, retirava el llegat a Marta, que ja no servia a la casa i augmentava el nombre de misses per a les seues difuntes esposes, 500 per a Isabel i 700 per a Joana. Mossèn Antoni Esteve assistí religiosament Ausiàs en els últims moments, aquell mateix 3 de març de 1459, Ausiàs March morí.\nQuan feren l'inventari de béns, trobaren prop del capçal del llit el manuscrit dels seus poemes, que tingué a l'abast de la mà fins a l'últim moment.\nObra\nAusiàs March és un home de lletres molt reconegut dintre de la literatura catalana medieval. Sense fer cap objecció a la seua qualitat literària, aquest criteri es recolza en els punts següents:\nFou un poeta molt llegit, per la influència que deixà en poetes castellans com Garcilaso de la Vega, Diego Hurtado de Mendoza, etcètera. A més, tota la poesia en català del segle xvi és un intent d'imitació de la seua obra.\nLa quantitat dels manuscrits que ens han arribat, així com les nombroses traduccions que s'han fet de les seues obres.\nLa seua obra es distancia de tota l'anterior, i esdevé una poesia molt personal i sincera.\nL'obra d'Ausiàs March es considera moderna perquè:\nSe separa de la poètica trobadoresca més pel que fa a la temàtica que no a la forma, ja que manté el vers decasíl·lab amb la forma 4+6, així com conserva l'ús del senyal, encara que en fa servir cinc, cosa insòlita en la poesia trobadoresca, que sols n'emprava un.\n\n>>>"
+  },
+  "cru": [
+    {
+      "exercicis": [
+        {
+          "tipus": "test",
+          "criteri": "3.2",
+          "enunciat": "Quants poemes d'Ausiàs March s'han conservat procedents dels manuscrits i edicions antigues?",
+          "opcions": [
+            "95",
+            "128",
+            "142",
+            "86"
+          ],
+          "opcio_correcta": 1,
+          "retroalimentacio": "Segons el text, s'han conservat exactament 128 poemes d'Ausiàs March provinents de manuscrits i edicions antigues."
+        },
+        {
+          "tipus": "vertader_fals",
+          "criteri": "3.2",
+          "enunciat": "Ausiàs March fou nomenat falconer major de la casa del senyor rei l'any 1425.",
+          "vertader": true,
+          "retroalimentacio": "El text indica que el rei Alfons el va recompensar el 1425 amb l'honorable càrrec de falconer major de la casa del senyor rei."
+        },
+        {
+          "tipus": "resposta_curta",
+          "criteri": "3.2",
+          "enunciat": "Com es deia la primera esposa d'Ausiàs March, amb qui es casà l'any 1437?",
+          "respostes": [
+            "Isabel Martorell",
+            "Isabel"
+          ],
+          "retroalimentacio": "L'any 1437 Ausiàs March es casà amb Isabel Martorell, germana de Joanot Martorell."
+        },
+        {
+          "tipus": "omplir_buits",
+          "criteri": "5.1",
+          "enunciat": "Ausiàs March va introduir el conreu de la canya de sucre a Oliva i a les terres del duc de ___, construint el seu propi molí sucrer o ___ a Beniarjó.",
+          "respostes": [
+            "Gandia",
+            "trapig"
+          ],
+          "retroalimentacio": "El text assenyala que va introduir el sucre a Oliva i a les terres del duc de Gandia, i va construir un trapig a Beniarjó."
+        },
+        {
+          "tipus": "emparellar",
+          "criteri": "3.3",
+          "enunciat": "Emparella cada personatge o element amb la informació corresponent segons el text.",
+          "parelles": [
+            {
+              "esquerra": "Peirona",
+              "dreta": "Germana d'Ausiàs, sorda profunda"
+            },
+            {
+              "esquerra": "Joana Escorna",
+              "dreta": "Segona esposa del poeta"
+            },
+            {
+              "esquerra": "Pere March",
+              "dreta": "Pare d'Ausiàs"
+            },
+            {
+              "esquerra": "Assut dels March",
+              "dreta": "Construït el 1450 per a canalitzar les aigües"
+            }
+          ],
+          "retroalimentacio": "Aquestes dades biogràfiques i culturals apareixen directament detallades al llarg del text."
+        },
+        {
+          "tipus": "test",
+          "criteri": "9.2",
+          "enunciat": "Segons el text, com es classifiquen sovint els poemes conservats d'Ausiàs March segons la temàtica?",
+          "opcions": [
+            "D'amor, de guerra, satírics i religiosos",
+            "D'amistat, de mort i costumistes",
+            "D'amor, de mort, morals i espirituals",
+            "De cavalleria, morals i filosòfics"
+          ],
+          "opcio_correcta": 2,
+          "retroalimentacio": "El text afirma que els poemes s'han classificat sovint segons la temàtica en: d'amor, de mort, morals i espirituals."
+        },
+        {
+          "tipus": "vertader_fals",
+          "criteri": "3.2",
+          "enunciat": "Ausiàs March va morir a la ciutat de Gandia el 3 de març del 1459.",
+          "vertader": false,
+          "retroalimentacio": "Tot i que va viure a Gandia, el text indica que els últims anys transcorregueren a sa casa del carrer Cabillers de València, on va morir."
+        },
+        {
+          "tipus": "resposta_curta",
+          "criteri": "3.3",
+          "enunciat": "Quin tipus de vers manté Ausiàs March en la seua poesia, propi de la seua modernitat formal?",
+          "respostes": [
+            "decasíl·lab",
+            "El vers decasíl·lab"
+          ],
+          "retroalimentacio": "El text explica que manté el vers decasíl·lab amb la forma 4+6."
+        },
+        {
+          "tipus": "omplir_buits",
+          "criteri": "1.1",
+          "enunciat": "La poesia d'Ausiàs March, escrita en llengua ___, tingué una repercussió notable en la lírica ___ del segle xvi al xviii.",
+          "respostes": [
+            "catalana",
+            "castellana"
+          ],
+          "retroalimentacio": "El text especifica que la seua poesia és en llengua catalana i que tingué repercussió en la lírica castellana."
+        },
+        {
+          "tipus": "test",
+          "criteri": "3.4",
+          "enunciat": "Quina expedició militar va emprendre Ausiàs March l'any 1419 a les ordres reials?",
+          "opcions": [
+            "Sardenya",
+            "Flandes",
+            "Grècia",
+            "Constantinoble"
+          ],
+          "opcio_correcta": 0,
+          "retroalimentacio": "El text assenyala que el 1419 accepta el reclutament per a l'expedició a la Mediterrània amb rumb a Sardenya."
+        }
+      ]
+    }
+  ],
+  "exercicis": [
+    {
+      "tipus": "test",
+      "criteri": "3.2",
+      "enunciat": "Quants poemes d'Ausiàs March s'han conservat procedents dels manuscrits i edicions antigues?",
+      "retroalimentacio": "Segons el text, s'han conservat exactament 128 poemes d'Ausiàs March provinents de manuscrits i edicions antigues.",
+      "opcions": [
+        "95",
+        "128",
+        "142",
+        "86"
+      ],
+      "solucio": {
+        "correcta": 1
+      }
+    },
+    {
+      "tipus": "vertader_fals",
+      "criteri": "3.2",
+      "enunciat": "Ausiàs March fou nomenat falconer major de la casa del senyor rei l'any 1425.",
+      "retroalimentacio": "El text indica que el rei Alfons el va recompensar el 1425 amb l'honorable càrrec de falconer major de la casa del senyor rei.",
+      "opcions": null,
+      "solucio": {
+        "valor": true
+      }
+    },
+    {
+      "tipus": "resposta_curta",
+      "criteri": "3.2",
+      "enunciat": "Com es deia la primera esposa d'Ausiàs March, amb qui es casà l'any 1437?",
+      "retroalimentacio": "L'any 1437 Ausiàs March es casà amb Isabel Martorell, germana de Joanot Martorell.",
+      "opcions": null,
+      "solucio": {
+        "respostes": [
+          "Isabel Martorell",
+          "Isabel"
+        ]
+      }
+    },
+    {
+      "tipus": "omplir_buits",
+      "criteri": "5.1",
+      "enunciat": "Ausiàs March va introduir el conreu de la canya de sucre a Oliva i a les terres del duc de ___, construint el seu propi molí sucrer o ___ a Beniarjó.",
+      "retroalimentacio": "El text assenyala que va introduir el sucre a Oliva i a les terres del duc de Gandia, i va construir un trapig a Beniarjó.",
+      "opcions": null,
+      "solucio": {
+        "buits": [
+          "Gandia",
+          "trapig"
+        ]
+      }
+    },
+    {
+      "tipus": "emparellar",
+      "criteri": "3.3",
+      "enunciat": "Emparella cada personatge o element amb la informació corresponent segons el text.",
+      "retroalimentacio": "Aquestes dades biogràfiques i culturals apareixen directament detallades al llarg del text.",
+      "opcions": null,
+      "solucio": {
+        "parelles": [
+          {
+            "esquerra": "Peirona",
+            "dreta": "Germana d'Ausiàs, sorda profunda"
+          },
+          {
+            "esquerra": "Joana Escorna",
+            "dreta": "Segona esposa del poeta"
+          },
+          {
+            "esquerra": "Pere March",
+            "dreta": "Pare d'Ausiàs"
+          },
+          {
+            "esquerra": "Assut dels March",
+            "dreta": "Construït el 1450 per a canalitzar les aigües"
+          }
+        ]
+      }
+    },
+    {
+      "tipus": "test",
+      "criteri": "9.2",
+      "enunciat": "Segons el text, com es classifiquen sovint els poemes conservats d'Ausiàs March segons la temàtica?",
+      "retroalimentacio": "El text afirma que els poemes s'han classificat sovint segons la temàtica en: d'amor, de mort, morals i espirituals.",
+      "opcions": [
+        "D'amor, de guerra, satírics i religiosos",
+        "D'amistat, de mort i costumistes",
+        "D'amor, de mort, morals i espirituals",
+        "De cavalleria, morals i filosòfics"
+      ],
+      "solucio": {
+        "correcta": 2
+      }
+    },
+    {
+      "tipus": "vertader_fals",
+      "criteri": "3.2",
+      "enunciat": "Ausiàs March va morir a la ciutat de Gandia el 3 de març del 1459.",
+      "retroalimentacio": "Tot i que va viure a Gandia, el text indica que els últims anys transcorregueren a sa casa del carrer Cabillers de València, on va morir.",
+      "opcions": null,
+      "solucio": {
+        "valor": false
+      }
+    },
+    {
+      "tipus": "resposta_curta",
+      "criteri": "3.3",
+      "enunciat": "Quin tipus de vers manté Ausiàs March en la seua poesia, propi de la seua modernitat formal?",
+      "retroalimentacio": "El text explica que manté el vers decasíl·lab amb la forma 4+6.",
+      "opcions": null,
+      "solucio": {
+        "respostes": [
+          "decasíl·lab",
+          "El vers decasíl·lab"
+        ]
+      }
+    },
+    {
+      "tipus": "omplir_buits",
+      "criteri": "1.1",
+      "enunciat": "La poesia d'Ausiàs March, escrita en llengua ___, tingué una repercussió notable en la lírica ___ del segle xvi al xviii.",
+      "retroalimentacio": "El text especifica que la seua poesia és en llengua catalana i que tingué repercussió en la lírica castellana.",
+      "opcions": null,
+      "solucio": {
+        "buits": [
+          "catalana",
+          "castellana"
+        ]
+      }
+    },
+    {
+      "tipus": "test",
+      "criteri": "3.4",
+      "enunciat": "Quina expedició militar va emprendre Ausiàs March l'any 1419 a les ordres reials?",
+      "retroalimentacio": "El text assenyala que el 1419 accepta el reclutament per a l'expedició a la Mediterrània amb rumb a Sardenya.",
+      "opcions": [
+        "Sardenya",
+        "Flandes",
+        "Grècia",
+        "Constantinoble"
+      ],
+      "solucio": {
+        "correcta": 0
+      }
+    }
+  ],
+  "valids": 10,
+  "descartats": 0,
+  "tokens": {
+    "entrada": 6984,
+    "eixida": 1549,
+    "raonament": 0
+  },
+  "costUsd": 0.005968,
+  "crides": [
+    {
+      "model": "gemini-3.5-flash-lite",
+      "ok": true,
+      "inici": "2026-12-03T19:08:49.497Z",
+      "ms": 3846,
+      "entrada": 6984,
+      "eixida": 1549,
+      "raonament": 0,
+      "cache": 0,
+      "costUsd": 0.005968
+    }
+  ],
+  "ms": 3846
+}
