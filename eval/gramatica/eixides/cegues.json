@@ -1,0 +1,1398 @@
+[
+  {
+    "id": "0032b8bf",
+    "curs": "1ESO",
+    "tram": "ESO-1-2",
+    "tipus": "accentuacio",
+    "criteri": "5.3",
+    "criteri_text": "Utilitzar, durant el procés d’escriptura, de manera reflexiva i amb ajuda puntual del professorat, i incorporant progressivament metallenguatge, els coneixements lingüístics, textuals i discursius necessaris en la situació d’aprenentatge.",
+    "text": "Completa el text escrivint la paraula correcta amb accent o sense accent en cada buit: Ahir a classe de [1] vam escoltar una [2] tradicional valenciana. El professor ens va avisar que hui faríem un [3] sorpresa sobre el tema. Per sort, la prova ha sigut molt [4] i l'hem acabada prompte. La setmana que ve tindrem els [5] globals de totes les matèries. A més, nosaltres [6] hem de preparar una exposició oral.",
+    "buits": [
+      {
+        "buit": 1,
+        "correcta": "música",
+        "distractors": [
+          "musica",
+          "musíca"
+        ]
+      },
+      {
+        "buit": 2,
+        "correcta": "cançó",
+        "distractors": [
+          "canço",
+          "cançò"
+        ]
+      },
+      {
+        "buit": 3,
+        "correcta": "examen",
+        "distractors": [
+          "examèn",
+          "examén"
+        ]
+      },
+      {
+        "buit": 4,
+        "correcta": "fàcil",
+        "distractors": [
+          "facil",
+          "facíl"
+        ]
+      },
+      {
+        "buit": 5,
+        "correcta": "exàmens",
+        "distractors": [
+          "examens",
+          "examèns"
+        ]
+      },
+      {
+        "buit": 6,
+        "correcta": "també",
+        "distractors": [
+          "tambe",
+          "tambè"
+        ]
+      }
+    ],
+    "retroalimentacio": "Recorda que les paraules agudes s'accentuen si acaben en vocal, vocal + s, o -en/-in, mentre que les planes s'accentuen quan no acaben en estes terminacions. Les esdrúixoles porten accent sempre."
+  },
+  {
+    "id": "0bccee4e",
+    "curs": "1ESO",
+    "tram": "ESO-1-2",
+    "tipus": "accentuacio",
+    "criteri": "5.3",
+    "criteri_text": "Utilitzar, durant el procés d’escriptura, de manera reflexiva i amb ajuda puntual del professorat, i incorporant progressivament metallenguatge, els coneixements lingüístics, textuals i discursius necessaris en la situació d’aprenentatge.",
+    "text": "Completa el text escrivint la paraula correcta amb accent o sense accent en cada buit: Hui ha vingut un grup d'atletes [1] al nostre institut per a fer una xarrada. Ens han explicat que viatgen molt per a [2] esportistes d'altres països. Un d'ells ha quedat en [3] lloc en la competició europea d'atletisme. Diuen que aconseguir eixa medalla ha sigut un repte molt [4]. Per a celebrar les victòries, a tot l'equip li agrada [5] al vestuari. Abans de marxar, l'entrenador ha consultat el seu [6] per a comprovar el pròxim vol.",
+    "buits": [
+      {
+        "buit": 1,
+        "correcta": "joves",
+        "distractors": [
+          "jovès",
+          "jovés"
+        ]
+      },
+      {
+        "buit": 2,
+        "correcta": "conéixer",
+        "distractors": [
+          "coneixer",
+          "coneixèr"
+        ]
+      },
+      {
+        "buit": 3,
+        "correcta": "cinqué",
+        "distractors": [
+          "cinque",
+          "cinqúe"
+        ]
+      },
+      {
+        "buit": 4,
+        "correcta": "difícil",
+        "distractors": [
+          "dificil",
+          "dificíl"
+        ]
+      },
+      {
+        "buit": 5,
+        "correcta": "cantar",
+        "distractors": [
+          "cantàr"
+        ]
+      },
+      {
+        "buit": 6,
+        "correcta": "telèfon",
+        "distractors": [
+          "telefon",
+          "teléfon"
+        ]
+      }
+    ],
+    "retroalimentacio": "Comprova sempre la síl·laba tònica i la terminació de la paraula per a aplicar la regla d'accentuació corresponent, tenint en compte els accents propis del valencià com en «conéixer» o «cinqué»."
+  },
+  {
+    "id": "20c888f5",
+    "curs": "1ESO",
+    "tram": "ESO-1-2",
+    "tipus": "pronoms_febles",
+    "criteri": "1.5",
+    "criteri_text": "Reflexionar i exemplificar, amb certa autonomia, aspectes del funcionament de les llengües, a partir de l’observació, la comparació entre aquestes i la manipulació de paraules, oracions i textos de distintes llengües, fent ús del metallenguatge.",
+    "text": "Ompli els buits amb el pronom feble adequat. He vist la pilota de bàsquet i [1]he agafat. Als meus amics, [2] he dit que vinguen a la pista. Si voleu jugar, apunteu[3] en la llista. De partits, no [4]hem guanyat cap enguany. L'entrenador ens ha donat un consell i volem escoltar[5] atentament. El campionat és important, per això [6] dediquem tant de temps.",
+    "buits": [
+      {
+        "buit": 1,
+        "correcta": "l'",
+        "distractors": [
+          "la",
+          "el"
+        ]
+      },
+      {
+        "buit": 2,
+        "correcta": "els",
+        "distractors": [
+          "les"
+        ]
+      },
+      {
+        "buit": 3,
+        "correcta": "-vos",
+        "distractors": [
+          "-se"
+        ]
+      },
+      {
+        "buit": 4,
+        "correcta": "n'",
+        "distractors": [
+          "en",
+          "l'"
+        ]
+      },
+      {
+        "buit": 5,
+        "correcta": "-lo",
+        "distractors": [
+          "-el",
+          "-l'"
+        ]
+      },
+      {
+        "buit": 6,
+        "correcta": "hi",
+        "distractors": [
+          "li",
+          "ho"
+        ]
+      }
+    ],
+    "retroalimentacio": "El pronom 'en' s'usa per a quantitats o coses indeterminades, mentre que 'hi' s'usa per a llocs o complements introduïts per preposicions com 'a' o 'en'."
+  },
+  {
+    "id": "2b344f7d",
+    "curs": "1ESO",
+    "tram": "ESO-1-2",
+    "tipus": "pronoms_febles",
+    "criteri": "5.3",
+    "criteri_text": "Utilitzar, durant el procés d’escriptura, de manera reflexiva i amb ajuda puntual del professorat, i incorporant progressivament metallenguatge, els coneixements lingüístics, textuals i discursius necessaris en la situació d’aprenentatge.",
+    "text": "Completa les frases amb el pronom feble adequat en cada cas:\nEl meu germà va perdre la seua motxilla nova al parc i no [1] trobava enlloc. Un xiquet de la seua classe va trobar[2] prop dels gronxadors i va avisar els mestres. Quan la mestra va veure el meu germà, [3] va donar de seguida perquè s'havia preocupat molt. Després, ma mare va anar a la cuina i va portar un plat de dònuts; quan vaig vore els dònuts, [4] vaig agafar un parell per al berenar. Ma mare va mirar el meu germà i va dir[5]: «Tingues més compte la pròxima vegada». Finalment, com que estàvem cansats, vam anar a descansar a la nostra habitació i no [6] vam eixir fins al matí.",
+    "buits": [
+      {
+        "buit": 1,
+        "correcta": "la",
+        "distractors": [
+          "l'",
+          "el",
+          "li"
+        ]
+      },
+      {
+        "buit": 2,
+        "correcta": "-la",
+        "distractors": [
+          "'la",
+          "-lo",
+          "-li"
+        ]
+      },
+      {
+        "buit": 3,
+        "correcta": "li la",
+        "distractors": [
+          "se la",
+          "li'l"
+        ]
+      },
+      {
+        "buit": 4,
+        "correcta": "en",
+        "distractors": [
+          "els",
+          "n'",
+          "'n"
+        ]
+      },
+      {
+        "buit": 5,
+        "correcta": "-li",
+        "distractors": [
+          "-lo",
+          "'l",
+          "-la"
+        ]
+      },
+      {
+        "buit": 6,
+        "correcta": "en",
+        "distractors": [
+          "hi",
+          "n'"
+        ]
+      }
+    ],
+    "retroalimentacio": "En valencià, la combinació d'un complement indirecte singular (li) amb el complement directe determinat (el, la, els, les) dona formes com «li la» o «li'l». El pronom «en» substituïx elements quantificats o procedències."
+  },
+  {
+    "id": "2ca0b468",
+    "curs": "4ESO",
+    "tram": "ESO-3-4",
+    "tipus": "pronoms_febles",
+    "criteri": "1.5",
+    "criteri_text": "Formular generalitzacions, amb progressiva autonomia, sobre aspectes del funcionament de les llengües, a partir de la manipulació, la comparació i la transformació d’enunciats, així com també de la formulació d’hipòtesis i la cerca d’exemples, fent ús del metallenguatge específic i consultant diccionaris, manuals i gramàtiques.",
+    "text": "Completa el text amb els pronoms febles adequats segons els complements destacats anteriorment:\n\nPer a la funció de teatre, hem portat el decorat vell i hem decidit pintar[1] este matí. Els actors necessiten els vestits nous; per això, Maria [2]ha deixat dos a la sala d'assaig. A la directora, la professora d'Educació Física [3] va entregar la llista d'assistents ahir de vesprada. També necessitàvem cartolines per al programa de mà, però vam anar a la papereria i no [4] quedaven de blanques. Tothom deia que la representació seria un èxit absolut i nosaltres [5] sabíem des del primer dia. Quan va acabar l'assaig general, els alumnes estaven tan cansats que van anar[6] de seguida cap a casa.",
+    "buits": [
+      {
+        "buit": 1,
+        "correcta": "-lo",
+        "distractors": [
+          "'l",
+          "el",
+          "-la"
+        ]
+      },
+      {
+        "buit": 2,
+        "correcta": "n'",
+        "distractors": [
+          "l'",
+          "en",
+          "els"
+        ]
+      },
+      {
+        "buit": 3,
+        "correcta": "li",
+        "distractors": [
+          "la",
+          "l'",
+          "li'l"
+        ]
+      },
+      {
+        "buit": 4,
+        "correcta": "en",
+        "distractors": [
+          "n'",
+          "les"
+        ]
+      },
+      {
+        "buit": 5,
+        "correcta": "ho",
+        "distractors": [
+          "el",
+          "l'",
+          "en"
+        ]
+      },
+      {
+        "buit": 6,
+        "correcta": "-se'n",
+        "distractors": [
+          "-se",
+          "-se-n",
+          "'s-en"
+        ]
+      }
+    ],
+    "retroalimentacio": "Els pronoms febles s'adapten en funció de la posició respecte al verb (proclítics o enclítics) i del so inicial o final de la forma verbal. A més, cal distingir la funció sintàctica (CD determinat, quantificat o neutre, CI o verb pronominal) per a seleccionar la forma correcta."
+  },
+  {
+    "id": "32b21464",
+    "curs": "1ESO",
+    "tram": "ESO-1-2",
+    "tipus": "accentuacio",
+    "criteri": "5.3",
+    "criteri_text": "Utilitzar, durant el procés d’escriptura, de manera reflexiva i amb ajuda puntual del professorat, i incorporant progressivament metallenguatge, els coneixements lingüístics, textuals i discursius necessaris en la situació d’aprenentatge.",
+    "text": "Completa el text escrivint la paraula correcta amb accent o sense accent en cada buit: A la biblioteca municipal he coincidit amb una persona [1] que estudiava idiomes. Estava llegint una novel·la en [2] i prenia notes amb atenció. Després ha demanat en [3] un diccionari il·lustrat sobre la llengua [4]. Jo he obert la meua llibreta per la primera [5] per a fer els deures. Quan hem eixit al carrer, el meu oncle ens ha convidat a un [6] amb llet.",
+    "buits": [
+      {
+        "buit": 1,
+        "correcta": "jove",
+        "distractors": [
+          "jovè",
+          "jové"
+        ]
+      },
+      {
+        "buit": 2,
+        "correcta": "anglés",
+        "distractors": [
+          "àngles"
+        ]
+      },
+      {
+        "buit": 3,
+        "correcta": "préstec",
+        "distractors": [
+          "prestec",
+          "prèstec"
+        ]
+      },
+      {
+        "buit": 4,
+        "correcta": "àrab",
+        "distractors": [
+          "arab",
+          "aràb"
+        ]
+      },
+      {
+        "buit": 5,
+        "correcta": "pàgina",
+        "distractors": [
+          "pagína"
+        ]
+      },
+      {
+        "buit": 6,
+        "correcta": "café",
+        "distractors": [
+          "cafe",
+          "càfe"
+        ]
+      }
+    ],
+    "retroalimentacio": "Recorda que les paraules esdrúixoles sempre s'accentuen i que les planes s'accentuen si acaben en consonants com -c o -b. En valencià, paraules com «anglés», «préstec» o «café» s'escriuen amb accent tancat."
+  },
+  {
+    "id": "3ce572df",
+    "curs": "1BAT",
+    "tram": "BAT-1",
+    "tipus": "pronoms_febles",
+    "criteri": "9.1",
+    "criteri_text": "Revisar els propis textos i fer propostes de millora argumentant els canvis a partir de la reflexió metalingüística i interlingüística i utilitzant un metallenguatge específic, i identificar i esmenar problemes de comprensió lectora utilitzant els coneixements explícits sobre la llengua i el seu ús.",
+    "text": "Ompli cada buit amb el pronom feble o la combinació adequada segons el text.\n\nEl delegat volia participar en l'organització del festival, però al final va renunciar[1] per motius personals. Per a la festa necessitàvem tres altaveus grans, però de moment només [2] tenim un. La vicedirectora va sol·licitar el pressupost a Andreu i ell [3] va mostrar detalladament en el despatx. Respecte a l'avís que van penjar en el tauler, els alumnes [4]han consultat abans d'eixir al pati. Si ja teniu els formularis d'inscripció emplenats, entregueu[5] al conserge de l'edifici. Pensàvem que la decisió seria molt complicada, però en realitat no [6] era gens.",
+    "buits": [
+      {
+        "buit": 1,
+        "correcta": "-hi",
+        "distractors": [
+          "-ne",
+          "-ho",
+          "-lo"
+        ]
+      },
+      {
+        "buit": 2,
+        "correcta": "en",
+        "distractors": [
+          "el",
+          "ho",
+          "els"
+        ]
+      },
+      {
+        "buit": 3,
+        "correcta": "li'l",
+        "distractors": [
+          "li la",
+          "se'l"
+        ]
+      },
+      {
+        "buit": 4,
+        "correcta": "l'",
+        "distractors": [
+          "la",
+          "el",
+          "li"
+        ]
+      },
+      {
+        "buit": 5,
+        "correcta": "-los",
+        "distractors": [
+          "-les",
+          "'ls",
+          "-els"
+        ]
+      },
+      {
+        "buit": 6,
+        "correcta": "ho",
+        "distractors": [
+          "la",
+          "el",
+          "hi"
+        ]
+      }
+    ],
+    "retroalimentacio": "L'atribut no definit es pronominalitza sempre amb 'ho', mentre que els complements de règim introduïts per 'en' o 'a' es substituïxen per 'hi'. Fixa't també en la grafia dels pronoms enclítics plurals com '-los'."
+  },
+  {
+    "id": "483f8817",
+    "curs": "4ESO",
+    "tram": "ESO-3-4",
+    "tipus": "pronoms_febles",
+    "criteri": "5.3",
+    "criteri_text": "Utilitzar, durant el procés d’escriptura, de manera reflexiva i autònoma, i utilitzant metallenguatge, els coneixements lingüístics textuals i discursius necessaris en la situació d’aprenentatge.",
+    "text": "Ompli els buits amb el pronom o la combinació de pronoms que corresponga:\n\nVam anar a la biblioteca del poble per a estudiar i vam entrar[1] a les quatre de la vesprada. Marc portava l'ordinador portàtil i [2] va obrir ràpidament per a redactar l'informe. Jo no trobava la meua llibreta d'apunts, però la bibliotecària [3] va buscar amb molta amabilitat pel taulell. Quan el company ens va demanar el resum del tema tres, nosaltres vam donar[4] sense cap problema. Els meus amics no sabien com fer la portada del document, així que jo [5] vaig ensenyar amb un model digital. Finalment, en acabar la sessió d'estudi, el conserge va apagar els llums i va dir-nos que eixiríem d'allí a les huit, i nosaltres [6] vam eixir puntualment.",
+    "buits": [
+      {
+        "buit": 1,
+        "correcta": "-hi",
+        "distractors": [
+          "-en",
+          "hi",
+          "-ho"
+        ]
+      },
+      {
+        "buit": 2,
+        "correcta": "el",
+        "distractors": [
+          "l'",
+          "en"
+        ]
+      },
+      {
+        "buit": 3,
+        "correcta": "la",
+        "distractors": [
+          "l'",
+          "li",
+          "en"
+        ]
+      },
+      {
+        "buit": 4,
+        "correcta": "-li'l",
+        "distractors": [
+          "-li-lo",
+          "-li'n"
+        ]
+      },
+      {
+        "buit": 5,
+        "correcta": "els la",
+        "distractors": [
+          "els l'",
+          "els hi"
+        ]
+      },
+      {
+        "buit": 6,
+        "correcta": "en",
+        "distractors": [
+          "n'",
+          "hi"
+        ]
+      }
+    ],
+    "retroalimentacio": "Recorda que els complements de lloc amb «a» es pronominalitzen amb «hi» i els d'origen amb «de» amb «en». En les combinacions de pronoms, el complement indirecte de tercera persona precedix el directe («li'l», «els la»)."
+  },
+  {
+    "id": "5e3a07f3",
+    "curs": "4ESO",
+    "tram": "ESO-3-4",
+    "tipus": "accentuacio",
+    "criteri": "5.3",
+    "criteri_text": "Utilitzar, durant el procés d’escriptura, de manera reflexiva i autònoma, i utilitzant metallenguatge, els coneixements lingüístics textuals i discursius necessaris en la situació d’aprenentatge.",
+    "text": "Escriu la paraula que falta en cada buit aplicant les regles generals d'accentuació en valencià.\n\nTots els [1] de l'institut han de presentar un treball d'investigació sobre la memòria col·lectiva. El professor ens ha explicat que serà molt [2] obtindre bones dades si no organitzem bé el nostre temps. El meu grup vol analitzar com la [3] popular ha canviat al llarg del segle passat. Demà demanarem un [4] bibliogràfic a la biblioteca municipal per a consultar documents antics. Estem motivats, [5] sabem que ens costarà trobar testimonis d'aquella època. Esperem que l'estudi desperte un gran [6] en el nostre entorn pròxim.",
+    "buits": [
+      {
+        "buit": 1,
+        "correcta": "joves",
+        "distractors": [
+          "jovès",
+          "jovés"
+        ]
+      },
+      {
+        "buit": 2,
+        "correcta": "difícil",
+        "distractors": [
+          "dificil",
+          "dificíl"
+        ]
+      },
+      {
+        "buit": 3,
+        "correcta": "música",
+        "distractors": [
+          "musica",
+          "musíca"
+        ]
+      },
+      {
+        "buit": 4,
+        "correcta": "préstec",
+        "distractors": [
+          "prestec",
+          "prèstec"
+        ]
+      },
+      {
+        "buit": 5,
+        "correcta": "però",
+        "distractors": [
+          "pero",
+          "peró"
+        ]
+      },
+      {
+        "buit": 6,
+        "correcta": "interés",
+        "distractors": [
+          "interes",
+          "intères"
+        ]
+      }
+    ],
+    "retroalimentacio": "Les paraules s'accentuen segons la seua posició sil·làbica (agudes, planes o esdrúixoles) i la seua terminació. En valencià, les vocals e i o tòniques s'escriuen amb accent obert o tancat segons el seu timbre propi."
+  },
+  {
+    "id": "8325b5a6",
+    "curs": "4ESO",
+    "tram": "ESO-3-4",
+    "tipus": "accentuacio",
+    "criteri": "5.3",
+    "criteri_text": "Utilitzar, durant el procés d’escriptura, de manera reflexiva i autònoma, i utilitzant metallenguatge, els coneixements lingüístics textuals i discursius necessaris en la situació d’aprenentatge.",
+    "text": "Escriu la paraula que falta en cada buit aplicant les regles d'accentuació gràfica.\n\nLa setmana passada vam visitar un museu arqueològic amb la professora de ciències. Ens van mostrar un autèntic [1] animal conservat des de feia milers d'anys. Ens van explicar que interpretar les restes no és gens [2], ja que cal molta paciència. Després vam haver d'escriure una [3] amb les hipòtesis del nostre equip. En aquella mateixa sala hi havia [4] un grup d'investigadors vinguts de París. El seu coordinador, un conegut historiador [5], ens va animar a continuar indagant. Tota esta informació serà molt útil per a preparar el pròxim [6] de l'assignatura.",
+    "buits": [
+      {
+        "buit": 1,
+        "correcta": "fòssil",
+        "distractors": [
+          "fossil",
+          "fóssil"
+        ]
+      },
+      {
+        "buit": 2,
+        "correcta": "fàcil",
+        "distractors": [
+          "facil",
+          "facíl"
+        ]
+      },
+      {
+        "buit": 3,
+        "correcta": "pàgina",
+        "distractors": [
+          "pagína"
+        ]
+      },
+      {
+        "buit": 4,
+        "correcta": "també",
+        "distractors": [
+          "tambe",
+          "tambè"
+        ]
+      },
+      {
+        "buit": 5,
+        "correcta": "francés",
+        "distractors": [
+          "frances",
+          "frànces"
+        ]
+      },
+      {
+        "buit": 6,
+        "correcta": "examen",
+        "distractors": [
+          "examèn",
+          "examén"
+        ]
+      }
+    ],
+    "retroalimentacio": "Recorda que les paraules planes acabades en -en (com examen) no porten accent, a diferència de les agudes acabades en vocal o -és (com també o francés)."
+  },
+  {
+    "id": "8ca038ad",
+    "curs": "1BAT",
+    "tram": "BAT-1",
+    "tipus": "accentuacio",
+    "criteri": "5.2",
+    "criteri_text": "Incorporar procediments per a enriquir els textos, atenent aspectes discursius, lingüístics i d’estil, amb precisió lèxica i correcció ortogràfica i gramatical.",
+    "text": "Completa el text amb la grafia correcta de cada mot segons les normes d'accentuació. L'equip de debat ha decidit que [1] participarà en el torneig de la comarca. Per a introduir el tema, han preparat un breu repàs de la [2] recent del nostre territori. Trobar informació contrastada a la xarxa és una ferramenta molt [3] per a fonamentar les seues tesis. Durant la recerca, han investigat l'[4] d'alguns conflictes socials actuals. A més, han dissenyat un [5] informatiu per a convidar la resta de companys a l'acte. Finalment, han aconseguit el [6] lloc en la classificació provisional de la lliga de debat.",
+    "buits": [
+      {
+        "buit": 1,
+        "correcta": "també",
+        "distractors": [
+          "tambe",
+          "tambè"
+        ]
+      },
+      {
+        "buit": 2,
+        "correcta": "història",
+        "distractors": [
+          "história",
+          "historía"
+        ]
+      },
+      {
+        "buit": 3,
+        "correcta": "útil",
+        "distractors": [
+          "util",
+          "utíl"
+        ]
+      },
+      {
+        "buit": 4,
+        "correcta": "origen",
+        "distractors": [
+          "origèn",
+          "origén"
+        ]
+      },
+      {
+        "buit": 5,
+        "correcta": "cartell",
+        "distractors": [
+          "cartèll",
+          "cartéll"
+        ]
+      },
+      {
+        "buit": 6,
+        "correcta": "cinqué",
+        "distractors": [
+          "cinque",
+          "cinqúe"
+        ]
+      }
+    ],
+    "retroalimentacio": "Recorda que els ordinals com «cinqué» i les agudes en vocal com «també» porten accent tancat en valencià. Les paraules planes com «origen» no s'accentuen perquè acaben en -en, mentre que «útil» sí que s'accentua perquè acaba en -l."
+  },
+  {
+    "id": "9a791ead",
+    "curs": "1ESO",
+    "tram": "ESO-1-2",
+    "tipus": "pronoms_febles",
+    "criteri": "1.5",
+    "criteri_text": "Reflexionar i exemplificar, amb certa autonomia, aspectes del funcionament de les llengües, a partir de l’observació, la comparació entre aquestes i la manipulació de paraules, oracions i textos de distintes llengües, fent ús del metallenguatge.",
+    "text": "Ompli els buits amb el pronom feble adequat. He comprat les pomes i [1] he posat damunt de la taula. El sucre, [2]afegirem després. Si vols ajudar[3], pots llavar els plats. La recepta és fàcil, però cal llegir[4] bé per a no equivocar-nos. A mon pare [5] agrada molt este pastís. De pastissos, [6] faig un cada setmana.",
+    "buits": [
+      {
+        "buit": 1,
+        "correcta": "les",
+        "distractors": [
+          "els"
+        ]
+      },
+      {
+        "buit": 2,
+        "correcta": "l'",
+        "distractors": [
+          "el",
+          "lo"
+        ]
+      },
+      {
+        "buit": 3,
+        "correcta": "-me",
+        "distractors": [
+          "-em",
+          "-m'"
+        ]
+      },
+      {
+        "buit": 4,
+        "correcta": "-la",
+        "distractors": [
+          "-les",
+          "-l'"
+        ]
+      },
+      {
+        "buit": 5,
+        "correcta": "li",
+        "distractors": [
+          "l'",
+          "els"
+        ]
+      },
+      {
+        "buit": 6,
+        "correcta": "en",
+        "distractors": [
+          "el",
+          "ho"
+        ]
+      }
+    ],
+    "retroalimentacio": "Els pronoms febles substituïxen elements de l'oració per a no repetir-los. La forma depén de la funció, el gènere, el nombre i la posició respecte al verb."
+  },
+  {
+    "id": "9ad0cd55",
+    "curs": "1ESO",
+    "tram": "ESO-1-2",
+    "tipus": "accentuacio",
+    "criteri": "1.5",
+    "criteri_text": "Reflexionar i exemplificar, amb certa autonomia, aspectes del funcionament de les llengües, a partir de l’observació, la comparació entre aquestes i la manipulació de paraules, oracions i textos de distintes llengües, fent ús del metallenguatge.",
+    "text": "Escriu la paraula correcta amb l'accent adequat, o sense, en cada buit: M'agrada prendre un [1] calent al matí sense [2]. Esta paraula és un [3] de la llengua [4]. El meu germà, que fa [5] de primària, ho va descobrir ahir. Sempre és interessant [6] l'origen del nostre vocabulari.",
+    "buits": [
+      {
+        "buit": 1,
+        "correcta": "café",
+        "distractors": [
+          "cafe",
+          "càfe"
+        ]
+      },
+      {
+        "buit": 2,
+        "correcta": "sucre",
+        "distractors": [
+          "sucrè",
+          "sucré"
+        ]
+      },
+      {
+        "buit": 3,
+        "correcta": "préstec",
+        "distractors": [
+          "prestec",
+          "prèstec"
+        ]
+      },
+      {
+        "buit": 4,
+        "correcta": "àrab",
+        "distractors": [
+          "arab",
+          "aràb"
+        ]
+      },
+      {
+        "buit": 5,
+        "correcta": "cinqué",
+        "distractors": [
+          "cinque",
+          "cinqúe"
+        ]
+      },
+      {
+        "buit": 6,
+        "correcta": "conéixer",
+        "distractors": [
+          "coneixer",
+          "coneixèr"
+        ]
+      }
+    ],
+    "retroalimentacio": "En valencià, moltes paraules com café, anglés o conéixer porten l'accent tancat. Les planes s'accentuen si no acaben en vocal, -s, -en o -in."
+  },
+  {
+    "id": "b5eb25de",
+    "curs": "4ESO",
+    "tram": "ESO-3-4",
+    "tipus": "pronoms_febles",
+    "criteri": "1.5",
+    "criteri_text": "Formular generalitzacions, amb progressiva autonomia, sobre aspectes del funcionament de les llengües, a partir de la manipulació, la comparació i la transformació d’enunciats, així com també de la formulació d’hipòtesis i la cerca d’exemples, fent ús del metallenguatge específic i consultant diccionaris, manuals i gramàtiques.",
+    "text": "Ompli els buits amb el pronom feble o la combinació de pronoms adequada: Ahir vaig comprar un llibre per al meu amic. Quan vaig arribar a casa, vaig embolicar[1] amb paper de regal. Hui l'he vist i [2]he donat. Ell s'ha posat molt content i ha començat a llegir[3] de seguida. Com que a mi també m'agrada eixe autor, m'ha dit: «Quan l'acabe, [4] deixaré». De llibres d'este escriptor, jo encara no [5]he llegit cap, així que [6]ha fet molta il·lusió la seua proposta.",
+    "buits": [
+      {
+        "buit": 1,
+        "correcta": "-lo",
+        "distractors": [
+          "'l",
+          "-li",
+          "-la"
+        ]
+      },
+      {
+        "buit": 2,
+        "correcta": "li l'",
+        "distractors": [
+          "se l'",
+          "li'l"
+        ]
+      },
+      {
+        "buit": 3,
+        "correcta": "-lo",
+        "distractors": [
+          "'l",
+          "-li",
+          "-ho"
+        ]
+      },
+      {
+        "buit": 4,
+        "correcta": "te'l",
+        "distractors": [
+          "te la"
+        ]
+      },
+      {
+        "buit": 5,
+        "correcta": "n'",
+        "distractors": [
+          "en",
+          "l'",
+          "els"
+        ]
+      },
+      {
+        "buit": 6,
+        "correcta": "m'",
+        "distractors": [
+          "em",
+          "me",
+          "ens"
+        ]
+      }
+    ],
+    "retroalimentacio": "En valencià, la combinació del pronom de CI de tercera persona (li) amb el CD determinat (el, la, els, les) manté la forma 'li' davant (li'l, li la, li'ls, li les, li l')."
+  },
+  {
+    "id": "c5479326",
+    "curs": "1BAT",
+    "tram": "BAT-1",
+    "tipus": "accentuacio",
+    "criteri": "5.2",
+    "criteri_text": "Incorporar procediments per a enriquir els textos, atenent aspectes discursius, lingüístics i d’estil, amb precisió lèxica i correcció ortogràfica i gramatical.",
+    "text": "Tria la forma correcta de cada paraula tenint en compte les regles d'accentuació en valencià. En la classe hem llegit un article traduït de l'[1] sobre el canvi climàtic. En la primera [2] de l'assaig, l'autor exposa una tesi clara i contundent. No sempre és [3] sintetitzar tantes dades en un espai tan breu. Esta activitat ens servirà de preparació per al pròxim [4] trimestral. El professor diu que en estos [5] cal argumentar amb precisió i claredat. Abans de començar a escriure, hem pres un [6] ràpid a la cafeteria.",
+    "buits": [
+      {
+        "buit": 1,
+        "correcta": "anglés",
+        "distractors": [
+          "àngles"
+        ]
+      },
+      {
+        "buit": 2,
+        "correcta": "pàgina",
+        "distractors": [
+          "pagína"
+        ]
+      },
+      {
+        "buit": 3,
+        "correcta": "fàcil",
+        "distractors": [
+          "facil",
+          "facíl"
+        ]
+      },
+      {
+        "buit": 4,
+        "correcta": "examen",
+        "distractors": [
+          "examèn",
+          "examén"
+        ]
+      },
+      {
+        "buit": 5,
+        "correcta": "exàmens",
+        "distractors": [
+          "examens",
+          "examèns"
+        ]
+      },
+      {
+        "buit": 6,
+        "correcta": "café",
+        "distractors": [
+          "cafe",
+          "càfe"
+        ]
+      }
+    ],
+    "retroalimentacio": "Les paraules agudes s'accentuen si acaben en vocal, vocal + s, -en o -in; les planes, si no acaben en cap d'eixes terminacions; i les esdrúixoles, sempre. A més, paraules com «café» i «anglés» porten accent tancat en valencià."
+  },
+  {
+    "id": "c6254428",
+    "curs": "1ESO",
+    "tram": "ESO-1-2",
+    "tipus": "pronoms_febles",
+    "criteri": "1.5",
+    "criteri_text": "Reflexionar i exemplificar, amb certa autonomia, aspectes del funcionament de les llengües, a partir de l’observació, la comparació entre aquestes i la manipulació de paraules, oracions i textos de distintes llengües, fent ús del metallenguatge.",
+    "text": "Ompli els buits amb el pronom feble adequat. Tenim els llibres, però hem de portar[1] a la biblioteca. La professora ens ha donat la faena i [2] farem demà. Si no entens l'exercici, pregunta[3] a la professora. A la biblioteca [4] haurem d'estar en silenci. Els apunts, [5] he deixat a casa. Això de l'examen, no [6] sabrem fins demà.",
+    "buits": [
+      {
+        "buit": 1,
+        "correcta": "-los",
+        "distractors": [
+          "-els",
+          "-les"
+        ]
+      },
+      {
+        "buit": 2,
+        "correcta": "la",
+        "distractors": [
+          "el",
+          "les"
+        ]
+      },
+      {
+        "buit": 3,
+        "correcta": "-li'l",
+        "distractors": [
+          "-li ho"
+        ]
+      },
+      {
+        "buit": 4,
+        "correcta": "hi",
+        "distractors": [
+          "ho",
+          "en"
+        ]
+      },
+      {
+        "buit": 5,
+        "correcta": "els",
+        "distractors": [
+          "les"
+        ]
+      },
+      {
+        "buit": 6,
+        "correcta": "ho",
+        "distractors": [
+          "el",
+          "hi"
+        ]
+      }
+    ],
+    "retroalimentacio": "Recorda que els pronoms prenen formes diferents si van davant del verb (proclítics) o darrere (enclítics), i si el verb comença o acaba en vocal o consonant."
+  },
+  {
+    "id": "cce3f1a3",
+    "curs": "1BAT",
+    "tram": "BAT-1",
+    "tipus": "pronoms_febles",
+    "criteri": "9.1",
+    "criteri_text": "Revisar els propis textos i fer propostes de millora argumentant els canvis a partir de la reflexió metalingüística i interlingüística i utilitzant un metallenguatge específic, i identificar i esmenar problemes de comprensió lectora utilitzant els coneixements explícits sobre la llengua i el seu ús.",
+    "text": "Ompli cada buit amb el pronom feble o la combinació de pronoms correcta.\n\nEn la classe de literatura hem començat a analitzar una obra dramàtica i hui [1] comentarem en grup. L'argument tracta sobre un conflicte moral complex i a molts estudiants els costa d'entendre[2]. Maria no sabia com enfocar la seua redacció, per la qual cosa el professor va oferir[3] indicacions detallades. D'arguments a favor de la protagonista, nosaltres només [4]hem trobat dos en el primer acte. Els personatges de l'obra són molt versàtils i [5]adapten ràpidament a les circumstàncies. Finalment, Joan va redactar el comentari per al professor i va donar[6] ahir mateix.",
+    "buits": [
+      {
+        "buit": 1,
+        "correcta": "la",
+        "distractors": [
+          "l'",
+          "el",
+          "li"
+        ]
+      },
+      {
+        "buit": 2,
+        "correcta": "-ho",
+        "distractors": [
+          "-lo",
+          "-la",
+          "-li"
+        ]
+      },
+      {
+        "buit": 3,
+        "correcta": "-li",
+        "distractors": [
+          "-la",
+          "-lo",
+          "-se"
+        ]
+      },
+      {
+        "buit": 4,
+        "correcta": "n'",
+        "distractors": [
+          "en",
+          "els",
+          "l'"
+        ]
+      },
+      {
+        "buit": 5,
+        "correcta": "s'",
+        "distractors": [
+          "es",
+          "se",
+          "els"
+        ]
+      },
+      {
+        "buit": 6,
+        "correcta": "-li'l",
+        "distractors": [
+          "-li-lo",
+          "-se'l"
+        ]
+      }
+    ],
+    "retroalimentacio": "Quan un complement directe és una oració o una idea neutra es substituïx per 'ho'. A més, els complements directes indefinits o quantificats s'expressen amb el pronom 'en' (o 'n''), i les combinacions dobles enclítiques amb 'li' s'escriuen amb guionet i apòstrof (-li'l)."
+  },
+  {
+    "id": "de4ffa84",
+    "curs": "4ESO",
+    "tram": "ESO-3-4",
+    "tipus": "accentuacio",
+    "criteri": "5.3",
+    "criteri_text": "Utilitzar, durant el procés d’escriptura, de manera reflexiva i autònoma, i utilitzant metallenguatge, els coneixements lingüístics textuals i discursius necessaris en la situació d’aprenentatge.",
+    "text": "Completa el text escrivint la paraula correcta de cada buit amb l'accent quan calga.\n\nEn el club de lectura hem començat a comentar una novel·la que ens ha captivat de seguida. La [1] narra les aventures d'un cavaller medieval durant una època de conflictes. El professor ens va recomanar [2] bé el context històric abans d'endinsar-nos en la trama. Al principi de cada [3] apareix la lletra d'una antiga [4] que unix els diferents relats. A més, els personatges han de superar proves tan dures com si foren veritables [5]. Sens dubte, qualsevol [6] que llija este text aprendrà lliçons valuoses sobre la vida.",
+    "buits": [
+      {
+        "buit": 1,
+        "correcta": "història",
+        "distractors": [
+          "história",
+          "historía"
+        ]
+      },
+      {
+        "buit": 2,
+        "correcta": "conéixer",
+        "distractors": [
+          "coneixer",
+          "coneixèr"
+        ]
+      },
+      {
+        "buit": 3,
+        "correcta": "capítol",
+        "distractors": [
+          "capitol",
+          "capitòl"
+        ]
+      },
+      {
+        "buit": 4,
+        "correcta": "cançó",
+        "distractors": [
+          "canço",
+          "cançò"
+        ]
+      },
+      {
+        "buit": 5,
+        "correcta": "exàmens",
+        "distractors": [
+          "examens",
+          "examèns"
+        ]
+      },
+      {
+        "buit": 6,
+        "correcta": "jove",
+        "distractors": [
+          "jovè",
+          "jové"
+        ]
+      }
+    ],
+    "retroalimentacio": "Totes les paraules esdrúixoles s'accentuen necessàriament. Paraules com exàmens guanyen accent gràfic en plural perquè són planes acabades en -ns, mentres que examen no en porta per acabar en -en."
+  },
+  {
+    "id": "ea5c247b",
+    "curs": "1ESO",
+    "tram": "ESO-1-2",
+    "tipus": "pronoms_febles",
+    "criteri": "5.3",
+    "criteri_text": "Utilitzar, durant el procés d’escriptura, de manera reflexiva i amb ajuda puntual del professorat, i incorporant progressivament metallenguatge, els coneixements lingüístics, textuals i discursius necessaris en la situació d’aprenentatge.",
+    "text": "Completa les frases amb el pronom feble adequat en cada cas:\nAhir vam anar a la biblioteca del poble per a buscar un llibre de ciències. La bibliotecària [1] va recomanar un volum molt il·lustrat. Jo vaig agafar el volum i vaig obrir[2] per la primera pàgina. Quan vam acabar de llegir el capítol, [3] vam tornar al seu lloc de la prestatgeria. També necessitàvem cartolines per al treball, però no [4] quedaven en la papereria. Per sort, la professora [5] va portar tres de la sala de professors i nosaltres [6] vam agrair molt.",
+    "buits": [
+      {
+        "buit": 1,
+        "correcta": "ens",
+        "distractors": [
+          "els",
+          "els hi"
+        ]
+      },
+      {
+        "buit": 2,
+        "correcta": "-lo",
+        "distractors": [
+          "'l",
+          "-el",
+          "-la"
+        ]
+      },
+      {
+        "buit": 3,
+        "correcta": "el",
+        "distractors": [
+          "l'",
+          "la"
+        ]
+      },
+      {
+        "buit": 4,
+        "correcta": "en",
+        "distractors": [
+          "n'",
+          "les"
+        ]
+      },
+      {
+        "buit": 5,
+        "correcta": "li",
+        "distractors": [
+          "el",
+          "la",
+          "li'n"
+        ]
+      },
+      {
+        "buit": 6,
+        "correcta": "ho",
+        "distractors": [
+          "el",
+          "lo",
+          "l'"
+        ]
+      }
+    ],
+    "retroalimentacio": "Els pronoms febles adopten diferents formes segons la posició respecte al verb i el so pel qual comença o acaba este. Recorda que el complement directe neutre se substituïx per «ho» i el complement directe indefinit per «en»."
+  },
+  {
+    "id": "f42343de",
+    "curs": "4ESO",
+    "tram": "ESO-3-4",
+    "tipus": "pronoms_febles",
+    "criteri": "1.5",
+    "criteri_text": "Formular generalitzacions, amb progressiva autonomia, sobre aspectes del funcionament de les llengües, a partir de la manipulació, la comparació i la transformació d’enunciats, així com també de la formulació d’hipòtesis i la cerca d’exemples, fent ús del metallenguatge específic i consultant diccionaris, manuals i gramàtiques.",
+    "text": "Ompli els buits amb el pronom feble adequat: He preparat una sopa boníssima per a sopar. Com que estava molt calenta, he decidit deixar[1] refredar un poc. El meu germà volia provar la sopa, així que vaig dir[2]: «Espera, que crema!». Si vols un poc de sopa, dona[3] un plat i et serviré. Ell no va fer cas de l'advertència, no [4]ha fet cas i va cremar[5] la llengua. Al final, de la sopa, no [6]ha sobrat gens.",
+    "buits": [
+      {
+        "buit": 1,
+        "correcta": "-la",
+        "distractors": [
+          "-lo",
+          "-li",
+          "'l"
+        ]
+      },
+      {
+        "buit": 2,
+        "correcta": "-li",
+        "distractors": [
+          "-lo",
+          "'l",
+          "-la"
+        ]
+      },
+      {
+        "buit": 3,
+        "correcta": "'m",
+        "distractors": [
+          "'ns"
+        ]
+      },
+      {
+        "buit": 4,
+        "correcta": "n'",
+        "distractors": [
+          "en",
+          "l'",
+          "hi"
+        ]
+      },
+      {
+        "buit": 5,
+        "correcta": "-se",
+        "distractors": [
+          "'s",
+          "-li"
+        ]
+      },
+      {
+        "buit": 6,
+        "correcta": "n'",
+        "distractors": [
+          "en",
+          "l'",
+          "la"
+        ]
+      }
+    ],
+    "retroalimentacio": "Els complements introduïts per la preposició 'de' se substituïxen pel pronom 'en' (o les seues variants n', -ne, 'n). Els pronoms darrere de verb s'unixen amb guionet si el verb acaba en consonant."
+  },
+  {
+    "id": "f96c3d3c",
+    "curs": "1BAT",
+    "tram": "BAT-1",
+    "tipus": "accentuacio",
+    "criteri": "5.2",
+    "criteri_text": "Incorporar procediments per a enriquir els textos, atenent aspectes discursius, lingüístics i d’estil, amb precisió lèxica i correcció ortogràfica i gramatical.",
+    "text": "Ompli cada buit amb la paraula adequada aplicant la normativa d'accentuació gràfica. Per a redactar bé el projecte, cal [1] a fons els avanços tecnològics. El desenrotllament de la [2] moderna ha transformat completament la comunicació. El professorat ha destacat la gran [3] d'este treball d'investigació. Molts [4] de l'institut participen de manera activa en les jornades científiques. El laboratori ha demanat un [5] de material al departament de tecnologia. Els investigadors van publicar el primer [6] dels resultats la setmana passada.",
+    "buits": [
+      {
+        "buit": 1,
+        "correcta": "conéixer",
+        "distractors": [
+          "coneixer",
+          "coneixèr"
+        ]
+      },
+      {
+        "buit": 2,
+        "correcta": "ciència",
+        "distractors": [
+          "ciencia",
+          "ciéncia"
+        ]
+      },
+      {
+        "buit": 3,
+        "correcta": "innovació",
+        "distractors": [
+          "innovacio",
+          "innovaciò"
+        ]
+      },
+      {
+        "buit": 4,
+        "correcta": "joves",
+        "distractors": [
+          "jovès",
+          "jovés"
+        ]
+      },
+      {
+        "buit": 5,
+        "correcta": "préstec",
+        "distractors": [
+          "prestec",
+          "prèstec"
+        ]
+      },
+      {
+        "buit": 6,
+        "correcta": "volum",
+        "distractors": [
+          "volúm",
+          "vòlum"
+        ]
+      }
+    ],
+    "retroalimentacio": "En valencià, infinitius com «conéixer» i substantius com «préstec» són paraules planes acabades en consonant i duen accent tancat. Les agudes acabades en consonants com -m («volum») i les planes acabades en -es («joves») no en porten."
+  },
+  {
+    "id": "fc8759f6",
+    "curs": "1ESO",
+    "tram": "ESO-1-2",
+    "tipus": "accentuacio",
+    "criteri": "1.5",
+    "criteri_text": "Reflexionar i exemplificar, amb certa autonomia, aspectes del funcionament de les llengües, a partir de l’observació, la comparació entre aquestes i la manipulació de paraules, oracions i textos de distintes llengües, fent ús del metallenguatge.",
+    "text": "Escriu la paraula correcta amb l'accent adequat, o sense, en cada buit: La [1] moderna atrau molts [2]. No és [3] compondre una [4] que agrade a tot el món. Ells volen [5] en el concert de demà i nosaltres [6].",
+    "buits": [
+      {
+        "buit": 1,
+        "correcta": "música",
+        "distractors": [
+          "musica",
+          "musíca"
+        ]
+      },
+      {
+        "buit": 2,
+        "correcta": "joves",
+        "distractors": [
+          "jovès",
+          "jovés"
+        ]
+      },
+      {
+        "buit": 3,
+        "correcta": "fàcil",
+        "distractors": [
+          "facil",
+          "facíl"
+        ]
+      },
+      {
+        "buit": 4,
+        "correcta": "cançó",
+        "distractors": [
+          "canço",
+          "cançò"
+        ]
+      },
+      {
+        "buit": 5,
+        "correcta": "cantar",
+        "distractors": [
+          "cantàr"
+        ]
+      },
+      {
+        "buit": 6,
+        "correcta": "també",
+        "distractors": [
+          "tambe",
+          "tambè"
+        ]
+      }
+    ],
+    "retroalimentacio": "Les paraules agudes s'accentuen si acaben en vocal, -s, -en o -in; les planes, si no acaben en eixes terminacions; i les esdrúixoles, sempre."
+  },
+  {
+    "id": "fcc9049d",
+    "curs": "1ESO",
+    "tram": "ESO-1-2",
+    "tipus": "accentuacio",
+    "criteri": "1.5",
+    "criteri_text": "Reflexionar i exemplificar, amb certa autonomia, aspectes del funcionament de les llengües, a partir de l’observació, la comparació entre aquestes i la manipulació de paraules, oracions i textos de distintes llengües, fent ús del metallenguatge.",
+    "text": "Escriu la paraula correcta amb l'accent adequat, o sense, en cada buit: Demà tenim un [1] molt llarg de l'assignatura d'[2]. He de repassar cada [3] del llibre per a traure bona nota. Els [4] d'esta avaluació són difícils, però espere [5] tot. L'examen d'[6] serà la setmana que ve.",
+    "buits": [
+      {
+        "buit": 1,
+        "correcta": "examen",
+        "distractors": [
+          "examèn",
+          "examén"
+        ]
+      },
+      {
+        "buit": 2,
+        "correcta": "història",
+        "distractors": [
+          "história",
+          "historía"
+        ]
+      },
+      {
+        "buit": 3,
+        "correcta": "pàgina",
+        "distractors": [
+          "pagína"
+        ]
+      },
+      {
+        "buit": 4,
+        "correcta": "exàmens",
+        "distractors": [
+          "examens",
+          "examèns"
+        ]
+      },
+      {
+        "buit": 5,
+        "correcta": "aprovar",
+        "distractors": [
+          "aprovàr",
+          "apròvar"
+        ]
+      },
+      {
+        "buit": 6,
+        "correcta": "anglés",
+        "distractors": [
+          "àngles"
+        ]
+      }
+    ],
+    "retroalimentacio": "Recorda que 'examen' és plana i no s'accentua, però el seu plural 'exàmens' és esdrúixola i sí que en porta."
+  }
+]

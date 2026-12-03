@@ -14,6 +14,7 @@ function resum(e: FilaExercici): string {
   if ('valor' in s) return s.valor ? 'V' : 'F';
   if ('respostes' in s) return s.respostes.join(' / ');
   if ('buits' in s) return s.buits.join(' · ');
+  if ('desplegables' in s) return s.desplegables.map((d) => d.correcta).join(' · ');
   return s.parelles.map((p) => `${p.esquerra} → ${p.dreta}`).join(' · ');
 }
 

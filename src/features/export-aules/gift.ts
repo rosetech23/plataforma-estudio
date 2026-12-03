@@ -3,10 +3,13 @@ import { MARCA_BUIT } from '../ejercicios/esquema.ts';
 import { perCategoria, titol, type ExerciciExport } from './tipus.ts';
 
 // Caràcters reservats de GIFT: ~ = # { } : i la barra invertida. Els salts de línia, com a \n.
+// Moodle guarda el text GIFT en format Moodle (HTML): «<» i «>» van com a entitats, o «<de>» no es veu.
 export function escapaGift(s: string): string {
   return s
     .replace(/\\/g, '\\\\')
     .replace(/([~=#{}:])/g, '\\$1')
+    .replace(/</g, '&lt;')
+    .replace(/>/g, '&gt;')
     .replace(/\r?\n/g, '\\n');
 }
 
@@ -40,6 +43,15 @@ function pregunta(e: ExerciciExport, n: number): string | null {
       const [abans, despres] = e.enunciat.split(MARCA_BUIT) as [string, string];
       return `${cap}${escapaGift(abans)}{=${escapaGift(s.buits[0] ?? '')}${retro(e).replace(/^\n\t/, '')}}${escapaGift(despres)}`;
     }
+    case 'pronoms_febles':
+    case 'accentuacio': {
+      // Un sol buit: «paraula que falta» amb opcions. Amb més d'un, cal Moodle XML.
+      if (!('desplegables' in s) || s.desplegables.length !== 1) return null;
+      const d = s.desplegables[0]!;
+      const [abans, despres] = e.enunciat.split(MARCA_BUIT) as [string, string];
+      const opcions = [`=${escapaGift(d.correcta)}`, ...d.distractors.map((x) => `~${escapaGift(x)}`)].join(' ');
+      return `${cap}${escapaGift(abans)}{${opcions}${retro(e).replace(/^\n\t/, ' ')}}${escapaGift(despres)}`;
+    }
   }
 }
 
@@ -55,7 +67,7 @@ export function exportaGift(es: ExerciciExport[], data = new Date()): { text: st
     });
   }
   if (omesos.length) {
-    blocs.splice(1, 0, `// ${omesos.length} exercicis d'omplir buits amb més d'un buit no caben en GIFT: exporta'ls en Moodle XML.`);
+    blocs.splice(1, 0, `// ${omesos.length} exercicis amb més d'un buit no caben en GIFT: exporta'ls en Moodle XML.`);
   }
   return { text: `${blocs.join('\n\n')}\n`, omesos };
 }

@@ -2,7 +2,14 @@
 // que es guarda i s'exporta. Este mòdul no depén de Next: el fa servir també eval/valencia.
 import { z } from 'zod';
 
-export const TIPUS = ['test', 'vertader_fals', 'resposta_curta', 'emparellar', 'omplir_buits'] as const;
+export const TIPUS = ['test', 'vertader_fals', 'resposta_curta', 'emparellar', 'omplir_buits', 'pronoms_febles', 'accentuacio'] as const;
+// Els de gramàtica: omplir buits amb un desplegable en cada buit i la resposta comprovada
+// (verifica-gramatica.ts). Es generen a banda (generaGramatica), no amb els exercicis del tema.
+export const TIPUS_GRAMATICA = ['pronoms_febles', 'accentuacio'] as const;
+export type TipusGramatica = (typeof TIPUS_GRAMATICA)[number];
+export const esGramatica = (t: string): t is TipusGramatica => (TIPUS_GRAMATICA as readonly string[]).includes(t);
+// Els tipus que ixen d'un tema (la crida general). Els de gramàtica no hi entren.
+export const TIPUS_TEMA = ['test', 'vertader_fals', 'resposta_curta', 'emparellar', 'omplir_buits'] as const;
 export type Tipus = (typeof TIPUS)[number];
 export const SENSE_CRITERI = 'SENSE_CRITERI';
 export const MARCA_BUIT = '___';
@@ -10,12 +17,22 @@ export const MARCA_BUIT = '___';
 export const Parella = z.object({ esquerra: z.string().trim().min(1), dreta: z.string().trim().min(1) });
 export type Parella = z.infer<typeof Parella>;
 
+// Un buit amb desplegable: una opció correcta i d'una a tres d'incorrectes. «explicacio» és per a la
+// professora (per què és la correcta); no la veu el jutge de la prova.
+export const Desplegable = z.object({
+  correcta: z.string().trim().min(1),
+  distractors: z.array(z.string().trim().min(1)).min(1).max(3),
+  explicacio: z.string().optional(),
+});
+export type Desplegable = z.infer<typeof Desplegable>;
+
 export const Solucio = z.union([
   z.object({ correcta: z.number().int().min(0) }),
   z.object({ valor: z.boolean() }),
   z.object({ respostes: z.array(z.string().trim().min(1)).min(1) }),
   z.object({ parelles: z.array(Parella).min(3) }),
   z.object({ buits: z.array(z.string().trim().min(1)).min(1) }),
+  z.object({ desplegables: z.array(Desplegable).min(1) }),
 ]);
 export type Solucio = z.infer<typeof Solucio>;
 
@@ -38,7 +55,7 @@ export function esquemaIA(codis: string[]) {
   return z.object({
     exercicis: z.array(
       z.object({
-        tipus: z.enum(TIPUS),
+        tipus: z.enum(TIPUS_TEMA),
         criteri: z.enum(valors).describe('Codi del criteri que avalua el que ha de fer l\'alumnat per a respondre.'),
         enunciat: z.string(),
         opcions: z.array(z.string()).nullable().describe('Només en test: les quatre opcions. En els altres tipus, null.'),
@@ -89,7 +106,66 @@ export function motiuInvalid(e: Exercici): string | null {
       if (n === 0) return 'sense_buits';
       return n === e.solucio.buits.length ? null : 'buits_no_quadren';
     }
+    case 'pronoms_febles':
+    case 'accentuacio': {
+      if (!('desplegables' in e.solucio)) return 'falten_buits';
+      const n = comptaBuits(e.enunciat);
+      if (n === 0) return 'sense_buits';
+      if (n !== e.solucio.desplegables.length) return 'buits_no_quadren';
+      for (const d of e.solucio.desplegables) {
+        const opcions = [d.correcta, ...d.distractors].map((o) => net(o).toLowerCase());
+        if (new Set(opcions).size !== opcions.length) return 'opcions_repetides';
+      }
+      return null;
+    }
   }
+}
+
+// Esquema de l'eixida de la IA per als exercicis de gramàtica (una crida per tipus).
+export function esquemaGramaticaIA(codis: string[]) {
+  const valors = [...new Set([...codis, SENSE_CRITERI])] as [string, ...string[]];
+  return z.object({
+    exercicis: z.array(
+      z.object({
+        criteri: z.enum(valors).describe('Codi del criteri que avalua la reflexió sobre la llengua que fa l\'exercici.'),
+        enunciat: z.string().describe(`Instrucció d'una línia i, darrere, el text amb cada buit marcat amb ${MARCA_BUIT}.`),
+        buits: z.array(
+          z.object({
+            correcta: z.string().describe('El que va en el buit.'),
+            distractors: z
+              .array(z.string())
+              .nullable()
+              .describe('En pronoms_febles: dues o tres formes incorrectes en eixe buit. En accentuacio: null (les fa el programa).'),
+            explicacio: z.string().describe('Per què és la correcta, en una frase.'),
+          }),
+        ),
+        retroalimentacio: z.string(),
+      }),
+    ),
+  });
+}
+export type ExerciciGramaticaIA = z.infer<ReturnType<typeof esquemaGramaticaIA>>['exercicis'][number];
+
+// Passa l'eixida de la IA d'un exercici de gramàtica a la forma canònica, encara sense comprovar.
+// Els apòstrofs tipogràfics es passen a «'»: és el que espera el diccionari i el que es compara en Aules.
+export const apostrofs = (s: string) => s.replace(/[’ʼ´`]/g, "'");
+export function normalitzaGramatica(x: ExerciciGramaticaIA, tipus: TipusGramatica): Exercici | null {
+  const desplegables = x.buits.map((b) => ({
+    correcta: apostrofs(net(b.correcta)),
+    distractors: tipus === 'accentuacio' ? [] : (b.distractors ?? []).map((d) => apostrofs(net(d))).filter(Boolean),
+    explicacio: net(b.explicacio),
+  }));
+  const e: Exercici = {
+    tipus,
+    criteri: x.criteri === SENSE_CRITERI ? null : x.criteri,
+    enunciat: apostrofs(x.enunciat.trim()).replace(/_{3,}/g, MARCA_BUIT),
+    opcions: null,
+    solucio: { desplegables },
+    retroalimentacio: x.retroalimentacio.trim(),
+  };
+  // Encara sense distractors en l'accentuació: els posa la comprovació. Només es mira que quadre.
+  if (comptaBuits(e.enunciat) !== desplegables.length || desplegables.length === 0) return null;
+  return e;
 }
 
 // Passa l'eixida plana de la IA a la forma canònica. Torna null si l'exercici no és vàlid.
@@ -122,6 +198,8 @@ export function normalitza(x: ExerciciIA): Exercici | null {
     case 'omplir_buits':
       e = { ...base, opcions: null, solucio: { buits: (x.respostes ?? []).map(net).filter(Boolean) } };
       break;
+    default:
+      return null; // els de gramàtica no ixen d'esta crida
   }
   if ('correcta' in e.solucio && e.solucio.correcta < 0) return null;
   return motiuInvalid(e) ? null : e;

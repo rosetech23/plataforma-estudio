@@ -6,7 +6,7 @@
 //  - les que no tenen una sola correcció possible i les ha de decidir ella: «per» + infinitiu,
 //    infinitius amb pronom, primera persona en -o, castellanismes.
 // El que va entre cometes no s'avisa: és una cita del tema.
-import { formesCentrals } from './corrector-valencia.ts';
+import { ARRELS_INCOATIVES, formesCentrals } from './corrector-valencia.ts';
 
 // Límits de paraula que entenen les lletres accentuades (el \b de JavaScript no les entén).
 const paraules = (formes: string) => new RegExp(`(?<![\\p{L}\\p{N}·])(${formes})(?![\\p{L}\\p{N}·])`, 'giu');
@@ -26,6 +26,11 @@ const NO_INFINITIUS = new Set([
   'singular', 'regular', 'familiar',
 ]);
 const PER_INFINITIU = /(?<![\p{L}\p{N}·])per\s+(\p{L}+(?:ar|er|ir|re|ur))(?![\p{L}\p{N}·'’-])/giu;
+
+// Primera persona dels incoatius en -eixo (forma central): en valencià, -isc (serveixo → servisc;
+// produeixo → produïsc). Només les arrels de la llista del corrector, perquè «deixo» no és incoatiu.
+const INCOATIU_1A = new RegExp(`(?<![\\p{L}\\p{N}·])(${ARRELS_INCOATIVES.join('|')})eixo(?![\\p{L}\\p{N}·])`, 'giu');
+const primeraIncoativa = (arrel: string) => `${arrel}${/[aeiou]$/i.test(arrel) && !/[gq]u$/i.test(arrel) ? 'ïsc' : 'isc'}`;
 
 const ALTRES: [RegExp, string][] = [
   [paraules('nen|nena|nens|nenes'), 'xiquet, xiqueta, xiquets, xiquetes'],
@@ -51,6 +56,7 @@ export function avisosValencia(...textos: (string | null | undefined)[]): AvisLl
     for (const m of net.matchAll(PER_INFINITIU)) {
       if (!NO_INFINITIUS.has(m[1]!.toLowerCase())) afig(m[0], `si indica finalitat, «per a ${m[1]}»`);
     }
+    for (const m of net.matchAll(INCOATIU_1A)) afig(m[0], primeraIncoativa(m[1]!.toLowerCase()));
     for (const [re, suggeriment] of ALTRES) for (const m of net.matchAll(re)) afig(m[0], suggeriment);
   }
   return [...vistos.values()];

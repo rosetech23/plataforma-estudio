@@ -28,4 +28,11 @@ describe('detector de formes', () => {
   it('un text valencià net no té avisos', () => {
     expect(formes('Este poema produïx una emoció que definix l’obra de la seua autora.')).toEqual([]);
   });
+
+  it('primera persona dels incoatius en -eixo: servisc, produïsc (a7); «deixo» no és incoatiu', () => {
+    const a = avisosValencia('Jo serveixo la taula i produeixo el text. Deixo el llibre.');
+    expect(a).toContainEqual({ forma: 'serveixo', suggeriment: 'servisc' });
+    expect(a).toContainEqual({ forma: 'produeixo', suggeriment: 'produïsc' });
+    expect(a.find((x) => x.forma === 'deixo')).toBeUndefined();
+  });
 });

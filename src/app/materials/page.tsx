@@ -6,7 +6,7 @@ import { llenguaDe } from '@/i18n/config';
 import { estatPla } from '@/lib/ia/pla-pagament';
 import { sessio } from '@/lib/sessio';
 import { PujaMaterial } from './puja-material';
-import { creaMostraPublica } from './actions';
+import { creaMostraPublica, creaRepasGramatica } from './actions';
 
 const Material = z.object({
   id: z.string(),
@@ -70,6 +70,26 @@ export default async function Materials() {
         </form>
       </section>
 
+      <section className="targeta" data-testid="repas-gramatica">
+        <h2 className="mb-1 text-lg font-semibold">{t('repas_titol')}</h2>
+        <p className="mb-4 text-sm text-stone-600">{t('repas_ajuda')}</p>
+        <form action={creaRepasGramatica} className="flex flex-wrap items-end gap-3">
+          <div>
+            <label htmlFor="curs-repas" className="etiqueta">
+              {t('camp_curs')}
+            </label>
+            <select id="curs-repas" name="curs" className="camp" defaultValue="2ESO">
+              {CURSOS.map((c) => (
+                <option key={c} value={c}>
+                  {NOM_CURS[c][llengua]}
+                </option>
+              ))}
+            </select>
+          </div>
+          <button className="boto">{t('repas_boto')}</button>
+        </form>
+      </section>
+
       <section>
         <h2 className="mb-3 text-lg font-semibold">{t('llista_titol')}</h2>
         {materials.length === 0 ? (
@@ -81,6 +101,9 @@ export default async function Materials() {
                 <Link href={`/materials/${m.id}`} className="flex flex-wrap items-center gap-3 px-4 py-3 hover:bg-stone-50">
                   <span className="font-medium">{m.titulo}</span>
                   <span className="text-sm text-stone-500">{NOM_CURS[m.curso][llengua]}</span>
+                  {m.tipo_fichero === 'gramatica' && (
+                    <span className="rounded bg-teal-50 px-2 py-0.5 text-xs text-teal-800">{t('etiqueta_gramatica')}</span>
+                  )}
                   {m.muestra_publica && (
                     <span className="rounded bg-stone-100 px-2 py-0.5 text-xs text-stone-600">{t('etiqueta_public')}</span>
                   )}

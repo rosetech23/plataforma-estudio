@@ -2,7 +2,7 @@
 
 import { useTranslations } from 'next-intl';
 import { useActionState, useState } from 'react';
-import { MARCA_BUIT, type Exercici } from '@/features/ejercicios/esquema';
+import { esGramatica, MARCA_BUIT, type Desplegable, type Exercici } from '@/features/ejercicios/esquema';
 import { avisosValencia } from '@/features/ejercicios/lint-valencia';
 import { desaExercici, type EstatAccio } from '../actions';
 
@@ -13,7 +13,40 @@ type Props = {
   model: string | null;
   exercici: Exercici;
   criteris: { codi: string; text: string }[];
+  // Paraules del text que el diccionari valencià no reconeix (es calculen en el servidor).
+  desconegudes?: string[];
 };
+
+// Vista prèvia d'un exercici de gramàtica com en Aules: cada buit és un desplegable amb les opcions
+// en ordre alfabètic (en Aules ixen barrejades). Es pot provar; no s'envia amb el formulari.
+function VistaPrevia({ enunciat, desplegables, etiqueta }: { enunciat: string; desplegables: Desplegable[]; etiqueta: string }) {
+  const trossos = enunciat.split(MARCA_BUIT);
+  return (
+    <p className="leading-9 whitespace-pre-wrap">
+      {trossos.map((tros, i) => {
+        const d = desplegables[i];
+        return (
+          <span key={i}>
+            {tros}
+            {d && (
+              <select aria-label={`${etiqueta} ${i + 1}`} className="mx-0.5 rounded border border-teal-300 bg-white px-1 py-0.5 text-sm" defaultValue="">
+                <option value="">{i + 1}…</option>
+                {[d.correcta, ...d.distractors]
+                  .slice()
+                  .sort((a, b) => a.localeCompare(b, 'ca'))
+                  .map((o) => (
+                    <option key={o} value={o}>
+                      {o}
+                    </option>
+                  ))}
+              </select>
+            )}
+          </span>
+        );
+      })}
+    </p>
+  );
+}
 
 const COLOR_ESTAT = {
   propuesto: 'bg-amber-100 text-amber-900',
@@ -21,7 +54,7 @@ const COLOR_ESTAT = {
   descartado: 'bg-stone-200 text-stone-600',
 };
 
-export function TargetaExercici({ id, numero, estat, model, exercici: e, criteris }: Props) {
+export function TargetaExercici({ id, numero, estat, model, exercici: e, criteris, desconegudes = [] }: Props) {
   const t = useTranslations('exercici');
   const [resultat, accio, pendent] = useActionState<EstatAccio, FormData>(desaExercici, null);
   const s = e.solucio;
@@ -32,6 +65,8 @@ export function TargetaExercici({ id, numero, estat, model, exercici: e, criteri
     ...(e.opcions ?? []),
     ...('respostes' in s ? s.respostes : []),
     ...('buits' in s ? s.buits : []),
+    // Dels desplegables només la correcta: els distractors són incorrectes a posta.
+    ...('desplegables' in s ? s.desplegables.map((d) => d.correcta) : []),
     ...('parelles' in s ? s.parelles.flatMap((p) => [p.esquerra, p.dreta]) : []),
   );
   const filesParelles = 'parelles' in s ? [...s.parelles, ...Array(Math.max(0, 6 - s.parelles.length)).fill({ esquerra: '', dreta: '' })] : [];
@@ -75,7 +110,9 @@ export function TargetaExercici({ id, numero, estat, model, exercici: e, criteri
           {t('enunciat')}
         </label>
         <textarea id={`enunciat-${id}`} name="enunciat" defaultValue={e.enunciat} rows={3} className="camp" data-testid="enunciat" />
-        {e.tipus === 'omplir_buits' && <p className="mt-1 text-xs text-stone-500">{t('ajuda_buits', { marca: MARCA_BUIT })}</p>}
+        {(e.tipus === 'omplir_buits' || esGramatica(e.tipus)) && (
+          <p className="mt-1 text-xs text-stone-500">{t('ajuda_buits', { marca: MARCA_BUIT })}</p>
+        )}
       </div>
 
       {e.tipus === 'test' && e.opcions && (
@@ -129,6 +166,41 @@ export function TargetaExercici({ id, numero, estat, model, exercici: e, criteri
         </div>
       )}
 
+      {esGramatica(e.tipus) && 'desplegables' in s && (
+        <div className="space-y-2">
+          <label className="etiqueta" htmlFor={`buits-${id}`}>
+            {t('desplegables')}
+          </label>
+          <textarea
+            id={`buits-${id}`}
+            name="buits"
+            rows={Math.min(10, s.desplegables.length + 1)}
+            className="camp font-mono text-sm"
+            data-testid="buits-gramatica"
+            defaultValue={s.desplegables
+              .map((d) => (e.tipus === 'accentuacio' ? d.correcta : [d.correcta, ...d.distractors].join(' | ')))
+              .join('\n')}
+          />
+          <p className="text-xs text-stone-500">{t(`ajuda_desplegables_${e.tipus}`)}</p>
+          <div className="rounded-md border border-teal-200 bg-teal-50/60 p-3 text-sm" data-testid="vista-previa">
+            <p className="mb-1 text-xs font-medium uppercase tracking-wide text-teal-900">{t('vista_previa')}</p>
+            <VistaPrevia enunciat={e.enunciat} desplegables={s.desplegables} etiqueta={t('desplegables')} />
+            <ol className="mt-2 space-y-1 text-xs text-stone-700" data-testid="solucions-gramatica">
+              {s.desplegables.map((d, i) => (
+                <li key={i}>
+                  <span className="font-semibold text-emerald-800">
+                    {i + 1}. {d.correcta}
+                  </span>
+                  <span className="text-stone-500"> · ✗ {d.distractors.join(' · ✗ ')}</span>
+                  {d.explicacio ? <span className="text-stone-600"> — {d.explicacio}</span> : null}
+                </li>
+              ))}
+            </ol>
+            <p className="mt-2 text-xs text-teal-900">✓ {t('comprovat')}</p>
+          </div>
+        </div>
+      )}
+
       {e.tipus === 'emparellar' && (
         <fieldset className="space-y-2">
           <legend className="etiqueta">{t('parelles')}</legend>
@@ -148,16 +220,25 @@ export function TargetaExercici({ id, numero, estat, model, exercici: e, criteri
         <textarea id={`retro-${id}`} name="retroalimentacio" defaultValue={e.retroalimentacio} rows={2} className="camp" />
       </div>
 
-      {avisos.length > 0 && (
-        <div role="note" className="rounded-md border border-amber-300 bg-amber-50 px-3 py-2 text-sm text-amber-900" data-testid="avisos-llengua">
-          <p className="font-medium">{t('avisos_llengua')}</p>
-          <ul className="list-disc pl-5">
-            {avisos.map((a) => (
-              <li key={a.forma}>
-                «{a.forma}» → {a.suggeriment}
-              </li>
-            ))}
-          </ul>
+      {(avisos.length > 0 || desconegudes.length > 0) && (
+        <div role="note" className="space-y-2 rounded-md border border-amber-300 bg-amber-50 px-3 py-2 text-sm text-amber-900" data-testid="avisos-llengua">
+          {avisos.length > 0 && (
+            <div>
+              <p className="font-medium">{t('avisos_llengua')}</p>
+              <ul className="list-disc pl-5">
+                {avisos.map((a) => (
+                  <li key={a.forma}>
+                    «{a.forma}» → {a.suggeriment}
+                  </li>
+                ))}
+              </ul>
+            </div>
+          )}
+          {desconegudes.length > 0 && (
+            <p data-testid="desconegudes">
+              <span className="font-medium">{t('no_al_diccionari')}</span> {desconegudes.map((p) => `«${p}»`).join(', ')}
+            </p>
+          )}
         </div>
       )}
 
@@ -182,7 +263,9 @@ export function TargetaExercici({ id, numero, estat, model, exercici: e, criteri
         )}
         {resultat?.ok === false && (
           <p role="alert" className="text-sm text-red-700">
-            {t.has(`error_${resultat.error}`) ? t(`error_${resultat.error}`) : t('error_servidor')}
+            {t.has(`error_${resultat.error}`)
+              ? t(`error_${resultat.error}`, { buit: (resultat.buit ?? 0) + 1, forma: resultat.forma ?? '' })
+              : t('error_servidor')}
           </p>
         )}
         {resultat?.ok && <p className="text-sm text-emerald-700">{t('desat')}</p>}

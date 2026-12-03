@@ -3,10 +3,12 @@ import { notFound } from 'next/navigation';
 import { getLocale, getTranslations } from 'next-intl/server';
 import { z } from 'zod';
 import { CURSOS, NOM_CURS } from '@/features/curriculo/cursos';
+import { diccionari, paraulesDesconegudes, textsPerAlDiccionari } from '@/features/ejercicios/diccionari';
 import { aExercici, FilaExercici, SELECT_EXERCICI } from '@/features/ejercicios/files';
 import { llenguaDe } from '@/i18n/config';
 import { sessio } from '@/lib/sessio';
 import { BotoGenerar } from './boto-generar';
+import { BotoGramatica } from './boto-gramatica';
 import { Refresca } from './refresca';
 import { TargetaExercici } from './targeta-exercici';
 
@@ -50,6 +52,12 @@ export default async function PaginaMaterial({ params }: { params: Promise<{ id:
     .parse(crits ?? [])
     .sort((a, b) => a.codigo.localeCompare(b.codigo, undefined, { numeric: true }))
     .map((c) => ({ codi: c.codigo, text: llengua === 'es' ? c.texto_es : c.texto_va }));
+  const senseTema = material.tipo_fichero === 'gramatica';
+  const dic = await diccionari();
+  const fitxes = exercicis.map((f) => {
+    const exercici = aExercici(f);
+    return { f, exercici, desconegudes: paraulesDesconegudes(dic, ...textsPerAlDiccionari(exercici)) };
+  });
   const recompte = {
     propuesto: exercicis.filter((e) => e.estado === 'propuesto').length,
     aprobado: exercicis.filter((e) => e.estado === 'aprobado').length,
@@ -68,6 +76,7 @@ export default async function PaginaMaterial({ params }: { params: Promise<{ id:
           {material.unidad ? ` · ${t('unitat')} ${material.unidad.numero}: ${material.unidad.titulo}` : ''}
           {material.muestra_publica ? ` · ${t('mostra_publica')}` : ''}
         </p>
+        {!senseTema && (
         <details className="mt-4 rounded-md border border-stone-200 bg-stone-50 p-3">
           <summary className="cursor-pointer text-sm font-medium">
             {t('text_extret', { caracters: material.texto.length.toLocaleString(llengua === 'es' ? 'es-ES' : 'ca-ES') })}
@@ -78,18 +87,21 @@ export default async function PaginaMaterial({ params }: { params: Promise<{ id:
             {material.texto.length > MOSTRA_TEXT ? '…' : ''}
           </pre>
         </details>
+        )}
         <div className="mt-4 flex flex-wrap items-center gap-4">
           {material.estado === 'generando' ? (
             <p role="status" className="text-sm font-medium text-teal-800" data-testid="generant">
               {t('generant')}
             </p>
-          ) : (
+          ) : senseTema ? null : (
             <BotoGenerar materialId={material.id} hiHaExercicis={exercicis.length > 0} />
           )}
           {material.estado === 'error' && (
             <p role="alert" className="text-sm text-red-700">
               {material.error === 'cap_exercici'
                 ? t('error_cap_exercici')
+                : material.error === 'cap_gramatica'
+                  ? t('error_cap_gramatica')
                 : material.error === 'sense_saldo'
                   ? t('error_sense_saldo')
                   : t('error_generacio')}
@@ -98,6 +110,12 @@ export default async function PaginaMaterial({ params }: { params: Promise<{ id:
         </div>
         {material.estado === 'generando' && <Refresca />}
       </section>
+
+      {material.estado !== 'generando' && (
+        <section className="targeta">
+          <BotoGramatica materialId={material.id} senseTema={senseTema} />
+        </section>
+      )}
 
       {exercicis.length > 0 && (
         <section className="space-y-4">
@@ -111,15 +129,16 @@ export default async function PaginaMaterial({ params }: { params: Promise<{ id:
             </Link>
           </div>
           <p className="text-sm text-stone-600">{t('revisio_ajuda')}</p>
-          {exercicis.map((e, i) => (
+          {fitxes.map(({ f, exercici, desconegudes }, i) => (
             <TargetaExercici
-              key={`${e.id}-${e.actualizado}`}
-              id={e.id}
+              key={`${f.id}-${f.actualizado}`}
+              id={f.id}
               numero={i + 1}
-              estat={e.estado}
-              model={e.modelo}
-              exercici={aExercici(e)}
+              estat={f.estado}
+              model={f.modelo}
+              exercici={exercici}
               criteris={criteris}
+              desconegudes={desconegudes}
             />
           ))}
         </section>

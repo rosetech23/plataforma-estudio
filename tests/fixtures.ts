@@ -67,3 +67,32 @@ export const EXERCICIS: ExerciciExport[] = [
     solucio: { buits: ['ixen', 'eixim / sortim'] },
   },
 ];
+
+// Exercicis de gramàtica (desplegables), ja comprovats. Un amb tres buits i un amb un sol buit.
+export const GRAMATICA: ExerciciExport[] = [
+  {
+    ...base,
+    id: '00000000-0000-4000-8000-000000000007',
+    tipus: 'pronoms_febles',
+    criteri: '4.1',
+    enunciat: "Tria el pronom. El llibre? ___he llegit. Vull regalar___ a Pau. Les claus? ___ porte jo.",
+    opcions: null,
+    solucio: {
+      desplegables: [
+        { correcta: "L'", distractors: ['El', 'La'], explicacio: 'CD masculí davant de vocal: forma elidida.' },
+        { correcta: '-lo', distractors: ["'l", '-el'] },
+        { correcta: 'Les', distractors: ['Els', "L'"] },
+      ],
+    },
+    retroalimentacio: 'Davant de vocal o h, el pronom s’apostrofa.',
+  },
+  {
+    ...base,
+    id: '00000000-0000-4000-8000-000000000008',
+    tipus: 'accentuacio',
+    criteri: '4.1',
+    enunciat: 'Cada matí prenc un ___ amb llet.',
+    opcions: null,
+    solucio: { desplegables: [{ correcta: 'café', distractors: ['cafe', 'càfe'] }] },
+  },
+];

@@ -1,7 +1,8 @@
 import { DOMParser } from '@xmldom/xmldom';
 import { describe, expect, it } from 'vitest';
-import { escapaCloze, exportaMoodleXml } from '@/features/export-aules/moodle-xml';
-import { EXERCICIS } from './fixtures';
+import { alternatives, escapaCloze, exportaMoodleXml } from '@/features/export-aules/moodle-xml';
+import type { ExerciciExport } from '@/features/export-aules/tipus';
+import { EXERCICIS, GRAMATICA } from './fixtures';
 
 function parseja(xml: string) {
   const errors: string[] = [];
@@ -67,12 +68,69 @@ describe('exportaMoodleXml', () => {
   it('omplir buits: un camp SHORTANSWER per buit, amb la resposta escapada, i «]]>» no trenca el CDATA', () => {
     const q = deTipus('cloze')[1]!;
     const enunciat = q.getElementsByTagName('questiontext')[0]!.textContent ?? '';
-    expect(enunciat).toBe('<p>Ells {1:SHORTANSWER:=ixen} i nosaltres {1:SHORTANSWER:=eixim \\/ sortim} ]]&gt; fi.</p>');
+    // «eixim / sortim» són dos respostes: van separades (=eixim~=sortim), no com una sola.
+    expect(enunciat).toBe('<p>Ells {1:SHORTANSWER:=ixen} i nosaltres {1:SHORTANSWER:=eixim~=sortim} ]]&gt; fi.</p>');
   });
 });
 
-describe('escapaCloze', () => {
-  it('escapa } # ~ / " i la barra invertida', () => {
-    expect(escapaCloze('a}b#c~d/e\\f')).toBe('a\\}b\\#c\\~d\\/e\\\\f');
+// Taula d'a7 (Moodle 4.5.16, 3-12-2026): com queda guardada cada resposta després d'importar-la.
+// Només «\}» i «\#» es desfan; la resta d'escapaments es queden literals i la resposta no puntua.
+describe('escapaCloze (taula d\'a7, Moodle 4.5.16)', () => {
+  it.each([
+    ['}', '\\}'],
+    ['#', '\\#'],
+    ['/', '/'],
+    ['"', '"'],
+    ['\\', '\\'],
+    ["n'", "n'"],
+    ['eixim / sortim', 'eixim / sortim'],
+  ])('%s → %s', (de, a) => {
+    expect(escapaCloze(de)).toBe(a);
+  });
+  it('en SHORTANSWER, l\'asterisc és comodí: va com \\*', () => {
+    expect(escapaCloze('a*b', 'SHORTANSWER')).toBe('a\\*b');
+    expect(escapaCloze('a*b')).toBe('a*b');
+  });
+  it('HTML: & < > com a entitats (el text va dins d\'un enunciat HTML)', () => {
+    expect(escapaCloze('a<b>&c')).toBe('a&lt;b&gt;&amp;c');
+  });
+  it('les alternatives es partixen per « / » o «|»', () => {
+    expect(alternatives('el / lo')).toEqual(['el', 'lo']);
+    expect(alternatives('el|lo')).toEqual(['el', 'lo']);
+    expect(alternatives('1/2')).toEqual(['1/2']);
+  });
+  it('una resposta amb «~» no es pot representar: l\'exercici s\'ometa i es diu', () => {
+    const amb: ExerciciExport = { ...EXERCICIS[4]!, id: 'x', solucio: { buits: ['a~b'] } };
+    expect(exportaMoodleXml([amb]).omesos).toEqual(['x']);
+  });
+});
+
+describe('exportaMoodleXml: gramàtica (desplegables)', () => {
+  const { text, omesos } = exportaMoodleXml(GRAMATICA);
+  const { doc, errors } = parseja(text);
+  const cloze = Array.from(doc.getElementsByTagName('question')).filter((q) => q.getAttribute('type') === 'cloze');
+
+  it('cada exercici és un Cloze amb un desplegable barrejat per buit', () => {
+    expect(errors).toEqual([]);
+    expect(omesos).toEqual([]);
+    expect(cloze).toHaveLength(2);
+    const enunciat = cloze[0]!.getElementsByTagName('questiontext')[0]!.textContent ?? '';
+    expect(enunciat).toBe(
+      "<p>Tria el pronom. El llibre? {1:MULTICHOICE_S:=L'~El~La}he llegit. Vull regalar{1:MULTICHOICE_S:=-lo~'l~-el} a Pau. Les claus? {1:MULTICHOICE_S:=Les~Els~L'} porte jo.</p>",
+    );
+    expect(cloze[1]!.getElementsByTagName('questiontext')[0]!.textContent).toBe('<p>Cada matí prenc un {1:MULTICHOICE_S:=café~cafe~càfe} amb llet.</p>');
+  });
+
+  it('la retroalimentació porta la regla i la resposta de cada buit amb la seua explicació', () => {
+    const retro = cloze[0]!.getElementsByTagName('generalfeedback')[0]!.textContent ?? '';
+    expect(retro).toContain('<p>Davant de vocal o h, el pronom s’apostrofa.</p>');
+    expect(retro).toContain("<li>1. <strong>L'</strong>: CD masculí davant de vocal: forma elidida.</li>");
+    expect(retro).toContain('<li>2. <strong>-lo</strong></li>');
+  });
+
+  it('una opció amb «~» fa que s\'ometa', () => {
+    const g = GRAMATICA[1]!;
+    const amb: ExerciciExport = { ...g, id: 'y', solucio: { desplegables: [{ correcta: 'café', distractors: ['ca~fe'] }] } };
+    expect(exportaMoodleXml([amb]).omesos).toEqual(['y']);
   });
 });

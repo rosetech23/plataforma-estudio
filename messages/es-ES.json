@@ -57,7 +57,11 @@
     "error_sense_text": "No se ha encontrado texto en el documento (puede ser un PDF escaneado). Pega el texto del tema.",
     "error_massa_llarg": "El tema es demasiado largo. Divídelo en partes más pequeñas.",
     "error_illegible": "No se ha podido leer el documento. Comprueba que no está dañado o pega el texto.",
-    "error_sense_fitxer": "Elige un archivo o pega el texto del tema."
+    "error_sense_fitxer": "Elige un archivo o pega el texto del tema.",
+    "repas_titol": "Repaso de gramática sin tema",
+    "repas_ajuda": "Ejercicios de rellenar huecos de pronoms febles y de accentuació para el repaso diario, con frases nuevas adecuadas al curso. No hace falta subir nada.",
+    "repas_boto": "Crea el repaso",
+    "etiqueta_gramatica": "gramática"
   },
   "material": {
     "tornar": "Todos los temas",
@@ -79,7 +83,15 @@
     "error_pla_desconegut": "No se ha podido comprobar el plan de la IA. Vuelve a intentarlo dentro de unos minutos.",
     "error_no_trobat": "No se ha encontrado el tema.",
     "error_sense_criteris": "No hay criterios de evaluación para este curso.",
-    "error_sense_saldo": "La IA se ha quedado sin saldo y no puede generar ejercicios. Avisa a la administración de la plataforma."
+    "error_sense_saldo": "La IA se ha quedado sin saldo y no puede generar ejercicios. Avisa a la administración de la plataforma.",
+    "gramatica_titol": "Ejercicios de gramática (rellenar huecos)",
+    "gramatica_ajuda": "Cada hueco es un desplegable. El programa comprueba cada respuesta antes de enseñártela: los acentos, con el diccionario valenciano de Softcatalà; los pronombres, la forma y cómo se unen al verbo. Lo que no pasa la comprobación no sale.",
+    "gramatica_sobre_tema": "Las frases tratan del tema de este material.",
+    "gramatica_tipus": "Tipo",
+    "gramatica_generar": "Genera ejercicios de gramática",
+    "repas_sense_tema": "Repaso de gramática: frases nuevas adecuadas al curso, sin tema.",
+    "error_cap_gramatica": "Ningún ejercicio ha pasado la comprobación. Vuelve a intentarlo.",
+    "error_tipus_gramatica": "Elige el tipo de ejercicio."
   },
   "exercici": {
     "tipus_test": "Test",
@@ -128,7 +140,24 @@
     "error_calen_parelles": "Hacen falta al menos 3 parejas completas.",
     "error_falten_buits": "Escribe la respuesta de cada hueco.",
     "error_sense_buits": "El enunciado no tiene ningún hueco (___).",
-    "error_buits_no_quadren": "El número de huecos no coincide con el de respuestas."
+    "error_buits_no_quadren": "El número de huecos no coincide con el de respuestas.",
+    "tipus_pronoms_febles": "Pronoms febles (pronombres átonos)",
+    "tipus_accentuacio": "Accentuació (acentuación)",
+    "desplegables": "Huecos",
+    "ajuda_desplegables_pronoms_febles": "Una línea por hueco, en el orden del texto: primero la correcta y después las incorrectas, separadas por «|». Ej.: l’ | el | la. Al guardar, el programa lo vuelve a comprobar.",
+    "ajuda_desplegables_accentuacio": "Una línea por hueco, en el orden del texto: la palabra bien escrita. Las opciones incorrectas las hace el programa con el diccionario valenciano.",
+    "vista_previa": "Cómo lo ve el alumnado",
+    "comprovat": "Respuestas comprobadas por el programa.",
+    "no_al_diccionari": "Palabras que no están en el diccionario (revísalas; pueden ser nombres propios):",
+    "error_gramatica_tipus": "Petición no válida.",
+    "error_gramatica_buits_no_quadren": "El número de huecos (___) no coincide con el de líneas.",
+    "error_gramatica_correcta_no_es_una_paraula": "Hueco {buit}: «{forma}» no es una sola palabra.",
+    "error_gramatica_correcta_fora_diccionari": "Hueco {buit}: «{forma}» no está en el diccionario valenciano. No se puede guardar así.",
+    "error_gramatica_correcta_no_es_pronom": "Hueco {buit}: «{forma}» no es una forma de pronombre átono.",
+    "error_gramatica_enllac": "Hueco {buit}: «{forma}» no se une bien al verbo (guion, apóstrofo o espacio), o el diccionario no la acepta escrita así.",
+    "error_gramatica_reforcada_darrere": "Hueco {buit}: «{forma}»: detrás del verbo no van las formas reforzadas (em, et, es, el, els, ens, en).",
+    "error_gramatica_elisio": "Hueco {buit}: «{forma}» no encaja con el verbo siguiente (ante vocal o h va apostrofado; ante consonante, no).",
+    "error_gramatica_pocs_buits": "Hacen falta al menos 3 huecos que pasen la comprobación."
   },
   "banc": {
     "sense_departament": "Tu cuenta todavía no está en ningún departamento. Pídelo a la administración.",
@@ -141,7 +170,7 @@
     "recompte": "{n} ejercicios aprobados",
     "exportar_gift": "Exportar en GIFT",
     "exportar_xml": "Exportar en Moodle XML",
-    "exportar_ajuda": "Si no marcas ninguno, se exportan todos los del filtro. En Aules: Banco de preguntas → Importar. Cada criterio va en su propia categoría. Los ejercicios de rellenar huecos con más de un hueco sólo salen en Moodle XML.",
+    "exportar_ajuda": "Si no marcas ninguno, se exportan todos los del filtro. En Aules: Banco de preguntas → Importar. Cada criterio sale en una categoría propia. Los ejercicios con más de un hueco solo salen en Moodle XML.",
     "criteri": "Criterio",
     "selecciona": "Selecciona el ejercicio",
     "solucio": "Solución"

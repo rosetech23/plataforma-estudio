@@ -14,20 +14,59 @@ function html(s: string): string {
 
 const text = (s: string) => `<text>${escapaXml(s)}</text>`;
 
-// Dins d'una resposta incrustada (cloze) cal escapar } # ~ / " i la barra invertida.
-export function escapaCloze(s: string): string {
-  return escapaXml(s).replace(/([\\}#~/"])/g, '\\$1');
+const escapaHtml = (s: string) => s.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;');
+
+// Respostes incrustades (Cloze). Provat per a7 important i corregint intents en un Moodle 4.5.16
+// (3-12-2026): Moodle només desfà l'escapament de «\}» i «\#»; «\/», «\"», «\\» i «\~» es queden
+// literals i la resposta deixa de puntuar. «/» i «"» sense escapar funcionen, i l'apòstrof també.
+// Una resposta amb «~» no es pot representar (separa respostes): l'exercici s'ometa.
+// En SHORTANSWER, «*» és un comodí: per a un asterisc literal va «\*».
+export function escapaCloze(s: string, tipus: 'SHORTANSWER' | 'MULTICHOICE' = 'MULTICHOICE'): string {
+  const x = escapaHtml(s).replace(/([}#])/g, '\\$1');
+  return tipus === 'SHORTANSWER' ? x.replace(/\*/g, '\\*') : x;
 }
 
-function capcalera(e: ExerciciExport, n: number, tipus: string, enunciat?: string): string {
+// Alternatives d'un buit de resposta curta: «el / lo» o «el | lo» són dos respostes vàlides, i en
+// Cloze van separades (=el~=lo). Mai juntes en una sola resposta: no puntuaria cap de les dos.
+export const alternatives = (s: string) =>
+  s
+    .split(/\s+\/\s+|\s*\|\s*/)
+    .map((x) => x.trim())
+    .filter(Boolean);
+
+// Enunciat d'un Cloze dins de CDATA: cada «___» es canvia pel seu camp. Si algun camp no es pot
+// representar (porta «~»), torna null i l'exercici s'ometa.
+function enunciatCloze(enunciat: string, camps: (string | null)[]): string | null {
+  if (camps.some((c) => c === null)) return null;
+  const trossos = enunciat.split(MARCA_BUIT);
+  let cos = escapaHtml(trossos[0] ?? '');
+  camps.forEach((c, i) => {
+    cos += `${c}${escapaHtml(trossos[i + 1] ?? '')}`;
+  });
+  return `<![CDATA[<p>${cos.replace(/\r?\n/g, '<br>').replace(/]]>/g, ']]]]><![CDATA[>')}</p>]]>`;
+}
+
+const ambTilde = (xs: string[]) => xs.some((x) => x.includes('~'));
+
+function capcalera(e: ExerciciExport, n: number, tipus: string, enunciat?: string, retro?: string): string {
   return [
     `  <question type="${tipus}">`,
     `    <name>${text(titol(e, n))}</name>`,
     `    <questiontext format="html"><text>${enunciat ?? html(e.enunciat)}</text></questiontext>`,
-    `    <generalfeedback format="html"><text>${e.retroalimentacio.trim() ? html(e.retroalimentacio.trim()) : ''}</text></generalfeedback>`,
+    `    <generalfeedback format="html"><text>${retro ?? (e.retroalimentacio.trim() ? html(e.retroalimentacio.trim()) : '')}</text></generalfeedback>`,
     '    <defaultgrade>1</defaultgrade>',
     '    <hidden>0</hidden>',
   ].join('\n');
+}
+
+// Retroalimentació d'un exercici de gramàtica: la regla i, per a cada buit, la resposta i per què.
+function retroGramatica(e: ExerciciExport): string {
+  if (!('desplegables' in e.solucio)) return '';
+  const items = e.solucio.desplegables
+    .map((d, i) => `<li>${i + 1}. <strong>${escapaHtml(d.correcta)}</strong>${d.explicacio ? `: ${escapaHtml(d.explicacio)}` : ''}</li>`)
+    .join('');
+  const regla = e.retroalimentacio.trim() ? `<p>${escapaHtml(e.retroalimentacio.trim())}</p>` : '';
+  return `<![CDATA[${`${regla}<ul>${items}</ul>`.replace(/]]>/g, ']]]]><![CDATA[>')}]]>`;
 }
 
 const resposta = (fraccio: number, contingut: string, format = 'html') =>
@@ -79,13 +118,26 @@ function pregunta(e: ExerciciExport, n: number): string | null {
       ].join('\n');
     case 'omplir_buits': {
       if (!('buits' in s)) return null;
-      const trossos = e.enunciat.split(MARCA_BUIT);
-      let cos = escapaXml(trossos[0] ?? '');
-      s.buits.forEach((b, i) => {
-        cos += `{1:SHORTANSWER:=${escapaCloze(b)}}${escapaXml(trossos[i + 1] ?? '')}`;
+      const camps = s.buits.map((b) => {
+        const alts = alternatives(b);
+        return ambTilde(alts) ? null : `{1:SHORTANSWER:${alts.map((a) => `=${escapaCloze(a, 'SHORTANSWER')}`).join('~')}}`;
       });
-      const enunciat = `<![CDATA[<p>${cos.replace(/\r?\n/g, '<br>').replace(/]]>/g, ']]]]><![CDATA[>')}</p>]]>`;
+      const enunciat = enunciatCloze(e.enunciat, camps);
+      if (!enunciat) return null;
       return [capcalera(e, n, 'cloze', enunciat), '    <penalty>0.3333333</penalty>', '  </question>'].join('\n');
+    }
+    case 'pronoms_febles':
+    case 'accentuacio': {
+      if (!('desplegables' in s)) return null;
+      // Desplegable amb les opcions barrejades (MULTICHOICE_S): una correcta i la resta a 0.
+      const camps = s.desplegables.map((d) =>
+        ambTilde([d.correcta, ...d.distractors])
+          ? null
+          : `{1:MULTICHOICE_S:=${escapaCloze(d.correcta)}${d.distractors.map((x) => `~${escapaCloze(x)}`).join('')}}`,
+      );
+      const enunciat = enunciatCloze(e.enunciat, camps);
+      if (!enunciat) return null;
+      return [capcalera(e, n, 'cloze', enunciat, retroGramatica(e)), '    <penalty>0.3333333</penalty>', '  </question>'].join('\n');
     }
   }
 }

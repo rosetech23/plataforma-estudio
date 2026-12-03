@@ -168,6 +168,16 @@ export function corregixExercici(e: Exercici): { exercici: Exercici; canvis: Can
     solucio = { respostes: [...new Set([...corregides, ...s.respostes])] };
   } else if ('buits' in s) solucio = { buits: s.buits.map(c) };
   else if ('parelles' in s) solucio = { parelles: s.parelles.map((p) => ({ esquerra: c(p.esquerra), dreta: c(p.dreta) })) };
+  // En els desplegables es corregix la correcta i l'explicació, mai els distractors: un distractor
+  // és una forma incorrecta a posta.
+  else if ('desplegables' in s)
+    solucio = {
+      desplegables: s.desplegables.map((d) => ({
+        ...d,
+        correcta: c(d.correcta),
+        ...(d.explicacio !== undefined ? { explicacio: c(d.explicacio) } : {}),
+      })),
+    };
   const exercici: Exercici = {
     ...e,
     enunciat: c(e.enunciat),

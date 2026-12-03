@@ -26,7 +26,7 @@ async function pujaTema(page: Page, titol: string, curs: string, fitxer: string,
 }
 
 async function generaIEspera(page: Page): Promise<number> {
-  await page.getByRole('button', { name: 'Genera exercicis' }).click();
+  await page.getByRole('button', { name: 'Genera exercicis', exact: true }).click();
   await expect(page.getByTestId('generant')).toBeVisible();
   // La pàgina es refresca sola cada 3 s mentre genera.
   await expect(page.getByTestId('exercici').first()).toBeVisible({ timeout: ESPERA_GENERACIO });
@@ -134,6 +134,44 @@ test('flux complet en producció', async ({ page, browser, request }) => {
     const preguntes = Array.from(doc.getElementsByTagName('question')).filter((q) => q.getAttribute('type') !== 'category');
     expect(preguntes).toHaveLength(3);
     expect(xml).toContain('(revisat en la prova)');
+  });
+
+  await test.step('gramàtica: repàs sense tema, pronoms febles comprovats, aprovar-ne un', async () => {
+    await page.goto('/materials');
+    const repas = page.getByTestId('repas-gramatica');
+    await repas.getByLabel('Curs', { exact: true }).selectOption('1ESO');
+    await repas.getByRole('button', { name: 'Crea el repàs' }).click();
+    await page.waitForURL(/\/materials\/[0-9a-f-]{36}$/);
+    await expect(page.getByRole('heading', { level: 1 })).toContainText('Repàs de gramàtica');
+    await page.getByTestId('tipus-gramatica').selectOption('pronoms_febles');
+    await page.getByTestId('generar-gramatica').click();
+    await expect(page.getByTestId('generant')).toBeVisible();
+    await expect(page.getByTestId('exercici').first()).toBeVisible({ timeout: ESPERA_GENERACIO });
+    await expect(page.getByTestId('generant')).toHaveCount(0);
+    const n = await page.getByTestId('exercici').count();
+    console.log(`gramàtica: ${n} exercicis de pronoms febles`);
+    const primer = page.getByTestId('exercici').nth(0);
+    // Cada buit és un desplegable, i la correcta ha passat la comprovació amb el diccionari.
+    expect(await primer.getByTestId('vista-previa').locator('select').count()).toBeGreaterThanOrEqual(3);
+    await expect(primer.getByTestId('solucions-gramatica')).toBeVisible();
+    await primer.getByTestId('aprovar').click();
+    await expect(page.getByTestId('exercici').nth(0).getByTestId('estat')).toHaveText('Aprovat');
+  });
+
+  await test.step('el Cloze de gramàtica ix en Moodle XML', async () => {
+    await page.goto('/banc');
+    await expect(page.getByTestId('banc-recompte')).toHaveText('4 exercicis aprovats');
+    const [baixada] = await Promise.all([page.waitForEvent('download'), page.getByTestId('export-xml').click()]);
+    const fitxer = path.join(FIXTURES, `gramatica-${baixada.suggestedFilename()}`);
+    await baixada.saveAs(fitxer);
+    const xml = fs.readFileSync(fitxer, 'utf8');
+    const errors: string[] = [];
+    const doc = new DOMParser({ errorHandler: { warning: () => {}, error: (m: string) => errors.push(m), fatalError: (m: string) => errors.push(m) } }).parseFromString(xml, 'text/xml');
+    expect(errors).toEqual([]);
+    const cloze = Array.from(doc.getElementsByTagName('question')).filter((q) => q.getAttribute('type') === 'cloze');
+    const ambDesplegables = cloze.filter((q) => (q.getElementsByTagName('questiontext')[0]?.textContent ?? '').includes(':MULTICHOICE_S:='));
+    expect(ambDesplegables.length).toBeGreaterThanOrEqual(1);
+    expect(xml).toContain(`$course$/top/${DEPARTAMENT_PROVA} · 1ESO`);
   });
 
   await test.step('canviar d\'idioma', async () => {

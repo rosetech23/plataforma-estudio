@@ -1,12 +1,14 @@
 import { describe, expect, it } from 'vitest';
 import { escapaGift, exportaGift } from '@/features/export-aules/gift';
-import { EXERCICIS } from './fixtures';
+import { EXERCICIS, GRAMATICA } from './fixtures';
 
 const DATA = new Date('2026-12-04T08:00:00Z');
 
 describe('escapaGift', () => {
   it('escapa els caràcters reservats de GIFT i els salts de línia', () => {
     expect(escapaGift('a~b=c#d{e}f:g\\h\ni')).toBe('a\\~b\\=c\\#d\\{e\\}f\\:g\\\\h\\ni');
+    // Moodle guarda el GIFT en format HTML: «<de>» no es veuria (a7, Moodle 4.5.16).
+    expect(escapaGift('tenir <de>')).toBe('tenir &lt;de&gt;');
   });
 });
 
@@ -15,7 +17,7 @@ describe('exportaGift', () => {
 
   it('ometa només l\'omplir buits amb més d\'un buit, i ho avisa', () => {
     expect(omesos).toEqual(['00000000-0000-4000-8000-000000000006']);
-    expect(text).toContain("1 exercicis d'omplir buits amb més d'un buit no caben en GIFT");
+    expect(text).toContain("1 exercicis amb més d'un buit no caben en GIFT");
   });
 
   it('agrupa per curs i criteri en categories de Moodle', () => {
@@ -41,11 +43,19 @@ describe('exportaGift', () => {
   });
 
   it('emparellar', () => {
-    expect(text).toContain('{\n\t=meva -> meua\n\t=sortir -> eixir\n\t=tenir <de> -> tindre & co\n}');
+    expect(text).toContain('{\n\t=meva -> meua\n\t=sortir -> eixir\n\t=tenir &lt;de&gt; -> tindre & co\n}');
   });
 
   it('omplir un buit: paraula que falta enmig del text', () => {
     expect(text).toContain('::1.1 · omplir buits · 02::Jo {=isc} a casa cada dia.');
+  });
+});
+
+describe('exportaGift: gramàtica', () => {
+  const { text, omesos } = exportaGift(GRAMATICA, DATA);
+  it('un sol buit: paraula que falta amb opcions; amb més d\'un, s\'ometa', () => {
+    expect(omesos).toEqual(['00000000-0000-4000-8000-000000000007']);
+    expect(text).toContain('::4.1 · accentuació · 02::Cada matí prenc un {=café ~cafe ~càfe} amb llet.');
   });
 });
 

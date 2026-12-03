@@ -4,9 +4,11 @@ import { revalidatePath } from 'next/cache';
 import { redirect } from 'next/navigation';
 import { after } from 'next/server';
 import { z } from 'zod';
-import { CURSOS, esCurs } from '@/features/curriculo/cursos';
-import { motiuInvalid, TIPUS, type Exercici, type Parella } from '@/features/ejercicios/esquema';
-import { GeneracioError, generaExercicis } from '@/features/ejercicios/generar';
+import { CURSOS, esCurs, NOM_CURS, type Curs } from '@/features/curriculo/cursos';
+import { diccionari } from '@/features/ejercicios/diccionari';
+import { apostrofs, esGramatica, motiuInvalid, Solucio, TIPUS, TIPUS_GRAMATICA, type Desplegable, type Exercici, type Parella } from '@/features/ejercicios/esquema';
+import { verificaGramatica } from '@/features/ejercicios/verifica-gramatica';
+import { GeneracioError, generaExercicis, generaGramatica, type ResultatGeneracio } from '@/features/ejercicios/generar';
 import { mostraPerCurs } from '@/features/material/mostres';
 import { env, models } from '@/lib/env';
 import { estatPla } from '@/lib/ia/pla-pagament';
@@ -14,6 +16,7 @@ import { sessio } from '@/lib/sessio';
 import { supabaseAdmin } from '@/lib/supabase/admin';
 
 const NOMBRE_EXERCICIS = 10;
+const NOMBRE_GRAMATICA = 4; // exercicis de 6 buits per crida: dos o tres dies de repàs
 
 // Tema públic de mostra (Viquipèdia, CC BY-SA): es pot processar encara que la clau estiga en el
 // pla gratuït. L'insereix el servidor amb service_role perquè és l'únic que pot marcar-lo públic.
@@ -51,7 +54,86 @@ const Material = z.object({
   texto: z.string(),
 });
 
-export type EstatAccio = { ok: boolean; error?: string } | null;
+// La generació es fa després de respondre (after): es guarden els exercicis, el consum i l'estat del
+// material. La comparteixen els exercicis del tema i els de gramàtica.
+type MaterialGen = { id: string; departamento_id: string; curso: Curs; unidad_id: string | null };
+function enSegonPla(
+  material: MaterialGen,
+  userId: string,
+  idPerCodi: Map<string, string>,
+  errorBuit: 'cap_exercici' | 'cap_gramatica',
+  genera: () => Promise<ResultatGeneracio>,
+) {
+  const user = { id: userId };
+  after(async () => {
+    const admin = supabaseAdmin();
+    const t0 = Date.now();
+    try {
+      const r = await genera();
+      const files = r.exercicis.map((e, i) => ({
+        departamento_id: material.departamento_id,
+        material_id: material.id,
+        criterio_id: e.criteri ? (idPerCodi.get(e.criteri) ?? null) : null,
+        unidad_id: material.unidad_id,
+        curso: material.curso,
+        tipo: e.tipus,
+        enunciado: e.enunciat,
+        opciones: e.opcions,
+        solucion: e.solucio,
+        retroalimentacion: e.retroalimentacio,
+        idioma: 'va',
+        modelo: r.model,
+        creado_por: user.id,
+        orden: i,
+      }));
+      if (files.length) {
+        const { error } = await admin.from('ejercicios').insert(files);
+        if (error) throw new Error(error.message);
+      }
+      await admin.from('generaciones').insert({
+        departamento_id: material.departamento_id,
+        material_id: material.id,
+        modelo: r.model,
+        tokens_entrada: r.tokensEntrada,
+        tokens_salida: r.tokensEixida,
+        tokens_razonamiento: r.tokensRaonament,
+        coste_usd: r.costUsd,
+        llamadas: r.crides,
+        duracion_ms: r.ms,
+        ejercicios: files.length,
+        estado: 'ok',
+      });
+      await admin
+        .from('materiales')
+        .update({ estado: files.length ? 'generado' : 'error', error: files.length ? null : errorBuit })
+        .eq('id', material.id);
+    } catch (e) {
+      const missatge = e instanceof Error ? e.message : String(e);
+      // Les crides fallides també poden haver costat (un objecte mal format es factura).
+      const crides = e instanceof GeneracioError ? e.crides : [];
+      const suma = (k: 'entrada' | 'eixida' | 'raonament') => crides.reduce((t, c) => t + c[k], 0);
+      await admin.from('generaciones').insert({
+        departamento_id: material.departamento_id,
+        material_id: material.id,
+        modelo: crides.at(-1)?.model ?? models()[0] ?? 'desconegut',
+        tokens_entrada: suma('entrada'),
+        tokens_salida: suma('eixida'),
+        tokens_razonamiento: suma('raonament'),
+        coste_usd: crides.reduce((t, c) => t + c.costUsd, 0),
+        llamadas: crides,
+        duracion_ms: Date.now() - t0,
+        ejercicios: 0,
+        estado: 'error',
+        error: missatge.slice(0, 1000),
+      });
+      // Codi traduïble per a la interfície: sense saldo, o error genèric de generació.
+      const codi = /prepayment credits are depleted|402/i.test(missatge) ? 'sense_saldo' : missatge.slice(0, 500);
+      await admin.from('materiales').update({ estado: 'error', error: codi }).eq('id', material.id);
+    }
+  });
+}
+
+export type EstatAccio = { ok: boolean; error?: string; buit?: number; forma?: string } | null;
 
 // Encarrega la generació i torna de seguida: la feina es fa després de respondre (after) i la
 // pàgina es refresca sola mentre el material està «generando».
@@ -96,83 +178,92 @@ export async function generar(_previ: EstatAccio, dades: FormData): Promise<Esta
   await sb.from('materiales').update({ estado: 'generando', error: null }).eq('id', material.id);
   const idPerCodi = new Map(criteris.map((c) => [c.codigo, c.id]));
 
-  after(async () => {
-    const admin = supabaseAdmin();
-    const t0 = Date.now();
-    try {
-      const r = await generaExercicis({
-        apiKey: env().GEMINI_API_KEY,
-        models: models(),
-        curs: material.curso,
-        criteris: criteris.map((c) => ({ codi: c.codigo, text: c.texto_va })),
-        unitat,
-        material: material.texto,
-        nombre: NOMBRE_EXERCICIS,
-      });
-      const files = r.exercicis.map((e, i) => ({
-        departamento_id: material.departamento_id,
-        material_id: material.id,
-        criterio_id: e.criteri ? (idPerCodi.get(e.criteri) ?? null) : null,
-        unidad_id: material.unidad_id,
-        curso: material.curso,
-        tipo: e.tipus,
-        enunciado: e.enunciat,
-        opciones: e.opcions,
-        solucion: e.solucio,
-        retroalimentacion: e.retroalimentacio,
-        idioma: 'va',
-        modelo: r.model,
-        creado_por: user.id,
-        orden: i,
-      }));
-      if (files.length) {
-        const { error } = await admin.from('ejercicios').insert(files);
-        if (error) throw new Error(error.message);
-      }
-      await admin.from('generaciones').insert({
-        departamento_id: material.departamento_id,
-        material_id: material.id,
-        modelo: r.model,
-        tokens_entrada: r.tokensEntrada,
-        tokens_salida: r.tokensEixida,
-        tokens_razonamiento: r.tokensRaonament,
-        coste_usd: r.costUsd,
-        llamadas: r.crides,
-        duracion_ms: r.ms,
-        ejercicios: files.length,
-        estado: 'ok',
-      });
-      await admin
-        .from('materiales')
-        .update({ estado: files.length ? 'generado' : 'error', error: files.length ? null : 'cap_exercici' })
-        .eq('id', material.id);
-    } catch (e) {
-      const missatge = e instanceof Error ? e.message : String(e);
-      // Les crides fallides també poden haver costat (un objecte mal format es factura).
-      const crides = e instanceof GeneracioError ? e.crides : [];
-      const suma = (k: 'entrada' | 'eixida' | 'raonament') => crides.reduce((t, c) => t + c[k], 0);
-      await admin.from('generaciones').insert({
-        departamento_id: material.departamento_id,
-        material_id: material.id,
-        modelo: crides.at(-1)?.model ?? models()[0] ?? 'desconegut',
-        tokens_entrada: suma('entrada'),
-        tokens_salida: suma('eixida'),
-        tokens_razonamiento: suma('raonament'),
-        coste_usd: crides.reduce((t, c) => t + c.costUsd, 0),
-        llamadas: crides,
-        duracion_ms: Date.now() - t0,
-        ejercicios: 0,
-        estado: 'error',
-        error: missatge.slice(0, 1000),
-      });
-      // Codi traduïble per a la interfície: sense saldo, o error genèric de generació.
-      const codi = /prepayment credits are depleted|402/i.test(missatge) ? 'sense_saldo' : missatge.slice(0, 500);
-      await admin.from('materiales').update({ estado: 'error', error: codi }).eq('id', material.id);
-    }
-  });
+  enSegonPla(material, user.id, idPerCodi, 'cap_exercici', () =>
+    generaExercicis({
+      apiKey: env().GEMINI_API_KEY,
+      models: models(),
+      curs: material.curso,
+      criteris: criteris.map((c) => ({ codi: c.codigo, text: c.texto_va })),
+      unitat,
+      material: material.texto,
+      nombre: NOMBRE_EXERCICIS,
+    }),
+  );
 
   revalidatePath(`/materials/${material.id}`);
   return { ok: true };
+}
+
+// Exercicis de gramàtica (pronoms febles o accentuació) sobre un material, o sense tema si el material
+// és un repàs de gramàtica (tipo_fichero «gramatica», sense text).
+export async function generarGramatica(_previ: EstatAccio, dades: FormData): Promise<EstatAccio> {
+  const id = String(dades.get('material') ?? '');
+  const tipus = z.enum(TIPUS_GRAMATICA).safeParse(dades.get('tipus'));
+  if (!tipus.success) return { ok: false, error: 'tipus_gramatica' };
+  const { sb, user } = await sessio();
+  const { data } = await sb
+    .from('materiales')
+    .select('id, departamento_id, curso, unidad_id, muestra_publica, texto, tipo_fichero')
+    .eq('id', id)
+    .maybeSingle();
+  const m = Material.extend({ tipo_fichero: z.string().nullable() }).safeParse(data);
+  if (!m.success) return { ok: false, error: 'no_trobat' };
+  const material = m.data;
+  const senseTema = material.tipo_fichero === 'gramatica';
+
+  const pla = await estatPla();
+  if (pla === 'sense_saldo') return { ok: false, error: 'sense_saldo' };
+  // Sense tema no s'envia res del departament (només el curs i els criteris oficials).
+  if (!senseTema && !material.muestra_publica && pla !== 'pagament') {
+    return { ok: false, error: pla === 'gratuit' ? 'pla_gratuit' : 'pla_desconegut' };
+  }
+  const { data: dep } = await sb.from('departamentos').select('materia').eq('id', material.departamento_id).single();
+  const materia = (dep as { materia: string } | null)?.materia;
+  const { data: crits } = await sb
+    .from('criterios')
+    .select('id, codigo, texto_va')
+    .eq('materia', materia ?? '')
+    .contains('cursos', [material.curso]);
+  const criteris = z.array(z.object({ id: z.string(), codigo: z.string(), texto_va: z.string() })).parse(crits ?? []);
+  if (criteris.length === 0) return { ok: false, error: 'sense_criteris' };
+
+  await sb.from('materiales').update({ estado: 'generando', error: null }).eq('id', material.id);
+  enSegonPla(material, user.id, new Map(criteris.map((c) => [c.codigo, c.id])), 'cap_gramatica', () =>
+    generaGramatica({
+      apiKey: env().GEMINI_API_KEY,
+      models: models(),
+      curs: material.curso,
+      tipus: tipus.data,
+      criteris: criteris.map((c) => ({ codi: c.codigo, text: c.texto_va })),
+      nombre: NOMBRE_GRAMATICA,
+      material: senseTema ? null : material.texto,
+    }),
+  );
+  revalidatePath(`/materials/${material.id}`);
+  return { ok: true };
+}
+
+// Crea un repàs de gramàtica sense tema per a un curs i obri la seua pàgina.
+export async function creaRepasGramatica(dades: FormData) {
+  const curs = dades.get('curs');
+  if (!esCurs(curs)) return;
+  const { user, departament } = await sessio();
+  if (!departament) return;
+  const { data, error } = await supabaseAdmin()
+    .from('materiales')
+    .insert({
+      departamento_id: departament.id,
+      subido_por: user.id,
+      titulo: `Repàs de gramàtica · ${NOM_CURS[curs].va}`,
+      curso: curs,
+      tipo_fichero: 'gramatica',
+      tamano: 0,
+      texto: '',
+    })
+    .select('id')
+    .single();
+  if (error || !data) throw new Error('No s’ha pogut crear el repàs de gramàtica');
+  redirect(`/materials/${(data as { id: string }).id}`);
 }
 
 const linies = (v: FormDataEntryValue | null) =>
@@ -190,8 +281,8 @@ export async function desaExercici(_previ: EstatAccio, dades: FormData): Promise
   if (!tipus.success) return { ok: false, error: 'tipus' };
   const { sb, user } = await sessio();
 
-  const { data: fila } = await sb.from('ejercicios').select('id, curso, material_id, departamento_id').eq('id', id).maybeSingle();
-  const actual = fila as { id: string; curso: string; material_id: string | null; departamento_id: string } | null;
+  const { data: fila } = await sb.from('ejercicios').select('id, curso, material_id, departamento_id, solucion').eq('id', id).maybeSingle();
+  const actual = fila as { id: string; curso: string; material_id: string | null; departamento_id: string; solucion: unknown } | null;
   if (!actual) return { ok: false, error: 'no_trobat' };
 
   const enunciat = String(dades.get('enunciat') ?? '').trim();
@@ -227,8 +318,31 @@ export async function desaExercici(_previ: EstatAccio, dades: FormData): Promise
     case 'omplir_buits':
       e = { ...base, tipus: 'omplir_buits', opcions: null, solucio: { buits: linies(dades.get('buits')) } };
       break;
+    case 'pronoms_febles':
+    case 'accentuacio': {
+      // Una línia per buit: «correcta | distractor | distractor». En l'accentuació els distractors els
+      // torna a fer la comprovació. Les explicacions es mantenen si la correcta no ha canviat.
+      const abans = Solucio.safeParse(actual.solucion);
+      const previs = abans.success && 'desplegables' in abans.data ? abans.data.desplegables : [];
+      const desplegables: Desplegable[] = linies(dades.get('buits')).map((l, i) => {
+        const [correcta = '', ...resta] = l.split('|').map((x) => apostrofs(x.trim()));
+        const previ = previs[i];
+        return {
+          correcta,
+          distractors: tipus.data === 'accentuacio' ? [] : resta.filter(Boolean),
+          ...(previ?.explicacio && previ.correcta === correcta ? { explicacio: previ.explicacio } : {}),
+        };
+      });
+      e = { ...base, enunciat: apostrofs(enunciat), tipus: tipus.data, opcions: null, solucio: { desplegables } };
+      break;
+    }
   }
-  if (accio !== 'descartar') {
+  if (accio !== 'descartar' && (e.tipus === 'pronoms_febles' || e.tipus === 'accentuacio')) {
+    // Res de gramàtica es guarda sense comprovar, tampoc el que edita la professora.
+    const v = verificaGramatica(await diccionari(), e);
+    if (!v.ok) return { ok: false, error: `gramatica_${v.motiu}`, buit: v.buit, forma: v.forma };
+    e = v.exercici;
+  } else if (accio !== 'descartar') {
     const motiu = motiuInvalid(e);
     if (motiu) return { ok: false, error: motiu };
   }
@@ -246,13 +360,16 @@ export async function desaExercici(_previ: EstatAccio, dades: FormData): Promise
     if (!criterioId) return { ok: false, error: 'criteri_inexistent' };
   }
 
-  const canvis: Record<string, unknown> = {
-    criterio_id: criterioId,
-    enunciado: e.enunciat,
-    opciones: e.opcions,
-    solucion: e.solucio,
-    retroalimentacion: e.retroalimentacio,
-  };
+  const canvis: Record<string, unknown> =
+    accio === 'descartar' && esGramatica(e.tipus)
+      ? {}
+      : {
+          criterio_id: criterioId,
+          enunciado: e.enunciat,
+          opciones: e.opcions,
+          solucion: e.solucio,
+          retroalimentacion: e.retroalimentacio,
+        };
   if (accio === 'aprovar' || accio === 'descartar' || accio === 'proposar') {
     canvis.estado = accio === 'aprovar' ? 'aprobado' : accio === 'descartar' ? 'descartado' : 'propuesto';
     canvis.revisado_por = accio === 'proposar' ? null : user.id;

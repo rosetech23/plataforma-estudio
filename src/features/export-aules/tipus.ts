@@ -19,6 +19,8 @@ export const NOM_TIPUS: Record<Exercici['tipus'], string> = {
   resposta_curta: 'resposta curta',
   emparellar: 'emparellar',
   omplir_buits: 'omplir buits',
+  pronoms_febles: 'pronoms febles',
+  accentuacio: 'accentuació',
 };
 
 export function titol(e: ExerciciExport, n: number): string {

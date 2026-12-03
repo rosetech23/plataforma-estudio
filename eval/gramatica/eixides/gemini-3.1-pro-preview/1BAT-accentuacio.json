@@ -1,0 +1,188 @@
+{
+  "model": "gemini-3.1-pro-preview",
+  "cas": "1BAT-accentuacio",
+  "curs": "1BAT",
+  "tram": "BAT-1",
+  "tipus": "accentuacio",
+  "data": "2026-12-03T20:12:13.751Z",
+  "prompt": {
+    "sistema": "Eres professor o professora de Valencià: Llengua i Literatura en un institut valencià. Prepares exercicis d'omplir buits per al repàs diari de gramàtica: cinc minuts al principi de la classe.\n\nLLENGUA\nEscriu en valencià normatiu de l'Acadèmia Valenciana de la Llengua (AVL), amb les formes pròpies del valencià que s'usen a les aules:\n- Demostratius: este, esta, estos, estes; eixe, eixa, eixos, eixes; aquell, aquella. Mai «aquest» ni «aqueix».\n- Possessius: meu, meua, meus, meues; teu, teua; seu, seua, seues. Mai «meva», «teva» ni «seva».\n- Verbs: eixir (no «sortir»), tindre, vindre, mantindre, obtindre (no «tenir» ni «venir»).\n- Present d'indicatiu: primera persona en -e (parle, pense, cante) i verbs incoatius en -isc, -ix, -ixen (servisc, servix, servixen; patix, oferix, definix, sorgix, complix, seguix). Els acabats en -uir porten dièresi: produïx, construïx, contribuïx, distribuïx, influïx, substituïx. «Llegir» fa llig, lliges, lligen.\n- Subjuntiu: present en -e/-a (parle, pense; tinga, vinga) i imperfet en -ra (parlara, tinguera).\n- Accent tancat on el valencià el porta: també, café, anglés, francés, interés, conéixer, aparéixer, cinqué.\n- Davant d'un infinitiu que expressa finalitat, «per a»: per a resoldre, per a tornar. «Per» + infinitiu només quan expressa causa.\n- El complement directe no porta «a»: «el text anomena la variant baixa…», no «anomena a la variant baixa…».\n- Sense gerundis de posterioritat: «va escriure el llibre i el va publicar», no «va escriure el llibre, publicant-lo».\n- Concordança de gènere i nombre en tots els adjectius i participis.\n- Sense castellanismes ni formes del català central quan el valencià en té una de pròpia.\n\nEXERCICIS\n- Cada exercici és un text curt i coherent, de tres a sis frases, amb els buits marcats amb ___ (tres guions baixos). Si hi ha material, les frases tracten del seu tema, però escrites de nou; si no, d'un tema quotidià adequat a l'edat del curs.\n- L'enunciat comença amb una instrucció d'una línia i, darrere, el text.\n- En «buits», un element per cada buit, en el mateix ordre en què apareixen en el text.\n- Cada buit té una sola resposta correcta, que es deduïx del text sense dubte. Cap distractor no pot ser també correcte.\n- En un mateix exercici, buits variats: no repetisques el mateix cas.\n- Adapta el nivell, la llargària de les frases i el vocabulari al curs.\n- «explicacio»: per què és la correcta, en una frase curta (és per a la professora).\n- Retroalimentació: la regla que es practica, en una o dues frases.\n- Criteri: el codi del criteri que avalua la reflexió sobre la llengua. Si cap no hi encaixa, SENSE_CRITERI. No inventes codis.",
+    "prompt": "Curs: 1r de Batxillerat.\n\nTIPUS: ACCENTUACIÓ\n- Cada buit és una paraula del text que l'alumnat ha de saber escriure amb l'accent bo, o sense accent: agudes (també, café, cançó, anglés), planes que el porten (fàcil, àrab, préstec), esdrúixoles (història, música, pàgina), plurals que el guanyen o el perden (exàmens, joves) i paraules que no en porten (examen, jove, cantar).\n- En «correcta», la paraula ben escrita, amb l'accent valencià: é tancada en anglés, café, també, cinqué, conéixer. «distractors» és null: les opcions incorrectes les fa el programa.\n- No poses en un buit una paraula que canvia de sentit amb l'accent (més/mes, té/te, són/son, sé/se, bé/be, déu/deu, què/que, sí/si, mà/ma, pèl/pel, ús/us, vénen/venen): no hi hauria una sola resposta.\n- El buit és la paraula sencera, separada per espais o signes: «La ___ de València és molt antiga.» → «història».\n\nCriteris d'avaluació del curs (codi: text):\n1.1: Reconéixer i valorar les llengües d’Espanya i les seues varietats dialectals, amb especial atenció a les del territori propi, a partir de l’explicació del seu desenrotllament històric i sociolingüístic i de la situació actual, contrastant de manera explícita i amb el metallenguatge apropiat aspectes lingüístics i discursius de les diferents llengües, així com trets dels dialectes del valencià i de l’espanyol, en manifestacions orals, escrites i multimodals.\n1.2: Qüestionar i refutar prejuís i estereotips lingüístics adoptant una actitud de respecte i valoració de la riquesa cultural, lingüística i dialectal, a partir de l’exploració i reflexió sobre els fenòmens del contacte entre llengües, amb especial atenció al paper de les xarxes socials i els mitjans de comunicació, i de la investigació sobre els drets lingüístics i diversos models de convivència entre llengües.\n2.1: Identificar el sentit global, l’estructura, la informació rellevant en funció de les necessitats comunicatives i la intenció de l’emissor en textos orals i multimodals complexos propis de diferents àmbits, analitzant la interacció entre els diferents codis.\n2.2: Valorar la forma i el contingut de textos orals i multimodals complexos, avaluant la seua qualitat, fiabilitat i idoneïtat del canal utilitzat, així com l’eficàcia dels procediments comunicatius emprats.\n3.1: Realitzar exposicions i argumentacions orals formals amb diferent grau de planificació sobre temes d’interés científic i cultural i de rellevància acadèmica i social, ajustar-se a les convencions pròpies de cada gènere discursiu amb fluïdesa, rigor, coherència, cohesió i el registre adequat, en diferents suports i utilitzant de manera eficaç recursos verbals i no verbals.\n3.2: Participar de manera activa i adequada en interaccions orals (formals i informals) i en el treball en equip amb actituds d’escolta activa i estratègies de cooperació conversacional i cortesia lingüística.\n4.1: Identificar el sentit global, l’estructura, la informació rellevant i la intenció de l’emissor de textos escrits i multimodals especialitzats, amb especial atenció a textos acadèmics i dels mitjans de comunicació, realitzant les inferències necessàries amb diferents propòsits de lectura.\n4.2: Valorar la forma i el contingut de textos complexos avaluant la seua qualitat, la fiabilitat i idoneïtat del canal utilitzat, així com l’eficàcia dels procediments comunicatius emprats.\n5.1: Elaborar textos acadèmics coherents, cohesionats i amb el registre adequat sobre temes curriculars o d’interés social i cultural, precedits d’un procés de planificació que atenga la situació comunicativa, el destinatari, el propòsit i el canal, i de redacció i revisió d’esborranys de manera individual o entre iguals, o mitjançant altres instruments de consulta.\n5.2: Incorporar procediments per a enriquir els textos, atenent aspectes discursius, lingüístics i d’estil, amb precisió lèxica i correcció ortogràfica i gramatical.\n6.1: Elaborar treballs d’investigació de manera autònoma, en diferents suports, sobre temes curriculars d’interés cultural que impliquen localitzar, seleccionar i contrastar informació procedent de diferents fonts; calibrar la seua fiabilitat i pertinència en funció dels objectius de lectura; organitzar-la i integrar-la en esquemes propis, i reelaborar-la i comunicar-la de manera creativa adoptant un punt de vista crític i respectuós amb la propietat intel·lectual.\n6.2: Avaluar la veracitat de notícies i informacions, amb especial atenció a les xarxes socials i altres entorns digitals, seguint pautes d’anàlisis, contrast i verificació, fent ús de les ferramentes adequades i mantenint una actitud crítica davant dels possibles biaixos de la informació.\n7.1: Triar i llegir de manera autònoma obres rellevants de la literatura contemporània en les dos llengües oficials i deixar constància del progrés de l’itinerari lector i cultural personal mitjançant l’explicació argumentada dels criteris de selecció de les lectures, les formes d’accés a la cultura literària i de l’experiència de lectura.\n7.2: Compartir l’experiència lectora utilitzant un metallenguatge específic i elaborar una interpretació personal establint vincles argumentats amb altres obres i altres experiències artístiques i culturals.\n8.1: Explicar i argumentar la interpretació de les obres llegides mitjançant l’anàlisi de les relacions internes dels seus elements constitutius amb el sentit de l’obra i de les relacions externes del text amb el seu context sociohistòric i amb la tradició literària, utilitzant un metallenguatge específic i incorporant juís de valor vinculats a l’apreciació estètica de les obres.\n8.2: Desenrotllar projectes d’investigació que es concreten en una exposició oral, un assaig o una presentació multimodal, establint vincles argumentats entre els clàssics de la literatura en les dos llengües oficials objecte de lectura guiada i altres textos i manifestacions artístiques clàssiques o contemporànies, en funció de temes, tòpics, estructures, llenguatge, recursos expressius i valors ètics i estètics, i explicitant la implicació i la resposta personal del lector en la lectura.\n8.3: Crear textos personals o col·lectius amb intenció literària i consciència d’estil, en diferents suports i amb ajuda d’altres llenguatges artístics i audiovisuals, a partir de la lectura d’obres o fragments significatius en els quals s’empren les convencions formals dels diversos gèneres i estils literaris.\n9.1: Revisar els propis textos i fer propostes de millora argumentant els canvis a partir de la reflexió metalingüística i interlingüística i utilitzant un metallenguatge específic, i identificar i esmenar problemes de comprensió lectora utilitzant els coneixements explícits sobre la llengua i el seu ús.\n9.2: Explicar i argumentar la interrelació entre el propòsit comunicatiu i les eleccions lingüístiques de l’emissor, així com els seus efectes en el receptor, utilitzant el coneixement explícit de la llengua i un metallenguatge específic.\n9.3: Elaborar i presentar els resultats de xicotets projectes d’investigació sobre aspectes rellevants del funcionament de la llengua, formulant hipòtesis i establint generalitzacions, utilitzant els conceptes i la terminologia lingüística adequada i consultant de manera autònoma diccionaris, manuals i gramàtiques.\n10.1: Identificar i bandejar els usos discriminatoris de la llengua, els abusos de poder a través de la paraula i els usos manipuladors del llenguatge a partir de la reflexió i l’anàlisi dels elements lingüístics, textuals i discursius utilitzats, així com dels elements no verbals que regixen la comunicació entre les persones.\n10.2: Utilitzar estratègies per a la resolució dialogada dels conflictes i la busca de consensos tant en l’àmbit personal com educatiu i social.\n\nPrepara 3 exercicis de 6 buits cada un."
+  },
+  "cru": [
+    {
+      "exercicis": [
+        {
+          "criteri": "9.1",
+          "enunciat": "Ompli els buits amb la paraula ben accentuada (o sense accent, si no en porta):",
+          "buits": [
+            {
+              "correcta": "anglés",
+              "distractors": null,
+              "explicacio": "Paraula aguda acabada en s, porta accent tancat en valencià."
+            },
+            {
+              "correcta": "història",
+              "distractors": null,
+              "explicacio": "Paraula esdrúixola, sempre s'accentua."
+            },
+            {
+              "correcta": "fàcil",
+              "distractors": null,
+              "explicacio": "Paraula plana no acabada en vocal, s, en, in."
+            },
+            {
+              "correcta": "examen",
+              "distractors": null,
+              "explicacio": "Paraula plana acabada en en, no s'accentua."
+            },
+            {
+              "correcta": "pàgina",
+              "distractors": null,
+              "explicacio": "Paraula esdrúixola, sempre s'accentua."
+            },
+            {
+              "correcta": "cinqué",
+              "distractors": null,
+              "explicacio": "Paraula aguda acabada en vocal, porta accent tancat en valencià."
+            }
+          ],
+          "retroalimentacio": "Recorda que les paraules agudes s'accentuen si acaben en vocal, vocal+s, -en, -in; les planes al contrari, i les esdrúixoles sempre. En valencià, mots com anglés o cinqué porten accent tancat."
+        },
+        {
+          "criteri": "9.1",
+          "enunciat": "Escriu la paraula correcta en cada buit, parant atenció a l'accentuació:",
+          "buits": [
+            {
+              "correcta": "planeta",
+              "distractors": null,
+              "explicacio": "Paraula plana acabada en vocal, no s'accentua."
+            },
+            {
+              "correcta": "gràfic",
+              "distractors": null,
+              "explicacio": "Paraula plana no acabada en les terminacions d'aguda."
+            },
+            {
+              "correcta": "conéixer",
+              "distractors": null,
+              "explicacio": "Paraula plana, porta accent tancat en valencià."
+            },
+            {
+              "correcta": "interés",
+              "distractors": null,
+              "explicacio": "Paraula aguda acabada en s, porta accent tancat en valencià."
+            },
+            {
+              "correcta": "vídeo",
+              "distractors": null,
+              "explicacio": "Paraula esdrúixola, sempre s'accentua."
+            },
+            {
+              "correcta": "fórmula",
+              "distractors": null,
+              "explicacio": "Paraula esdrúixola, sempre s'accentua."
+            }
+          ],
+          "retroalimentacio": "Aplica les regles generals d'accentuació i recorda les particularitats del valencià, com l'accent tancat en mots com interés o conéixer."
+        },
+        {
+          "criteri": "9.1",
+          "enunciat": "Completa el text amb les paraules següents, posant l'accent si cal:",
+          "buits": [
+            {
+              "correcta": "música",
+              "distractors": null,
+              "explicacio": "Paraula esdrúixola, sempre porta accent."
+            },
+            {
+              "correcta": "acústic",
+              "distractors": null,
+              "explicacio": "Paraula plana no acabada en vocal, s, en, in."
+            },
+            {
+              "correcta": "café",
+              "distractors": null,
+              "explicacio": "Paraula aguda acabada en vocal, porta accent tancat en valencià."
+            },
+            {
+              "correcta": "joves",
+              "distractors": null,
+              "explicacio": "Paraula plana acabada en s, no s'accentua."
+            },
+            {
+              "correcta": "pròxim",
+              "distractors": null,
+              "explicacio": "Paraula plana no acabada en les terminacions d'aguda."
+            },
+            {
+              "correcta": "ràpid",
+              "distractors": null,
+              "explicacio": "Paraula plana no acabada en les terminacions d'aguda."
+            }
+          ],
+          "retroalimentacio": "Recorda que les paraules planes només s'accentuen si no acaben en vocal, vocal+s, -en o -in. Les esdrúixoles s'accentuen sempre."
+        }
+      ]
+    }
+  ],
+  "exercicis": [],
+  "lliurats": 0,
+  "rebutjats": [
+    {
+      "exercici": 0,
+      "motiu": "mal_format"
+    },
+    {
+      "exercici": 1,
+      "motiu": "mal_format"
+    },
+    {
+      "exercici": 2,
+      "motiu": "mal_format"
+    }
+  ],
+  "tancats": [],
+  "correccions": [],
+  "tokens": {
+    "entrada": 3074,
+    "eixida": 1205,
+    "raonament": 3127
+  },
+  "costUsd": 0.058132,
+  "crides": [
+    {
+      "model": "gemini-3.1-pro-preview",
+      "ok": true,
+      "inici": "2026-12-03T20:11:13.535Z",
+      "ms": 60216,
+      "entrada": 3074,
+      "eixida": 1205,
+      "raonament": 3127,
+      "cache": 0,
+      "costUsd": 0.058132
+    }
+  ],
+  "ms": 60216,
+  "passadesAnteriors": [
+    {
+      "data": "2026-12-03T20:15:30.920Z",
+      "lliurats": 0,
+      "rebutjats": [
+        {
+          "exercici": 0,
+          "motiu": "mal_format"
+        },
+        {
+          "exercici": 1,
+          "motiu": "mal_format"
+        },
+        {
+          "exercici": 2,
+          "motiu": "mal_format"
+        }
+      ],
+      "tancats": []
+    }
+  ]
+}

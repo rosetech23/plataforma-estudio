@@ -57,7 +57,11 @@
     "error_sense_text": "No s’ha trobat text en el document (pot ser un PDF escanejat). Enganxa el text del tema.",
     "error_massa_llarg": "El tema és massa llarg. Dividix-lo en parts més xicotetes.",
     "error_illegible": "No s’ha pogut llegir el document. Comprova que no està danyat o enganxa el text.",
-    "error_sense_fitxer": "Tria un fitxer o enganxa el text del tema."
+    "error_sense_fitxer": "Tria un fitxer o enganxa el text del tema.",
+    "repas_titol": "Repàs de gramàtica sense tema",
+    "repas_ajuda": "Exercicis d’omplir buits de pronoms febles i d’accentuació per al repàs diari, amb frases noves adequades al curs. No cal pujar res.",
+    "repas_boto": "Crea el repàs",
+    "etiqueta_gramatica": "gramàtica"
   },
   "material": {
     "tornar": "Tots els temes",
@@ -79,7 +83,15 @@
     "error_pla_desconegut": "No s’ha pogut comprovar el pla de la IA. Torna-ho a provar d’ací a uns minuts.",
     "error_no_trobat": "No s’ha trobat el tema.",
     "error_sense_criteris": "No hi ha criteris d’avaluació per a este curs.",
-    "error_sense_saldo": "La IA s’ha quedat sense saldo i no pot generar exercicis. Avisa l’administració de la plataforma."
+    "error_sense_saldo": "La IA s’ha quedat sense saldo i no pot generar exercicis. Avisa l’administració de la plataforma.",
+    "gramatica_titol": "Exercicis de gramàtica (omplir buits)",
+    "gramatica_ajuda": "Cada buit és un desplegable. El programa comprova cada resposta abans d’ensenyar-te-la: els accents, amb el diccionari valencià de Softcatalà; els pronoms, la forma i com s’enganxen al verb. El que no passa la comprovació no ix.",
+    "gramatica_sobre_tema": "Les frases tracten del tema d’este material.",
+    "gramatica_tipus": "Tipus",
+    "gramatica_generar": "Genera exercicis de gramàtica",
+    "repas_sense_tema": "Repàs de gramàtica: frases noves adequades al curs, sense tema.",
+    "error_cap_gramatica": "Cap exercici no ha passat la comprovació. Torna-ho a provar.",
+    "error_tipus_gramatica": "Tria el tipus d’exercici."
   },
   "exercici": {
     "tipus_test": "Test",
@@ -128,7 +140,24 @@
     "error_calen_parelles": "Calen almenys 3 parelles completes.",
     "error_falten_buits": "Escriu la resposta de cada buit.",
     "error_sense_buits": "L’enunciat no té cap buit (___).",
-    "error_buits_no_quadren": "El nombre de buits no coincidix amb el de respostes."
+    "error_buits_no_quadren": "El nombre de buits no coincidix amb el de respostes.",
+    "tipus_pronoms_febles": "Pronoms febles",
+    "tipus_accentuacio": "Accentuació",
+    "desplegables": "Buits",
+    "ajuda_desplegables_pronoms_febles": "Una línia per buit, en l’ordre del text: primer la correcta i després les incorrectes, separades per «|». Ex.: l’ | el | la. En desar, el programa ho torna a comprovar.",
+    "ajuda_desplegables_accentuacio": "Una línia per buit, en l’ordre del text: la paraula ben escrita. Les opcions incorrectes les fa el programa amb el diccionari valencià.",
+    "vista_previa": "Com ho veu l’alumnat",
+    "comprovat": "Respostes comprovades pel programa.",
+    "no_al_diccionari": "Paraules que no són al diccionari (revisa-les; poden ser noms propis):",
+    "error_gramatica_tipus": "Petició no vàlida.",
+    "error_gramatica_buits_no_quadren": "El nombre de buits (___) no coincidix amb el de línies.",
+    "error_gramatica_correcta_no_es_una_paraula": "Buit {buit}: «{forma}» no és una sola paraula.",
+    "error_gramatica_correcta_fora_diccionari": "Buit {buit}: «{forma}» no és al diccionari valencià. No es pot desar així.",
+    "error_gramatica_correcta_no_es_pronom": "Buit {buit}: «{forma}» no és una forma de pronom feble.",
+    "error_gramatica_enllac": "Buit {buit}: «{forma}» no s’enganxa bé al verb (guionet, apòstrof o espai), o el diccionari no l’accepta escrita així.",
+    "error_gramatica_reforcada_darrere": "Buit {buit}: «{forma}»: darrere del verb no van les formes reforçades (em, et, es, el, els, ens, en).",
+    "error_gramatica_elisio": "Buit {buit}: «{forma}» no casa amb el verb de després (davant de vocal o h va apostrofat; davant de consonant, no).",
+    "error_gramatica_pocs_buits": "Calen almenys 3 buits que passen la comprovació."
   },
   "banc": {
     "sense_departament": "El teu compte encara no està en cap departament. Demana-ho a l’administració.",
@@ -141,7 +170,7 @@
     "recompte": "{n} exercicis aprovats",
     "exportar_gift": "Exporta en GIFT",
     "exportar_xml": "Exporta en Moodle XML",
-    "exportar_ajuda": "Si no en marques cap, s’exporten tots els del filtre. En Aules: Banc de preguntes → Importa. Cada criteri ix en una categoria pròpia. Els exercicis d’omplir buits amb més d’un buit només ixen en Moodle XML.",
+    "exportar_ajuda": "Si no en marques cap, s’exporten tots els del filtre. En Aules: Banc de preguntes → Importa. Cada criteri ix en una categoria pròpia. Els exercicis amb més d’un buit només ixen en Moodle XML.",
     "criteri": "Criteri",
     "selecciona": "Selecciona l’exercici",
     "solucio": "Solució"

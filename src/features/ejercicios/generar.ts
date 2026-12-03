@@ -4,9 +4,18 @@ import { generateObject, NoObjectGeneratedError, RetryError } from 'ai';
 import { createGoogleGenerativeAI } from '@ai-sdk/google';
 import type { Curs } from '../curriculo/cursos.ts';
 import { corregixExercici, type Canvi } from './corrector-valencia.ts';
-import { esquemaIA, normalitza, type Exercici } from './esquema.ts';
+import { diccionari, type Diccionari } from './diccionari.ts';
+import { esquemaGramaticaIA, esquemaIA, normalitza, normalitzaGramatica, type Exercici, type TipusGramatica } from './esquema.ts';
 import { consumDe, costUsd, type Consum } from './preus.ts';
-import { construeixPrompt, SISTEMA, type CriteriPrompt, type UnitatPrompt } from './prompt.ts';
+import {
+  construeixPrompt,
+  construeixPromptGramatica,
+  SISTEMA,
+  SISTEMA_GRAMATICA,
+  type CriteriPrompt,
+  type UnitatPrompt,
+} from './prompt.ts';
+import { verificaGramatica, type MotiuExercici, type Tancat } from './verifica-gramatica.ts';
 
 export const MAX_CARACTERS_TROS = 60_000;
 
@@ -161,4 +170,133 @@ export async function generaExercicis(o: {
   }
   res.ms = Date.now() - t0;
   return res;
+}
+
+// ── Gramàtica (pronoms febles i accentuació) ─────────────────────────────────────────────────────
+// Una crida per tipus. Cada exercici passa per: forma canònica → corrector de formes → comprovació
+// amb el diccionari (verifica-gramatica.ts). El que no passa no ix, i es diu per què.
+
+export type ResultatGramatica = ResultatGeneracio & {
+  // Exercicis que la comprovació no ha deixat eixir (posició en l'eixida crua de la IA).
+  rebutjats: { exercici: number; motiu: MotiuExercici | 'mal_format'; buit?: number; forma?: string }[];
+  // Buits tancats en els exercicis que sí que ixen (posició en «exercicis»).
+  tancats: { exercici: number; buits: Tancat[] }[];
+};
+
+export const BUITS_PER_EXERCICI = 6;
+
+// De l'eixida crua de la IA al que arriba a la professora: format, corrector de valencià i
+// comprovació determinista. Separat perquè la prova (eval/gramatica) el puga tornar a passar sobre
+// les mateixes eixides sense cap crida nova.
+export function processaGramatica(
+  dic: Diccionari,
+  cru: { exercicis: Parameters<typeof normalitzaGramatica>[0][] },
+  tipus: TipusGramatica,
+): Pick<ResultatGramatica, 'exercicis' | 'descartats' | 'correccions' | 'rebutjats' | 'tancats'> {
+  const res: Pick<ResultatGramatica, 'exercicis' | 'descartats' | 'correccions' | 'rebutjats' | 'tancats'> = {
+    exercicis: [],
+    descartats: 0,
+    correccions: [],
+    rebutjats: [],
+    tancats: [],
+  };
+  cru.exercicis.forEach((x, i) => {
+    const e = normalitzaGramatica(x, tipus);
+    if (!e) {
+      res.descartats++;
+      res.rebutjats.push({ exercici: i, motiu: 'mal_format' });
+      return;
+    }
+    const { exercici, canvis } = corregixExercici(e);
+    const v = verificaGramatica(dic, exercici);
+    if (!v.ok) {
+      res.descartats++;
+      res.rebutjats.push({ exercici: i, motiu: v.motiu, buit: v.buit, forma: v.forma });
+      return;
+    }
+    if (canvis.length) res.correccions.push({ exercici: res.exercicis.length, canvis });
+    if (v.tancats.length) res.tancats.push({ exercici: res.exercicis.length, buits: v.tancats });
+    res.exercicis.push(v.exercici);
+  });
+  return res;
+}
+
+export async function generaGramatica(o: {
+  apiKey: string;
+  models: string[];
+  curs: Curs;
+  tipus: TipusGramatica;
+  criteris: CriteriPrompt[];
+  nombre: number;
+  buits?: number;
+  material?: string | null;
+  temperatura?: number;
+  timeoutMs?: number;
+}): Promise<ResultatGramatica> {
+  const google = createGoogleGenerativeAI({ apiKey: o.apiKey });
+  const dic = await diccionari();
+  const t0 = Date.now();
+  const res: ResultatGramatica = {
+    exercicis: [],
+    descartats: 0,
+    model: '',
+    tokensEntrada: 0,
+    tokensEixida: 0,
+    tokensRaonament: 0,
+    costUsd: 0,
+    crides: [],
+    ms: 0,
+    prompts: [],
+    crus: [],
+    correccions: [],
+    rebutjats: [],
+    tancats: [],
+  };
+  const registra = (model: string, inici: number, consum: Consum, ok: boolean, error?: string) => {
+    const crida: Crida = { model, ok, inici: new Date(inici).toISOString(), ms: Date.now() - inici, ...consum, costUsd: costUsd(model, consum) };
+    if (error) crida.error = error;
+    res.crides.push(crida);
+    res.tokensEntrada += consum.entrada;
+    res.tokensEixida += consum.eixida;
+    res.tokensRaonament += consum.raonament;
+    res.costUsd = Math.round((res.costUsd + crida.costUsd) * 1_000_000) / 1_000_000;
+  };
+  // El material només dona el tema de les frases: se'n passa el principi.
+  const material = o.material ? o.material.slice(0, 12_000) : null;
+  const prompt = construeixPromptGramatica({
+    curs: o.curs,
+    tipus: o.tipus,
+    criteris: o.criteris,
+    nombre: o.nombre,
+    buits: o.buits ?? BUITS_PER_EXERCICI,
+    material,
+  });
+  res.prompts.push({ sistema: SISTEMA_GRAMATICA, prompt });
+  const schema = esquemaGramaticaIA(o.criteris.map((c) => c.codi));
+  let darrerError: unknown = null;
+  for (const model of o.models) {
+    const inici = Date.now();
+    try {
+      const r = await generateObject({
+        model: google(model),
+        schema,
+        system: SISTEMA_GRAMATICA,
+        prompt,
+        temperature: o.temperatura ?? 0.4,
+        providerOptions: opcionsModel(model),
+        maxRetries: 2,
+        abortSignal: AbortSignal.timeout(o.timeoutMs ?? 240_000),
+      });
+      res.model = model;
+      registra(model, inici, consumDe(r.usage), true);
+      res.crus.push(r.object);
+      Object.assign(res, processaGramatica(dic, r.object, o.tipus));
+      res.ms = Date.now() - t0;
+      return res;
+    } catch (e) {
+      darrerError = e;
+      registra(model, inici, consumDe(NoObjectGeneratedError.isInstance(e) ? e.usage : undefined), false, missatgeDe(e));
+    }
+  }
+  throw new GeneracioError(missatgeDe(darrerError), res.crides);
 }
