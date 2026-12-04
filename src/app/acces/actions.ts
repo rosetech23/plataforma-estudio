@@ -45,7 +45,8 @@ export async function canjaEnllac(dades: FormData) {
     .is('usado_en', null)
     .select('id');
   if (!gastat || gastat.length !== 1) {
-    await sb.auth.signOut();
+    // Només la sessió que s'acaba d'obrir: les altres del compte no tenen res a vore.
+    await sb.auth.signOut({ scope: 'local' });
     redirect('/acces?error=invalid');
   }
 
